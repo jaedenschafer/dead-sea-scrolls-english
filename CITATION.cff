@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these texts, please cite them as below."
+title: "Dead Sea Scrolls in English: open texts"
+type: dataset
+authors:
+  - name: "Learn of Christ"
+    website: "https://learnofchrist.com"
+url: "https://learnofchrist.com/ancient-writings"
+repository-code: "https://github.com/jaedenschafer/dead-sea-scrolls-english"
+license: CC-BY-4.0
+date-released: 2026-12-02
+keywords:
+  - Dead Sea Scrolls
+  - Qumran
+  - 1 Enoch
+  - Jubilees
+  - Community Rule
+  - Damascus Document
+  - War Scroll
+  - Habakkuk Pesher

@@ -1,0 +1,262 @@
+[
+ {
+  "bible_book": "jude",
+  "bible_chapter": 1,
+  "bible_verse": 6,
+  "anchor": "angels",
+  "target_book": "1-enoch",
+  "target_chapter": 10,
+  "target_verse": 12,
+  "target_label": "1 Enoch 10:12"
+ },
+ {
+  "bible_book": "jude",
+  "bible_chapter": 1,
+  "bible_verse": 14,
+  "anchor": "prophesied",
+  "target_book": "1-enoch",
+  "target_chapter": 1,
+  "target_verse": 9,
+  "target_label": "1 Enoch 1:9"
+ },
+ {
+  "bible_book": "2-peter",
+  "bible_chapter": 2,
+  "bible_verse": 4,
+  "anchor": "angels",
+  "target_book": "1-enoch",
+  "target_chapter": 10,
+  "target_verse": 4,
+  "target_label": "1 Enoch 10:4"
+ },
+ {
+  "bible_book": "genesis",
+  "bible_chapter": 5,
+  "bible_verse": 24,
+  "anchor": "Enoch",
+  "target_book": "jubilees",
+  "target_chapter": 4,
+  "target_verse": 23,
+  "target_label": "Jubilees 4:23"
+ },
+ {
+  "bible_book": "genesis",
+  "bible_chapter": 5,
+  "bible_verse": 24,
+  "anchor": "Enoch",
+  "target_book": "1-enoch",
+  "target_chapter": 12,
+  "target_verse": 1,
+  "target_label": "1 Enoch 12:1"
+ },
+ {
+  "bible_book": "genesis",
+  "bible_chapter": 6,
+  "bible_verse": 2,
+  "anchor": "sons of God",
+  "target_book": "1-enoch",
+  "target_chapter": 6,
+  "target_verse": 2,
+  "target_label": "1 Enoch 6:2"
+ },
+ {
+  "bible_book": "genesis",
+  "bible_chapter": 1,
+  "bible_verse": 27,
+  "anchor": "male and female",
+  "target_book": "damascus-document",
+  "target_chapter": 4,
+  "target_verse": 8,
+  "target_label": "Damascus Document 4:8"
+ },
+ {
+  "bible_book": "isaiah",
+  "bible_chapter": 40,
+  "bible_verse": 3,
+  "anchor": "Prepare",
+  "target_book": "community-rule",
+  "target_chapter": 8,
+  "target_verse": 7,
+  "target_label": "Community Rule 8:7"
+ },
+ {
+  "bible_book": "isaiah",
+  "bible_chapter": 31,
+  "bible_verse": 8,
+  "anchor": "Assyrian",
+  "target_book": "war-scroll",
+  "target_chapter": 11,
+  "target_verse": 7,
+  "target_label": "War Scroll 11:7"
+ },
+ {
+  "bible_book": "matthew",
+  "bible_chapter": 3,
+  "bible_verse": 3,
+  "anchor": "Prepare",
+  "target_book": "community-rule",
+  "target_chapter": 8,
+  "target_verse": 7,
+  "target_label": "Community Rule 8:7"
+ },
+ {
+  "bible_book": "matthew",
+  "bible_chapter": 19,
+  "bible_verse": 4,
+  "anchor": "male and female",
+  "target_book": "damascus-document",
+  "target_chapter": 4,
+  "target_verse": 8,
+  "target_label": "Damascus Document 4:8"
+ },
+ {
+  "bible_book": "mark",
+  "bible_chapter": 1,
+  "bible_verse": 3,
+  "anchor": "Prepare",
+  "target_book": "community-rule",
+  "target_chapter": 8,
+  "target_verse": 7,
+  "target_label": "Community Rule 8:7"
+ },
+ {
+  "bible_book": "john",
+  "bible_chapter": 1,
+  "bible_verse": 23,
+  "anchor": "Make straight",
+  "target_book": "community-rule",
+  "target_chapter": 8,
+  "target_verse": 7,
+  "target_label": "Community Rule 8:7"
+ },
+ {
+  "bible_book": "habakkuk",
+  "bible_chapter": 1,
+  "bible_verse": 6,
+  "anchor": "Chaldeans",
+  "target_book": "habakkuk-pesher",
+  "target_chapter": 2,
+  "target_verse": 5,
+  "target_label": "Habakkuk Pesher 2:5"
+ },
+ {
+  "bible_book": "habakkuk",
+  "bible_chapter": 2,
+  "bible_verse": 2,
+  "anchor": "run",
+  "target_book": "habakkuk-pesher",
+  "target_chapter": 7,
+  "target_verse": 2,
+  "target_label": "Habakkuk Pesher 7:2"
+ },
+ {
+  "bible_book": "habakkuk",
+  "bible_chapter": 2,
+  "bible_verse": 4,
+  "anchor": "faith",
+  "target_book": "habakkuk-pesher",
+  "target_chapter": 8,
+  "target_verse": 1,
+  "target_label": "Habakkuk Pesher 8:1"
+ },
+ {
+  "bible_book": "romans",
+  "bible_chapter": 1,
+  "bible_verse": 17,
+  "anchor": "faith",
+  "target_book": "habakkuk-pesher",
+  "target_chapter": 8,
+  "target_verse": 1,
+  "target_label": "Habakkuk Pesher 8:1"
+ },
+ {
+  "bible_book": "galatians",
+  "bible_chapter": 3,
+  "bible_verse": 11,
+  "anchor": "faith",
+  "target_book": "habakkuk-pesher",
+  "target_chapter": 8,
+  "target_verse": 1,
+  "target_label": "Habakkuk Pesher 8:1"
+ },
+ {
+  "bible_book": "numbers",
+  "bible_chapter": 24,
+  "bible_verse": 17,
+  "anchor": "Star",
+  "target_book": "war-scroll",
+  "target_chapter": 11,
+  "target_verse": 4,
+  "target_label": "War Scroll 11:4"
+ },
+ {
+  "bible_book": "numbers",
+  "bible_chapter": 24,
+  "bible_verse": 17,
+  "anchor": "Sceptre",
+  "target_book": "damascus-document",
+  "target_chapter": 7,
+  "target_verse": 7,
+  "target_label": "Damascus Document 7:7"
+ },
+ {
+  "bible_book": "numbers",
+  "bible_chapter": 10,
+  "bible_verse": 9,
+  "anchor": "trumpets",
+  "target_book": "war-scroll",
+  "target_chapter": 10,
+  "target_verse": 4,
+  "target_label": "War Scroll 10:4"
+ },
+ {
+  "bible_book": "deuteronomy",
+  "bible_chapter": 20,
+  "bible_verse": 3,
+  "anchor": "Hear",
+  "target_book": "war-scroll",
+  "target_chapter": 10,
+  "target_verse": 2,
+  "target_label": "War Scroll 10:2"
+ },
+ {
+  "bible_book": "zechariah",
+  "bible_chapter": 13,
+  "bible_verse": 7,
+  "anchor": "sword",
+  "target_book": "damascus-document",
+  "target_chapter": 19,
+  "target_verse": 3,
+  "target_label": "Damascus Document 19:3"
+ },
+ {
+  "bible_book": "amos",
+  "bible_chapter": 5,
+  "bible_verse": 26,
+  "anchor": "tabernacle",
+  "target_book": "damascus-document",
+  "target_chapter": 7,
+  "target_verse": 6,
+  "target_label": "Damascus Document 7:6"
+ },
+ {
+  "bible_book": "jeremiah",
+  "bible_chapter": 31,
+  "bible_verse": 31,
+  "anchor": "new covenant",
+  "target_book": "damascus-document",
+  "target_chapter": 6,
+  "target_verse": 7,
+  "target_label": "Damascus Document 6:7"
+ },
+ {
+  "bible_book": "malachi",
+  "bible_chapter": 3,
+  "bible_verse": 16,
+  "anchor": "book of remembrance",
+  "target_book": "damascus-document",
+  "target_chapter": 20,
+  "target_verse": 7,
+  "target_label": "Damascus Document 20:7"
+ }
+]
