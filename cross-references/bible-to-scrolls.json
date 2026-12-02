@@ -90,6 +90,16 @@
   "target_label": "War Scroll 11:7"
  },
  {
+  "bible_book": "isaiah",
+  "bible_chapter": 61,
+  "bible_verse": 1,
+  "anchor": "good tidings",
+  "target_book": "thanksgiving-hymns",
+  "target_chapter": 23,
+  "target_verse": 5,
+  "target_label": "Thanksgiving Hymns 23:5"
+ },
+ {
   "bible_book": "matthew",
   "bible_chapter": 3,
   "bible_verse": 3,
@@ -130,6 +140,16 @@
   "target_label": "Community Rule 8:7"
  },
  {
+  "bible_book": "john",
+  "bible_chapter": 13,
+  "bible_verse": 18,
+  "anchor": "heel",
+  "target_book": "thanksgiving-hymns",
+  "target_chapter": 13,
+  "target_verse": 10,
+  "target_label": "Thanksgiving Hymns 13:10"
+ },
+ {
   "bible_book": "habakkuk",
   "bible_chapter": 1,
   "bible_verse": 6,
@@ -168,6 +188,16 @@
   "target_chapter": 8,
   "target_verse": 1,
   "target_label": "Habakkuk Pesher 8:1"
+ },
+ {
+  "bible_book": "romans",
+  "bible_chapter": 9,
+  "bible_verse": 21,
+  "anchor": "clay",
+  "target_book": "thanksgiving-hymns",
+  "target_chapter": 9,
+  "target_verse": 9,
+  "target_label": "Thanksgiving Hymns 9:9"
  },
  {
   "bible_book": "galatians",
@@ -250,6 +280,16 @@
   "target_label": "Damascus Document 6:7"
  },
  {
+  "bible_book": "jeremiah",
+  "bible_chapter": 10,
+  "bible_verse": 23,
+  "anchor": "steps",
+  "target_book": "thanksgiving-hymns",
+  "target_chapter": 7,
+  "target_verse": 4,
+  "target_label": "Thanksgiving Hymns 7:4"
+ },
+ {
   "bible_book": "malachi",
   "bible_chapter": 3,
   "bible_verse": 16,
@@ -258,5 +298,15 @@
   "target_chapter": 20,
   "target_verse": 7,
   "target_label": "Damascus Document 20:7"
+ },
+ {
+  "bible_book": "psalms",
+  "bible_chapter": 41,
+  "bible_verse": 9,
+  "anchor": "heel",
+  "target_book": "thanksgiving-hymns",
+  "target_chapter": 13,
+  "target_verse": 10,
+  "target_label": "Thanksgiving Hymns 13:10"
  }
 ]

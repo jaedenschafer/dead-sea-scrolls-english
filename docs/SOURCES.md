@@ -19,7 +19,7 @@ Charles's translation from the same 1913 collection, public domain.
 - The short prologue before 1:1 is not included.
 - Dates in brackets are Charles's, counted from creation (Anno Mundi).
 
-## Community Rule, Damascus Document, War Scroll, Habakkuk Pesher
+## Community Rule, Damascus Document, Thanksgiving Hymns, War Scroll, Habakkuk Pesher
 
 New English translations made in December 2026 for Learn of Christ, with AI
 assistance (Anthropic's Claude), working from the Hebrew.

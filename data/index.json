@@ -76,6 +76,25 @@
     "word_count": 7756
   },
   {
+    "slug": "thanksgiving-hymns",
+    "title": "Thanksgiving Hymns",
+    "abbreviation": "1QHa",
+    "category": "qumran-sectarian",
+    "unit": "column",
+    "original_language": "Hebrew",
+    "translator": "Learn of Christ",
+    "translation_year": 2026,
+    "license": "CC BY 4.0",
+    "source": "Scroll 1QHa (Hodayot), Qumran Cave 1",
+    "qumran": "1QHa, with further copies from Caves 1 and 4",
+    "description": "Personal hymns of thanks that begin \"I thank you, O Lord\": praise for rescue, for forgiveness, and for understanding given to a creature of clay.",
+    "notes": "Translated from the Hebrew with AI assistance and not yet reviewed by a Hebrew scholar. Verse numbers are this edition's own sense units, not scholarly line numbers. [word] is restored where the manuscript is damaged; […] is lost text. Column numbers follow the reconstructed order of the scroll now in standard use. Column 1 is lost; columns 2-8 and 21-28 are fragments, and columns 9-20 are the best preserved.",
+    "read_online": "https://learnofchrist.com/ancient-writings/thanksgiving-hymns",
+    "chapter_count": 28,
+    "verse_count": 286,
+    "word_count": 14584
+  },
+  {
     "slug": "war-scroll",
     "title": "War Scroll",
     "abbreviation": "1QM",

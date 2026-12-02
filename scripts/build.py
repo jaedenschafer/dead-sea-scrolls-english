@@ -8,7 +8,7 @@ import csv, json, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-ORDER = ["1-enoch", "jubilees", "community-rule", "damascus-document", "war-scroll", "habakkuk-pesher"]
+ORDER = ["1-enoch", "jubilees", "community-rule", "damascus-document", "thanksgiving-hymns", "war-scroll", "habakkuk-pesher"]
 REQUIRED = ["slug", "title", "abbreviation", "category", "unit", "original_language", "translator",
             "translation_year", "license", "source", "description", "chapters"]
 

@@ -14,7 +14,7 @@ This repository contains material under two different terms.
 Everything else is © 2026 Learn of Christ and licensed under CC BY 4.0:
 
 - the English translations of the Community Rule, the Damascus Document, the
-  War Scroll and the Habakkuk Pesher;
+  Thanksgiving Hymns, the War Scroll and the Habakkuk Pesher;
 - the cross-references and variant notes;
 - the documentation and scripts.
 

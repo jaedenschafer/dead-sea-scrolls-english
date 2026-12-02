@@ -1,6 +1,6 @@
 # Translation notes
 
-These notes cover the four Learn of Christ translations.
+These notes cover the five Learn of Christ translations.
 
 ## Conventions
 
@@ -44,6 +44,11 @@ many scholars read "sons of righteousness"), 10:1-7 (the calendar poem),
 **Damascus Document:** 3:4, 4:3, 8:2, 11:4 ("mingle"; often emended to "go
 hungry"), 13:5, 13:8 (the manuscript reads "sons of dawn"; translated "sons of
 the pit" with most scholars), 14:4.
+
+**Thanksgiving Hymns:** 10:12, 13:13, 16:5, 16:8, 23:7. Column numbers follow
+the reconstructed scroll (Stegemann/Schuller order). Column 1 is lost; columns
+2-8 and 21-28 are fragments translated phrase by phrase. Editors' restorations
+were not consulted, so gaps are marked more often than in printed editions.
 
 **Habakkuk Pesher:** column 1 is very fragmentary; most of it is brackets.
 
