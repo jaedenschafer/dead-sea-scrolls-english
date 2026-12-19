@@ -1,0 +1,77 @@
+{
+ "slug": "nahum-pesher",
+ "title": "Nahum Pesher",
+ "summary": "A commentary that reads the prophet Nahum\u2019s oracles against Nineveh as describing events and parties in Judea in the first century BC. It is unusual among the scrolls for naming real kings, Demetrius and Antiochus, and it speaks of a ruler who hanged men alive, using language that recalls Deuteronomy 21 and its use in the New Testament.",
+ "facts": [
+  {"label": "Found", "value": "Qumran Cave 4, 1952"},
+  {"label": "Written", "value": "Copied in the second half of the first century BC"},
+  {"label": "Language", "value": "Hebrew"},
+  {"label": "Copies", "value": "One (4Q169)"},
+  {"label": "Condition", "value": "Five fragments; the largest preserves parts of four consecutive columns"}
+ ],
+ "sections": [
+  {"id": "what-it-is", "title": "What it is", "paragraphs": [
+   "The Nahum Pesher is a running commentary on the book of Nahum. Like the Habakkuk Pesher, it quotes a verse or part of a verse and then gives its \u201cinterpretation,\u201d reading the prophet\u2019s words as a description of the commentator\u2019s own time and the last days.",
+   "Nahum\u2019s prophecy is a poem about the fall of Nineveh, the Assyrian capital. The commentator turns its lions, harlot and fallen cities into code names for groups in Judea: \u201cthe Lion of Wrath,\u201d a ruler who took vengeance on his opponents; \u201cthe Seekers of Smooth Things,\u201d also called Ephraim, teachers who led many astray; and Manasseh, another party allied with the powerful.",
+   "What makes the scroll stand out is that, unlike almost every other Qumran commentary, it names historical figures: \u201c[Deme]trius, king of Greece\u201d and \u201cAntiochus\u201d (Nahum Pesher 2:4-5). These names allow scholars to place its events with more confidence than usual."
+  ]},
+  {"id": "discovery", "title": "Discovery and manuscripts", "paragraphs": [
+   "The fragments were found in Cave 4 at Qumran and first published in the 1950s and 1960s. Only one copy is known, written in a hand usually dated to the second half of the first century BC.",
+   "The largest piece, made of joined fragments 3 and 4, preserves parts of four consecutive columns commenting on Nahum 2:11-3:12. Smaller fragments hold part of the commentary on Nahum 1 and a few words on Nahum 3:14.",
+   "Our edition gives one section to each fragment or column. Where the quoted words of Nahum are lost, they are restored in brackets from the Bible text; the commentary itself is restored only by a word or two."
+  ]},
+  {"id": "contents", "title": "What it says", "paragraphs": [
+   "The first section takes Nahum 1:3-6, God\u2019s coming in whirlwind and storm. \u201cHe rebu[kes] the sea\u201d is explained as judgment on the Kittim, \u201cwhose dominion will be brought to an end\u201d (1:4).",
+   "The central columns begin with Nahum 2:11, the lion\u2019s den. The scroll explains that Demetrius, king of Greece, \u201csought to enter Jerusalem on the advice of the Seekers of Smooth Things,\u201d but that the city did not fall to the kings of Greece \u201cfrom Antiochus until the rise of the rulers of the Kittim\u201d (2:4-5). It then describes the Lion of Wrath, who took vengeance on the Seekers of Smooth Things, \u201cfor he hangs men alive\u201d (2:9), a line that breaks off in a damaged phrase about \u201cone hanged alive on the tree.\u201d",
+   "Nahum 3, the woe on \u201cthe city of bloodshed,\u201d is applied to \u201cthe city of Ephraim, the Seekers of Smooth Things in the last days\u201d (3:4). Their false teaching, lying tongue and deceitful lips lead astray \u201ckings, princes, priests, and people\u201d (3:9). Yet the scroll looks for a turning: when their deeds are revealed to all Israel, \u201cthe simple ones of Ephraim will flee from the midst of their assembly, and they will abandon those who led them astray and join themselves to Israel\u201d (4:5).",
+   "The last full column turns to Manasseh and its great ones, whose kingdom will be brought low and whose people will go into captivity (5:4), and to the cup of judgment that comes to Ephraim after Manasseh (5:6). A small fragment preserves the start of Nahum 3:14."
+  ]},
+  {"id": "world", "title": "Its world", "paragraphs": [
+   "The scroll\u2019s names fit what the Jewish historian Josephus reports of the early first century BC. Demetrius III, a Seleucid king, was invited by Jewish opponents of the Hasmonean ruler Alexander Jannaeus to march against him, and Jannaeus later had a large number of his opponents crucified in Jerusalem. Most scholars therefore identify the Lion of Wrath with Alexander Jannaeus and the Seekers of Smooth Things with the Pharisees, some of whom opposed him.",
+   "Many also take Manasseh to stand for the Sadducees and Ephraim for the Pharisees, with \u201cJudah\u201d and \u201cIsrael\u201d standing for the Qumran community and those who join it. These identifications are widely held but remain interpretations of code names. The Antiochus named is usually taken to be Antiochus IV, whose persecution lies behind the Maccabean revolt.",
+   "The phrase \u201cSeekers of Smooth Things\u201d is a sharp play on words, probably mocking a group that \u201csought\u201d interpretations of the law that the community considered too easy. It draws on biblical language about people who want to hear smooth things."
+  ]}
+ ],
+ "keyPassages": [
+  {"chapter": 1, "verses": "4", "title": "He rebukes the sea", "why": "Nahum\u2019s picture of God rebuking the sea is read as judgment on the Kittim and their rulers. It is a clear example of how the pesher turns poetic imagery into a statement about the nations of its own day."},
+  {"chapter": 2, "verses": "4-5", "title": "Demetrius, king of Greece", "why": "One of the very few places where a Qumran text names historical rulers. The mention of Demetrius and Antiochus helps date the events the community had in mind to the second and early first centuries BC."},
+  {"chapter": 2, "verses": "7-9", "title": "The Lion of Wrath", "why": "The scroll describes a ruler who took vengeance on the Seekers of Smooth Things and \u201changs men alive.\u201d The damaged words that follow about \u201cone hanged alive on the tree\u201d recall Deuteronomy 21:22-23, and scholars debate what the commentator thought of the deed."},
+  {"chapter": 3, "verses": "8-10", "title": "Those who lead Ephraim astray", "why": "Nahum\u2019s harlot who sells nations by her sorceries is read as teachers whose lying tongue and deceitful lips lead many astray. The passage shows the community\u2019s deep concern about false teaching."},
+  {"chapter": 4, "verses": "4-5", "title": "The simple ones will return", "why": "The scroll expects that, when the misleaders\u2019 deeds are revealed, the simple ones of Ephraim will leave them and join Israel. In the middle of judgment it holds out hope for those who were led astray."},
+  {"chapter": 4, "verses": "8-9", "title": "Amon is Manasseh", "why": "The scroll interrupts its own quotation of Nahum 3:8 to explain that Amon stands for Manasseh. It shows how the commentator could decode a single word as a group."}
+ ],
+ "bibleConnections": [
+  {"ref": "Deuteronomy 21:22-23", "note": "If a man is put to death and hanged on a tree, his body must not remain overnight, \u201cfor he that is hanged is accursed of God.\u201d The pesher\u2019s broken words about \u201cone hanged alive on the tree\u201d (2:9) seem to draw on this law. The Temple Scroll from Qumran also applies it to hanging people alive."},
+  {"ref": "Galatians 3:13", "note": "Paul quotes Deuteronomy 21:23, \u201cCursed is every one that hangeth on a tree,\u201d of Christ, and Peter speaks of Jesus \u201cwhom ye slew and hanged on a tree\u201d (Acts 5:30; 10:39). The Nahum Pesher shows that in the same era this law was being connected with men hanged alive, that is, crucified."},
+  {"ref": "Isaiah 30:10", "note": "Isaiah describes a people who say to the prophets, \u201cspeak unto us smooth things, prophesy deceits.\u201d The pesher\u2019s name for its opponents, \u201cthe Seekers of Smooth Things,\u201d uses this kind of language for those who seek comfortable teaching."},
+  {"ref": "Nahum 3:4", "note": "Nahum\u2019s harlot \u201cselleth nations through her whoredoms, and families through her witchcrafts.\u201d The pesher applies this to teachers who lead Ephraim astray (3:8-10)."},
+  {"ref": "Revelation 18:23", "note": "Babylon\u2019s fall is announced \u201cfor by thy sorceries were all nations deceived.\u201d Like Nahum 3:4, from which the pesher works, this pictures a city whose sorceries mislead nations. The pesher and Revelation each apply such prophetic language to the powers of their own day."},
+  {"ref": "Nahum 1:6", "note": "\u201cWho can stand before his indignation? and who can abide in the fierceness of his anger?\u201d The pesher quotes this verse (1:9). Revelation 6:17 asks a similar question about the great day of wrath: \u201cwho shall be able to stand?\u201d"},
+  {"ref": "Nahum 2:11-12", "note": "\u201cWhere is the dwelling of the lions ... The lion did tear in pieces enough for his whelps.\u201d In Nahum the lions are the Assyrian kings. The pesher reads these verses of Demetrius and of the Lion of Wrath (2:3-9)."},
+  {"ref": "Matthew 15:14", "note": "Jesus warns of blind guides: \u201cif the blind lead the blind, both shall fall into the ditch.\u201d The pesher too is concerned with teachers who lead many astray, and it expects those who were misled to leave them (4:5). The settings and the groups in view are different."}
+ ],
+ "uncertain": [
+  "The identifications of the Lion of Wrath with Alexander Jannaeus, the Seekers of Smooth Things with the Pharisees and Manasseh with the Sadducees are widely held but not stated in the text.",
+  "The damaged line about \u201cone hanged alive on the tree\u201d (2:9) can be read in several ways, and scholars disagree about whether the commentator condemned or accepted the deed.",
+  "Which Antiochus is meant in 2:5 is debated, though Antiochus IV is the usual view.",
+  "Only \u201c-trius\u201d survives of the name Demetrius; the restoration is almost universally accepted.",
+  "The Kittim are usually taken to be the Romans, but the scroll does not say so."
+ ],
+ "questions": [
+  "Nahum spoke against Nineveh, yet the pesher reads him as speaking about Judea. What does that tell you about how the community understood prophecy?",
+  "Why do you think the scroll names real kings in one passage but uses code names everywhere else?",
+  "The scroll calls its opponents \u201cSeekers of Smooth Things.\u201d What is the danger in seeking teaching that is only comfortable (Isaiah 30:10)?",
+  "Read Deuteronomy 21:22-23 and Galatians 3:13. What does the Nahum Pesher add to your understanding of how that law was read in the first century?",
+  "In 4:5 the simple ones of Ephraim leave those who misled them and join Israel. What hope does that hold out for people who have been led astray?",
+  "How does the pesher\u2019s concern with leaders who mislead \u201ckings, princes, priests, and people\u201d (3:9) speak to the responsibility of teachers today?",
+  "What are the risks of reading prophecy as a code for one\u2019s own opponents?"
+ ],
+ "chapterNotes": {
+  "1": "Fragments 1-2 hold the commentary on Nahum 1:3-6, God\u2019s coming in storm and the withering of Bashan, Carmel and Lebanon. The sea is identified as the Kittim, and Lebanon\u2019s bloom with the men of their counsel. Much of the commentary is lost.",
+  "2": "The first of four columns on the large joined fragments 3-4, covering Nahum 2:11-13. It names Demetrius, king of Greece, and Antiochus, introduces the Lion of Wrath who \u201changs men alive,\u201d and explains the lion\u2019s prey as wealth gathered by the priests of Jerusalem.",
+  "3": "Column two of fragments 3-4 covers Nahum 2:13 to 3:5. The city of bloodshed is the city of Ephraim, the Seekers of Smooth Things, and Nahum\u2019s harlot becomes those who lead many astray with lying tongues. This is the best-preserved column of the scroll.",
+  "4": "Here, in the third column of fragments 3-4 (Nahum 3:6-9), the Seekers of Smooth Things are exposed before all Israel, and the simple ones of Ephraim leave them to join Israel. The column also explains that Amon is Manasseh.",
+  "5": "The fourth column of fragments 3-4 comments on Nahum 3:9-12. The house of Peleg joins Manasseh, Manasseh\u2019s kingdom is brought low, and the cup of judgment comes to Ephraim. The last lines are fragmentary.",
+  "6": "Fragment 5 preserves only a mention of the territory of Israel and the start of Nahum 3:14, \u201cStrengthen your fortresses!\u201d The rest of the commentary on Nahum is lost."
+ }
+}

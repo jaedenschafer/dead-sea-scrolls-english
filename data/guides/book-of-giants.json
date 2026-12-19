@@ -1,0 +1,217 @@
+{
+ "slug": "book-of-giants",
+ "title": "Book of Giants",
+ "summary": "An Aramaic story, known only in fragments, about the giants born to the Watchers before the flood, their troubling dreams, and the patriarch Enoch who interprets them. It retells and expands Genesis 6:1-4 and the Watcher story of 1 Enoch, and its throne vision is remarkably close to Daniel 7.",
+ "facts": [
+  {
+   "label": "Found",
+   "value": "Qumran Caves 1, 2, 4 and 6 (discovered 1947-1952)"
+  },
+  {
+   "label": "Written",
+   "value": "Probably the third or second century BC; the surviving copies are from about the second and first centuries BC"
+  },
+  {
+   "label": "Language",
+   "value": "Aramaic"
+  },
+  {
+   "label": "Copies",
+   "value": "About seven, all fragmentary (1Q23, 2Q26, 4Q203, 4Q530, 4Q531, 4Q532, 6Q8); scholars differ on the exact count"
+  },
+  {
+   "label": "Condition",
+   "value": "Fragmentary; no continuous text, but the outline of the story can be traced"
+  }
+ ],
+ "sections": [
+  {
+   "id": "what-it-is",
+   "title": "What it is",
+   "paragraphs": [
+    "Genesis 6:1-4 tells briefly of the 'sons of God' who took wives from the daughters of men, and of the Nephilim, 'mighty men which were of old'. The book of 1 Enoch tells the same story at length: two hundred Watchers came down from heaven, fathered giants, taught forbidden arts, and filled the earth with violence until God sent the flood. The Book of Giants tells that story from the giants' side.",
+    "Its main characters are the giants themselves, among them the brothers Ohyah and Hahyah, Mahaway the son of the Watcher Baraqel, and two giants named Gilgamesh and Hobabish. They are troubled by dreams of coming judgment, and because they cannot understand them, they send Mahaway to Enoch, the righteous scribe, to have them interpreted.",
+    "The work is not part of 1 Enoch as it survives in Ethiopic, but it belongs to the same family of Enoch writings. Some scholars think it once circulated alongside them."
+   ]
+  },
+  {
+   "id": "discovery",
+   "title": "Discovery and manuscripts",
+   "paragraphs": [
+    "Before the Dead Sea Scrolls, a 'Book of Giants' was known only as one of the scriptures of Mani, the third-century founder of Manichaeism. Fragments of the Manichaean version, in Middle Persian, Sogdian and Uyghur, were found at Turfan in Central Asia and published by W. B. Henning in 1943.",
+    "When J. T. Milik worked on the Aramaic Enoch fragments from Cave 4, he recognized names from the Manichaean book, Ohyah, Mahaway and Gilgamesh among them, in a separate Aramaic composition. He published his identification in 1976. It is now clear that Mani adapted an older Jewish work that was already being copied at Qumran.",
+    "The surviving pieces come from several caves: 1Q23 from Cave 1, 2Q26 from Cave 2, 4Q203 and 4Q530-4Q532 from Cave 4, and 6Q8 from Cave 6. Scholars disagree on how many copies these represent, and on whether some other small fragments belong to the book. Our edition gives one section for each fragment or joined group, in manuscript order, which is not necessarily the order of the story."
+   ]
+  },
+  {
+   "id": "contents",
+   "title": "What it says",
+   "paragraphs": [
+    "Because the fragments are scattered, the order of events has to be reconstructed. The story seems to begin with the giants' violence: they kill many and devour the earth's produce, and what they have is 'not enough for them' (21:6-7, 43:6-7). The victims cry out against their killers (16:4), and the names of giants who have killed appear in an accusing list (26:2-5).",
+    "Enoch then writes to the Watchers. A copy of his second tablet, addressed to Shemihazah and his companions, charges them with fornication on the earth and the ruin they have brought, and warns of destruction 'until Raphael arrives' (11:3-9). A prayer that praises God as the one who knows all mysteries and for whom nothing is too hard (12:4-5) may belong to Enoch at this point.",
+    "The center of the book is a pair of dreams (section 19). Hahyah sees gardeners watering a garden from which great roots spring, until fire and water destroy it. Ohyah sees the Ruler of heaven come down to earth, thrones set in place, the Great Holy One seated with thousands serving him, and books opened for judgment. The giants are afraid. They send Mahaway, who flies like an eagle across the desert to Enoch to ask for the meaning (20:5-11). Elsewhere a fragment about a garden with 'three roots' (45:2) is often read as part of the answer: the destruction of the giants and the survival of Noah's three sons.",
+    "Several fragments let the giants speak for themselves. Ohyah boasts that by the strength of his arm he made war against all flesh, yet admits that those in the holy places are stronger than he (34:4-8). Others fear that they will be 'blotted out' from their form (33:4) or speak as destroyers who know their end has come (32:4-5, 35:2-4). The book does not glory in the giants. It shows them facing the judgment their own violence has brought on them."
+   ]
+  },
+  {
+   "id": "world",
+   "title": "Its world",
+   "paragraphs": [
+    "The Book of Giants belongs to the large body of Enoch literature that flourished in the centuries before Jesus. These writings were interested in where evil and violence came from, and they found an answer in the story of the Watchers and their offspring. The same story stands behind Jude 6 and 2 Peter 2:4-5, which speak of angels who did not keep their first estate and were reserved in chains for judgment.",
+    "The book also reaches beyond Israel. Two of its giants are named Gilgamesh and Hobabish, the hero of the Mesopotamian Gilgamesh epic and a form of the name of Humbaba, the monster he fought. Placing them among the giants destroyed by the flood seems to put the famous heroes of the nations in the line of the Watchers' offspring.",
+    "Its throne vision is very close to Daniel 7:9-10, with thrones set, an exalted judge seated, a thousand thousands serving and books opened. Whether the Book of Giants draws on Daniel, Daniel draws on an earlier form of this tradition, or both draw on a common stock of imagery is still debated."
+   ]
+  }
+ ],
+ "keyPassages": [
+  {
+   "chapter": 11,
+   "verses": "3-9",
+   "title": "Enoch's letter to the Watchers",
+   "why": "The clearest connected passage in the book. Enoch, called the expert scribe, writes to Shemihazah and his companions, charging them with the ruin they have brought on the earth and warning of judgment. It shows Enoch in his role as messenger between heaven and the fallen Watchers."
+  },
+  {
+   "chapter": 12,
+   "verses": "3-5",
+   "title": "Nothing is too hard for you",
+   "why": "A short prayer praising God who knows all mysteries and for whom nothing is too hard. In a book filled with violence and fear, it is a moment of trust in God's knowledge and power."
+  },
+  {
+   "chapter": 16,
+   "verses": "2-8",
+   "title": "The cry of the victims",
+   "why": "A giant speaks of curses, of having no refuge, and of the victims crying out against their killers. The passage shows the book's concern that violence does not go unheard."
+  },
+  {
+   "chapter": 19,
+   "verses": "6-14",
+   "title": "Hahyah's dream of the garden",
+   "why": "Gardeners water a garden from which great roots spring, until fire and water destroy it. Read with section 20, the gardeners seem to be the Watchers and the garden their offspring, and the dream points to the flood."
+  },
+  {
+   "chapter": 19,
+   "verses": "17-25",
+   "title": "Ohyah's vision of the throne",
+   "why": "The Ruler of heaven comes down, thrones are set, the Great Holy One sits, thousands serve him and books are opened. The vision's close likeness to Daniel 7:9-10 makes it one of the most discussed passages among the scrolls."
+  },
+  {
+   "chapter": 20,
+   "verses": "5-12",
+   "title": "Mahaway's flight to Enoch",
+   "why": "Mahaway flies like an eagle across the great desert to ask Enoch for the meaning of the dreams. The giants, for all their strength, must turn to a righteous man to understand what God is doing."
+  },
+  {
+   "chapter": 34,
+   "verses": "4-12",
+   "title": "Ohyah's boast and his fear",
+   "why": "The giant boasts of making war against all flesh by the strength of his arm, but admits that those in the holy places are stronger than he, and that his dream has overpowered him. It is the fullest self-portrait of a giant in the book."
+  }
+ ],
+ "bibleConnections": [
+  {
+   "ref": "Genesis 6:1-4",
+   "note": "The brief account of the sons of God, the daughters of men and the Nephilim is the starting point of the whole book. The Book of Giants keeps the word Nephilim and expands the four verses into a story with named characters, dreams and a message from Enoch."
+  },
+  {
+   "ref": "Genesis 6:11-13",
+   "note": "Genesis says the earth was corrupt and 'filled with violence' before the flood. The Book of Giants dwells on that violence: the giants kill many, devour the earth's produce and are accused by their victims (16:4, 21:6-7, 26:5)."
+  },
+  {
+   "ref": "Numbers 13:33",
+   "note": "The spies report seeing 'the giants, the sons of Anak, which come of the giants', using the same word Nephilim. Both texts reflect a lasting memory in Israel of giant peoples, though the Book of Giants is concerned only with the time before the flood."
+  },
+  {
+   "ref": "Genesis 5:21-24",
+   "note": "Genesis says only that Enoch walked with God and was taken by him. The Book of Giants, like 1 Enoch, makes Enoch a scribe who writes to the Watchers and interprets dreams (11:3, 19:16), a role far beyond what Genesis records."
+  },
+  {
+   "ref": "Daniel 7:9-10",
+   "note": "Daniel sees thrones placed, the Ancient of days seated, 'thousand thousands' ministering to him, and 'the books were opened'. Ohyah's dream (19:17-21) has the same elements in the same order, without quoting Daniel. Scholars debate which came first or whether both draw on a shared tradition."
+  },
+  {
+   "ref": "Daniel 4:13-15",
+   "note": "Nebuchadnezzar dreams of a great tree and 'a watcher and an holy one' who orders it cut down, leaving 'the stump of his roots in the earth'. The Book of Giants uses the same Aramaic word for Watchers, and its dreams of a garden and its roots (19:9-10, 45:2) work with similar imagery of judgment and survival."
+  },
+  {
+   "ref": "Daniel 2:11",
+   "note": "The wise men say only 'the gods, whose dwelling is not with flesh' could reveal the king's dream. Section 30 speaks of one who 'does not dwell among human beings' (30:5) in a similar setting of dreams and revelation, and in both books dreams need someone sent from God to interpret them."
+  },
+  {
+   "ref": "Jeremiah 32:17",
+   "note": "Jeremiah prays, 'there is nothing too hard for thee.' The prayer in section 12 says the same of God (12:5), joined to praise of one who knows all mysteries."
+  },
+  {
+   "ref": "Genesis 4:10",
+   "note": "Abel's blood cries to God from the ground. In the Book of Giants the victims of the giants cry out against their killers (16:4), the same conviction that innocent blood is heard."
+  },
+  {
+   "ref": "Jude 6",
+   "note": "Jude speaks of angels who left their own habitation and are 'reserved in everlasting chains under darkness unto the judgment'. 2 Peter 2:4-5 joins such angels with the flood. These passages share the Enoch tradition of the Watchers' binding that the Book of Giants also reflects (36:2, 43:12), though nothing shows they knew this particular book."
+  }
+ ],
+ "uncertain": [
+  "The original order of the fragments, and so the exact course of the story, has to be reconstructed and is debated.",
+  "Scholars do not agree on how many copies survive or on whether some fragments belong to this book or to another Enoch text.",
+  "The relation between Ohyah's throne vision and Daniel 7 is disputed: either may depend on the other, or both on an older tradition.",
+  "The meaning of the dream images, such as the washed tablet (section 4), the gardeners and roots (section 19) and the three roots (section 45), is reconstructed from context and from the later Manichaean version.",
+  "Who speaks in many fragments, such as the prayer in section 12 or the ascent to heaven in section 41, cannot be determined.",
+  "Some readings are damaged and debated, for example the end of Enoch's letter, 'loose your bonds ... and pray' (11:9)."
+ ],
+ "questions": [
+  "Genesis 6:1-4 tells the story of the Nephilim in four verses. Why might later writers have wanted to tell it at greater length?",
+  "The giants dream of judgment but cannot understand their dreams, so they send to Enoch (19:16, 20:7). What does that suggest about strength and understanding?",
+  "Ohyah admits that those in the holy places are stronger than he (34:8). How does the book show the limits of human or superhuman power before God?",
+  "The victims of violence cry out and are heard (16:4). How does this compare with Genesis 4:10 and with Revelation 6:9-10?",
+  "Compare Ohyah's vision in section 19 with Daniel 7:9-10. What does the picture of thrones and opened books say about God as judge?",
+  "The prayer in section 12 praises God for whom nothing is too hard. Where else in Scripture is that confidence expressed, and what situations prompted it?",
+  "Many readers see the 'three roots' of the garden (45:2) as Noah's three sons. How does the flood story hold judgment and mercy together?",
+  "Jude 6 and 2 Peter 2:4-5 refer to the same tradition of the Watchers. How does knowing the background help in reading those verses?"
+ ],
+ "chapterNotes": {
+  "1": "The first section comes from Cave 1 (1Q23, fragments 1, 6 and 22) and is a list of animals counted in hundreds: donkeys, wild asses, flocks, he-goats, two hundred of each. Its setting is lost. Some read it as the giants' enormous appetite, others connect the number with the two hundred Watchers of the Enoch story (1 Enoch 6:6).",
+  "2": "Three joined scraps of 1Q23 (fragments 9, 14 and 15) speak of something that 'grew great on the earth' and of many being killed. They fit the story's opening theme, the violence of the giants, which Genesis 6:11 sums up as the earth being 'filled with violence'.",
+  "3": "1Q23, fragment 20, preserves only a few words: their fathers, forever, all the sons of. The fathers may be the Watchers, but the context is gone.",
+  "4": "This is the only fragment from Cave 2 (2Q26). It describes a tablet being washed in water until the water rose over it, and then lifted out again (4:2-4). It is widely read as a symbolic dream of the flood, which wipes the earth clean while something is preserved, though the interpretation is not certain.",
+  "5": "The first piece of 4Q203 is spoken by someone drawing near, with 'my face' and 'I am standing'. The name Baraqel, one of the Watchers named in 1 Enoch 6:7 and the father of the giant Mahaway (44:4), appears in verse 3.",
+  "6": "From 4Q203, fragment 3. The giant Hobabish is named here (6:3), and someone asks what they will be given to kill. Hobabish is usually taken as a form of Humbaba, the monster of the Mesopotamian Gilgamesh epic.",
+  "7": "4Q203, fragment 4, introduces two of the main characters, the brothers Ohyah and Hahyah. Someone speaks of the earth, and others bow down and weep before someone (7:5). The verb rendered 'bowed down' is a judgment call.",
+  "8": "In 4Q203, fragment 7a, Ohyah speaks to Hahyah again, this time about Azazel, the Watcher whom 1 Enoch 10:4 describes as bound. The section ends with a warning that the giants, the Watchers and all their companions will be forgotten (8:5), though that verb is a doubtful reading.",
+  "9": "A narrow strip of 4Q203, fragment 7b, column 1, in which 'the offspring' (or 'they begot') answer and the Watchers are mentioned.",
+  "10": "The next column of the same fragment, 4Q203 7b ii, speaks of two tablets, the second of which 'has not been read until now' (10:4). It sets up the letter that follows in section 11.",
+  "11": "4Q203, fragment 8, is one of the clearest passages in the book. It is a copy of the second tablet, a letter written by Enoch 'the expert scribe' to Shemihazah and his companions (11:3). It charges them with fornication on the earth and the ruin they have brought, announces destruction 'until Raphael arrives', and ends with 'loose your bonds ... and pray' (11:5-9), a phrase whose reading and sense are debated.",
+  "12": "From 4Q203, fragment 9, a prayer of praise to God, whose glory is entered by others, who knows all mysteries and for whom nothing is too hard (12:4-5). It may be Enoch's prayer, though the speaker is not preserved. Compare Jeremiah 32:17.",
+  "13": "4Q203, fragment 10, continues in the tone of a prayer: 'And now, my lord', followed by broken phrases about multiplying and desire. The speaker is not named.",
+  "14": "A short piece, 4Q203, fragment 13, in which someone speaks to another and declares 'there is no peace for you' (14:4), words that echo the repeated verdict on the Watchers in 1 Enoch (for example 1 Enoch 12:5).",
+  "15": "4Q203, fragment 14, announces the arrival of a man whose name begins 'Shemi-', often restored as Shemihazah, the leader of the Watchers. The rest of the name is lost and is left incomplete here.",
+  "16": "The first piece of 4Q530 is spoken by a giant, probably, who is troubled by curses and grief, has no place of refuge, and hears the victims 'complaining against their killers and crying out' (16:4). He tells his neighbors his vision and someone enters the assembly of the giants (16:7-8). Compare the crying of Abel's blood in Genesis 4:10.",
+  "17": "4Q530, fragment 2, column 1, with fragment 3, speaks of heaven, of reckoning and counting years, of seven days of rain, and of a command not to rejoice. The seven days recall the days before the flood in Genesis 7:4 and 7:10, though the link is not certain.",
+  "18": "From 4Q530, fragment 5: 'his brothers ruled over' and someone who 'could not search out' something. The fragment is too broken to place.",
+  "19": "This is the centerpiece of the book (4Q530, fragment 2, column 2, with fragments 6-12). Two giants dream. Hahyah sees gardeners watering a garden from which great roots come out, until tongues of fire burn and water covers everything (19:8-14). Ohyah sees the Ruler of heaven come down, thrones set, the Great Holy One seated, thousands serving him, and books opened for judgment (19:17-21). Afraid, the giants send Mahaway to Enoch the expert scribe to interpret the dreams (19:23-25). The throne vision shares much of the language of Daniel 7:9-10 but does not quote it.",
+  "20": "4Q530, fragment 7, column 2, continues the story: Mahaway flies like a whirlwind, with his hands like an eagle, over the great desert of Shahwin until Enoch sees him and calls out (20:5-7). Mahaway asks for the interpretation, and the last line mentions 'the gardeners who came down from heaven' (20:12), suggesting that the gardeners of the dream are the Watchers.",
+  "21": "The first fragment of 4Q531 describes the giants and nephilim, their defilement, bloodshed and hunger: what they had 'was not enough for them' and they sought to eat a great deal (21:6-7). It reflects the same picture of the giants consuming the earth's produce as 1 Enoch 7:3-5.",
+  "22": "4Q531, fragments 2 and 3, read like a list of creation: the moon, the great fish, every bird, seed-bearing plants, grain, trees, cattle and creeping things, then male and female and humankind (22:2-11). The wording recalls Genesis 1. Whether it describes what the giants devoured or what God made and will judge is unclear.",
+  "23": "From 4Q531, fragment 4. Springs, creeping things and 'you made all these' (23:4) suggest a prayer addressed to God the Creator.",
+  "24": "4Q531, fragment 5, preserves only a short exchange: someone says 'I know that until ...' and speaks of all that is upon the one addressed.",
+  "25": "In 4Q531, fragment 6, someone is told 'you gave him this record', and defilement is mentioned again. The record may be one of Enoch's tablets.",
+  "26": "4Q531, fragment 7, lists names, Ahiram, Anael, Baraqel, Naamael, Ammiel and others, and then asks all these giants, 'What sin have they committed against you, that you have killed ...?' (26:5). The accusation of murder against the giants is clear, even if the speaker is not.",
+  "27": "From 4Q531, fragment 11: something hidden, and a speaker who says 'I saw his throne' (27:3). It may belong to one of the throne visions.",
+  "28": "4Q531, fragment 12, mentions clothing and flames, perhaps describing a heavenly figure.",
+  "29": "In 4Q531, fragment 13, a figure is described with shoulder, radiance, likeness and light (29:2-7). Like the previous section it seems to describe a glorious being, but who it is cannot be recovered.",
+  "30": "4Q531, fragment 14, is striking. It echoes the throne vision ('a thousand thousands were his'), and a speaker falls on his face and hears a voice (30:2-4). One who is 'not dismayed by any king' is said not to dwell among human beings or learn from them (30:5), language close to Daniel 2:11.",
+  "31": "A broken prayer in 4Q531, fragment 17: 'you have sanctified', 'forever you have made for me', mourning, the flesh.",
+  "32": "From 4Q531, fragment 18. A giant seems to confess: 'we who have sinned' and 'I am a destroyer, and they will perish' (32:4-5), set beside the holy, exalted place.",
+  "33": "4Q531, fragment 19, records the giants' fear about their own fate: 'we are not bones and not flesh' and 'we will be blotted out from our form' (33:3-4). It is often compared with 1 Enoch 15:8-12, where the spirits of the giants live on after their bodies die.",
+  "34": "4Q531, fragment 22, preserves a boast, probably Ohyah's: by the strength of his arm he made war against all flesh, but his adversaries in the holy places are stronger than he (34:4-8). He then says his dream has overpowered him and taken his sleep, and Gilgamesh begins to answer (34:10-12). Gilgamesh, the hero of the Mesopotamian epic, appears here as one of the giants.",
+  "35": "From 4Q531, fragment 23, a short and grim piece: 'to wipe out at the appointed time', 'all the wicked', 'I am killed and I die' (35:2-4).",
+  "36": "4Q531, fragment 24, speaks of being bound and taken, and of 'the hand of the great ones'. Compare the binding of the Watchers in Jude 6 and 2 Peter 2:4.",
+  "37": "In 4Q531, fragment 25, someone speaks of 'my passing' and of something that 'will not come to an end'. The last line mentions two hundred, the number of the Watchers.",
+  "38": "A two-line piece of 4Q531, fragment 26: someone 'speaks against you, a king', and the downfall of your sons.",
+  "39": "4Q531, fragment 28, keeps a few phrases: in their blood, they said thus, now to here, I said.",
+  "40": "From 4Q531, fragment 45: someone turned, went out terrified, and something went up to heaven.",
+  "41": "4Q531, fragment 46, has a speaker who says, 'I went up and entered into heaven' (41:3). The name before it may be Ohyah, but it is broken. It may describe a journey to heaven like Enoch's.",
+  "42": "The first column of 4Q532, fragment 1, mentions things being sent, females, all flesh, and something eternal. It is too fragmentary to place in the story.",
+  "43": "4Q532, fragment 2, sums up the giants' story: nephilim and those who came from the Watchers, who perished and died, after bringing great ruin on the earth because what they had was not enough to eat (43:4-7). It ends with 'a strong bond' (43:12), perhaps the binding of the Watchers.",
+  "44": "6Q8, fragment 1, from Cave 6, is a scene between Ohyah and Mahaway. Someone, probably Mahaway, says 'Baraqel my father was with me' (44:4), and the fragment breaks off with a saying about a barren woman giving birth (44:6).",
+  "45": "The last section, 6Q8, fragment 2, is about a garden with 'three roots' (45:2-4). Many readers connect it with Hahyah's garden dream in section 19 and see the three roots as the three sons of Noah from whom the earth was filled after the flood (Genesis 9:19), but the fragment is too short to be sure."
+ }
+}

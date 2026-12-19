@@ -1,0 +1,50 @@
+{
+ "slug": "damascus-document",
+ "generated": "2026-12-19",
+ "gaps": {
+  "8:9": [
+   {
+    "gap": 1,
+    "en": "and then turned back, betrayed it, and departed from the well of living water.",
+    "he": "ושבו ויבגדו ויסורו מבאר מים החיים",
+    "basis": "parallel",
+    "ref": "CD-B 19:33-34",
+    "confidence": "high",
+    "note": "The second copy of the Damascus Document finishes this sentence; this copy breaks off here."
+   }
+  ],
+  "13:10": [
+   {
+    "gap": 2,
+    "en": "statutes",
+    "he": "החקים",
+    "basis": "formula",
+    "ref": "page 12:20-21",
+    "confidence": "low",
+    "note": "The same heading, “These are the statutes for the Instructor,” opens a section at the end of page 12; the damaged word here may differ."
+   }
+  ],
+  "16:1": [
+   {
+    "gap": 1,
+    "en": "I have made",
+    "he": "כרתי",
+    "basis": "bible",
+    "ref": "Exodus 34:27",
+    "confidence": "medium",
+    "note": "The words echo God’s saying in Exodus 34:27 that he has made a covenant with Moses and with Israel."
+   }
+  ],
+  "19:1": [
+   {
+    "gap": 1,
+    "en": "The covenant of God",
+    "he": "ברית אל",
+    "basis": "parallel",
+    "ref": "CD-A 7:5",
+    "confidence": "high",
+    "note": "The first copy has the same sentence: “the covenant of God stands firm for them.”"
+   }
+  ]
+ }
+}

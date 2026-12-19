@@ -1,0 +1,104 @@
+{
+ "slug": "halakhic-letter",
+ "title": "Halakhic Letter",
+ "summary": "A Hebrew letter or open treatise listing points of law on which its writers disagreed with others in Jerusalem, especially about the temple, sacrifice and purity. Its closing words, often translated 'some of the works of the Law', have drawn wide attention from readers of Paul's letters.",
+ "facts": [
+  {"label": "Found", "value": "Qumran Cave 4, 1952"},
+  {"label": "Written", "value": "Probably composed in the second century BC; the surviving copies were made in the first century BC and early first century AD"},
+  {"label": "Language", "value": "Hebrew"},
+  {"label": "Copies", "value": "Six (4Q394-4Q399), all fragmentary"},
+  {"label": "Also called", "value": "4QMMT, from its Hebrew phrase miqsat ma'ase ha-torah, 'some of the works of the Law'"},
+  {"label": "Condition", "value": "Broken into many small fragments; no copy is complete, and the copies overlap"}
+ ],
+ "sections": [
+  {"id": "what-it-is", "title": "What it is", "paragraphs": [
+   "The Halakhic Letter is a document in which a group speaking as 'we' writes to a leader addressed as 'you', and to his people, about matters of religious law (halakhah). It lists about twenty points on which the writers believe the law is being wrongly practiced, mostly concerning the temple, sacrifices, priests and ritual purity, and it closes with a warm but serious appeal to the addressee to consider their words.",
+   "The writers explain that they have 'separated' themselves from the majority of the people over these matters (20:7) and that they write for the good of the addressee and of Israel. Many scholars think the writers were the early Qumran community or the priestly movement from which it grew, and that the addressee was a ruler or high priest in Jerusalem, but the letter names no one.",
+   "Its key phrase, often translated 'some of the works of the Law' (25:4), gave the work its scholarly name, 4QMMT. That same phrase in Hebrew closely resembles Paul's phrase 'the works of the law' in Galatians and Romans, and since the letter became public, scholars have discussed what light, if any, it sheds on Paul's meaning."
+  ]},
+  {"id": "discovery", "title": "Discovery and manuscripts", "paragraphs": [
+   "Fragments of six copies were found in Cave 4 at Qumran in 1952. The existence of the text was first announced to the wider scholarly world in 1984, and the official edition was published in 1994. The copies were made over several generations, which shows that the community went on copying and reading the letter long after it was first written.",
+   "No single copy is complete, and the fragments overlap. Scholars usually print a composite text that combines all six copies into one continuous work. Our edition does not do this. Each manuscript is translated as it stands, fragment by fragment, so the same ruling about dogs, lepers or the red heifer appears in more than one chapter. Verse 1 of each chapter names the manuscript and fragment.",
+   "The order of chapters follows the manuscripts: 4Q394 (chapters 1 to 10), 4Q395 (11), 4Q396 (12 to 15), 4Q397 (16 to 20), 4Q398 (21 to 25) and 4Q399 (26 to 27). Reading the copies side by side lets the reader see how the same work survives in different states of damage."
+  ]},
+  {"id": "contents", "title": "What it says", "paragraphs": [
+   "One copy, 4Q394, opens with the end of a calendar, listing sabbaths day by day and closing with the statement that the year is complete at 364 days (6:4). The same solar calendar is found in Jubilees and in other Qumran texts. Scholars debate whether this calendar was originally part of the letter or was copied in front of it.",
+   "The main body is a series of legal points, many introduced with 'And also concerning…' and 'we consider' or 'we say'. They include where sacrifices may be slaughtered (Jerusalem is 'the camp', 7:7), how long the priests who prepare the red heifer remain impure, the eating of sacrifices on the right day, the exclusion of dogs from Jerusalem, the status of fruit trees and tithes as belonging to the priests, the separation of those with leprosy, whether a stream of liquid poured from a pure vessel into an impure one carries impurity back upward, and the rules against mixing kinds of animals, fabrics and seeds. Several rulings concern who may enter the assembly and marriages the writers consider improper mixing.",
+   "Again and again the writers ground their reasoning in holiness: Jerusalem is 'the holy camp' and 'the place that he chose from all the tribes of Israel' (9:7), Israel is holy, and the sons of Aaron are most holy. They urge the priests to be careful 'so that they will not cause the people to bear iniquity' (6:13).",
+   "The closing section turns from law to history and exhortation. The writers urge the addressee to understand 'the book of Moses and the books of the Prophets and David' (20:9), to remember the blessings that came in Solomon's days and the curses that came from Jeroboam to the exile, and to see that 'this is the end of days' (23:5). They point to David, 'a man of loving deeds' who was delivered and forgiven (25:3). They conclude that they have written 'some of the works of the Law' for his good, and that 'it will be reckoned to you as righteousness when you do what is upright and good before him' (25:7)."
+  ]},
+  {"id": "world", "title": "Its world", "paragraphs": [
+   "The letter comes from a time when Jewish groups in the land of Israel disagreed sharply about how to carry out the Law of Moses, especially in the temple. Its rulings are strict, and several of them match positions that later rabbinic writings attribute to the Sadducees rather than to the Pharisees. Many scholars think this shows that the writers came from a priestly circle with Sadducee-like legal views, though this is debated.",
+   "The tone is notable. Unlike the fierce language of some other scrolls toward opponents, the letter addresses its reader respectfully, as someone with 'shrewdness and knowledge of the Law' (25:4), and hopes he will agree. This has led some to think it was written early in the community's history, before positions hardened.",
+   "The New Testament shows similar debates among Jews of the first century about purity, the temple, the sabbath and how to apply the Law (for example Mark 7:1-23). The letter is first-hand evidence of how seriously these questions were argued, and of how such arguments could lead one group to separate from others."
+  ]}
+ ],
+ "keyPassages": [
+  {"chapter": 6, "verses": "4-5", "title": "A year of 364 days", "why": "The calendar ends by declaring the year complete at 364 days, then the letter proper begins: 'These are some of our words.' The calendar was a major point of difference between groups in this period, because it decided when festivals and sabbaths fell."},
+  {"chapter": 7, "verses": "6-7", "title": "Jerusalem is the camp", "why": "The writers apply the law of Leviticus 17 about slaughter 'in the camp' to Jerusalem. It shows how they read the wilderness laws of the Torah as instructions for the holy city and its temple."},
+  {"chapter": 9, "verses": "3-7", "title": "The deaf, poured liquids and dogs", "why": "This passage gathers three rulings that show the writers' concern for the purity of the sanctuary. It ends with a statement of Jerusalem's holiness as 'the place that he chose from all the tribes of Israel.'"},
+  {"chapter": 14, "verses": "3-6", "title": "Trees, tithes and those with leprosy", "why": "The writers hold that fruit of newly planted trees and the tithe of cattle belong to the priests, and that people with leprosy must remain apart until fully purified. They complain that in their day this is not being done."},
+  {"chapter": 20, "verses": "7-12", "title": "We have separated ourselves", "why": "The writers explain that they have separated from the majority of the people over these matters and urge the addressee to understand the books of Moses, the Prophets and David. The passage quotes Deuteronomy's promise of blessing and curse and of turning back to God 'at the end of days.'"},
+  {"chapter": 23, "verses": "2-6", "title": "Remember the kings of Israel", "why": "The writers read Israel's history as the fulfillment of the blessings and curses in Moses' book and say that they are living at the end of days. Those kings who feared the Law were delivered from troubles."},
+  {"chapter": 25, "verses": "3-7", "title": "Some of the works of the Law", "why": "This closing appeal contains the phrase often translated 'some of the works of the Law' and the promise that doing them will be 'reckoned to you as righteousness.' Because both phrases resemble language in Paul's letters, this is the most discussed passage in the work."}
+ ],
+ "bibleConnections": [
+  {"ref": "Galatians 2:16", "note": "Paul writes that 'a man is not justified by the works of the law, but by the faith of Jesus Christ.' The Hebrew phrase in this letter, usually translated 'works of the Law', is one of the closest known parallels to Paul's Greek phrase in earlier Jewish writing. Scholars debate whether the letter shows that the phrase referred especially to disputed legal practices that marked out one group from another, or whether Paul meant something broader; the letter itself does not settle the question."},
+  {"ref": "Romans 3:20, 28", "note": "Romans also speaks of 'the deeds of the law' (3:20) and being justified 'without the deeds of the law' (3:28). The letter shows that 'works of the Law' was a living expression among Jews of the period, used for specific rulings that a group believed God required."},
+  {"ref": "Psalm 106:30-31", "note": "Phinehas's zeal 'was counted unto him for righteousness.' The letter's promise that doing what is upright 'will be reckoned to you as righteousness' (25:7) echoes this verse and Genesis 15:6, the verse Paul discusses in Romans 4:3 and Galatians 3:6. The same biblical wording is applied in different ways in the two writings."},
+  {"ref": "Leviticus 17:3-4", "note": "The letter quotes this law about slaughtering 'in the camp, or… out of the camp' and applies 'the camp' to Jerusalem. It is a clear example of how its writers read the wilderness laws for their own day."},
+  {"ref": "Numbers 19:1-10", "note": "The red heifer, whose ashes made the water of purification, was prepared by several people who became unclean 'until the even.' The letter insists that those involved must wait for sunset before they count as pure, 'so that it is the pure who sprinkle upon the impure' (6:14)."},
+  {"ref": "Deuteronomy 23:1-3", "note": "The rules about who may 'enter into the congregation of the LORD', including the Ammonite and Moabite, the one with crushed or cut member, and the person of forbidden birth (mamzer), stand behind several broken passages of the letter."},
+  {"ref": "Leviticus 19:19", "note": "'Thou shalt not let thy cattle gender with a diverse kind: thou shalt not sow thy field with mingled seed: neither shall a garment mingled of linen and woollen come upon thee.' The letter cites all three rules and uses them as a picture of holiness that should not be mixed."},
+  {"ref": "Jeremiah 2:3", "note": "'Israel was holiness unto the LORD.' The letter quotes this as 'Israel is holy' to argue against improper marriages within the people."},
+  {"ref": "Deuteronomy 30:1-2", "note": "The letter quotes Moses' words about the blessing and the curse coming upon Israel and the people returning to the LORD with all their heart and soul, and applies them to its own time as 'the end of days.'"},
+  {"ref": "Luke 24:44", "note": "Jesus speaks of what was written 'in the law of Moses, and in the prophets, and in the psalms.' The letter's reference to 'the book of Moses and the books of the Prophets and David' (20:9) is a similar threefold description of the Scriptures from before the New Testament period."}
+ ],
+ "uncertain": [
+  "No one knows exactly who wrote the letter or to whom; the addressee is often thought to be a ruler or high priest in Jerusalem, but he is never named.",
+  "Scholars debate whether it is a true letter sent to a person or a public treatise written in letter form.",
+  "It is uncertain whether the 364-day calendar in 4Q394 belongs to the original work or was added to that copy.",
+  "Its date is debated, though many place its composition in the middle of the second century BC.",
+  "How far its phrase 'works of the Law' helps explain Paul's usage is an open question with several scholarly positions.",
+  "Because the copies are so broken, the order and exact wording of some rulings depend on combining fragments, which our edition deliberately does not do."
+ ],
+ "questions": [
+  "The writers say they have 'separated' themselves from the majority over matters of law. When is separation faithful, and when does it become harmful?",
+  "Why might questions about the temple, sacrifice and purity have mattered so much to Jews in this period?",
+  "The letter addresses its reader respectfully and says it writes 'for your good and for Israel.' What can we learn from its tone about disagreeing with others?",
+  "How do the writers use Israel's history, the blessings in Solomon's days and the curses until the exile, to persuade their reader?",
+  "Read Galatians 2:16 and the end of the letter (25:4-7). What do the two passages share in wording, and what is each writer concerned about?",
+  "The letter speaks of David as 'a man of loving deeds' who was forgiven. What does that description suggest about how its writers saw David?",
+  "The letter calls Jerusalem 'the place that he chose from all the tribes of Israel.' How does that language connect with Deuteronomy 12 and with the way Jesus and the apostles regarded the temple?",
+  "What does it mean to you to 'consider all these things, and seek from before him that he may set your counsel right'?"
+ ],
+ "chapterNotes": {
+  "1": "4Q394, fragments 1-2, column 1: the tail end of a calendar listing sabbath dates. Only a couple of dates survive; the names of the months and festivals are lost.",
+  "2": "The calendar continues with more sabbath dates and a note that a day is added after the sabbath, part of the system that kept each quarter of the year the same length. Little else survives on this column.",
+  "3": "More sabbath dates from 4Q394's calendar, falling seven days apart, reaching into the fifth month. The regular rhythm of the list is easy to see even in its broken state.",
+  "4": "A short column of the same calendar with three surviving sabbath dates. The month in which they fall is not preserved.",
+  "5": "The calendar names 'the festival of oil' on the twenty-second, followed by the wood offering. These festivals are not in the Torah's list but appear in the Temple Scroll and other texts using the same calendar.",
+  "6": "The calendar ends with 'the year is complete: three hundred and sixty-four days', and the letter proper begins: 'These are some of our words.' The first rulings concern Gentile grain and sacrifices, eating offerings on the right day, and the purity of those who prepare the red heifer.",
+  "7": "The ruling on the red heifer finishes, and the writers turn to hides and to the law of Leviticus 17 about slaughtering in or outside the camp. They argue that Jerusalem is 'the camp'; the column breaks off mid-sentence.",
+  "8": "A broken column of 4Q394 dealing with the fetus of a slaughtered animal, the Ammonite and Moabite entering the assembly, and 'mixing'. Only phrases survive, but they match rulings better preserved in later chapters.",
+  "9": "One of the clearest passages in 4Q394. It deals with the blind and the deaf who cannot know the law of purity yet come to the sanctuary, poured streams of liquid, dogs in Jerusalem, the holiness of Jerusalem as the chosen place, and the beginning of rulings on trees and lepers.",
+  "10": "A small fragment of 4Q394 with only a few words about the people and making atonement. Its place in the work is uncertain.",
+  "11": "The only fragment of the second copy, 4Q395. It overlaps the start of the letter, with sacrifices, the grain offering, care in these matters, the red heifer and hides, which shows that this copy contained the same opening rulings.",
+  "12": "4Q396, the third copy, begins mid-letter with slaughtering in the sanctuary, the law against killing a mother and her young on the same day, the eating of the fetus, and those barred from entering the assembly.",
+  "13": "This column of 4Q396 repeats the rulings about the blind and the deaf, poured streams and dogs, in wording very close to chapter 9. Reading the two together shows how the overlapping copies help fill each other's gaps.",
+  "14": "The clearest statement of the rulings on Jerusalem as the chosen place, fruit trees and tithes as belonging to the priests, and the separation of people with leprosy. The writers complain that lepers are coming into contact with holy things while still impure.",
+  "15": "The leprosy rulings close, then come rulings on human bones, improper marriages ('Israel is holy') and the laws against mixing animals, fabrics and seeds. The column ends by charging that some priests are mixing and defiling the holy seed.",
+  "16": "4Q397, the fourth copy, begins with a fragment about hides, handles for vessels made from them, and carrying a carcass. Only short phrases survive.",
+  "17": "A small 4Q397 fragment that echoes the ruling about 'the camp' and what lies outside it, including taking out the sin offering. It overlaps chapter 7.",
+  "18": "This fragment preserves rulings about the mamzer and the crushed, who may not enter the assembly, and the ban on 'mixing'. The reference to 'some of the people' suggests the writers are criticizing current practice.",
+  "19": "A large joined group of 4Q397 fragments covering many of the same rulings as chapters 9 and 13 to 15: dogs and Jerusalem, trees and tithes, lepers, human bones, improper marriages and mixed kinds. It is a good place to see the run of the legal section in one copy.",
+  "20": "The turn to the letter's closing appeal. The writers mention women, violence and unfaithfulness, declare that they have separated from the majority of the people, and urge the addressee to understand the books of Moses, the Prophets and David, quoting Deuteronomy's words about the end of days.",
+  "21": "4Q398, the fifth copy, preserves a single ruling about the hide of a clean animal's carcass and contact with holy things. The fragment is short.",
+  "22": "Only a few words survive here: what 'they did', 'mixing' and 'the woman'. The fragment probably belongs to the rulings about marriage.",
+  "23": "Part of the closing appeal in 4Q398. The writers recall the blessings of Solomon's days and the curses from Jeroboam to the exile, declare 'this is the end of days', and urge the reader to remember the kings who feared the Law and were delivered.",
+  "24": "This 4Q398 column repeats the appeal to understand the book of Moses and the quotation from Deuteronomy about blessing, curse and return. It closely matches chapter 20.",
+  "25": "The best-preserved ending of the letter. The writers point to David's forgiveness, say they have written 'some of the works of the Law' for the reader's good, pray that God will remove evil thoughts and the counsel of Belial, and promise that doing what is upright will be 'reckoned to you as righteousness.'",
+  "26": "The sixth copy, 4Q399, preserves only the line beginnings of the same ending: 'delivered', 'we have written to you', 'good for you, for we saw'. It confirms the wording found in 4Q398.",
+  "27": "The last fragment of 4Q399, with words from the letter's final sentences: 'evil thought', 'when you find our words', 'when you do what is upright before him', 'Israel'. It is the very end of the work as it survives."
+ }
+}

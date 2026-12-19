@@ -1,0 +1,74 @@
+{
+ "slug": "rule-of-the-congregation",
+ "title": "Rule of the Congregation",
+ "summary": "A short rule for \u201call the congregation of Israel in the last days,\u201d setting out how members are taught and given duties at each stage of life, and how a priest and the Messiah of Israel preside at a common meal of bread and new wine. Bible readers will find echoes of Moses\u2019 camp, and a meal that invites careful comparison with the Gospels.",
+ "facts": [
+  {"label": "Found", "value": "Qumran Cave 1, 1947"},
+  {"label": "Written", "value": "Copied around the early first century BC, on the same scroll as the Community Rule"},
+  {"label": "Language", "value": "Hebrew"},
+  {"label": "Copies", "value": "One main copy (1QSa); some small Cave 4 fragments in a cryptic script may come from other copies"},
+  {"label": "Condition", "value": "Two columns, mostly readable, with damage at the edges and in several lines"}
+ ],
+ "sections": [
+  {"id": "what-it-is", "title": "What it is", "paragraphs": [
+   "The Rule of the Congregation is a brief set of regulations for the whole people of Israel as the Qumran community expected it to be gathered \u201cin the last days.\u201d Where the Community Rule governs a dedicated group living apart, this rule pictures a full national assembly with families, children, tribes, judges and an army, all walking according to the judgment of the priests, the sons of Zadok.",
+   "It has two parts. The first sets out a life course: children are taught from youth, adults are enrolled at twenty, take up service at twenty-five and may serve as judges and officers at thirty. The second describes who may sit in the council and how the assembly is seated when the Messiah is present, ending with the order of blessing at a common meal.",
+   "Scholars sometimes call it the \u201cMessianic Rule\u201d because of its second column, but most of it is practical: who teaches whom, who may hold office, and who sits where."
+  ]},
+  {"id": "discovery", "title": "Discovery and manuscripts", "paragraphs": [
+   "The rule was copied on the same scroll as the Community Rule (1QS), right after it, and was followed on that scroll by a collection of blessings (the Rule of Blessings, 1QSb). It comes from Cave 1, found in 1947, though its two columns had become separated from the main roll; they were published in 1955.",
+   "The handwriting is the same as the Community Rule\u2019s and is usually dated to the early first century BC. Several very small fragments from Cave 4, written in a secret script the community sometimes used, have been identified as possible further copies, but they add little to the text.",
+   "Both columns survive to a good height, but the edges are worn, so many lines have short gaps. A few of these gaps fall at important points, such as the verb describing how the Messiah comes to the assembly (2:7)."
+  ]},
+  {"id": "contents", "title": "What it says", "paragraphs": [
+   "The rule opens by gathering \u201cfrom little children to women\u201d to hear all the statutes of the covenant read aloud (1:3), much as Moses commanded the law to be read to men, women and little ones. Young people are taught from the Book of Hagi, a book otherwise unknown, and instructed according to their age (1:5).",
+   "The stages of life follow (1:6-14): enrollment at twenty, marriage only after that age, a place among the foundations of the congregation at twenty-five, and service as a judge or officer at thirty. Duties are assigned \u201caccording to his strength\u201d and reduced as a man grows old, and members are told that great and small \u201cshall honor each other\u201d (1:13).",
+   "Not everyone may hold office. The simple-minded may not judge or lead (1:15), and men with certain physical impairments or uncleanness may not take their place in the council \u201cfor holy angels are in their congregation\u201d (2:3-6), though they may still be heard privately.",
+   "The second column then describes the session \u201cwhen God begets the Messiah among them\u201d (2:7). The chief priest enters first with the priests; then the Messiah of Israel sits with the heads of the thousands; then the rest, each by rank. At the common table the priest blesses the bread and new wine and reaches for them first, then the Messiah of Israel, then the whole congregation. The rule ends by applying this order to every meal of at least ten men (2:11-14)."
+  ]},
+  {"id": "world", "title": "Its world", "paragraphs": [
+   "The rule belongs to the same community as the Community Rule and Damascus Document, a priestly group that withdrew from the temple leadership of its day and expected God to restore Israel soon. Many scholars identify the community with the Essenes, though this remains a view.",
+   "Its picture of Israel is drawn from the camp of Moses in the wilderness: tribes, captains of thousands, hundreds, fifties and tens, and a three-day sanctification before an assembly. The community saw itself as preparing for that restored Israel.",
+   "Like several Qumran texts, it gives the priest precedence over the royal Messiah of Israel. Other scrolls speak of \u201cthe Messiahs of Aaron and Israel,\u201d a priestly and a royal figure, and many read this rule in that light, though the word \u201cpriest\u201d here is partly restored and the priest is not explicitly called a messiah."
+  ]}
+ ],
+ "keyPassages": [
+  {"chapter": 1, "verses": "1-3", "title": "All the congregation in the last days", "why": "The opening names the setting, Israel gathered in the last days under the sons of Zadok, and has the whole congregation, little children and women included, hear the covenant read. It shows a community expecting to become the whole nation."},
+  {"chapter": 1, "verses": "6-14", "title": "Stages of a life of service", "why": "These verses lay out duties by age: twenty, twenty-five, thirty and old age. They draw on the ages for military and Levitical service in Numbers and show a concern to fit each task to a person\u2019s maturity and strength."},
+  {"chapter": 2, "verses": "3-6", "title": "Holy angels in the congregation", "why": "People with certain blemishes or impairments may not sit in the council because holy angels are present. The passage applies priestly purity rules to the whole assembly and is a striking contrast with the welcome Jesus extends in Luke 14."},
+  {"chapter": 2, "verses": "7-10", "title": "When God begets the Messiah", "why": "This describes the assembly seated with the chief priest and the Messiah of Israel. The key verb is damaged, and scholars debate whether it says God \u201cbegets\u201d or \u201cbrings\u201d the Messiah."},
+  {"chapter": 2, "verses": "11-14", "title": "The common table", "why": "The priest blesses the first portion of bread and new wine before the Messiah of Israel and the congregation. The rule says this order applies at every meal of ten men, so it describes both a future banquet and the community\u2019s present practice."}
+ ],
+ "bibleConnections": [
+  {"ref": "Deuteronomy 31:12", "note": "Moses commands: \u201cGather the people together, men, and women, and children ... that they may hear, and that they may learn.\u201d The rule likewise assembles \u201cfrom little children to women\u201d to hear the statutes of the covenant (1:3). Nehemiah 8:2-3 shows the same practice after the exile."},
+  {"ref": "Numbers 1:3", "note": "Israel\u2019s men are counted for the army \u201cfrom twenty years old and upward.\u201d The rule enrolls members at twenty (1:7), and its ages of twenty-five and thirty for higher service echo the Levites\u2019 ages in Numbers 8:24 and 4:3."},
+  {"ref": "Exodus 18:21", "note": "Jethro advises Moses to appoint \u201crulers of thousands, and rulers of hundreds, rulers of fifties, and rulers of tens\u201d (see also Deuteronomy 1:15). The rule organizes its congregation in exactly these ranks (1:11; 1:19-2:1)."},
+  {"ref": "Exodus 19:10-15", "note": "Before God appears at Sinai, the people are sanctified and made ready for the third day. The rule requires a three-day sanctification before any great assembly, council or summons to war (1:17)."},
+  {"ref": "Leviticus 21:17-23", "note": "Priests with a blemish, blind or lame among them, were not to come near to offer the bread of God. The rule extends a similar limit to sitting in the council of the congregation, explaining that holy angels are present (2:3-6)."},
+  {"ref": "Luke 14:13", "note": "Jesus tells his host to invite \u201cthe poor, the maimed, the lame, the blind,\u201d and in the parable that follows they are brought into the great supper (14:21). The rule lists the same kinds of people when it excludes them from the council (2:4-5). Readers often note the contrast between the two meals."},
+  {"ref": "Psalm 2:7", "note": "\u201cThou art my Son; this day have I begotten thee.\u201d If the rule\u2019s damaged verb is rightly read \u201cbegets\u201d (2:7), it uses language close to this psalm for God\u2019s act toward the Messiah. Hebrews 1:5 applies the psalm to Jesus."},
+  {"ref": "Matthew 26:26-29", "note": "At the Last Supper Jesus blesses the bread and the cup and speaks of drinking it new \u201cin my Father\u2019s kingdom.\u201d The rule also describes a blessing of bread and new wine at a meal tied to the age of the Messiah (2:11-12). The settings and meanings are very different, but both look toward a meal in the coming kingdom."},
+  {"ref": "1 Corinthians 11:10", "note": "Paul gives an instruction for worship \u201cbecause of the angels.\u201d The rule likewise grounds a rule of conduct in the presence of holy angels in the assembly (2:5), a belief shared by other scrolls."}
+ ],
+ "uncertain": [
+  "The verb in 2:7 is usually read \u201cbegets,\u201d but some read \u201cbrings,\u201d and the word \u201cGod\u201d before it is restored.",
+  "The figure who enters before the Messiah of Israel is restored as the chief priest; how far he was seen as a messianic figure is debated.",
+  "The Book of Hagi (1:5) is mentioned in other scrolls but its contents are unknown.",
+  "In 1:9 the Hebrew says \u201cshe shall be accepted to bear witness,\u201d which many scholars think is a slip for \u201che\u201d; our translation keeps the text as written.",
+  "Whether the meal of 2:11-14 is mainly a picture of the future or a description of the community\u2019s regular meals is debated.",
+  "The age in 1:18 is written in an abbreviated or mistaken form."
+ ],
+ "questions": [
+  "The rule begins by having children, women and men all hear the covenant read. Why does it matter that a community teaches its law to everyone, not only its leaders?",
+  "Duties grow with age and lighten in old age (1:14). What does that suggest about how a community should use the gifts of each stage of life?",
+  "How does the rule\u2019s concern for holy angels in the assembly (2:5) compare with Luke 14:13, 21, where the lame and blind are brought to the feast?",
+  "What does the seating order, priest first and then the Messiah of Israel, suggest about the community\u2019s priorities?",
+  "Compare the meal of bread and new wine in 2:11-14 with the Last Supper. What is similar, and what is clearly different?",
+  "The rule says great and small \u201cshall honor each other\u201d (1:13). How can a community be ordered by rank and still practice mutual honor?",
+  "Why might a group living in the wilderness have modeled its hopes on the camp of Israel under Moses?"
+ ],
+ "chapterNotes": {
+  "1": "The first column is the longer one and mostly practical. It opens with the congregation of Israel in the last days, has the covenant read to all, and lays out the stages of a member\u2019s life from childhood to old age. It ends with the list of those called to the council, a sentence that runs on into column 2. A few lines, especially verse 6, are damaged.",
+  "2": "The second column finishes the list of council members, then excludes from the council anyone with certain uncleanness or physical impairment, because holy angels are present. It goes on to the famous session \u201cwhen God begets the Messiah,\u201d the seating of the chief priest and the Messiah of Israel, and the order of blessing bread and new wine at the common table. Several key words in verses 7-11 are restored."
+ }
+}

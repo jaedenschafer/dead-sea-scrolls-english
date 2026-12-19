@@ -1,0 +1,42 @@
+{
+ "slug": "testimonia",
+ "manuscripts": [
+  {
+   "siglum": "4Q175",
+   "images": [
+    {
+     "id": "B-280215",
+     "width": 4450,
+     "height": 6216,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M41.796",
+     "photographer": "Najib Anton Albina",
+     "date": "1955-01-01",
+     "manuscripts": [
+      "4Q175"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-280215"
+    },
+    {
+     "id": "B-278407",
+     "width": 4569,
+     "height": 6211,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.603",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-05-01",
+     "manuscripts": [
+      "4Q175"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-278407"
+    }
+   ]
+  }
+ ]
+}

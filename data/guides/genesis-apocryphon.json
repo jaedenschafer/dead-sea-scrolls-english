@@ -1,0 +1,98 @@
+{
+ "slug": "genesis-apocryphon",
+ "title": "Genesis Apocryphon",
+ "summary": "An Aramaic retelling of stories from Genesis, told mostly in the first person by Lamech, Noah and Abram. It shows how Jewish readers around the time of Jesus filled in, explained and enjoyed the stories of Genesis.",
+ "facts": [
+  {"label": "Found", "value": "Qumran Cave 1, 1947 (one of the first seven scrolls discovered)"},
+  {"label": "Written", "value": "This copy around the late first century BC or early first century AD; the work itself probably somewhat earlier"},
+  {"label": "Language", "value": "Aramaic"},
+  {"label": "Copies", "value": "One (1Q20)"},
+  {"label": "Condition", "value": "Badly damaged and brittle; the end of the scroll (Abram's story) survives best, the Lamech and Noah columns only in pieces"}
+ ],
+ "sections": [
+  {"id": "what-it-is", "title": "What it is", "paragraphs": [
+   "The Genesis Apocryphon is a retelling of parts of Genesis in Aramaic, the everyday language of many Jews in the last centuries before Christ. It does not comment on Genesis verse by verse. Instead it tells the stories again, adding conversations, prayers, dreams and travel details that the Bible does not record.",
+   "Its most striking feature is its voice. Much of it is told in the first person: Lamech tells of his fear about his newborn son, Noah tells of his own life and the Flood, and Abram tells of his journey to Egypt. The modern title simply means 'a hidden (non-biblical) Genesis book'; the scroll's own name, if it had one, is lost.",
+   "For a Bible reader it is a window into how the stories of Genesis were being read and retold in the generations before the New Testament. Many of its additions answer questions a careful reader of Genesis might ask: why was Lamech so relieved at Noah's birth, how was Sarai kept safe in Pharaoh's house, and who exactly was Melchizedek's Salem?"
+  ]},
+  {"id": "discovery", "title": "Discovery and manuscripts", "paragraphs": [
+   "The scroll was among the seven found by Bedouin in Cave 1 near Qumran in 1947. It was so brittle that it could not be opened for years, and it was first known only as a sealed roll. After it was acquired by the State of Israel it was unrolled, and in 1956 Nahman Avigad and Yigael Yadin published its best-preserved columns.",
+   "Only one copy is known. The surviving columns are damaged at the top and bottom and often in the middle, and some columns are almost entirely lost. Our edition follows the columns as numbered by scholars: chapter 1 holds the small remains of columns 0 and 1, and chapters 9 and 18 stand for columns of which nothing survives in our source.",
+   "Later imaging work has recovered more letters from the darkened parts of the scroll, but large sections of the Lamech and Noah stories remain broken. The Abram section (our chapters 19 to 22) is the clearest and the easiest to read straight through."
+  ]},
+  {"id": "contents", "title": "What it says", "paragraphs": [
+   "The opening columns (chapters 1 to 5) concern the birth of Noah. Lamech fears that his wife Bitenosh conceived the child by one of the Watchers, the fallen heavenly beings of Genesis 6 as later Jewish tradition understood them. She swears by God that the child is his. Lamech sends his father Methuselah to Enoch, who lives far away with the holy ones, and Enoch confirms that the child is truly Lamech's and that great things will happen in his days.",
+   "A heading, 'The Book of the Words of Noah' (5:18), introduces Noah's own account (chapters 6 to 17). Noah describes a life lived in truth from the womb, his marriage and his sons' marriages, and visions about the wickedness of the Watchers. After the Flood the ark rests on the mountains of 'Hurarat', Noah makes atonement for the earth with burnt offerings, grain offerings and salt, and God renews his blessing and forbids the eating of blood. Noah plants a vineyard and celebrates with his family, then sees a dream of a great cedar, an olive tree and their shoots, which is explained to him as a picture of his descendants and of coming judgment. The section ends with Noah dividing the earth among his sons, and the sons dividing their lots among their own children.",
+   "After a lost column the story turns to Abram (chapters 19 to 22). On his way into Egypt Abram dreams of a cedar and a date palm growing from one root, and men trying to cut down the cedar; the palm pleads for it and it is spared. He takes the dream as a warning and asks Sarai to call him her brother. Egyptian nobles praise Sarai's beauty to Pharaoh, who takes her. Abram prays for justice, and God sends an afflicting spirit on Pharaoh's household so that Pharaoh cannot come near her for two years. At last Abram prays for Pharaoh, lays his hands on him, and he is healed.",
+   "The final columns follow Genesis 13 to 15 closely but with added detail. Abram returns to Bethel, Lot settles in Sodom, and God tells Abram to view the land from Ramat-hazor and then walk its length and breadth, which he does, tracing a wide circuit from the Nile to the Taurus mountains to the Euphrates. The war of the four kings, Lot's capture and rescue, and the meeting with Melchizedek follow, with Salem identified as Jerusalem. The scroll breaks off in the middle of God's promise that Abram's heir will come from his own body."
+  ]},
+  {"id": "world", "title": "Its world", "paragraphs": [
+   "The Genesis Apocryphon belongs to a family of Jewish writings that retell biblical history, often called 'rewritten Bible'. It shares many traditions with 1 Enoch and Jubilees: the Watchers, Enoch as a source of hidden knowledge, the name of Noah's wife, the division of the earth among Noah's sons, and an interest in the calendar and in proper sacrifice.",
+   "Its geography reflects the wider world of the Hellenistic period. Noah's sons receive territories described with names such as the Tina (Don) River and Mount Taurus, and Abram's tour of the land reaches the 'Red Sea', meaning the great southern sea beyond Arabia. Abram's Egypt has wise men, magicians and physicians who cannot heal the king.",
+   "Unlike the rule books and hymns found at Qumran, it shows little of the community's own vocabulary, and many scholars think it was composed elsewhere and brought to Qumran as a valued book. It shows that Aramaic storytelling about the patriarchs was alive and widely read in the century or two before Jesus."
+  ]}
+ ],
+ "keyPassages": [
+  {"chapter": 2, "verses": "1-13", "title": "Lamech's fear and Bitenosh's oath", "why": "Lamech suspects his child is the offspring of the Watchers, and his wife swears by God that it is his. The scene builds on the strange episode of Genesis 6:1-4 and explains the extraordinary hope placed on Noah at his birth (Genesis 5:29)."},
+  {"chapter": 6, "verses": "1-10", "title": "Noah, planted for truth", "why": "Noah describes himself as set apart for truth from the womb and walking in truth all his days. It is an expansion of Genesis 6:9, 'Noah was a just man and perfect in his generations,' and shows how highly later readers regarded him."},
+  {"chapter": 10, "verses": "7-12", "title": "Noah makes atonement for the earth", "why": "After the ark rests, Noah offers sacrifices with flour, oil, frankincense and salt, and their scent rises to heaven. The scene fills out Genesis 8:20-21 with details from the offerings of Leviticus, presenting Noah as a faithful priest of the renewed earth."},
+  {"chapter": 19, "verses": "8-18", "title": "The dream of the cedar and the date palm", "why": "Abram's dream on the border of Egypt explains why he asked Sarai to say she was his sister. The story addresses a question readers of Genesis 12 have long asked, by presenting the plan as a response to a warning in a dream."},
+  {"chapter": 20, "verses": "14-34", "title": "Abram's prayer and the healing of Pharaoh", "why": "Abram prays that God will protect Sarai, and Pharaoh's household is struck by an afflicting spirit until Abram prays for him and lays his hands on his head. It is one of the earliest Jewish texts to describe healing by prayer together with the laying on of hands."},
+  {"chapter": 21, "verses": "8-20", "title": "Abram walks the length and breadth of the land", "why": "God tells Abram to look over the land and walk through it, and the scroll has him actually make the journey, tracing a vast circuit. It takes God's command in Genesis 13:14-17 literally and shows how large the promised land was imagined to be."},
+  {"chapter": 22, "verses": "12-21", "title": "Melchizedek, king of Salem", "why": "The scroll follows Genesis 14:17-24 closely but states that Salem is Jerusalem and clarifies who gave the tenth to whom. It is valuable evidence for how this brief and much-discussed passage was understood before the New Testament."},
+  {"chapter": 22, "verses": "23-30", "title": "God's promise after the battle", "why": "God reminds Abram that he is his shield and that his wealth has doubled, and Abram asks what wealth means without a child. The scroll breaks off in the middle of the answer, at the same point as Genesis 15:4."}
+ ],
+ "bibleConnections": [
+  {"ref": "Genesis 5:28-29", "note": "Lamech names Noah with the hope that 'this same shall comfort us.' The scroll imagines the family drama behind the birth: Lamech's fear about the child's origin and Enoch's assurance that he is Lamech's son."},
+  {"ref": "Genesis 6:1-4", "note": "The 'sons of God' and the daughters of men stand behind Lamech's worry and Noah's visions. The scroll reads the passage as most Jews of its time did, as a story of heavenly beings (the Watchers) who sinned, an understanding also found in 1 Enoch."},
+  {"ref": "Genesis 8:20-9:6", "note": "Noah's altar, the pleasing scent of the offering, the gift of plants and animals for food, and the ban on eating blood all appear in Genesis. The scroll adds the details of how Noah offered and says that he made atonement for the whole earth."},
+  {"ref": "Genesis 10:1-32", "note": "The names of Noah's sons and grandsons follow the Table of Nations. Genesis lists the peoples; the scroll goes further and describes Noah dividing the earth into territories, a tradition also found in Jubilees."},
+  {"ref": "Genesis 12:10-20", "note": "Genesis tells briefly that Abram called Sarai his sister and that the LORD plagued Pharaoh's house. The scroll adds a warning dream, a description of Sarai, Abram's prayer, and the detail that Pharaoh never touched her."},
+  {"ref": "Genesis 20:17", "note": "When Abraham prayed for Abimelech, 'God healed Abimelech.' The scroll gives a similar healing to Pharaoh and adds the laying on of hands, a combination of prayer and touch that later appears often in the Gospels and Acts (for example Luke 4:40 and Acts 28:8)."},
+  {"ref": "Genesis 13:14-17", "note": "God tells Abram, 'Arise, walk through the land in the length of it and in the breadth of it.' In the scroll Abram obeys literally and walks the whole circuit, which turns a command into a story."},
+  {"ref": "Genesis 14:17-24", "note": "The scroll's account of the war of the kings and of Melchizedek follows Genesis closely. Its identification of Salem with Jerusalem agrees with Psalm 76:2, 'In Salem also is his tabernacle, and his dwelling place in Zion.'"},
+  {"ref": "Hebrews 7:1-4", "note": "Hebrews reflects on Melchizedek, 'king of Salem, priest of the most high God,' who met Abraham and blessed him and received tithes. The scroll shows that this short episode was already the subject of careful retelling, though it does not draw the theological conclusions that Hebrews draws."},
+  {"ref": "Genesis 15:1-4", "note": "'Fear not, Abram: I am thy shield.' The scroll's last surviving lines echo this promise and Abram's worry that Eliezer will be his heir, and break off just as God begins to answer."}
+ ],
+ "uncertain": [
+  "Scholars debate when and where the work was composed; most place it in the second or first century BC, and many think it was not written by the Qumran community itself.",
+  "Its relationship to Jubilees and 1 Enoch is debated: it shares many traditions with both, but it is not certain which borrowed from which or whether all drew on common sources.",
+  "It is not known whether the 'Book of the Words of Noah' named in 5:18 was ever a separate book or is simply a heading within this work.",
+  "How the scroll began and ended is unknown; it may have continued further into the story of Abraham.",
+  "Many words in the damaged columns can be read in more than one way, so the Lamech and Noah sections are especially uncertain."
+ ],
+ "questions": [
+  "Why do you think ancient readers were drawn to retell Genesis in the first person, in the voices of Lamech, Noah and Abram?",
+  "The scroll adds a dream to explain why Abram called Sarai his sister. How does this change the way the story reads, and what does Genesis itself leave unsaid?",
+  "Abram responds to injustice by weeping and praying, 'Do justice for me against him.' What does his prayer show about how he understood God's power over the kings of the earth?",
+  "Abram prays for the very king who wronged him and lays his hands on him. What does it take to pray for someone who has harmed you?",
+  "Noah is described as walking in truth all his days. What does Genesis say about Noah, and how does the scroll build on it?",
+  "God tells Abram to walk the length and breadth of the land. What might it mean to 'walk through' a promise before it is fulfilled?",
+  "Abram refuses to take even a thread or a sandal strap from the king of Sodom. Why might he have cared so much about where his wealth came from?",
+  "What are the benefits and the risks of reading Bible stories alongside ancient retellings like this one?"
+ ],
+ "chapterNotes": {
+  "1": "Two scraps share this chapter: the remains of column 0, a prayer of people pleading under God's wrath, and column 1, which speaks of the 'mystery of wickedness' and of sorceries. The speakers are probably the Watchers or their victims before the Flood, but too little survives to be sure.",
+  "2": "The best-preserved of the opening columns. Lamech fears his son was conceived by the Watchers, Bitenosh swears passionately that the child is his, and Lamech sends Methuselah to Enoch at the ends of the earth to learn the truth.",
+  "3": "Only phrases remain of Enoch's reply, including a reference to 'the days of Jared my father', the generation in which the Watchers descended. The surviving words touch on the whole earth and on truth and lies.",
+  "4": "A very small column with a few phrases about turmoil, evil and the carrying out of judgment on the earth. It probably continues Enoch's words about the coming Flood.",
+  "5": "Enoch's answer to Methuselah: the child is truly from Lamech, not from the sons of heaven, and his shining appearance is a sign of what he will be. The column closes with the heading 'The Book of the Words of Noah', which introduces the next section.",
+  "6": "Noah begins to speak in his own voice, describing a life planted for truth from the womb. He marries Emzera, arranges marriages for his children within the family, and receives a vision about the conduct of the sons of heaven, which he keeps secret.",
+  "7": "A fragmentary column in which Noah is given authority over the earth, the seas and the heavens' lights, and rejoices at the words of the Lord of heaven. The lines are too broken to follow the story in detail.",
+  "8": "Only three short phrases survive from this column, one mentioning a wife. Nothing of the story line can be recovered here.",
+  "9": "Nothing of this column survives in our source. It probably told of the building of the ark and the Flood itself.",
+  "10": "After the waters, Noah praises God and the ark comes to rest on the mountains of 'Hurarat' (Ararat). He then makes atonement for the whole earth with burnt offerings, grain offerings with oil and frankincense, and salt, and the scent rises to heaven.",
+  "11": "Noah goes out from the ark, walks through the renewed land and blesses God for showing mercy to the earth. God speaks to him with words close to Genesis 9: do not fear, rule over the earth, eat of the green plants, but do not eat blood.",
+  "12": "The rainbow sign, the births of Noah's sons and grandsons in the order of Genesis 10, and the planting of a vineyard on Mount Lubar. In the fifth year Noah opens the first wine at a family festival and blesses God Most High for rescuing them.",
+  "13": "The top of the column is lost; the surviving lines describe Noah's dream. A great tree is cut down by stones, metals and even the heavenly bodies, and an olive tree grows splendidly until the four winds strip and break it.",
+  "14": "The dream is interpreted to Noah: he is the great cedar, and the shoots that grow from its stump are his sons and their descendants. One shoot is promised to stand as 'a planting of truth' forever.",
+  "15": "The interpretation continues with a warning that many descendants will turn to wickedness and with the figure of a man from the south carrying a sickle and fire, who will throw transgression into the fire. Noah then wakes from his sleep.",
+  "16": "Noah divides the earth by lot among his sons. Japheth receives the north up to the Tina (Don) River, and Shem receives the second lot; the boundaries are traced along rivers, seas and 'tongues' of water.",
+  "17": "Shem and Japheth divide their territories among their own sons, from Elam and Asshur to Aram, Arpachshad, Gomer, Magog, Madai, Javan, Tubal, Meshech and Tiras. The names follow Genesis 10, with the territories described in detail.",
+  "18": "This column is lost. It probably finished the division of the earth and began the story of Abram.",
+  "19": "Abram travels south to Hebron and then, in a famine, toward Egypt. On the night he enters Egypt he dreams of a cedar and a date palm from one root, and he asks Sarai to say he is her brother; five years later Pharaoh's nobles visit him.",
+  "20": "The longest and clearest column. Pharaoh's nobles describe Sarai's beauty and wisdom, Pharaoh takes her, and Abram prays for justice; an afflicting spirit keeps Pharaoh from her for two years until Abram prays for him, lays hands on him and he is healed, and Abram leaves Egypt with Sarai, Hagar and great wealth.",
+  "21": "Abram worships at Bethel, Lot moves to Sodom, and God shows Abram the land and tells him to walk it; Abram makes a great circuit and settles at Mamre. The column then begins the war of the four kings against Sodom and its allies, ending with the capture of Lot.",
+  "22": "Abram pursues the kings to Dan and beyond Damascus and rescues Lot. Melchizedek, king of Salem (Jerusalem), blesses him, and Abram refuses the king of Sodom's goods. God then appears to Abram in a vision, and the scroll breaks off as God begins to promise an heir."
+ }
+}

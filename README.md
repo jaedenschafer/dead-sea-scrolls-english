@@ -39,6 +39,16 @@ Also included: [31 cross-references](cross-references/bible-to-scrolls.json) fro
 
 And [nine variant notes](variants/bible-variants.json): places where a Dead Sea Scroll reads differently from the traditional Hebrew Bible text, such as the missing line of Psalm 145 and "sons of God" in Deuteronomy 32:8.
 
+
+## Research layer (new)
+
+Alongside the plain texts, this repository now carries the research data behind the [Dead Sea Scrolls research hub](https://learnofchrist.com/dead-sea-scrolls). All of it is CC BY 4.0.
+
+- **[Study guides](data/guides/)** for all 20 texts: a summary, background sections, a note for every chapter or column, key passages, Bible connections, open questions and study questions.
+- **[AI restorations](data/restorations/)**: 338 suggestions for words lost in damaged places, across 15 texts. Each fills one `[…]` gap in our translation and gives the Hebrew, the English, its basis (`bible`, `parallel` copy of the same text, a `formula` the text repeats, or `conjecture`), a reference, a confidence level and a note. They are suggestions, not manuscript readings; show them as such. [scripts/check-restorations.py](scripts/check-restorations.py) is the validator we run, and it rejects any conjecture or formula that reproduces a modern editor's restored wording.
+- **[An independent Halakhic Letter (4QMMT) composite](data/composites/halakhic-letter.json)**, built only from the letters visible on the six manuscripts (4Q394–399), with every editorial restoration removed before the copies were compared. The [method](docs/methods/halakhic-letter-composite-method.md) lists each overlap and ordering decision.
+- **[Photograph references](data/image-references/)**: for each text, the Israel Antiquities Authority photographs of its manuscripts (plate, fragment, colour or infrared, photographer, date) with a link to each image on the [Leon Levy Dead Sea Scrolls Digital Library](https://www.deadseascrolls.org.il). The photographs themselves are not in this repository and remain under their owners' terms.
+
 ## Read this before you rely on it
 
 - **The eighteen Learn of Christ translations were made with AI assistance** (Anthropic's Claude, working from the Hebrew and Aramaic) **and have not yet been reviewed by a Hebrew scholar.** They are careful, readable working translations, not a critical edition. Passages where the Hebrew is disputed are listed in [docs/TRANSLATION-NOTES.md](docs/TRANSLATION-NOTES.md) and, for the newer texts, in per-book notes under [docs/notes/](docs/notes/) (chapter maps, uncertain readings, and fragments left out). Corrections are welcome: [open an issue](../../issues/new/choose).

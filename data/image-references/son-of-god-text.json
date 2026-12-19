@@ -1,0 +1,91 @@
+{
+ "slug": "son-of-god-text",
+ "manuscripts": [
+  {
+   "siglum": "4Q246",
+   "images": [
+    {
+     "id": "B-298202",
+     "width": 4680,
+     "height": 3150,
+     "plate": "209",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-01-01",
+     "manuscripts": [
+      "4Q246"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-298202"
+    },
+    {
+     "id": "B-314650",
+     "width": 6992,
+     "height": 4462,
+     "plate": "209",
+     "fragment": "1",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-07-01",
+     "manuscripts": [
+      "4Q246"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-314650"
+    },
+    {
+     "id": "B-314651",
+     "width": 6992,
+     "height": 4462,
+     "plate": "209",
+     "fragment": "1",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2011-09-26",
+     "manuscripts": [
+      "4Q246"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-314651"
+    },
+    {
+     "id": "B-284683",
+     "width": 4434,
+     "height": 3222,
+     "plate": "209",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M43.236",
+     "photographer": "Najib Anton Albina",
+     "date": "1960-02-01",
+     "manuscripts": [
+      "4Q246"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-284683"
+    },
+    {
+     "id": "B-284012",
+     "width": 6208,
+     "height": 4408,
+     "plate": "209",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.601",
+     "photographer": "Najib Anton Albina",
+     "date": "1958-07-01",
+     "manuscripts": [
+      "4Q246",
+      "4Q274"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-284012"
+    }
+   ]
+  }
+ ]
+}

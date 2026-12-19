@@ -1,0 +1,213 @@
+{
+ "slug": "genesis-apocryphon",
+ "manuscripts": [
+  {
+   "siglum": "1Q20",
+   "images": [
+    {
+     "id": "B-285146",
+     "width": 4400,
+     "height": 6230,
+     "plate": "647",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M43.753",
+     "photographer": "Najib Anton Albina",
+     "date": "1961-01-01",
+     "manuscripts": [
+      "1Q17",
+      "1Q18",
+      "1Q19",
+      "1Q20"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-285146"
+    },
+    {
+     "id": "B-278269",
+     "width": 6384,
+     "height": 4688,
+     "plate": "652",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.533",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-04-01",
+     "manuscripts": [
+      "1Q16",
+      "1Q20",
+      "1Q21",
+      "1Q32",
+      "1Q36",
+      "1Q4",
+      "1Q62",
+      "1Q69",
+      "1Q8"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-278269"
+    },
+    {
+     "id": "B-277286",
+     "width": 3034,
+     "height": 3933,
+     "plate": "652",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.476",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-04-01",
+     "manuscripts": [
+      "1Q19",
+      "1Q20",
+      "1Q21",
+      "1Q29",
+      "1Q30",
+      "1Q36",
+      "1Q47",
+      "1Q67",
+      "1Q69"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-277286"
+    },
+    {
+     "id": "B-277267",
+     "width": 2947,
+     "height": 3770,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.452",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-04-01",
+     "manuscripts": [
+      "1Q20"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-277267"
+    },
+    {
+     "id": "B-278279",
+     "width": 4654,
+     "height": 6452,
+     "plate": "653",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.543",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-04-01",
+     "manuscripts": [
+      "1Q20",
+      "1Q43",
+      "1Q8"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-278279"
+    },
+    {
+     "id": "B-277303",
+     "width": 4031,
+     "height": 3076,
+     "plate": "652",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.500",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-04-01",
+     "manuscripts": [
+      "1Q19",
+      "1Q20",
+      "1Q30",
+      "1Q69"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-277303"
+    },
+    {
+     "id": "B-278236",
+     "width": 3964,
+     "height": 3161,
+     "plate": "677",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.498",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-04-01",
+     "manuscripts": [
+      "1Q20",
+      "1Q8"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-278236"
+    },
+    {
+     "id": "B-278256",
+     "width": 4688,
+     "height": 6384,
+     "plate": "653",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.520",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-04-01",
+     "manuscripts": [
+      "1Q20",
+      "1Q43",
+      "1Q8"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-278256"
+    },
+    {
+     "id": "B-277438",
+     "width": 3805,
+     "height": 3862,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Black & White",
+     "pam": "M40.072",
+     "photographer": "Unknown",
+     "date": "1950-03-01",
+     "manuscripts": [
+      "1Q20"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-277438"
+    },
+    {
+     "id": "B-277430",
+     "width": 3905,
+     "height": 3926,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Black & White",
+     "pam": "M40.068",
+     "photographer": "Unknown",
+     "date": "1950-03-01",
+     "manuscripts": [
+      "1Q20"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-277430"
+    },
+    {
+     "id": "B-277443",
+     "width": 3250,
+     "height": 4147,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Black & White",
+     "pam": "M40.074",
+     "photographer": "Unknown",
+     "date": "1950-03-01",
+     "manuscripts": [
+      "1Q20"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-277443"
+    }
+   ]
+  }
+ ]
+}

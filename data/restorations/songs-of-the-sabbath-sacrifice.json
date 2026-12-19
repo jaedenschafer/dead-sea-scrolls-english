@@ -1,0 +1,765 @@
+{
+ "slug": "songs-of-the-sabbath-sacrifice",
+ "generated": "2026-12-19",
+ "gaps": {
+  "1:4": [
+   {
+    "gap": 2,
+    "en": "the inner presence",
+    "he": "קורב",
+    "basis": "formula",
+    "ref": "4Q400 1 i 8, 17, 19",
+    "confidence": "medium",
+    "note": "The phrase 'priests of the inner presence' (priests who draw near) recurs throughout this song."
+   }
+  ],
+  "1:11": [
+   {
+    "gap": 2,
+    "en": "perverse",
+    "he": "נעוי",
+    "basis": "formula",
+    "ref": "4Q400 1 i 16 (1:12)",
+    "confidence": "medium",
+    "note": "The next line speaks of 'all who are perverse of way', the same phrase."
+   }
+  ],
+  "13:5": [
+   {
+    "gap": 1,
+    "en": "among the divine beings of knowledge, and the praises of",
+    "he": "באלי דעת ותשבוחות",
+    "basis": "parallel",
+    "ref": "4Q400 2 1",
+    "confidence": "high",
+    "note": "Another copy (4Q400) preserves this whole line."
+   }
+  ],
+  "15:2": [
+   {
+    "gap": 1,
+    "en": "a people of understanding,",
+    "he": "עם בינות",
+    "basis": "parallel",
+    "ref": "4Q400 1 i 6",
+    "confidence": "high",
+    "note": "Another copy (4Q400) preserves these words just before 'the glorious ones of God'."
+   },
+   {
+    "gap": 2,
+    "en": "God",
+    "he": "אלוהים",
+    "basis": "parallel",
+    "ref": "4Q400 1 i 6",
+    "confidence": "high",
+    "note": "Another copy (4Q400) reads 'the glorious ones of God' here."
+   }
+  ],
+  "15:4": [
+   {
+    "gap": 1,
+    "en": "priests",
+    "he": "כוהני",
+    "basis": "parallel",
+    "ref": "4Q400 1 i 8",
+    "confidence": "medium",
+    "note": "Another copy (4Q400) reads 'priests who draw near, ministers' here."
+   }
+  ],
+  "16:2": [
+   {
+    "gap": 1,
+    "en": "the God of divine beings",
+    "he": "אלוהי אלים",
+    "basis": "parallel",
+    "ref": "4Q402 9 2",
+    "confidence": "medium",
+    "note": "Another copy (4Q402) has 'the God of divine beings' before 'they exalt'."
+   }
+  ],
+  "25:9": [
+   {
+    "gap": 2,
+    "en": "of his wonders to",
+    "he": "נפלאותיו לכול",
+    "basis": "parallel",
+    "ref": "4Q405 3 ii 3",
+    "confidence": "high",
+    "note": "Another copy (4Q405) reads 'words of the glory of his wonders to all the pure'."
+   }
+  ],
+  "25:10": [
+   {
+    "gap": 1,
+    "en": "of his truth",
+    "he": "אמתו",
+    "basis": "formula",
+    "ref": "4Q403 1 i 18 (25:11)",
+    "confidence": "low",
+    "note": "The next blessing speaks of 'his true knowledge'; a similar phrase probably stood here."
+   }
+  ],
+  "25:33": [
+   {
+    "gap": 1,
+    "en": "knowledge and light,",
+    "he": "דעת ואור",
+    "basis": "parallel",
+    "ref": "4Q405 6 3",
+    "confidence": "medium",
+    "note": "Another copy (4Q405) preserves 'knowledge and light' here; only the last words of the gap are known."
+   }
+  ],
+  "26:15": [
+   {
+    "gap": 1,
+    "en": "Praise the God of all",
+    "he": "הללו לאלוהי כול",
+    "basis": "parallel",
+    "ref": "4Q405 8-9 2",
+    "confidence": "medium",
+    "note": "Another copy (4Q405) begins the song this way. Only the first words of a longer gap."
+   },
+   {
+    "gap": 2,
+    "en": "among all who know",
+    "he": "בכול ידועי",
+    "basis": "parallel",
+    "ref": "4Q405 8-9 3",
+    "confidence": "medium",
+    "note": "Another copy (4Q405) preserves these words. Only the last words of a longer gap."
+   }
+  ],
+  "26:22": [
+   {
+    "gap": 1,
+    "en": "And the tongue of its second grows strong",
+    "he": "ולשון משניו תגבר",
+    "basis": "parallel",
+    "ref": "4Q405 11 3",
+    "confidence": "medium",
+    "note": "Another copy (4Q405) preserves this step of the sevenfold growing of the tongues. Only the last words of a longer gap."
+   }
+  ],
+  "28:3": [
+   {
+    "gap": 2,
+    "en": "to the King of holiness",
+    "he": "למלך הקודש",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 7",
+    "confidence": "medium",
+    "note": "The parallel copy 4Q403 has the seventh prince making music 'to the King of holiness'; some letters are damaged there too."
+   }
+  ],
+  "28:4": [
+   {
+    "gap": 1,
+    "en": "Seven psalms of blessing; seven",
+    "he": "שבע תהלי ברכות שבע",
+    "basis": "parallel",
+    "ref": "11Q17 3 5",
+    "confidence": "medium",
+    "note": "The Cave 11 copy preserves 'seven psalms of bless[ing]' at this point in the list."
+   }
+  ],
+  "29:2": [
+   {
+    "gap": 1,
+    "en": "with seven",
+    "he": "בשבעה",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 20",
+    "confidence": "high",
+    "note": "Another copy (4Q403) preserves this blessing of the fifth chief prince."
+   },
+   {
+    "gap": 2,
+    "en": "who give thanks to him",
+    "he": "מודי לו",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 20",
+    "confidence": "high",
+    "note": "Another copy (4Q403) reads 'all who give thanks to him'."
+   }
+  ],
+  "29:3": [
+   {
+    "gap": 1,
+    "en": "The sixth prince, the",
+    "he": "הששי בנשיאי",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 21",
+    "confidence": "high",
+    "note": "Another copy (4Q403) reads 'the sixth among the chief princes will bless'."
+   }
+  ],
+  "29:4": [
+   {
+    "gap": 1,
+    "en": "all who are mighty in insight with seven words of the mighty deeds of",
+    "he": "לכול גבורי שכל בשבעה דברי גבורות",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 21-22",
+    "confidence": "high",
+    "note": "Another copy (4Q403) preserves this part of the sixth prince's blessing."
+   }
+  ],
+  "29:6": [
+   {
+    "gap": 1,
+    "en": "The seventh prince, the",
+    "he": "השביעי בנשיאי",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 23",
+    "confidence": "medium",
+    "note": "Another copy (4Q403) reads 'the seventh among the chief princes will bless'. Only the last words of a longer gap."
+   }
+  ],
+  "29:8": [
+   {
+    "gap": 1,
+    "en": "the kingdom of his glory",
+    "he": "מלכות כבודו",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 25",
+    "confidence": "high",
+    "note": "Another copy (4Q403) reads 'who praise the kingdom of his glory'."
+   }
+  ],
+  "29:10": [
+   {
+    "gap": 1,
+    "en": "and they will bless those appointed for righteousness",
+    "he": "וברכו לנועדי צדק",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 27",
+    "confidence": "high",
+    "note": "Another copy (4Q403) preserves these words."
+   }
+  ],
+  "30:2": [
+   {
+    "gap": 1,
+    "en": "At the words of his mouth",
+    "he": "לאמרי פיהו",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 35",
+    "confidence": "high",
+    "note": "Another copy (4Q403) reads 'At the words of his mouth all ... come to be'."
+   }
+  ],
+  "30:3": [
+   {
+    "gap": 1,
+    "en": "by the will of",
+    "he": "ברצון",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 35",
+    "confidence": "high",
+    "note": "Another copy (4Q403) reads 'by the will of his knowledge'."
+   },
+   {
+    "gap": 2,
+    "en": "all his creatures in their undertakings.",
+    "he": "כול מעשיו במשלחם",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 35-36",
+    "confidence": "high",
+    "note": "Another copy (4Q403) preserves these words."
+   },
+   {
+    "gap": 3,
+    "en": "you who sing for joy",
+    "he": "מרנני",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 36",
+    "confidence": "high",
+    "note": "Another copy (4Q403) reads 'Sing for joy, you who sing for joy'."
+   }
+  ],
+  "30:4": [
+   {
+    "gap": 1,
+    "en": "rejoicing",
+    "he": "רונן",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 36",
+    "confidence": "medium",
+    "note": "Another copy (4Q403) reads 'rejoicing among the wondrous godlike beings'. Only the last word of the gap."
+   }
+  ],
+  "30:5": [
+   {
+    "gap": 1,
+    "en": "for his wonders in the mouth of all who recite him",
+    "he": "פלאו בפי כול הוגי בו",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 36-37",
+    "confidence": "medium",
+    "note": "Another copy (4Q403) preserves this line; its last word is damaged there."
+   }
+  ],
+  "30:7": [
+   {
+    "gap": 1,
+    "en": "majesty, to the King of majesty",
+    "he": "הוד למלך ההוד",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 38",
+    "confidence": "high",
+    "note": "Another copy (4Q403) reads 'Give thanks, all you divine beings of majesty, to the King of majesty'."
+   }
+  ],
+  "30:10": [
+   {
+    "gap": 2,
+    "en": "the godlike beings",
+    "he": "אלוהים",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 40",
+    "confidence": "high",
+    "note": "Another copy (4Q403) reads 'in the joy of the godlike beings'."
+   }
+  ],
+  "31:3": [
+   {
+    "gap": 1,
+    "en": "living godlike beings, spirits of",
+    "he": "אלוהים חיים רוחי",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 44",
+    "confidence": "high",
+    "note": "Another copy (4Q403) preserves these words."
+   }
+  ],
+  "31:4": [
+   {
+    "gap": 1,
+    "en": "above all the holy ones",
+    "he": "מכול קדושים",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 45",
+    "confidence": "medium",
+    "note": "Another copy (4Q403) reads 'above all the holy ones' here, though partly damaged. Only the first words of a longer gap."
+   }
+  ],
+  "31:7": [
+   {
+    "gap": 1,
+    "en": "around it, for a dwelling of the",
+    "he": "סביבה למעון",
+    "basis": "parallel",
+    "ref": "4Q405 6 7",
+    "confidence": "high",
+    "note": "Another copy (4Q405) reads 'spirits of godlike beings around it, for a dwelling'."
+   }
+  ],
+  "32:4": [
+   {
+    "gap": 1,
+    "en": "and at the footstool of",
+    "he": "ובהדום",
+    "basis": "parallel",
+    "ref": "4Q403 1 ii 2",
+    "confidence": "high",
+    "note": "Another copy (4Q403) reads 'and at the footstool of his feet'."
+   }
+  ],
+  "34:4": [
+   {
+    "gap": 1,
+    "en": "the third of",
+    "he": "השלישי ל",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 1",
+    "confidence": "high",
+    "note": "Another copy (4Q403) reads 'the third of the chief princes'."
+   }
+  ],
+  "34:6": [
+   {
+    "gap": 1,
+    "en": "words of wondrous exaltation",
+    "he": "דברי רומי פלא",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 1",
+    "confidence": "high",
+    "note": "Another copy (4Q403) reads 'seven times with seven words of wondrous exaltation'."
+   }
+  ],
+  "35:11": [
+   {
+    "gap": 1,
+    "en": "wondrous words; and he will bless all who give thanks to him with seven words of",
+    "he": "דברי פלא וברך לכול מודי לו בשבעה דברי",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 20",
+    "confidence": "medium",
+    "note": "Another copy (4Q403) preserves most of this line; 'wondrous words' is damaged there."
+   }
+  ],
+  "35:12": [
+   {
+    "gap": 1,
+    "en": "among the chief princes will bless in the name of the mighty deeds of the divine beings all who are mighty in",
+    "he": "בנשיאי רוש יברך בשם גבורות אלים לכול גבורי",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 21; 4Q404 2 2",
+    "confidence": "high",
+    "note": "Two other copies (4Q403, 4Q404) preserve this blessing of the sixth chief prince."
+   }
+  ],
+  "35:14": [
+   {
+    "gap": 1,
+    "en": "who exist eternally; and he will bless all who wait for him with seven wondrous words, for the return of",
+    "he": "הויי עולמים וברך לכול חוכי לו בשבעה דברי פלא למשוב",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 22-23; 4Q405 13 6",
+    "confidence": "high",
+    "note": "Another copy (4Q403) preserves these words."
+   }
+  ],
+  "36:2": [
+   {
+    "gap": 1,
+    "en": "And exalt his exaltation",
+    "he": "ורוממו רוממו",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 33",
+    "confidence": "high",
+    "note": "Another copy (4Q403) reads 'And exalt his exaltation to the height, O godlike beings'."
+   }
+  ],
+  "37:3": [
+   {
+    "gap": 1,
+    "en": "the pillars of",
+    "he": "עמודי",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 41",
+    "confidence": "high",
+    "note": "Another copy (4Q403) reads 'the pillars that bear the most exalted dwelling'. Only the last words of a longer gap."
+   },
+   {
+    "gap": 2,
+    "en": "for",
+    "he": "ל",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 41",
+    "confidence": "high",
+    "note": "Another copy (4Q403) reads 'support for the dwelling'."
+   }
+  ],
+  "37:4": [
+   {
+    "gap": 2,
+    "en": "of purities, for his holy sanctuary",
+    "he": "טהורים למקדש קודשו",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 42",
+    "confidence": "high",
+    "note": "Another copy (4Q403) reads 'the firmament of purest purity for his holy sanctuary'."
+   }
+  ],
+  "37:5": [
+   {
+    "gap": 1,
+    "en": "spirits of the godlike beings, to give thanks",
+    "he": "רוחי אלוהים להודות",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 43",
+    "confidence": "medium",
+    "note": "Another copy (4Q403) preserves most of these words. Only the last words of a longer gap."
+   }
+  ],
+  "37:6": [
+   {
+    "gap": 1,
+    "en": "the works of its construction;",
+    "he": "מעשי תבניתו",
+    "basis": "parallel",
+    "ref": "4Q403 1 i 44",
+    "confidence": "medium",
+    "note": "Another copy (4Q403) ends the line this way; its last word is damaged there."
+   }
+  ],
+  "39:6": [
+   {
+    "gap": 1,
+    "en": "the exaltation of the seven wondrous territories in the statutes of his sanctuaries,",
+    "he": "רום שבעת גבולי פלא בחוקות מקדשיו",
+    "basis": "parallel",
+    "ref": "4Q403 1 ii 21",
+    "confidence": "high",
+    "note": "Another copy (4Q403) preserves these words."
+   }
+  ],
+  "42:2": [
+   {
+    "gap": 1,
+    "en": "and he will bless",
+    "he": "וברך",
+    "basis": "formula",
+    "ref": "4Q403 1 i 18; 4Q405 13 6",
+    "confidence": "medium",
+    "note": "Each blessing in this pattern opens 'and he will bless all ...'."
+   }
+  ],
+  "44:6": [
+   {
+    "gap": 2,
+    "en": "the God of all",
+    "he": "לאלוהי כול",
+    "basis": "parallel",
+    "ref": "11Q17 5 4",
+    "confidence": "medium",
+    "note": "The Cave 11 copy reads 'and they bless the God of all' here."
+   }
+  ],
+  "48:3": [
+   {
+    "gap": 1,
+    "en": "the inner sanctuaries of his glory. They do not sit",
+    "he": "בדבירי כבודו לוא ישבו",
+    "basis": "parallel",
+    "ref": "11Q17 7 4",
+    "confidence": "high",
+    "note": "The Cave 11 copy preserves these words."
+   }
+  ],
+  "64:3": [
+   {
+    "gap": 1,
+    "en": "the second among the priests who draw near, the second council in",
+    "he": "שניים בכוהני קורב סוד שני ב",
+    "basis": "parallel",
+    "ref": "4Q403 1 ii 19",
+    "confidence": "high",
+    "note": "Another copy (4Q403) preserves this line of the eighth song."
+   }
+  ],
+  "66:4": [
+   {
+    "gap": 1,
+    "en": "all around",
+    "he": "סביב",
+    "basis": "parallel",
+    "ref": "4Q405 19 6",
+    "confidence": "high",
+    "note": "Another copy (4Q405) reads 'engraved all around their glorious bricks'."
+   },
+   {
+    "gap": 2,
+    "en": "figures of glory for the works of the",
+    "he": "צורות כבוד למעשי",
+    "basis": "parallel",
+    "ref": "4Q405 19 6",
+    "confidence": "high",
+    "note": "Another copy (4Q405) preserves these words."
+   }
+  ],
+  "67:2": [
+   {
+    "gap": 1,
+    "en": "of the King",
+    "he": "המלך",
+    "basis": "parallel",
+    "ref": "4Q405 15 ii 3",
+    "confidence": "high",
+    "note": "Another copy (4Q405) reads 'the inner sanctuary of the King'."
+   }
+  ],
+  "67:3": [
+   {
+    "gap": 1,
+    "en": "of glory on both their sides",
+    "he": "כבוד משני עבריהם",
+    "basis": "parallel",
+    "ref": "4Q405 15 ii 5",
+    "confidence": "medium",
+    "note": "Another copy (4Q405) preserves these words. Only the first words of a longer gap."
+   }
+  ],
+  "67:4": [
+   {
+    "gap": 1,
+    "en": "wonder from within it, for the preciousness of the inner sanctuary, at",
+    "he": "פלא מביתה ליקרה הדביר",
+    "basis": "parallel",
+    "ref": "4Q405 15 ii 6",
+    "confidence": "medium",
+    "note": "Another copy (4Q405) preserves most of this line; a word or two before 'wonder' is lost in both."
+   }
+  ],
+  "67:5": [
+   {
+    "gap": 1,
+    "en": "with a voice of ringing joy",
+    "he": "בקול רנה",
+    "basis": "parallel",
+    "ref": "4Q405 15 ii 7",
+    "confidence": "medium",
+    "note": "Another copy (4Q405) reads 'to the King of glory with a voice of ringing joy'."
+   }
+  ],
+  "68:2": [
+   {
+    "gap": 1,
+    "en": "And they praise him,",
+    "he": "ושבחוהו",
+    "basis": "parallel",
+    "ref": "4Q405 19 2",
+    "confidence": "high",
+    "note": "Another copy (4Q405) reads 'And the forms of the godlike beings praise him'."
+   }
+  ],
+  "68:4": [
+   {
+    "gap": 1,
+    "en": "in the holy of holies, figures of",
+    "he": "בקודש קודשים צורות",
+    "basis": "parallel",
+    "ref": "4Q405 19 4",
+    "confidence": "high",
+    "note": "Another copy (4Q405) preserves these words."
+   },
+   {
+    "gap": 2,
+    "en": "godlike beings, figures of luminous spirits",
+    "he": "אלוהים צורי רוחות מאירים",
+    "basis": "parallel",
+    "ref": "4Q405 19 4-5",
+    "confidence": "high",
+    "note": "Another copy (4Q405) reads 'figures of living godlike beings, figures of luminous spirits'."
+   }
+  ],
+  "68:5": [
+   {
+    "gap": 1,
+    "en": "their glorious bricks,",
+    "he": "לבני כבודם",
+    "basis": "parallel",
+    "ref": "4Q405 19 6",
+    "confidence": "high",
+    "note": "Another copy (4Q405) reads 'engraved all around their glorious bricks'."
+   }
+  ],
+  "68:7": [
+   {
+    "gap": 1,
+    "en": "of quiet stillness: godlike beings blessing the King,",
+    "he": "דממת שקט אלוהים מברכים המלך",
+    "basis": "parallel",
+    "ref": "4Q405 19 7-8",
+    "confidence": "medium",
+    "note": "Another copy (4Q405) preserves 'a sound of quiet stillness: godlike beings blessing'; 'the King' follows in a damaged line."
+   }
+  ],
+  "69:4": [
+   {
+    "gap": 2,
+    "en": "a seat like the throne of",
+    "he": "מושב ככסא",
+    "basis": "parallel",
+    "ref": "4Q405 20 ii 2",
+    "confidence": "high",
+    "note": "Another copy (4Q405) reads 'a seat like the throne of his kingdom'."
+   }
+  ],
+  "69:5": [
+   {
+    "gap": 2,
+    "en": "wheels of light in the inner sanctuary",
+    "he": "אופני אור בדביר",
+    "basis": "parallel",
+    "ref": "4Q405 20 ii 3",
+    "confidence": "medium",
+    "note": "Another copy (4Q405) reads 'holy cherubim, wheels of light in the inner sanctuary'; the last word is damaged there."
+   }
+  ],
+  "69:9": [
+   {
+    "gap": 1,
+    "en": "as befits the glory",
+    "he": "כפי הכבוד",
+    "basis": "parallel",
+    "ref": "4Q405 20 ii 7",
+    "confidence": "high",
+    "note": "Another copy (4Q405) reads 'and exalt him as befits the glory'. Only the first words of a longer gap."
+   }
+  ],
+  "69:10": [
+   {
+    "gap": 1,
+    "en": "and a tumult of joyful song as they lift",
+    "he": "והמון רנה ברים",
+    "basis": "parallel",
+    "ref": "4Q405 20 ii 8",
+    "confidence": "high",
+    "note": "Another copy (4Q405) reads 'a tumult of joyful song as their wings are lifted'."
+   },
+   {
+    "gap": 2,
+    "en": "a sound of the stillness of the godlike beings.",
+    "he": "קול דממת אלוהים",
+    "basis": "parallel",
+    "ref": "4Q405 20 ii 8",
+    "confidence": "medium",
+    "note": "Another copy (4Q405) preserves these words. Only the first words of a longer gap."
+   }
+  ],
+  "69:11": [
+   {
+    "gap": 1,
+    "en": "And when the wheels go, holy angels return;",
+    "he": "ובלכת האופנים ישובו מלאכי קודש",
+    "basis": "parallel",
+    "ref": "4Q405 20 ii 9",
+    "confidence": "high",
+    "note": "Another copy (4Q405) preserves these words."
+   },
+   {
+    "gap": 2,
+    "en": "the wheels of his glory, like the appearance of fire, are spirits of the holy of holies",
+    "he": "גלגלי כבודו כמראי אש רוחות קודש קדשים",
+    "basis": "parallel",
+    "ref": "4Q405 20 ii 10",
+    "confidence": "high",
+    "note": "Another copy (4Q405) preserves these words."
+   }
+  ],
+  "69:12": [
+   {
+    "gap": 1,
+    "en": "And works of radiance",
+    "he": "ומעשי נוגה",
+    "basis": "parallel",
+    "ref": "4Q405 20 ii 10-11",
+    "confidence": "high",
+    "note": "Another copy (4Q405) reads 'and works of radiance in glorious embroidery'."
+   },
+   {
+    "gap": 2,
+    "en": "wondrous colors, blended pure.",
+    "he": "צבעי פלא ממולח טוהר",
+    "basis": "parallel",
+    "ref": "4Q405 20 ii 11",
+    "confidence": "high",
+    "note": "Another copy (4Q405) preserves these words."
+   }
+  ],
+  "69:13": [
+   {
+    "gap": 1,
+    "en": "their going",
+    "he": "לכתם",
+    "basis": "parallel",
+    "ref": "4Q405 20 ii 12",
+    "confidence": "high",
+    "note": "Another copy (4Q405) reads 'in the tumult of their going'."
+   }
+  ]
+ }
+}

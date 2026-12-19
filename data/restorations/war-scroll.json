@@ -1,0 +1,28 @@
+{
+ "slug": "war-scroll",
+ "generated": "2026-12-19",
+ "gaps": {
+  "9:1": [
+   {
+    "gap": 1,
+    "en": "As the sound goes out,",
+    "he": "ועם צאת הקול",
+    "basis": "formula",
+    "ref": "col. 16:8",
+    "confidence": "medium",
+    "note": "The scroll uses the same words for the same moment of battle in col. 16:8; only the last words of a longer gap."
+   }
+  ],
+  "12:10": [
+   {
+    "gap": 3,
+    "en": "— let your glory be over all the earth",
+    "he": "על כל הארץ כבודך",
+    "basis": "bible",
+    "ref": "Psalm 57:6, 12",
+    "confidence": "low",
+    "note": "“Be exalted above the heavens” is from Psalm 57, which continues with these words."
+   }
+  ]
+ }
+}

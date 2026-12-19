@@ -1,0 +1,17 @@
+{
+ "slug": "melchizedek-scroll",
+ "generated": "2026-12-19",
+ "gaps": {
+  "2:16": [
+   {
+    "gap": 1,
+    "en": "“to proclaim the year of the LORD’s favor and the day of vengeance of our God,”",
+    "he": "לקרא שנת רצון ליהוה ויום נקם לאלהינו",
+    "basis": "bible",
+    "ref": "Isaiah 61:2",
+    "confidence": "low",
+    "note": "The next line quotes Isaiah 61:2 (“to comfort the mourners”), and the lost end of this line has room for the first half of that verse, which the scroll already echoes with “the year of favor”; the exact wording here is a guess."
+   }
+  ]
+ }
+}

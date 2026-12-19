@@ -1,0 +1,175 @@
+{
+ "slug": "copper-scroll",
+ "title": "Copper Scroll",
+ "summary": "A list of about sixty hiding places of silver, gold and sacred vessels, engraved on sheets of copper and found in a cave near Qumran. It names Bible places such as the Valley of Achor, the Kidron and Mount Gerizim, and it raises the question of what treasure, if any, lay behind it.",
+ "facts": [
+  {
+   "label": "Found",
+   "value": "Qumran Cave 3, 1952"
+  },
+  {
+   "label": "Written",
+   "value": "Probably the first century AD, before AD 70; some scholars date it earlier or later"
+  },
+  {
+   "label": "Language",
+   "value": "Hebrew, close to the Hebrew of the later rabbis, with a few Greek loanwords"
+  },
+  {
+   "label": "Copies",
+   "value": "One (3Q15)"
+  },
+  {
+   "label": "Condition",
+   "value": "Found in two corroded rolls that had to be cut into strips to be read; twelve columns, mostly legible but with damaged words"
+  }
+ ],
+ "sections": [
+  {
+   "id": "what-it-is",
+   "title": "What it is",
+   "paragraphs": [
+    "The Copper Scroll is unlike any other Dead Sea Scroll. It is not written on leather or papyrus but punched into thin sheets of copper, and it is not a work of law, prayer or prophecy. It is an inventory: one entry after another names a place, says how far to dig, and lists what is hidden there.",
+    "The treasure is enormous, measured mostly in talents of silver and gold, along with “dedicated vessels,” tithe offerings and, in a few places, scrolls. Many of the words for vessels are ones used for the temple’s sacred utensils, and the scroll repeatedly calls the goods dedicated or consecrated.",
+    "It reads like a working document rather than a story. There is no introduction and no explanation of who hid the treasure or why. The last entry simply says that a copy of this writing, with fuller explanations, was hidden in another place."
+   ]
+  },
+  {
+   "id": "discovery",
+   "title": "Discovery and manuscripts",
+   "paragraphs": [
+    "Archaeologists found the scroll in 1952 at the back of Cave 3, north of the Qumran settlement. It lay in two rolls, so corroded that they could not be opened. In the mid-1950s the rolls were cut into strips at a technical college in Manchester, England, so that the text could be read; the pieces are now in the Jordan Museum in Amman.",
+    "The letters were punched into the metal one by one, and the engraver’s hand is uneven. The scroll writes most amounts with numeral signs, uses unusual spellings and contains several words found nowhere else, so even careful translators disagree about some readings. Our translation turns the numerals into words and transliterates the place names that cannot be identified.",
+    "Seven entries in the first four columns end with groups of Greek letters, such as KEN and XAG. No one knows what they mean. Some suggest they are abbreviations of names or a kind of code, but they remain unexplained."
+   ]
+  },
+  {
+   "id": "contents",
+   "title": "What it says",
+   "paragraphs": [
+    "Each entry follows the same plan: a place (a cistern, tomb, cave, channel, cairn or pool), a direction or depth (“dig three cubits”), and the contents. The first entry sets the tone: “In the ruin that is in the Valley of Achor, under the steps that lead eastward, forty cubits: a chest of silver and its vessels, weighing seventeen talents” (Copper Scroll 1:1).",
+    "Some places are familiar from the Bible: the Valley of Achor, Secacah, the Kidron, Beth-haccerem, Absalom’s Monument and Mount Gerizim. Others, such as Kohlit or the Megazzat, are unknown. Many seem to lie in the Judean wilderness near Jericho and the Dead Sea, and in and around Jerusalem.",
+    "The contents include sacred vessels listed by name, “sprinkling basins, cups, bowls, pitchers” (3:1), the second tithe, consecrated gold, and in at least two places scrolls or written records (6:1; 8:1). Several entries mention that “their written record” lies beside the goods.",
+    "Added together, the amounts come to a vast sum, far more than any ordinary person or group could hold, which is one reason the scroll has been read in such different ways."
+   ]
+  },
+  {
+   "id": "world",
+   "title": "Its world",
+   "paragraphs": [
+    "Scholars hold several views of the scroll. Many think it records real treasure from the Jerusalem temple, hidden before the Romans destroyed the city in AD 70. Others think it lists the property of the Qumran community, or contributions meant for the temple that could not be delivered. A smaller number think the treasure is legendary and the list a kind of folk tale.",
+    "The scroll was found among the caves of the Qumran community, but its language, its material and its subject set it apart from the community’s other writings, and many doubt that the community wrote it. Whatever its origin, no treasure named in it has ever been found.",
+    "For a Bible reader, the scroll is a vivid reminder of how much wealth flowed to the temple through tithes and offerings, and of the care given to sacred vessels, a care seen in Scripture from the tabernacle to the return from exile."
+   ]
+  }
+ ],
+ "keyPassages": [
+  {
+   "chapter": 1,
+   "verses": "1-4",
+   "title": "The first entries",
+   "why": "The scroll opens in the Valley of Achor with a chest of silver and goes on to gold ingots, a great cistern and dedicated vessels. These verses show the whole pattern of place, distance and contents, and include the first of the puzzling Greek letter groups."
+  },
+  {
+   "chapter": 3,
+   "verses": "1",
+   "title": "Vessels for dedicated offering",
+   "why": "This entry lists six hundred and nine vessels of silver and gold by name: sprinkling basins, cups, bowls, pitchers. The words are those used of temple utensils, which is a main reason many connect the treasure with the temple."
+  },
+  {
+   "chapter": 6,
+   "verses": "1",
+   "title": "A jar with a scroll",
+   "why": "In a cave with two openings lies a jar holding one scroll, with forty-two talents beneath it. It is a striking detail in a library of scrolls found in jars in caves."
+  },
+  {
+   "chapter": 10,
+   "verses": "5",
+   "title": "Under Absalom’s Monument",
+   "why": "The scroll names a known landmark, Absalom’s Monument, the pillar Absalom set up for himself (2 Samuel 18:18). Entries like this tie the list to real places around Jerusalem."
+  },
+  {
+   "chapter": 11,
+   "verses": "2-3",
+   "title": "The tomb and garden of Zadok",
+   "why": "Treasure is placed in the tomb of Zadok, under a portico, and near the garden of Zadok. Zadok was the name of the priestly line of Solomon’s day, though which Zadok is meant here is unknown."
+  },
+  {
+   "chapter": 12,
+   "verses": "3",
+   "title": "Mount Gerizim",
+   "why": "One entry lies on Mount Gerizim, the mountain of blessing in Deuteronomy and the holy mountain of the Samaritans. Why treasure is placed there is a puzzle."
+  },
+  {
+   "chapter": 12,
+   "verses": "6",
+   "title": "A copy of this writing",
+   "why": "The list ends by saying that a copy, with explanations and exact measurements, was hidden near Kohlit. It suggests the scroll was meant to be used alongside another document, which has never been found."
+  }
+ ],
+ "bibleConnections": [
+  {
+   "ref": "Joshua 7:24-26",
+   "note": "The Valley of Achor, where Achan was judged for hiding devoted silver and gold, is the first place named in the scroll (1:1) and returns in 4:3. Later prophets turned the name into a picture of hope (Hosea 2:15; Isaiah 65:10). The scroll uses it simply as a place."
+  },
+  {
+   "ref": "Exodus 25:29",
+   "note": "The tabernacle table had its dishes, spoons, covers and bowls. The scroll’s list of sprinkling basins, cups, bowls and pitchers (3:1) uses the same kind of temple vocabulary for vessels kept for sacred use."
+  },
+  {
+   "ref": "Ezra 1:9-11",
+   "note": "Ezra lists the temple vessels returned from Babylon by kind and number. The Copper Scroll lists sacred vessels in the same careful way, though it records where they were hidden rather than where they were brought."
+  },
+  {
+   "ref": "Deuteronomy 14:22-27",
+   "note": "The law of the second tithe, eaten before the LORD at the place he chose. The scroll mentions second tithe among the hidden goods (1:4), a sign that it deals with holy produce and offerings."
+  },
+  {
+   "ref": "2 Samuel 18:18",
+   "note": "Absalom set up a pillar for himself in the king’s dale, “and it is called unto this day, Absalom’s place.” The scroll hides treasure under Absalom’s Monument (10:5); which monument it meant in its own day is not certain."
+  },
+  {
+   "ref": "Joshua 15:61",
+   "note": "Secacah is one of the wilderness towns of Judah. The scroll names the Valley of Secacah and places in it several times (4:6; 5:1-4)."
+  },
+  {
+   "ref": "Deuteronomy 11:29",
+   "note": "Gerizim is the mountain of blessing. By New Testament times it was the Samaritans’ holy mountain, as the woman at the well says in John 4:20. The scroll puts treasure on it (12:3)."
+  },
+  {
+   "ref": "John 5:2",
+   "note": "John describes the pool of Bethesda with its five porches. Some scholars link the scroll’s Beth Eshuḥin, a place with pools (11:6), with Bethesda, but the identification is uncertain."
+  }
+ ],
+ "uncertain": [
+  "Whether the treasure was real, and if so whether it came from the temple, from the Qumran community or from somewhere else, is still debated.",
+  "Its date is disputed; most place it before AD 70, but some put it earlier or as late as the early second century.",
+  "The meaning of the Greek letter groups is unknown.",
+  "Many place names cannot be identified, and some words occur nowhere else, so several entries are uncertain.",
+  "Some of the totals depend on how damaged numeral signs are read.",
+  "The “copy of this writing” mentioned at the end has never been found."
+ ],
+ "questions": [
+  "Why do you think someone went to the trouble of engraving this list on copper instead of writing it on leather?",
+  "Many of the vessels are described with temple words. What does the care given to sacred vessels in Exodus 25 and Ezra 1 suggest about how God’s people regarded holy things?",
+  "The first place named is the Valley of Achor, where Achan hid what was devoted to God. What does Hosea 2:15 do with that same valley?",
+  "If this treasure belonged to the temple, what does it tell you about the temple’s place in the life of the nation?",
+  "Jesus spoke of laying up treasure in heaven (Matthew 6:19-21). How might that teaching speak to a list like this one?",
+  "Why might a scholar conclude that this text was not written by the community whose other scrolls were found nearby?",
+  "Hidden treasure has captured imaginations ever since this scroll was read. Why do you think such lists fascinate people?"
+ ],
+ "chapterNotes": {
+  "1": "The scroll opens without a title. Five hiding places are listed, beginning in the Valley of Achor, and include gold ingots, a great cistern with nine hundred talents and dedicated vessels and second tithe at Kohlit. Two entries end with Greek letter groups.",
+  "2": "Seven verses covering cisterns, a cave, an underground vault and a pool; verses 4-5 are two deposits at one cistern. Verse 3 mentions timbers with their written record, and three more Greek letter groups appear.",
+  "3": "This column has the scroll’s fullest list of sacred vessels: sprinkling basins, cups, bowls and pitchers, six hundred and nine in all. The other entries lie in the unknown Milḥam, one of them in a tomb “under the dead.” Verse 2 ends with the Greek letters TR.",
+  "4": "Six entries, including two pots of silver between boulders in the Valley of Achor and the first mention of the Valley of Secacah. The first verse ends with the last of the Greek letter groups.",
+  "5": "All four entries seem to lie in the Secacah area, with references to Solomon’s reservoir and Solomon’s trench. Verse 2 places dedicated vessels with their written record in a cleft.",
+  "6": "A cave of the pillar holds a jar with one scroll inside, with talents beneath it. The column also names the Queen’s dwelling and ends mid-sentence at the Megazzat.",
+  "7": "The sentence from column 6 finishes with the words “high priest.” Other entries include a reservoir holding four hundred talents, the Dok fortress near Jericho and the water outlet of the Koziba.",
+  "8": "This column lists dedicated vessels and scrolls near Beth Oṣar, then treasure in the outer valley, at the mouth of the Kidron gorge and in the Shaveh. Several entries require deep digging, up to twenty-four cubits.",
+  "9": "Two dovecotes, vaults facing east and west, and a pit near Beth Tamar whose whole contents are consecrated. Many of the places here are obscure, and the scribe made several corrections.",
+  "10": "This column names Beth-haccerem, the Valley of Zered and Absalom’s Monument. Verse 4 gives the largest gold figure in the scroll, three hundred talents of gold, under a black stone.",
+  "11": "The tomb and garden of Zadok and a tomb “of the common people” that is said to be clean. Several entries note that the written record lies beside the dedicated vessels, and verse 6 names Beth Eshuḥin, a place of pools.",
+  "12": "The last column includes Mount Gerizim and the spring of Beth Sham. It closes by saying that a copy of this writing, with explanations and measurements, lies hidden north of Kohlit."
+ }
+}

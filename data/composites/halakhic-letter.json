@@ -1,0 +1,921 @@
+{
+ "slug": "halakhic-letter",
+ "title": "Halakhic Letter: composite",
+ "units": [
+  {
+   "id": "u1",
+   "title": "Part 1: The calendar (first surviving column)",
+   "sources": [
+    {
+     "ms": "4Q394",
+     "frag": "1–2 i",
+     "lines": "1–16"
+    }
+   ],
+   "verses": [
+    "[…]",
+    "On the twenty-third is a sabbath.",
+    "[On the] th[irtieth is a sabbath.]",
+    "[…]"
+   ],
+   "variants": [
+    "Only 4Q394 preserves the calendar. No other copy overlaps it.",
+    "The thirtieth is our reading of the visible letters ש־ל־ם, set in the seven-day sequence after the twenty-third."
+   ]
+  },
+  {
+   "id": "u2",
+   "title": "Part 1: The calendar (second column)",
+   "sources": [
+    {
+     "ms": "4Q394",
+     "frag": "1–2 ii",
+     "lines": "1–16"
+    }
+   ],
+   "verses": [
+    "[On the …-fi]rst is a sabbath.",
+    "[On the] twenty-eighth is a sabbath.",
+    "Added to it, after the sabbath, is the se[cond da]y […].",
+    "[…]"
+   ],
+   "variants": [
+    "The elliptical עליו אחר השבת ויום השני is read in its calendar sense: days added to the quarter."
+   ]
+  },
+  {
+   "id": "u3",
+   "title": "Part 1: The calendar (third column)",
+   "sources": [
+    {
+     "ms": "4Q394",
+     "frag": "1–2 iii",
+     "lines": "1–16"
+    }
+   ],
+   "verses": [
+    "[… is a sa]bb[ath.]",
+    "On the e[leventh] is a sabbath.",
+    "On the eighteenth is a sabbath.",
+    "On the twenty-fifth is a sabbath.",
+    "On the second of the fif[th month is a sa]bb[ath.]",
+    "[…]"
+   ],
+   "variants": [
+    "‘E[leventh]’ is restored from ע plus the seven-day sequence of dates."
+   ]
+  },
+  {
+   "id": "u4",
+   "title": "Part 1: The calendar (fourth column)",
+   "sources": [
+    {
+     "ms": "4Q394",
+     "frag": "1–2 iv",
+     "lines": "1–16"
+    }
+   ],
+   "verses": [
+    "[…]",
+    "[On the] sixteenth is a sabbath.",
+    "On the twenty-third is a sabbath.",
+    "[On the th]irtieth [is a sabbath.]",
+    "[…]"
+   ],
+   "variants": [
+    "שש אשר is read as ששה עשר, ‘sixteenth’ (unusual spelling)."
+   ]
+  },
+  {
+   "id": "u5",
+   "title": "Part 1: The calendar (fifth column)",
+   "sources": [
+    {
+     "ms": "4Q394",
+     "frag": "1–2 v",
+     "lines": "1–12"
+    }
+   ],
+   "verses": [
+    "[On the …-fir]st is a sabbath.",
+    "On the twenty-second is the festival of oil, aft[er the sa]bbath.",
+    "Af[ter it] is the offer[ing …].",
+    "[…]"
+   ],
+   "variants": [
+    "Only קרב of ‘offering’ survives. What kind of offering it is has been lost."
+   ]
+  },
+  {
+   "id": "u6",
+   "title": "Part 1: The calendar (end of the year)",
+   "sources": [
+    {
+     "ms": "4Q394",
+     "frag": "3–7 i",
+     "lines": "1–3"
+    }
+   ],
+   "verses": [
+    "[…] is a sabbath.",
+    "Up[on] it, after [the] sa[bbath, …] is [ad]ded.",
+    "And the year is complete: three hundred and s[ixty-four] days."
+   ],
+   "variants": [
+    "‘S[ixty-four]’: only ש of the tens survives. The total follows from the calendar’s own arithmetic.",
+    "These lines sit on the same column as the opening of the rulings (next unit). That shows the calendar came directly before the rulings, at least in 4Q394."
+   ]
+  },
+  {
+   "id": "u7",
+   "title": "Part 2: Opening words of the rulings",
+   "sources": [
+    {
+     "ms": "4Q394",
+     "frag": "3–7 i",
+     "lines": "4–5"
+    }
+   ],
+   "verses": [
+    "These are some of our words […] which are […] the works that w[e …].",
+    "[… Al]l of them concern […]."
+   ],
+   "variants": [
+    "Same column as the end of the calendar. The heading formula ‘some of our words’ comes back in the closing words (Part 3)."
+   ]
+  },
+  {
+   "id": "u8",
+   "title": "Ruling 1: The grain of the Gentiles",
+   "sources": [
+    {
+     "ms": "4Q394",
+     "frag": "3–7 i",
+     "lines": "6–8"
+    }
+   ],
+   "verses": [
+    "[…] the grain of the […], and they let [the]ir […] touch it and de[file it …].",
+    "[…] the grain of the [Gen]tiles […] to come into the sanctuary."
+   ],
+   "variants": [
+    "Only in 4Q394. The reading ‘grain’ (דגן) in line 6 is uncertain."
+   ]
+  },
+  {
+   "id": "u9",
+   "title": "Ruling 2: Cooking the sacrifices",
+   "sources": [
+    {
+     "ms": "4Q394",
+     "frag": "3–7 i",
+     "lines": "8–11"
+    },
+    {
+     "ms": "4Q395",
+     "frag": "1",
+     "lines": "1–3"
+    }
+   ],
+   "verses": [
+    "[…] which they cook [it] in vessels […] the flesh of their sacrifices, and […] in the cour[t …] in the broth of their sacrifice."
+   ],
+   "variants": [
+    "4Q395 lines 1–3 keep only scattered letters here (‘sacri[fice]’, ‘in it’, ‘it’). They match 4Q394 but add no connected words, so the text follows 4Q394.",
+    "What is being cooked (the editors restore ‘the sin offering’) is lost in both copies and is left as […]."
+   ]
+  },
+  {
+   "id": "u10",
+   "title": "Ruling 3: The sacrifice of the Gentiles",
+   "sources": [
+    {
+     "ms": "4Q394",
+     "frag": "3–7 i",
+     "lines": "11–12"
+    },
+    {
+     "ms": "4Q395",
+     "frag": "1",
+     "lines": "3–4"
+    }
+   ],
+   "verses": [
+    "And concerning the sacrifice of the Gentiles: […] sacrificin[g …] to the […] that it is […] [like] one who has played the harlot after him."
+   ],
+   "variants": [
+    "‘Sacrificin[g]’ comes from 4Q395 line 4 (זובח), which starts the line that runs parallel to 4Q394 line 12. Placing it just before ‘to the’ is our judgment.",
+    "כמי: only מי survives. [like] restores one letter."
+   ]
+  },
+  {
+   "id": "u11",
+   "title": "Ruling 4: Peace offerings and the grain offering",
+   "sources": [
+    {
+     "ms": "4Q394",
+     "frag": "3–7 i",
+     "lines": "12–16"
+    },
+    {
+     "ms": "4Q395",
+     "frag": "1",
+     "lines": "5–7"
+    }
+   ],
+   "verses": [
+    "[…] the sacrifice of the pea[ce offerings], which they leave over from one day to the next.",
+    "And also […] that the grai[n offering is ea]ten with the fat and the flesh on the day they are sacri[ficed …].",
+    "[…] the priest[s] ought to be careful in this matter, so that they will not cause the people to bear iniquity."
+   ],
+   "variants": [
+    "‘The sacrifice of the’ comes from 4Q395 line 5, and ‘pea[ce offerings]’ from 4Q394 line 13.",
+    "‘Is ea]ten’ (נאכלת) survives only in 4Q395 line 6.",
+    "4Q394 ראו להזהיר; 4Q395 ראוי להזהר (spelling).",
+    "Both copies lose the words after ‘And also’. The editors restore ‘it is written’, which is not used here."
+   ]
+  },
+  {
+   "id": "u12",
+   "title": "Ruling 5: The heifer of the sin offering",
+   "sources": [
+    {
+     "ms": "4Q394",
+     "frag": "3–7 i",
+     "lines": "16–19"
+    },
+    {
+     "ms": "4Q394",
+     "frag": "3–7 ii",
+     "lines": "1"
+    },
+    {
+     "ms": "4Q395",
+     "frag": "1",
+     "lines": "8–11"
+    }
+   ],
+   "verses": [
+    "And also concerning the purity of the heifer of the sin offering: the one who slaughters it, and the one who burns it, and the one who gathers its ashes, and the one who sprinkles the [water of] purification—all of these must wait for sunset to become pure, so that it is the pure who sprinkle upon the impure.",
+    "For the sons of Aaron ought to be […]."
+   ],
+   "variants": [
+    "Exact overlap of 15 letters (ואפעלטהרתפרתהחט) plus three more in-order runs. This is the surest join in Part 2.",
+    "4Q395 first left out ‘heifer’ (פרת) and added it above the line.",
+    "4Q394 ואפ; 4Q395 ואף. 4Q394 הטמה (spelling of ‘the impure’).",
+    "‘Aaron’ survives only in 4Q395 line 11. It closes the column break in 4Q394 (3–7 i 19 ‘For the sons of’ → 3–7 ii 1 ‘ought’). 4Q394 spells it ראואי, 4Q395 ראוי."
+   ]
+  },
+  {
+   "id": "u13",
+   "title": "Ruling 6: Hides of cattle",
+   "sources": [
+    {
+     "ms": "4Q394",
+     "frag": "3–7 ii",
+     "lines": "2–4"
+    },
+    {
+     "ms": "4Q395",
+     "frag": "1",
+     "lines": "12"
+    }
+   ],
+   "verses": [
+    "[…] the hides of the cat[tle …] their […] vessel[s …] […] them into the sanct[uary …]."
+   ],
+   "variants": [
+    "‘Hides’ (עורות) is complete in 4Q395 line 12 and damaged in 4Q394.",
+    "4Q394 3–7 ii lines 5–12 are lost."
+   ]
+  },
+  {
+   "id": "u14",
+   "title": "Ruling 7: Hides and carcasses (placement uncertain)",
+   "sources": [
+    {
+     "ms": "4Q397",
+     "frag": "1–2",
+     "lines": "1–4"
+    },
+    {
+     "ms": "4Q398",
+     "frag": "1–3",
+     "lines": "1–3"
+    }
+   ],
+   "verses": [
+    "[…]. And also concerning the hi[des …] and from [th]ei[r] hides handles for ve[ssels …].",
+    "[…h]ide of the carcass of […] the clean […], the one who carries its carcass […] [ap]proach the purity of the […].",
+    "[And al]so concerning the […] that th[ey …]."
+   ],
+   "variants": [
+    "Join 4Q397 1–2 line 3 = 4Q398 1–3 line 1. It rests on shared ‘the clean’ (הטהורה) and ‘carcass’ (נבלת) in the same order. That is short evidence, so we call the join probable.",
+    "‘Who carries’ comes from 4Q398 (נושה), and ‘its carcass’ from 4Q397. 4Q397 spells the verb with א ([נוש]א).",
+    "Placement: the topic is hides and vessels, like Ruling 6, so we put it in the gap at 4Q394 3–7 ii 5–12. 4Q397 1–2 could even overlap Ruling 6 (both mention hides and vessels), but the visible letters do not prove it."
+   ]
+  },
+  {
+   "id": "u15",
+   "title": "Ruling 8: The priests’ care in all these matters",
+   "sources": [
+    {
+     "ms": "4Q394",
+     "frag": "3–7 ii",
+     "lines": "13–14"
+    },
+    {
+     "ms": "4Q397",
+     "frag": "3",
+     "lines": "1"
+    }
+   ],
+   "verses": [
+    "[…] the pr[ies]ts ought […] all the matters […], […] causing the people to bear iniquity."
+   ],
+   "variants": [
+    "‘All the matters’ comes from 4Q397 3 line 1 (כול הדבר[ים]). 4Q394 line 13 keeps only […]ברים.",
+    "The subject of this ruling is lost. Only its closing warning survives."
+   ]
+  },
+  {
+   "id": "u16",
+   "title": "Ruling 9: Slaughter inside and outside the camp",
+   "sources": [
+    {
+     "ms": "4Q394",
+     "frag": "3–7 ii",
+     "lines": "14–19"
+    },
+    {
+     "ms": "4Q397",
+     "frag": "3",
+     "lines": "2–5"
+    }
+   ],
+   "verses": [
+    "[And concer]ning what is written: “[…] outside the camp an ox or a sheep or a goat”—for […] [nor]th of the camp […].",
+    "And we consider that the sanctuary […] [Je]rusal[em] is the camp, and ‘outside the camp’ […]; it is the camp of their cities.",
+    "Outside the c[amp …] […] and they take out the ashes of [the] altar and bu[rn …].",
+    "[…] it is the place that […] from all the tri[bes …]."
+   ],
+   "variants": [
+    "The quotation is Lev 17:3. Only ‘outside the camp an ox or a sheep or a goat’ is visible (ו כשב ו עז, ‘and’, where the Bible has ‘or’).",
+    "‘[Nor]th of the camp’ comes from 4Q397 3 line 2 (פון המחנה). It sits between 4Q397 lines 1 and 3, so it falls in the lost end of 4Q394 line 15.",
+    "4Q397 3 line 3 has the complete ‘and outside it, the camp’ (וחוצה ל[מחנה]). 4Q394 line 17 is damaged here.",
+    "‘From all the tri[bes]’ comes from 4Q397 3 line 5. It follows ‘the place that’, the last words of 4Q394 3–7 ii.",
+    "4Q397 3 line 4 keeps a few letters (…את, …אים) that fit ‘sin offering’ and ‘take out’, but they are not used."
+   ]
+  },
+  {
+   "id": "u17",
+   "title": "Ruling 10: Slaughter, and the mother with its young",
+   "sources": [
+    {
+     "ms": "4Q396",
+     "frag": "1–2 i",
+     "lines": "1–2"
+    }
+   ],
+   "verses": [
+    "[…] they do [n]ot slaughter in the sanctuary.",
+    "[…] the mother and the young on one day."
+   ],
+   "variants": [
+    "Only in 4Q396. It stands right before the fetus ruling in the same column. Its place after Ruling 9 is a judgment from the topic (where animals are slaughtered)."
+   ]
+  },
+  {
+   "id": "u18",
+   "title": "Ruling 11: The fetus",
+   "sources": [
+    {
+     "ms": "4Q396",
+     "frag": "1–2 i",
+     "lines": "3–4"
+    },
+    {
+     "ms": "4Q394",
+     "frag": "8 iii",
+     "lines": "7–8"
+    }
+   ],
+   "verses": [
+    "[…w]e consider that the fetus is to be eaten […] so, and the matter is written concerning a pregnant animal."
+   ],
+   "variants": [
+    "4Q394 8 iii keeps only ‘the fetus’ and ‘the matter is written’. They line up in order with 4Q396 (‘the matter is written’ is an exact 8-letter run).",
+    "שא is the MMT spelling of ש."
+   ]
+  },
+  {
+   "id": "u19",
+   "title": "Ruling 12: Who may enter the assembly; marriage and mixing",
+   "sources": [
+    {
+     "ms": "4Q394",
+     "frag": "8 iii",
+     "lines": "9–18"
+    },
+    {
+     "ms": "4Q396",
+     "frag": "1–2 i",
+     "lines": "5–6"
+    },
+    {
+     "ms": "4Q396",
+     "frag": "1–2 ii",
+     "lines": "1"
+    },
+    {
+     "ms": "4Q397",
+     "frag": "5",
+     "lines": "1–6"
+    }
+   ],
+   "verses": [
+    "[… the Ammo]nite and the Moabite and the mamzer and the cr[ushed …] [cu]t off as to the member, who enter into the assembly […].",
+    "[…] taking […] their [bein]g one bone […] impure.",
+    "And also we consider […] to them […].",
+    "[…] one is [no]t to merge them and to make them […] […] them […].",
+    "[…] some of the people […] [are inter]mingled […].",
+    "[…] from all mixing of [the] man […]",
+    "and to be in awe of the sanctuary."
+   ],
+   "variants": [
+    "Three copies interlock: 4Q394 8 iii 9 (Ammonite, Moabite) → 4Q397 5:1 (mamzer) → 4Q396 i 5 (cut off … who enter) → 4Q394 8 iii 10 (into the assembly).",
+    "‘One bone’ (עצם אחת) is complete only in 4Q397 5:2. 4Q396 has ‘their [bein]g one bone’ without ‘one’ visible.",
+    "4Q394 ‘[…]bim anachnu’ and 4Q397 ‘ve-ap choshvim’ together give ‘And also we consider’.",
+    "‘Merge them’ is 4Q394 להתיכם and 4Q397 להתיכמה (suffix spelling).",
+    "‘From all mixing of [the] man’ joins 4Q397 5:6 (מכול ת…) and 4Q394 8 iii 18 (…ערובת [ה]גבר). They sit at the same point in the sequence, but treating them as one phrase is a probable join, not a certain one.",
+    "‘And to be in awe of the sanctuary’ opens 4Q396 col. ii and closes this ruling."
+   ]
+  },
+  {
+   "id": "u20",
+   "title": "Ruling 13: The blind",
+   "sources": [
+    {
+     "ms": "4Q394",
+     "frag": "8 iii",
+     "lines": "19–20"
+    },
+    {
+     "ms": "4Q394",
+     "frag": "8 iv",
+     "lines": "1"
+    },
+    {
+     "ms": "4Q396",
+     "frag": "1–2 ii",
+     "lines": "1–3"
+    }
+   ],
+   "verses": [
+    "[…] concerning the blind, who cannot see to guard themselves from all mixing; and the mixing of [g]uilt they do not see."
+   ],
+   "variants": [
+    "Overlap: 4Q394 8 iv 1 and 4Q396 ii 2–3 share ‘[gu]ilt they do not see’ (exact 11-letter run). ‘The blind’ comes from 4Q394, and ‘who cannot see to guard themselves from all mixing’ from 4Q396.",
+    "This join also closes the column break in 4Q394 (8 iii → 8 iv)."
+   ]
+  },
+  {
+   "id": "u21",
+   "title": "Ruling 14: The deaf",
+   "sources": [
+    {
+     "ms": "4Q394",
+     "frag": "8 iv",
+     "lines": "2–4"
+    },
+    {
+     "ms": "4Q396",
+     "frag": "1–2 ii",
+     "lines": "3–6"
+    }
+   ],
+   "verses": [
+    "And also concerning the deaf, who have not heard statute and judgment and purity, and have not heard the judgments of Israel: for one who has not seen and has not heard does not know how to act—yet they come to the purity of the sanctuary."
+   ],
+   "variants": [
+    "Longest overlap in the letter: 24 exact letters (ישראל כי שלוא ראה ולוא שמע לוא), plus 11- and 16-letter runs.",
+    "4Q394 ואף; 4Q396 ואפ. 4Q394 באי(מ); 4Q396 באים."
+   ]
+  },
+  {
+   "id": "u22",
+   "title": "Ruling 15: Poured streams of liquid",
+   "sources": [
+    {
+     "ms": "4Q394",
+     "frag": "8 iv",
+     "lines": "5–8"
+    },
+    {
+     "ms": "4Q396",
+     "frag": "1–2 ii",
+     "lines": "6–9"
+    },
+    {
+     "ms": "4Q397",
+     "frag": "6–13",
+     "lines": "1"
+    }
+   ],
+   "verses": [
+    "And also concerning poured streams of liquid, we say that they have no [p]urity.",
+    "And also the poured streams do not separate between the impure and the pure, for the liquid of the poured streams and that which receives from them are alike, a single liquid."
+   ],
+   "variants": [
+    "Overlap 4Q394 = 4Q396: exact runs of 18, 14 and 10 letters. 4Q397 6–13 line 1 (‘impure and p[ure]’) adds a third witness.",
+    "4Q394 writes final mem as medial מ (המ, בהמ, כהמ). 4Q396 uses ם."
+   ]
+  },
+  {
+   "id": "u23",
+   "title": "Ruling 16: Dogs, and Jerusalem the holy camp",
+   "sources": [
+    {
+     "ms": "4Q394",
+     "frag": "8 iv",
+     "lines": "8–12"
+    },
+    {
+     "ms": "4Q396",
+     "frag": "1–2 ii",
+     "lines": "9–11"
+    },
+    {
+     "ms": "4Q396",
+     "frag": "1–2 iii",
+     "lines": "1–2"
+    },
+    {
+     "ms": "4Q397",
+     "frag": "6–13",
+     "lines": "2–4"
+    }
+   ],
+   "verses": [
+    "And one is not to bring dogs into the camps of holiness, for they may eat some of the bones of the sanc[tuary, with] the flesh on them.",
+    "For Jerusalem is the holy camp, and it is the place that he chose from all the tribes of Israel, for Jerusalem is the head of the camps of Israel."
+   ],
+   "variants": [
+    "‘Israel, for J[erusalem]’ survives only in 4Q397 6–13 line 4. It fills a gap that 4Q394 and 4Q396 share.",
+    "4Q396 iii 1 = 4Q394 8 iv 11: exact 13-letter run (שבחר בו מכל שבטי).",
+    "4Q397 has היאה after a gap where the others have היא. It may have a different word order here.",
+    "4Q394 מכל; 4Q397 מכול."
+   ]
+  },
+  {
+   "id": "u24",
+   "title": "Ruling 17: Fruit trees and the tithe of the herd",
+   "sources": [
+    {
+     "ms": "4Q396",
+     "frag": "1–2 iii",
+     "lines": "2–4"
+    },
+    {
+     "ms": "4Q394",
+     "frag": "8 iv",
+     "lines": "12–14"
+    },
+    {
+     "ms": "4Q397",
+     "frag": "6–13",
+     "lines": "4–5"
+    }
+   ],
+   "verses": [
+    "And also concerning the planting of food trees planted in the land of Israel: it is like firstfruits for the priests; and the tithe of the cattle and the flock is for the priests."
+   ],
+   "variants": [
+    "4Q396 is the best-preserved copy. ‘Concerning the planting’ is complete in 4Q397 (על מטע) and ‘trees’ in 4Q394 (עצי).",
+    "צון (‘flock’) is the scrolls’ spelling of צאן."
+   ]
+  },
+  {
+   "id": "u25",
+   "title": "Ruling 18: Lepers",
+   "sources": [
+    {
+     "ms": "4Q396",
+     "frag": "1–2 iii",
+     "lines": "4–11"
+    },
+    {
+     "ms": "4Q396",
+     "frag": "1–2 iv",
+     "lines": "1"
+    },
+    {
+     "ms": "4Q394",
+     "frag": "8 iv",
+     "lines": "14–16"
+    },
+    {
+     "ms": "4Q397",
+     "frag": "6–13",
+     "lines": "6–10"
+    }
+   ],
+   "verses": [
+    "And also concerning the lepers, we s[ay …] […] come into contact with holy purity, for they are to be alone […].",
+    "[And] also it is written that from the time he shaves and washes, he is to [d]well outside […] days.",
+    "But now, while their impurity is with them, the le[pers …] holy purity, into the house.",
+    "And you know […] and it is hidden from him, to bring a sin offering.",
+    "And con[cerning …] [it is writ]ten that he despises and blasphemes.",
+    "[…] the [im]purities of a pl[ague …] one is not to feed them from the holy things until sunset on the eighth day."
+   ],
+   "variants": [
+    "The word of the ruling itself (presumably a negative such as ‘that they shall not’) is lost in every copy and is not supplied.",
+    "‘They are to be’ (…היו) is from 4Q397. ‘Alone’ (בדד) is from 4Q396.",
+    "4Q396 first wrote ‘in the time’ (ב) and corrected it to ‘from the time’ (מ).",
+    "The number of days the leper stays outside is lost in every copy.",
+    "‘The le[pers]’ is from 4Q397 line 8. ‘A sin offering’ is complete only in 4Q397 line 9. 4Q396 began ח and erased it.",
+    "‘Blasphemes’ is joined from 4Q396 (מג[ד]ף) and 4Q397 (מגד[ף]).",
+    "‘A pl[ague]’ (נ[גע]) rests on one letter. The reading is ours."
+   ]
+  },
+  {
+   "id": "u26",
+   "title": "Ruling 19: Human bones",
+   "sources": [
+    {
+     "ms": "4Q396",
+     "frag": "1–2 iv",
+     "lines": "1–3"
+    },
+    {
+     "ms": "4Q397",
+     "frag": "6–13",
+     "lines": "10–12"
+    }
+   ],
+   "verses": [
+    "And concerning […] of a person, we say that every bone, […] or whole, falls under the judgment of the dead or the slain."
+   ],
+   "variants": [
+    "4Q397 has שאנחנו אומרים (with ש). 4Q396 has אנחנו אומרים.",
+    "Exact 9-letter run: טה מת או החל."
+   ]
+  },
+  {
+   "id": "u27",
+   "title": "Ruling 20: Fornication, mixed kinds, and the priests",
+   "sources": [
+    {
+     "ms": "4Q396",
+     "frag": "1–2 iv",
+     "lines": "4–11"
+    },
+    {
+     "ms": "4Q397",
+     "frag": "6–13",
+     "lines": "12–15"
+    }
+   ],
+   "verses": [
+    "And concerning the fornication that is done in the midst of the people, though they are s[ons of …] holiness, from what is written: “Israel is holy.”",
+    "And concerning the an[imal … cl]ean, it is written that one is not to let it breed with another kind;",
+    "and concerning [his] clothing […] be of mixed fabric; and that one is not to sow his field and his vi[neyard …]—because they are holy, and the sons of Aaron are h[oly …].",
+    "And you know that some of the priests and the […] are intermingled and defile the seed […] their […] with the prostitutes, fo[r …]."
+   ],
+   "variants": [
+    "The quotation alludes to Jer 2:3. 4Q396 has ‘from what is written’ (מ ש כתוב); 4Q397 has ‘as it is written’ (כ ש כתוב).",
+    "4Q396 הזונות; 4Q397 הזנות (spelling).",
+    "‘Let it breed’: 4Q396 לרבעה; 4Q397 להרביע[ה] (a different verb form).",
+    "In the clothing rule the negative before ‘be of mixed fabric’ is lost in both copies and is not supplied.",
+    "‘Because’ is joined from 4Q397 (ב…) and 4Q396 (גלל).",
+    "4Q396 ends here. No copy preserves what directly followed."
+   ]
+  },
+  {
+   "id": "u28",
+   "title": "Part 3: The women, violence and fornication",
+   "sources": [
+    {
+     "ms": "4Q397",
+     "frag": "14–21",
+     "lines": "1–5"
+    }
+   ],
+   "verses": [
+    "[…] that [they] co[me …]",
+    "[…] and who […] will be […].",
+    "And concerning the wome[n …] and the unfaithfulness […]",
+    "For in these […] the violence and the fornication […] were destro[yed …] places."
+   ],
+   "variants": [
+    "Only in 4Q397. Lines 1–3 are very uncertain.",
+    "Placing it after Ruling 20 is a judgment: it continues the theme of fornication and leads into the separation passage in the same fragment."
+   ]
+  },
+  {
+   "id": "u29",
+   "title": "Part 3: Why we have separated",
+   "sources": [
+    {
+     "ms": "4Q397",
+     "frag": "14–21",
+     "lines": "6–9"
+    },
+    {
+     "ms": "4Q398",
+     "frag": "14–17 i",
+     "lines": "1"
+    }
+   ],
+   "verses": [
+    "[…] it is writ[ten …] “[…] you shall [no]t bring an abomination in[to …],” for the abomination is a hateful thing.",
+    "[…] we have separated ourselves from the majority of the pe[ople …] and from mixing in these matters and from going w[ith …] in these things.",
+    "And you k[now …] […]found in our hand unfaithfulness or deceit or evil; for concerning […] we give […]."
+   ],
+   "variants": [
+    "The quotation is Deut 7:26. Only ‘[no]t bring an abomination in[to]’ is visible.",
+    "The sense needs a negative (‘no unfaithfulness … is found’), but that word is lost and is not supplied.",
+    "‘We give’ is also the first surviving word of 4Q398 14–17 i. This is the first anchor of the 4Q397/4Q398 overlap."
+   ]
+  },
+  {
+   "id": "u30",
+   "title": "Part 3: The books of Moses, the Prophets and David",
+   "sources": [
+    {
+     "ms": "4Q397",
+     "frag": "14–21",
+     "lines": "9–14"
+    },
+    {
+     "ms": "4Q398",
+     "frag": "14–17 i",
+     "lines": "2–8"
+    }
+   ],
+   "verses": [
+    "[…] we […] to you so that you may understand the book of Moses and the book[s of the Pro]phets and David […] […] generation and generation.",
+    "And in the book it is written […] not […] [to y]ou, and the former things […].",
+    "And also it is written that y[ou …] from the way, and evil will befall you.",
+    "And it is written, “And it shall be, when [al]l these thing[s co]me upon you at the end of days, the blessing [and] the curse, […] to your heart, and return to him with all your heart and with [al]l your soul,” at the end […]."
+   ],
+   "variants": [
+    "Overlap 4Q397 14–21 = 4Q398 14–17 i: eight in-order matching runs (42 letters), from ‘we give’ to ‘your soul’.",
+    "The verb ‘we have written’ is lost in both copies. 4Q398 has …נום (‘we […] them’).",
+    "Quotations: Deut 31:29 and Deut 30:1–2. Only the visible words are given; the gaps are not filled from the Bible.",
+    "‘End of days’ is complete only where the copies are combined: 4Q398 ‘באחרי[ת] הימים’ and 4Q397 ‘…רית הימים’.",
+    "‘Curse’: 4Q397 קללה; 4Q398 קללא (spelling).",
+    "‘Return to him with all your heart’ is complete in 4Q398. ‘At the end’ (באחרית) is from 4Q397."
+   ]
+  },
+  {
+   "id": "u31",
+   "title": "Part 3: Blessings and curses in Israel’s history",
+   "sources": [
+    {
+     "ms": "4Q397",
+     "frag": "14–21",
+     "lines": "15–16"
+    },
+    {
+     "ms": "4Q398",
+     "frag": "11–13",
+     "lines": "1–5"
+    }
+   ],
+   "verses": [
+    "[…] Moses and in the b[ook …] that […] will come […]",
+    "[the bles]sin[gs that ca]me […] in the days of Solomon son of David.",
+    "And also the curses [that] came in the days of [Jer]oboam son of Nebat, and until the exile of Jerusalem and of Zedekiah king of Jud[ah], […] he would br[in]g them […].",
+    "And we recognize that some of the blessings and the curses have come that are written in the b[ook of Mo]ses.",
+    "And this is the end of days, when they will return in Israel […] and will not turn bac[k …], and the wicked will act wicked[ly] and […]."
+   ],
+   "variants": [
+    "Order: in 4Q397 14–21 the Deuteronomy quotation (lines 13–14) is followed by ‘Moses … that […] will come’ and ‘[bless]ings that … days’ (lines 15–16). So 4Q398 11–13, which opens with the blessings in the days of Solomon, follows 4Q398 14–17 i. The visible letters of 4Q397 line 16 (…ות ש, …מי) fit 4Q398 11–13 line 1, but they are too few to count as an overlap.",
+    "4Q398 reads ‘in the days of Jeroboam’ (בימי). The small fragment 4Q397 22 has ‘from the days of’ (מ יומי), which may be a variant of the same phrase.",
+    "‘Jeroboam’ is an uncertain reading on the leather."
+   ]
+  },
+  {
+   "id": "u32",
+   "title": "Part 3: Remember the kings, and David",
+   "sources": [
+    {
+     "ms": "4Q398",
+     "frag": "11–13",
+     "lines": "6–7"
+    },
+    {
+     "ms": "4Q398",
+     "frag": "14–17 ii",
+     "lines": "1–3"
+    },
+    {
+     "ms": "4Q399",
+     "frag": "1 i",
+     "lines": "9–11"
+    }
+   ],
+   "verses": [
+    "[…] Remember the kings of Isra[el] and reflect on their deeds: whoever of them feared […] was delivered […] from troubles; and they were seekers of the Law",
+    "[… forgiv]en of iniquities.",
+    "Remember David, who was a man of loving deeds; he too was delivered from many troubles and was forgiven."
+   ],
+   "variants": [
+    "Order: ‘delivered from troubles’ (the kings) leads into ‘forgiven of iniquities’ and ‘Remember David … delivered from many troubles’ (4Q398 14–17 ii 1–2).",
+    "‘Delivered’ for David: 4Q398 [נ]צל; 4Q399 מצול (different form, same sense).",
+    "‘Forgiv]en’: only …אי survives of the first word."
+   ]
+  },
+  {
+   "id": "u33",
+   "title": "Part 3: Closing words",
+   "sources": [
+    {
+     "ms": "4Q398",
+     "frag": "14–17 ii",
+     "lines": "2–8"
+    },
+    {
+     "ms": "4Q399",
+     "frag": "1 i",
+     "lines": "10–11"
+    },
+    {
+     "ms": "4Q399",
+     "frag": "1 ii",
+     "lines": "1–5"
+    }
+   ],
+   "verses": [
+    "And we also have written to you some of the works of the Law which we considered good for you and for your people, for we saw in you shrewdness and knowledge of the Law.",
+    "Consider all these things, and seek from before him that he may set your counsel right and remove from you evil thought and the counsel of Belial,",
+    "so that you may rejoice at the end of time, when you find some of our words to be so.",
+    "And it will be reckoned to you as righteousness when you do what is upright and good before him, for your good and for Israel."
+   ],
+   "variants": [
+    "Overlap 4Q398 14–17 ii = 4Q399 1 i–ii: six in-order runs (36 letters). 4Q398 is better preserved and is followed.",
+    "4Q399: ‘[we have wri]tten, we, to you’ (word order). 4Q398: ‘we have written to you’.",
+    "4Q399 has ‘good for you, for we saw’ and lacks ‘and for your people’.",
+    "‘Evil thought’: 4Q398 wrote מחשבות and erased the ו (מחשבת רעה). 4Q399 has מחשבת רע. Whether 4Q399 also had ‘and the counsel of Belial’ is unknown, because its next line opens in a gap.",
+    "4Q399 has ‘when you find our words’ and lacks ‘some of’ (קצת).",
+    "4Q399 has ‘what is upright before him’ and lacks ‘and good’. 4Q398 לפנו; 4Q399 לפניו."
+   ]
+  },
+  {
+   "id": "u34",
+   "title": "Fragments that cannot be placed",
+   "sources": [
+    {
+     "ms": "4Q394",
+     "frag": "9",
+     "lines": "1–4"
+    },
+    {
+     "ms": "4Q397",
+     "frag": "4",
+     "lines": "1–2"
+    },
+    {
+     "ms": "4Q397",
+     "frag": "22",
+     "lines": "1–3"
+    },
+    {
+     "ms": "4Q397",
+     "frag": "23",
+     "lines": "1–3"
+    },
+    {
+     "ms": "4Q398",
+     "frag": "4",
+     "lines": "1–3"
+    },
+    {
+     "ms": "4Q398",
+     "frag": "5",
+     "lines": "1–4"
+    },
+    {
+     "ms": "4Q398",
+     "frag": "7",
+     "lines": "1–3"
+    }
+   ],
+   "verses": [
+    "[4Q394, fragment 9:] […] was […] the people […] to atone for [th]em, for concerning […].",
+    "[4Q397, fragment 4:] […] we consid[er …] the food […].",
+    "[4Q397, fragment 22:] […] from the days of […] will be brought […] [Mos]es and […].",
+    "[4Q397, fragment 23:] […] your […] and […] so that you […] som[e …].",
+    "[4Q398, fragment 4:] […] they will c[ome …] mi[xing …] land […].",
+    "[4Q398, fragment 5:] […] [wh]ich they did […] mixing […] the woman in […].",
+    "[4Q398, fragment 7:] […]ness and the […] the purity of the h[oly …]."
+   ],
+   "variants": [
+    "None of these share a run of letters with another copy that is long enough to place them. They are given in manuscript order, not reading order.",
+    "Left out entirely (only letters or one word): 4Q394 8 v, 4Q394 10, 4Q398 6, 8, 9, 10.",
+    "Possible homes (not proven): 4Q397 4 may belong to the fetus ruling (Ruling 11). 4Q397 22 may parallel 4Q398 11–13 (‘from the days of’). 4Q397 23 may parallel the closing words (‘your [counsel] and’, ‘so that you [rejoice]’, ‘some of [our words]’)."
+   ]
+  }
+ ]
+}

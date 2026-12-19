@@ -1,0 +1,79 @@
+{
+ "slug": "habakkuk-pesher",
+ "generated": "2026-12-19",
+ "gaps": {
+  "1:1": [
+   {
+    "gap": 1,
+    "en": "“The oracle that Habakkuk the prophet saw.”",
+    "he": "המשא אשר חזה חבקוק הנביא",
+    "basis": "bible",
+    "ref": "Habakkuk 1:1",
+    "confidence": "medium",
+    "note": "The opening lines are lost; the scroll very likely began by quoting Habakkuk 1:1."
+   }
+  ],
+  "1:2": [
+   {
+    "gap": 1,
+    "en": "Its interpretation concerns",
+    "he": "פשרו על",
+    "basis": "formula",
+    "ref": "col. 8:1; col. 11:4",
+    "confidence": "medium",
+    "note": "“Its interpretation concerns” is how this scroll introduces each explanation."
+   }
+  ],
+  "1:3": [
+   {
+    "gap": 1,
+    "en": "Its interpretation is that",
+    "he": "פשרו אשר",
+    "basis": "formula",
+    "ref": "col. 4:1; col. 7:7",
+    "confidence": "medium",
+    "note": "The scroll’s usual words for starting an explanation after a quotation."
+   },
+   {
+    "gap": 2,
+    "en": "violence",
+    "he": "חמס",
+    "basis": "conjecture",
+    "confidence": "medium",
+    "note": "Picks up the word “violence” from the verse being explained (Habakkuk 1:2)."
+   }
+  ],
+  "1:5": [
+   {
+    "gap": 1,
+    "en": "Its interpretation is that",
+    "he": "פשרו אשר",
+    "basis": "formula",
+    "ref": "col. 4:1; col. 7:7",
+    "confidence": "low",
+    "note": "The scroll’s usual words for starting an explanation; the rest of this gap is lost."
+   }
+  ],
+  "1:6": [
+   {
+    "gap": 1,
+    "en": "Its interpretation concerns those",
+    "he": "פשרו על",
+    "basis": "formula",
+    "ref": "col. 8:1; col. 11:4",
+    "confidence": "low",
+    "note": "Only the opening formula is likely; who exactly is meant is lost."
+   }
+  ],
+  "1:7": [
+   {
+    "gap": 1,
+    "en": "Its interpretation: the righteous one,",
+    "he": "פשרו … הצדיק",
+    "basis": "conjecture",
+    "confidence": "low",
+    "note": "The verse just quoted speaks of “the righteous,” whom the scroll then identifies with the Teacher."
+   }
+  ]
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "slug": "thanksgiving-hymns",
+ "title": "Thanksgiving Hymns",
+ "summary": "A collection of personal hymns of praise, many beginning 'I thank you, O Lord'. Written in the language of the Psalms, they show the inner prayer life of the Qumran community: deep awareness of human frailty, gratitude for God's mercy, and trust in the midst of persecution.",
+ "facts": [
+  {"label": "Found", "value": "Qumran Cave 1, 1947 (one of the first seven scrolls discovered); more copies in Caves 1 and 4"},
+  {"label": "Written", "value": "The main copy dates to around the turn of the era (late first century BC to early first century AD); the hymns themselves are probably older"},
+  {"label": "Language", "value": "Hebrew"},
+  {"label": "Copies", "value": "The main scroll (1QHa), a second Cave 1 copy (1QHb), and six fragmentary copies from Cave 4 (4Q427-432)"},
+  {"label": "Condition", "value": "The scroll was found crumpled and broken; the middle columns are well preserved, while the beginning and end survive only in fragments"},
+  {"label": "Also called", "value": "Hodayot (Hebrew 'thanksgivings'), 1QHa"}
+ ],
+ "sections": [
+  {"id": "what-it-is", "title": "What it is", "paragraphs": [
+   "The Thanksgiving Hymns are a collection of poems addressed to God, most of them in the first person singular. Many begin 'I thank you, O Lord' and some 'Blessed are you, O Lord'. They are often called the Hodayot, from the Hebrew word for 'thanksgivings'.",
+   "Their language is steeped in the Psalms, Isaiah, Job and Jeremiah, yet they are new compositions with a strongly personal voice. The speaker calls himself 'a thing formed of clay, kneaded with water' (9:9), marvels that God has given understanding to dust, and thanks God for rescuing him from enemies, from despair and from his own sin.",
+   "For a Bible reader the hymns are a remarkable record of devotion from the generations just before the New Testament. They show how deeply some Jews of the period felt both their own unworthiness and God's mercy, and they share many images with the New Testament: light and darkness, living water, a planting of God, the poor in spirit, and fellowship with the angels."
+  ]},
+  {"id": "discovery", "title": "Discovery and manuscripts", "paragraphs": [
+   "The main scroll was one of the first seven scrolls found in Cave 1 in 1947 and was acquired by Eleazar Sukenik of the Hebrew University that same year. It was in poor condition, its leaves crumpled and broken, and Sukenik's first edition arranged the pieces as best he could. Later scholars, especially Hartmut Stegemann and Eileen Schuller, reconstructed the original order of the scroll's columns, and our edition follows that reconstructed order.",
+   "Parts of at least seven other copies were found: a second small copy in Cave 1 and six fragmentary copies in Cave 4. Some of these copies arrange the hymns differently, which suggests that the collection existed in more than one form.",
+   "In our edition each chapter is one column of the scroll. Column 1 is entirely lost. Columns 2 to 8 and 21 to 28 survive only in fragments and are translated phrase by phrase, with gaps marked. The great middle columns, 9 to 20, hold most of the readable hymns."
+  ]},
+  {"id": "contents", "title": "What it says", "paragraphs": [
+   "Scholars often distinguish two kinds of hymns. In one group, found mostly in columns 10 to 17, the speaker presents himself as a leader whom God has made 'a banner for the chosen of righteousness, and an interpreter of knowledge in wonderful mysteries' (10:6). He is opposed by 'lying interpreters' and 'those who seek smooth things', driven from his land 'like a bird from its nest' (12:3), and betrayed even by those who ate his bread (13:10). Through it all he thanks God for keeping him. Many scholars have suggested that these hymns were written by, or about, the Teacher of Righteousness.",
+   "Another group, often called the Community Hymns, speaks for any faithful member. These hymns marvel that God has lifted a creature of dust into 'the council of the holy ones' and 'the community of joyful song' (19:6), purified him from sin and given him knowledge of God's mysteries. They are rich in confession: 'I know that righteousness does not belong to a human being… To God Most High belong all the works of righteousness' (12:14).",
+   "Some hymns meditate on creation and on God's plan. Column 9 praises God who stretched out the heavens, set the stars in their paths, and 'established their destiny before they existed' (9:8). Column 11 contains a striking poem of a woman in labor who brings forth 'a wonderful counselor', set against the roaring of the deep, and then a vision of the 'torrents of Belial' consuming the world. Column 16 pictures the faithful as a hidden planting watered by living streams.",
+   "Throughout, the hymns join two themes that are held in tension: the absolute sovereignty of God, who 'formed every spirit and established their work' (9:4), and the speaker's own choice to 'hold fast to your covenant' and to 'cleanse my hands according to your will' (8:7). The hymns do not explain how these fit together; they simply praise."
+  ]},
+  {"id": "world", "title": "Its world", "paragraphs": [
+   "The hymns belong to the same community as the Community Rule, sharing its vocabulary of the Instructor, the lot, the holy spirit, light and darkness, and the 'sons of truth'. Several are headed 'For the Instructor' (5:1; 20:2), and the hymn in column 20 lists the set times of prayer at dawn, evening and the turning of seasons, much as the Community Rule does in its column 10.",
+   "Their poetic style continues the tradition of the biblical Psalms, especially the psalms of lament and thanksgiving, in which a sufferer cries out and then praises God for deliverance. They show that new psalm-like prayer was still being written and used in Jewish communities in the last centuries before Christ.",
+   "How the hymns were used is not known. They may have been recited in community worship, used for private prayer and meditation, or taught by the Instructor. Their sense of belonging with the angels in worship links them with another Qumran work, the Songs of the Sabbath Sacrifice."
+  ]}
+ ],
+ "keyPassages": [
+  {"chapter": 9, "verses": "4-13", "title": "The Creator and the clay", "why": "This hymn praises God who made heaven, earth and sea and set everything in order, then turns to the speaker's own lowliness: 'I am a thing formed of clay and kneaded with water.' It is one of the fullest statements of the hymns' central theme, the wonder that God gives understanding to dust."},
+  {"chapter": 10, "verses": "9-15", "title": "The bundle of the living", "why": "The speaker thanks God for placing his soul 'in the bundle of the living' (compare 1 Samuel 25:29) and rescuing him from ruthless men. The imagery of nets that catch their own setters echoes Psalms 7, 9 and 57."},
+  {"chapter": 11, "verses": "3-10", "title": "The woman in labor", "why": "A vivid poem compares the speaker's distress to a woman giving birth amid 'the breakers of death' to 'a wonderful counselor with his might', a phrase from Isaiah 9:6. Scholars debate whether it refers to the community, to a messianic figure, or to the speaker's own trials."},
+  {"chapter": 12, "verses": "2-14", "title": "Like the sure dawn", "why": "The speaker thanks God that he appeared 'like the sure dawn' and 'as perfect light', laments being rejected by lying interpreters, and confesses that righteousness belongs to God alone. It is one of the clearest of the leader hymns."},
+  {"chapter": 13, "verses": "2-10", "title": "Rescued among lions", "why": "Echoing Daniel 6, the speaker praises God who 'shut the mouth of the young lions'. The hymn also contains the line 'those who eat my bread have lifted their heel against me', from Psalm 41:9."},
+  {"chapter": 16, "verses": "2-10", "title": "The hidden planting", "why": "The faithful are pictured as trees of life by a hidden spring, rooted in living water while other trees grow tall without reaching it. The speaker's hand digs the channels, and if he withdraws it, the garden turns to thorns."},
+  {"chapter": 17, "verses": "10-16", "title": "A father and a mother to his own", "why": "Out of suffering the speaker says, 'Your reproof has become joy and gladness to me', and confesses that God has known him from the womb. God is pictured as a father to all the sons of his truth and as 'a mother who has compassion on her nursing child'."},
+  {"chapter": 19, "verses": "2-6", "title": "Raised from the dust to the council of truth", "why": "God has purified the speaker so that he may 'share the lot of your holy ones' and stand 'with the everlasting host' in a community of joyful song. This hope of fellowship with the angels runs through the collection."}
+ ],
+ "bibleConnections": [
+  {"ref": "Psalm 8:4; Job 25:4-6", "note": "'What is man, that thou art mindful of him?' and 'how can he be clean that is born of a woman?' The hymns ask the same questions again and again: 'What is one born of woman among all your fearsome works?' (5:8). Like the Psalms and Job, they answer with wonder at God's mercy."},
+  {"ref": "Matthew 5:3-4", "note": "Jesus blesses 'the poor in spirit' and 'they that mourn'. The hymns speak of 'the poor in spirit, refined by affliction' (6:1) and of bringing 'good news to the poor' and satisfying 'the broken in spirit and those who mourn, for everlasting joy' (23:5). Both draw on Isaiah 61:1-3."},
+  {"ref": "Isaiah 9:6; Revelation 12:1-5", "note": "Isaiah's child is called 'Wonderful, Counsellor, The mighty God'. The hymn of the woman in labor speaks of her bringing forth 'a wonderful counselor with his might' (11:4). Revelation 12 also pictures a woman in birth pains bringing forth a man child amid cosmic conflict. The images are similar, though their meaning in the hymn is debated."},
+  {"ref": "Psalm 41:9; John 13:18", "note": "'Yea, mine own familiar friend… which did eat of my bread, hath lifted up his heel against me.' The speaker applies this verse to the betrayal of his own companions (13:10). Jesus applies it to Judas at the Last Supper."},
+  {"ref": "Daniel 6:22; Hebrews 11:33", "note": "Daniel says God 'hath shut the lions' mouths'. The hymn in column 13 thanks God, 'You shut the mouth of the young lions', applying the image to the speaker's enemies. Hebrews lists those who 'stopped the mouths of lions' among the heroes of faith."},
+  {"ref": "Psalm 1:3; John 7:38", "note": "The righteous are 'like a tree planted by the rivers of water'. Column 16 develops this into a long picture of a hidden planting by 'a spring of living water that does not fail'. Jesus speaks of 'rivers of living water' flowing from the one who believes."},
+  {"ref": "Psalm 22:14-15", "note": "'My heart is like wax; it is melted… my tongue cleaveth to my jaws.' The hymns use the same images of a heart melting like wax and a tongue sticking to the roof of the mouth (13:14; 16:13). Psalm 22 is the psalm Jesus quoted on the cross (Mark 15:34)."},
+  {"ref": "2 Corinthians 4:6", "note": "'God, who commanded the light to shine out of darkness, hath shined in our hearts.' The hymn in column 17 says, 'You have made light shine out of darkness' for the wound of the speaker. Both writers draw on the creation account and apply light to inward understanding."},
+  {"ref": "Isaiah 66:13; Isaiah 49:15", "note": "Isaiah compares God's comfort to a mother's. The hymn in column 17 says God rejoices over the sons of his truth 'like a mother who has compassion on her nursing child', when the speaker's own parents failed him (compare Psalm 27:10)."},
+  {"ref": "Colossians 1:12", "note": "Paul gives thanks to the Father, who has 'made us meet to be partakers of the inheritance of the saints in light'. The hymns repeatedly thank God for giving a person 'an inheritance in the lot of the holy ones' (19:5; compare 11:11-12), using closely related language."}
+ ],
+ "uncertain": [
+  "Who wrote the hymns is unknown; many scholars think some were composed by the Teacher of Righteousness, but this cannot be proved.",
+  "The division into 'Teacher Hymns' and 'Community Hymns' is a modern scholarly proposal, and where one hymn ends and another begins is not always clear.",
+  "How the hymns were used, whether in group worship, private prayer or instruction, is not known.",
+  "The meaning of the poem of the woman in labor in column 11, and whether its 'wonderful counselor' is a messianic figure, is debated.",
+  "The original order of the scroll's columns had to be reconstructed, and the fragmentary columns at the beginning and end are especially uncertain."
+ ],
+ "questions": [
+  "The hymns often call a human being 'a thing formed of clay, kneaded with water'. How does a clear sense of our own weakness change the way we pray?",
+  "Many hymns begin 'I thank you, O Lord' even in the midst of suffering. How do the Psalms of lament teach a similar pattern of moving from distress to thanksgiving?",
+  "The speaker says, 'Your reproof has become joy and gladness to me.' How can correction become a source of joy?",
+  "Compare the hymn's 'poor in spirit, refined by affliction' (6:1) with Matthew 5:3. What does it mean to be poor in spirit?",
+  "The speaker felt betrayed by those who ate his bread. How did Jesus respond to betrayal, and what can we learn from both?",
+  "In column 16 the faithful are a hidden planting by living water, unnoticed by those who pass by. What does this image suggest about faithfulness that the world does not see?",
+  "The hymns hold together God's sovereignty and the speaker's own choice to hold fast to the covenant. How do passages such as Philippians 2:12-13 speak to both?",
+  "What do the hymns suggest about joining the angels in worship, and how does that compare with Hebrews 12:22-24?"
+ ],
+ "chapterNotes": {
+  "1": "Nothing of the scroll's first column survives. Our edition keeps a placeholder so that chapter numbers match the reconstructed column numbers.",
+  "2": "Two lines of scattered phrases about God's wonders, joyful song and compassion on the poor. The column is very fragmentary, and no full sentence can be followed.",
+  "3": "Fragments of praise: God comforts the mourner, sets the life of each person according to his spirit, and brings the speaker 'into the congregation of the holy ones'. Already the theme of the clay creature lifted into God's presence appears.",
+  "4": "A broken column of confession and thanksgiving. It recalls God's words through Moses about forgiving iniquity and rebellion, speaks of 'the glory of Adam' for the faithful, and asks God to keep his servant from sin, 'for your servant is a spirit of flesh'.",
+  "5": "A hymn headed 'for the Instructor' about God's mysteries, established before creation. It contains one of the collection's most memorable descriptions of humanity, 'a structure of dust, kneaded with water', and the confession that only by God's goodness is a person made righteous.",
+  "6": "The column speaks of 'the poor in spirit, refined by affliction', who wait for God's salvation, and of God's casting the lots of humankind between good and evil. The speaker then describes how he was brought into the Community and promises to judge fairly, without bribes.",
+  "7": "A song for the Instructor in which the speaker declares he has bound himself to keep all God's commands. It contains the collection's strongest statement of predestination, that God created the righteous and the wicked for their ends from the womb, alongside the statement that the wicked 'rejected your covenant'.",
+  "8": "A prayer of thanks and petition, asking God to purify the speaker by his holy spirit and bring him near. It quotes God's self-description from Exodus 34:6-7, 'gracious and compassionate, slow to anger and abounding in mercy and truth'.",
+  "9": "The first well-preserved column, a great hymn on creation and God's plan. God made the heavens, stars, winds, earth and seas and fixed their destinies before they existed; the speaker confesses that he is clay, and ends by calling the wise, the hasty and the poor to listen.",
+  "10": "The speaker describes himself as a banner for the righteous and a snare for rebels, opposed by those who seek smooth things. Two hymns follow, each beginning 'I thank you, O Lord', praising God for putting his soul 'in the bundle of the living' and rescuing him from those who sought his blood.",
+  "11": "One of the most famous columns. The speaker likens his distress to a woman in labor bringing forth 'a wonderful counselor', then thanks God for raising him from the pit to the everlasting council with the holy ones. A terrifying vision of the 'torrents of Belial' and the war of the heavens follows.",
+  "12": "God has appeared to the speaker 'like the sure dawn'. He laments being driven from his land by lying interpreters who give the thirsty vinegar to drink, confesses that righteousness belongs to God alone, and describes trembling at his own sin before rising up again by God's mercy.",
+  "13": "The speaker thanks God for rescuing him among lions and among fishermen and hunters. He describes being purified like gold seven times, and then laments that his own companions have turned against him, 'even those who eat my bread have lifted their heel against me'. The column ends in deep distress.",
+  "14": "A hymn of hope that God will raise up a remnant and refine it, with the picture of an everlasting planting whose branches are watered by the rivers of Eden. The speaker compares himself to a sailor in a storm and then to one sheltering in a fortified city built on rock.",
+  "15": "After describing his body breaking under the attacks of the wicked, the speaker thanks God for making him 'like a strong tower', 'a father to the sons of mercy' and like a guardian nursing a child. Further thanksgivings praise God for pardon and for not casting his lot with the hypocrites.",
+  "16": "The great poem of the hidden planting: trees of life by a secret spring, watered by living water and guarded from strangers. The speaker's hand tends the channels; then the column turns to a harrowing lament of sickness, weakness and silence.",
+  "17": "The lament continues, then turns to trust: 'Your reproof has become joy and gladness to me.' The speaker confesses that God has known and kept him from the womb and is a father, and like a mother, to all the sons of his truth.",
+  "18": "A meditation on human lowliness, 'I am dust and ashes', and on God as prince of the divine beings. The speaker contrasts those who trust in grain, wine and wealth with the joy of God's covenant, in which he blossoms 'like a lily'.",
+  "19": "Thanksgiving that God has done wonders with dust, purifying a person so that he may join the holy ones and the everlasting host in joyful song. The speaker mourns over human sin, then looks ahead to a time with no more sorrow when he will sing on 'the lyre of salvation'.",
+  "20": "A hymn for the Instructor listing the set times of prayer at the coming of light, at evening, at night and at the turning of the seasons. The speaker says he knows God 'by the spirit that you have put in me' and ends in humble silence: 'What can I say unless you open my mouth?'",
+  "21": "A fragmentary column in which the speaker marvels that a word was opened to an uncircumcised ear and a heart of stone. He asks how a thing formed of dust can stand before a storm wind, and trusts that injustice will be driven out.",
+  "22": "Broken lines of confession and hope: 'I am a man of rebellion', yet there is hope for a person. The speaker leans on God's arm and ends with a blessing of 'the God of knowledge'.",
+  "23": "The speaker thanks God for opening a fountain in his mouth, so that he may reprove the clay creature and 'bring good news to the poor' and comfort 'those who mourn'. The language closely echoes Isaiah 61.",
+  "24": "Very fragmentary lines about angels, divine beings and 'the spirits of the bastards' who act wickedly in flesh. The column seems to draw on the Watchers tradition known from 1 Enoch.",
+  "25": "Fragments about God's coming judgment on the spirits of wickedness, in heaven, on earth and in Sheol. The column ends with the opening of a new psalm 'for the Instructor'.",
+  "26": "Scattered phrases of a call to rejoice and exalt God's name, and of God who lifts up those who stumble. Parts of this hymn also survive in copies from Cave 4, which are not used in our edition.",
+  "27": "Only a few words survive from this column.",
+  "28": "A single line of scattered words, including 'dust like me' and 'your glory', the familiar themes of the collection. It is the last surviving column of the scroll."
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "slug": "son-of-god-text",
+ "generated": "2026-12-19",
+ "gaps": {
+  "2:10": [
+   {
+    "gap": 1,
+    "en": "the earth",
+    "he": "ארעא",
+    "basis": "conjecture",
+    "confidence": "low",
+    "note": "A guess: the text keeps speaking of the earth, so the depths are probably the earth's. The column ends here."
+   }
+  ]
+ }
+}

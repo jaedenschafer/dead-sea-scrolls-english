@@ -1,0 +1,247 @@
+{
+  "slug": "temple-scroll",
+  "title": "Temple Scroll",
+  "summary": "The longest of the Dead Sea Scrolls, a law book in which God speaks in the first person and sets out a plan for the temple, its feasts and sacrifices, the purity of the holy city, and the laws of Deuteronomy, including a law for Israel's king. For a Bible reader it shows how closely some Jews of the Second Temple period studied the books of Moses, and how much they longed for a holy house where God would dwell among His people.",
+  "facts": [
+    {
+      "label": "Found",
+      "value": "Qumran Cave 11, 1956; acquired for Israel in 1967"
+    },
+    {
+      "label": "Written",
+      "value": "This copy around the turn of the era (late first century BC or early first century AD); the work itself is older, probably second century BC"
+    },
+    {
+      "label": "Language",
+      "value": "Hebrew"
+    },
+    {
+      "label": "Copies",
+      "value": "11Q19 is the main copy; 11Q20 is a second, and 4Q524 may be an older third"
+    },
+    {
+      "label": "Size",
+      "value": "About eight metres long, the longest of the Dead Sea Scrolls"
+    },
+    {
+      "label": "Condition",
+      "value": "Column 1 is lost, the opening columns and many column tops are badly damaged, and the text breaks off in column 66"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-is",
+      "title": "What it is",
+      "paragraphs": [
+        "The Temple Scroll is a book of law. It gathers material from Exodus, Leviticus, Numbers and above all Deuteronomy, rearranges it by subject, and adds a great deal that the Torah does not contain, especially a detailed plan for the temple and its courts and several extra festivals.",
+        "Its most striking feature is its voice. Where Deuteronomy has Moses say “the LORD your God,” the scroll often has God speak directly: “my sanctuary,” “the place that I will choose,” “the city in whose midst I dwell.” Moses is addressed as “you,” and Aaron is called “your brother.” The scroll presents itself as words spoken by God to Moses, not as a commentary on them.",
+        "Because it reworks the Bible's own wording so constantly, our translation does not put that wording in quotation marks. A reader who knows the books of Moses will recognize line after line, and will also notice where the scroll changes, joins or expands them.",
+        "It is ancient Jewish literature, not part of the Bible. It is read here as background: it shows how devout Jews in the last centuries before Christ studied the law of Moses and pictured the temple, the priesthood and a holy people."
+      ]
+    },
+    {
+      "id": "discovery",
+      "title": "Discovery and manuscripts",
+      "paragraphs": [
+        "Bedouin found the scroll in Cave 11 near Qumran in 1956, but it stayed hidden in private hands for more than ten years. In 1967 it was acquired for the State of Israel, and the archaeologist Yigael Yadin published it in Hebrew in 1977 and in English a few years later. It is now kept at the Shrine of the Book in Jerusalem.",
+        "The scroll, catalogued as 11Q19, is about eight metres long. Its handwriting dates the copy to around the turn of the era. Two scribes copied it. The opening columns are the most damaged, and the top lines of many columns are lost.",
+        "A second, smaller copy from the same cave (11Q20) overlaps parts of the text, and an older manuscript from Cave 4 (4Q524) seems to preserve another copy. Other Cave 4 fragments share material with it. The work itself is therefore older than the main copy, though how much older is debated.",
+        "Our chapters follow the columns of 11Q19: chapter 1 is column 1, which is lost, and chapter 66 is the last column with text. The verse numbers are ours, not the scholarly line numbers."
+      ]
+    },
+    {
+      "id": "contents",
+      "title": "What it says",
+      "paragraphs": [
+        "After a covenant warning drawn from Exodus 34 (column 2), the scroll turns to the temple. Columns 3 to 13 describe the building, the mercy seat and cherubim, the table, the lampstand and the altar, much of it badly damaged. Columns 13 to 29 then give a full calendar of offerings: the daily, Sabbath and new moon sacrifices, a seven-day ordination of the priests, Passover and Unleavened Bread, the waving of the sheaf, and a chain of harvest festivals counted fifty days apart, for wheat, new wine and new oil, followed by a wood offering festival, the Day of Atonement and Tabernacles.",
+        "Column 29 closes the festival section with God's promise to dwell with Israel for ever and to fill the sanctuary with His glory “until the day of creation,” when He will create His own sanctuary, according to the covenant made with Jacob at Bethel.",
+        "Columns 30 to 45 lay out the temple complex: buildings for the stairway, the laver and the altar vessels, a slaughtering area, and three square courts one inside the other. The middle and outer courts each have twelve gates named after the twelve tribes. The outer court alone measures well over a thousand cubits on each side, larger than any temple ever built in Jerusalem. Rooms and booths along the walls are assigned to priests, Levites and each tribe.",
+        "Columns 45 to 51 set strict rules for the purity of the temple and of “the city of the sanctuary.” People with certain impurities must stay outside it, latrines are placed well away from the city, and even animal skins brought into it must come from animals offered at the temple. Corpse impurity in houses and fields is treated in detail.",
+        "From column 51 to the end, the scroll follows Deuteronomy 12 to 23 in order: judges, idolatry, sacrifice, vows, false prophets, the high court, and then a long law of the king (columns 56 to 59). The king is to have a bodyguard of twelve thousand, a council of priests, Levites and princes, and one wife from his own people for as long as she lives. The scroll then continues with laws on priests and Levites, war, the unsolved murder, hanging on the tree, the bird's nest, marriage, and forbidden unions, where the text breaks off."
+      ]
+    },
+    {
+      "id": "world",
+      "title": "Its world",
+      "paragraphs": [
+        "The temple in Jerusalem stood when the scroll was written, but its author plainly thought it fell short of what God required. The scroll describes a much larger and purer sanctuary, and the courts, gates and purity rules all work to protect God's presence among His people. It reads as a plan for how Israel should build and keep the house where God would set His name.",
+        "Many of its rules agree with positions found in other scrolls, especially the Halakhic Letter and the Damascus Document, such as stricter purity laws for the temple city and limits on marriage. Its festival dates seem to assume the 364-day calendar known from Jubilees and other scrolls. Scholars debate whether the scroll was written by the Qumran community itself or came from an earlier, related priestly circle whose work the community copied and kept.",
+        "The law of the king may reflect the politics of the Hasmonean rulers, who combined the roles of king and high priest in the second and first centuries BC. Its demands that the king consult priests, avoid foreign wives and wealth, and defend the land carefully are often read as a quiet answer to those rulers, though the scroll never names anyone."
+      ]
+    }
+  ],
+  "keyPassages": [
+    {
+      "chapter": 29,
+      "verses": "3-6",
+      "title": "I will dwell with them forever",
+      "why": "The festival calendar ends with God promising to accept Israel's offerings, to be their God and dwell with them for ever, and to fill the sanctuary with His glory until the day when He creates His own sanctuary. It is the theological heart of the scroll and links it to the covenant with Jacob at Bethel."
+    },
+    {
+      "chapter": 39,
+      "verses": "5-9",
+      "title": "Gates named for the tribes",
+      "why": "The middle court has twelve gates bearing the names of the sons of Israel, three on each side, with Levi among them. The passage also requires the half shekel before a man of twenty and older may enter. It shows how the whole people was built into the plan of the temple."
+    },
+    {
+      "chapter": 45,
+      "verses": "7-12",
+      "title": "The city where God dwells",
+      "why": "Here the scroll extends temple purity to the whole city of the sanctuary, because God dwells in its midst. The rules for who must wait outside and for how long are stricter than those in the Torah, and they help explain how seriously purity was taken in the period."
+    },
+    {
+      "chapter": 47,
+      "verses": "3-10",
+      "title": "Everything in it shall be pure",
+      "why": "The holy city is to be pure in every detail, down to the skins in which food is carried into it. The passage shows the scroll's conviction that the place God chooses for His name must be protected from every kind of impurity."
+    },
+    {
+      "chapter": 56,
+      "verses": "7-13",
+      "title": "The law of the king",
+      "why": "The scroll takes up Deuteronomy 17 on the king, in God's own voice: he must be an Israelite, must not multiply horses, wives or wealth, and must have a copy of the law written for him. It introduces the scroll's long expansion of royal law in the following columns."
+    },
+    {
+      "chapter": 57,
+      "verses": "4-11",
+      "title": "Guarded and counselled",
+      "why": "The king is to have twelve thousand chosen men, a council of twelve princes, twelve priests and twelve Levites, and one wife from his father's house for life. These additions go well beyond Deuteronomy and show what the author thought a faithful king should be."
+    },
+    {
+      "chapter": 59,
+      "verses": "7-10",
+      "title": "Return and restoration",
+      "why": "After describing exile as the result of breaking the covenant, God promises that when Israel returns with all its heart He will save and redeem them. The same passage sets the king's future on his obedience, in words close to the promises to David and Solomon."
+    },
+    {
+      "chapter": 64,
+      "verses": "5-8",
+      "title": "Hanged on the tree",
+      "why": "The scroll applies Deuteronomy 21:22-23 to a traitor who betrays his people to a foreign nation, and says that those hanged on the tree are cursed by God and by men. It is often discussed alongside Paul's use of the same verse in Galatians 3:13."
+    }
+  ],
+  "bibleConnections": [
+    {
+      "ref": "Deuteronomy 17:14-20",
+      "note": "Columns 56 to 59 begin from this law of the king. The scroll keeps its rules on horses, wives, wealth and a written copy of the law, then adds a bodyguard, a council of priests and Levites, rules for war, and blessings and curses for the king's line."
+    },
+    {
+      "ref": "Deuteronomy 21:22-23",
+      "note": "The Torah says a hanged man must be buried the same day, “for he that is hanged is accursed of God.” The scroll applies this to traitors and reads it as “cursed by God and by men” (64:8). Paul quotes the verse of Jesus in Galatians 3:13, and Acts 5:30 and 10:39 speak of Jesus hanged on a tree; the scroll shows the verse was being discussed in that period, without any link to those events."
+    },
+    {
+      "ref": "Ezekiel 48:30-35",
+      "note": "Ezekiel's vision of the city has twelve gates named after the tribes, three on each side. The Temple Scroll gives its middle and outer courts the same arrangement (39:8; 40:13), though its order of names differs. Revelation 21:12-13 describes the New Jerusalem with twelve gates bearing the names of the twelve tribes."
+    },
+    {
+      "ref": "Exodus 25:10-40",
+      "note": "Columns 7 to 9 follow the instructions for the ark's mercy seat and cherubim, the table of showbread and the golden lampstand, often word for word. Much of what survives in those columns is restored from these verses."
+    },
+    {
+      "ref": "Leviticus 16:7-22",
+      "note": "Columns 25 to 27 retell the Day of Atonement: the high priest's bull, the two goats, the lot for the LORD and the lot for Azazel, and the goat sent into the wilderness. Hebrews 9:7 refers to the same yearly entry of the high priest with blood."
+    },
+    {
+      "ref": "Revelation 21:3",
+      "note": "John hears that “the tabernacle of God is with men, and he will dwell with them.” The Temple Scroll's promise in 29:5-6, that God will dwell with Israel for ever and create His sanctuary, uses the same language of God's dwelling, which runs back to Leviticus 26:11-12 and Ezekiel 37:26-27."
+    },
+    {
+      "ref": "Mark 10:6-9",
+      "note": "Jesus grounds marriage in creation and the joining of two into one flesh. The Temple Scroll (57:9-11) requires the king to take only one wife for as long as she lives, and the Damascus Document argues against taking a second wife from Genesis 1:27. These texts show marriage law was a live question in the period."
+    },
+    {
+      "ref": "Deuteronomy 19:15",
+      "note": "The law requires two or three witnesses. The scroll repeats this (61) and applies it to the traitor who is hanged (64:6). Jesus and Paul both cite the same rule in Matthew 18:16 and 2 Corinthians 13:1."
+    },
+    {
+      "ref": "Numbers 19:11-22",
+      "note": "Columns 49 and 50 expand this law of uncleanness from the dead, adding detail about houses, food, vessels and the open field, and requiring that the house itself be cleansed. They show how this Torah passage was applied in daily life."
+    }
+  ],
+  "uncertain": [
+    "When the work was composed is debated: proposals range from the fifth century BC to the first century BC, with most scholars favoring the second century BC.",
+    "Scholars disagree on whether the scroll was written by the Qumran community or came from an earlier priestly circle whose work the community preserved.",
+    "It is not clear whether the author meant his temple to be built in his own day or saw it as the ideal for a future age, before God creates His own sanctuary.",
+    "Some festivals, such as the festivals of new wine, new oil and wood, are reconstructed from damaged columns, and their exact dates and rites are partly uncertain.",
+    "The scroll's sources are debated: it may combine several earlier documents, such as a temple plan, a festival calendar and the law of the king, that once circulated separately.",
+    "The opening columns are so damaged that we do not know exactly how the scroll began or how it introduced itself."
+  ],
+  "questions": [
+    "Why might the author have written these laws in God's own voice rather than as Moses' teaching or as commentary? What effect does that have on the reader?",
+    "The scroll pictures a temple far larger and more carefully guarded than any built in Jerusalem. What does that say about how the author thought of God's presence?",
+    "Column 29 looks ahead to a day when God Himself will create His sanctuary. How does that hope compare with other biblical promises of God dwelling with His people?",
+    "Many of the purity rules extend from the temple to the whole holy city. What do you think motivated this concern, and how does it help you read purity laws in the Bible?",
+    "What do the scroll's additions to the law of the king (a council, a bodyguard, one wife, limits on wealth) suggest about the dangers the author saw in power?",
+    "The twelve gates are named after the sons of Jacob, with Levi included. Why might the author have wanted every tribe written into the temple itself?",
+    "Reading Deuteronomy 21:22-23 in the scroll and in Galatians 3:13, what does each writer draw from the same verse?",
+    "Which passages of the books of Moses did you recognize most easily while reading the scroll, and what did the scroll's changes make you notice about the original?"
+  ],
+  "chapterNotes": {
+    "1": "The first column of 11Q19 has not survived, so this chapter holds only a placeholder note. We do not know how the scroll introduced itself.",
+    "2": "The earliest surviving words. Restored largely from Exodus 34:10-16, this column has God warning Israel not to make a covenant with the peoples of the land and to destroy their altars, pillars and images.",
+    "3": "A badly broken column that begins the temple instructions: a house on which God will set His name, built with silver, gold, bronze, iron and hewn stone, and vessels of pure gold, including the mercy seat. Only scattered phrases survive.",
+    "4": "Fragmentary measurements of the temple building itself: walls, courses of masonry, the porch and the holy place. Most numbers are lost or uncertain.",
+    "5": "More building measurements, with an upper storey, roof beams, four gates and doors overlaid with gold. The column is very damaged.",
+    "6": "A short, broken column that largely repeats the measurements of column 5, perhaps for a related structure. Little can be read with confidence.",
+    "7": "Instructions for the mercy seat and the two cherubim, restored from Exodus 25:17-20, with scraps about tablets and measurements before them.",
+    "8": "The table of showbread and the twelve loaves set in two rows, much of it restored from Exodus 25 and Leviticus 24. Only a few words are on the scroll itself.",
+    "9": "The golden lampstand with its branches, cups and flowers, following Exodus 25:31-40. The scroll's wording about its weight in talents differs slightly from Exodus.",
+    "10": "A fragmentary column about a gate, pillars and woven work in blue, purple and scarlet, perhaps a veil or screen. The sense of several phrases is unclear.",
+    "11": "A broken list of the occasions for offerings: Sabbaths, new moons, Unleavened Bread, the waving of the sheaf, firstfruits of wheat, the festival of fresh oil and Booths. It previews the calendar that follows.",
+    "12": "The altar, built of whole stones, with fragments of its measurements and its libation bowls. Lines 1 to 7 of this column are lost.",
+    "13": "After a few words on the altar's gate, the scroll begins its calendar of offerings with the daily burnt offering of two lambs, following Numbers 28.",
+    "14": "Offerings for the beginnings of the months, from Numbers 28, and the special new year offering on the first day of the first month.",
+    "15": "The start of a seven-day ordination of the priests, with a ram and a basket of bread for each day. The scroll seems to treat this as a yearly festival in the first month.",
+    "16": "The ordination continues: blood placed on the right ear, thumb and toe, as in Leviticus 8, and rules for the high priest, who is holy all his days. The fat portions are burned on the altar.",
+    "17": "The end of the ordination days, with rejoicing because atonement has been made. Then the Passover on the fourteenth of the first month, eaten in the temple courts by men twenty and older, and the seven days of Unleavened Bread.",
+    "18": "The waving of the sheaf and the count of fifty days to the Feast of Weeks, with its offerings. The day is a holy convocation and its goat makes atonement for the people.",
+    "19": "The Feast of Weeks, with the new bread of firstfruits waved by the priests. A new count of fifty days begins toward the festival of new wine.",
+    "20": "The sacrifices for the festival of new wine, the fat portions burned on the altar, and a grain offering, with a reminder to add salt to every offering.",
+    "21": "The priests' and Levites' share at the festival of new wine, and the people drinking new wine before the LORD in order of rank, from the leaders down to all the people. Then a further count of fifty days leads to the festival of new oil.",
+    "22": "The festival of new oil: offerings for the whole congregation, portions for priests and Levites, and the people anointing themselves with the new oil.",
+    "23": "Probably the start of the wood offering festival, in which the tribes bring wood for the altar. The high priest's procedure with the burnt offerings is described.",
+    "24": "The wood offering festival continues, with the tribes bringing their burnt offerings over several days and careful directions on cutting and burning the animals.",
+    "25": "The first day of the seventh month, a day of trumpet blasts, and the opening of the Day of Atonement, with the high priest's bull for himself.",
+    "26": "The heart of the Day of Atonement: the lots for the LORD and for Azazel, the blood of the goat brought into the sanctuary, and the confession over the goat sent into the wilderness, following Leviticus 16.",
+    "27": "The Day of Atonement concludes with burnt offerings and the promise that Israel will be forgiven; it is a once-a-year memorial with no work. The Feast of Booths begins at the end of the column.",
+    "28": "Offerings for the first days of the Feast of Booths, with the numbers of bulls, rams and lambs drawn from Numbers 29.",
+    "29": "The calendar closes, and God promises to accept Israel's offerings, be their God and dwell with them for ever, filling His sanctuary with glory until the day He creates it Himself, as He covenanted with Jacob at Bethel.",
+    "30": "The temple plan resumes with the stairway house north of the temple, a square building with a winding stair leading to the roof.",
+    "31": "The stairway house, overlaid with gold, gives access to the upper storey of the temple. The column then begins the house of the laver.",
+    "32": "The house of the laver, with recesses in its walls where the priests lay their garments, and a channel that carries the used water down into the ground. No one may touch that water, because it is mixed with blood from the offerings.",
+    "33": "The priests change garments so as not to make the people holy with the holy garments. East of the laver house stands a house for the altar vessels.",
+    "34": "The slaughtering area north of the altar, with pillars, rings and wheels to hold the animals, and the procedure for slaughtering the bulls, collecting the blood and cutting the carcass.",
+    "35": "Only priests in the proper garments may enter the holiest areas, on pain of death. The column also describes a colonnade for the sin and guilt offerings, kept separate from the others.",
+    "36": "The inner court: its gates, their width and height, the thickness of the walls and the chambers in the gates.",
+    "37": "Inside the inner court: seats and tables for the priests, places to eat the peace offerings, and kitchens at the corners. The column runs straight on into the next.",
+    "38": "More places for eating in the inner court, then the beginning of the middle court, set apart from the inner court so that sacred portions are not mixed.",
+    "39": "The middle court: entry for men of Israel twenty years and older once they have paid the half shekel, and twelve gates named for the sons of Israel. The distances between the gates are listed.",
+    "40": "The third, outer court, for the daughters of Israel and for sojourners, with twelve great gates, three on each side, named for the tribes. Its side length is mostly restored, but it was well over a thousand cubits.",
+    "41": "The distances between the gates of the outer court, side by side round the square, with the measurements of the gates themselves.",
+    "42": "Storerooms and chambers along the outer walls in three storeys, with stairwells and booths on the roof for the Feast of Booths.",
+    "43": "Tithes of the harvest to be eaten at the festivals and not on working days. Those who live more than three days' journey away may sell their produce and buy food at the temple, as in Deuteronomy 14.",
+    "44": "The chambers of the outer court are assigned: those near the gate of Levi to the sons of Aaron and the Levites, the rest to each tribe in turn.",
+    "45": "The changing of the priestly divisions, then strict rules for entering the sanctuary and its city after a night emission, marital relations or a discharge. The blind, the corpse-impure and those with skin afflictions must stay out.",
+    "46": "No unclean bird may fly over the sanctuary. A terrace with twelve steps surrounds the outer court, a hundred-cubit barrier separates the sanctuary from the city, and latrines and places for the unclean are set outside the city.",
+    "47": "The city of the sanctuary is to be pure in everything, down to the skins in which food is carried into it. Only skins of animals offered at the temple may be brought in.",
+    "48": "Which winged creatures may be eaten, following Leviticus 11, then laws against mourning rites that cut the body, on burial places, and separate areas in every city for the unclean.",
+    "49": "When someone dies in a house, the house and everything in it are unclean for seven days. The column spells out the cleansing of the house, its vessels and the people in it.",
+    "50": "Corpse impurity in the open field, the case of a woman carrying a dead child, and the uncleanness of creeping things, following Numbers 19 and Leviticus 11.",
+    "51": "The end of the laws on unclean animals, then the scroll begins following Deuteronomy: judges are warned against bribes, and Israel against worship at other sites.",
+    "52": "Bans on Asherah poles and pillars, rules for blemished and pregnant animals and the firstborn, and the requirement that clean animals near the sanctuary be offered there rather than slaughtered for food.",
+    "53": "Ordinary slaughter far from the sanctuary, pouring out the blood, and the keeping of vows and oaths, including the vows of a daughter in her father's house.",
+    "54": "The vows of a wife, a widow and a divorced woman, then the false prophet whose sign comes true, and the warning against a close relative who entices to idolatry.",
+    "55": "The town that has been led into idolatry and the individual idolater, both following Deuteronomy 13 and 17, with careful investigation and witnesses required.",
+    "56": "The high court at the place God chooses, whose rulings must be followed, and the opening of the law of the king from Deuteronomy 17.",
+    "57": "The law of the king, much expanded: a census, an army under commanders, a bodyguard of twelve thousand, a council of thirty-six, and one wife from his father's house for life.",
+    "58": "How the king calls up the army for defense and for war, the division of the spoil, and the rule that he must not go out to war without consulting the high priest and the Urim and Thummim.",
+    "59": "Curses of exile for breaking the covenant and the promise of restoration when Israel returns. The king's line will last if he obeys and be cut off if he strays.",
+    "60": "The dues owed to priests and Levites, the Levite who comes from his town to serve at the sanctuary, and a ban on divination and consulting the dead.",
+    "61": "The false prophet and how to recognize him, the rule of two or three witnesses, the punishment for a false witness, and the start of the laws of war.",
+    "62": "Men exempt from battle, the offer of peace to a besieged city, and the ban on the seven nations of Canaan, following Deuteronomy 20.",
+    "63": "The rite of the heifer for an unsolved murder, with the priests' role stressed, and the law of the captive woman, who may not touch the pure food for seven years.",
+    "64": "The rebellious son, the traitor hanged on the tree and buried the same day, and the duty to return a neighbor's lost animal.",
+    "65": "Letting the mother bird go from the nest, building a parapet on a new roof, and the case of a husband who falsely accuses his bride.",
+    "66": "Laws on the betrothed woman in the city and in the field, the seduced virgin, and forbidden marriages within the family. The text breaks off mid-list."
+  }
+}

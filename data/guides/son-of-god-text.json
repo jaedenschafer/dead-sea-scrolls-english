@@ -1,0 +1,82 @@
+{
+ "slug": "son-of-god-text",
+ "title": "Son of God Text",
+ "summary": "A small Aramaic fragment from Qumran, written decades before Jesus, in which a figure is called \u201cson of God\u201d and \u201cson of the Most High\u201d and an everlasting kingdom is promised. Its wording is strikingly close to the angel's words to Mary in Luke 1, and scholars still debate who the figure is.",
+ "facts": [
+  {"label": "Found", "value": "Qumran Cave 4, 1952"},
+  {"label": "Written", "value": "Copied in the late first century BC; the work itself may be somewhat older"},
+  {"label": "Language", "value": "Aramaic"},
+  {"label": "Copies", "value": "One (4Q246)"},
+  {"label": "Condition", "value": "One fragment: column 2 complete, column 1 missing the left half of every line"}
+ ],
+ "sections": [
+  {
+   "id": "what-it-is",
+   "title": "What it is",
+   "paragraphs": [
+    "The Son of God Text, also called the Aramaic Apocalypse, is a fragment of a vision and its interpretation. Someone falls down before a king's throne and explains the king's vision: distress and slaughter are coming, the kings of Assyria and Egypt appear, and then a figure arises who will be great over the earth.",
+    "The second column opens with the line that made the fragment famous: \u201cHe will be called son of God, and they will call him son of the Most High\u201d (Son of God Text 2:1). A time of nations trampling one another follows, until the people of God arise, the sword ceases, and an everlasting kingdom begins.",
+    "The setting recalls the book of Daniel, where Daniel stands before a king and interprets his dreams, and where God's kingdom finally replaces the kingdoms of the earth. The text was not obviously written by the Qumran community; like many Aramaic works found there, it may have come from the wider Jewish world and been read and kept by the community."
+   ]
+  },
+  {
+   "id": "discovery",
+   "title": "Discovery and manuscripts",
+   "paragraphs": [
+    "The fragment was found in Cave 4 at Qumran. Its handwriting is dated to the last decades of the first century BC. Only one fragment survives, holding parts of two columns.",
+    "The second column is complete from top to bottom, but the first has lost the left half of every line, so each verse of our chapter 1 breaks off mid-sentence. Scholars knew of the key line for many years before the full text appeared in print in the early 1990s, and it drew wide attention once it appeared because of its closeness to Luke's Gospel."
+   ]
+  },
+  {
+   "id": "contents",
+   "title": "What it says",
+   "paragraphs": [
+    "Column 1 begins after a scene has already started: something \u201csettled upon him; he fell before the throne\u201d (1:1). The speaker addresses a king, mentions wrath, the king's years and his vision, then foretells distress on the earth and great slaughter in the cities. The kings of Assyria and Egypt are named, and the column ends with someone who \u201cwill be great over the earth\u201d and will be called by a great name.",
+    "Column 2 continues: he will be called son of God and son of the Most High. Then comes a reign compared to shooting stars, brief and violent, when people trample people and city tramples city, \u201cuntil the people of God arises, and all rest from the sword\u201d (2:4).",
+    "The rest of the column describes an everlasting kingdom. Its ways are in truth, it judges the earth in truth, the sword ceases, and the cities bow down. \u201cThe great God is his strength\u201d, giving the peoples into his hand, and his dominion is an everlasting dominion (2:5-10). Because the Aramaic often says only \u201che\u201d and \u201chis\u201d, it is not always clear whether these lines speak of the people of God or of the figure called son of God."
+   ]
+  },
+  {
+   "id": "world",
+   "title": "Its world",
+   "paragraphs": [
+    "The text belongs to the same world as the book of Daniel, which also speaks in Aramaic of kings and visions, of four kingdoms, and of a kingdom of God's people that will never pass away. The mention of Assyria and Egypt may be coded language for the great powers of the writer's day, such as the Seleucid kings in Syria and the Ptolemies in Egypt.",
+    "In the ancient world, kings were sometimes given divine titles. The Seleucid king Antiochus IV, who persecuted the Jews in the 160s BC, called himself \u201cGod Manifest\u201d on his coins. That is why some scholars think the \u201cson of God\u201d here is a proud ruler claiming honors that belong to God, while others read him as a coming royal deliverer like the one promised to David's line, whom God would call His son."
+   ]
+  }
+ ],
+ "keyPassages": [
+  {"chapter": 1, "verses": "1-3", "title": "Before the king's throne", "why": "A seer falls before a king and begins to interpret his vision, much as Daniel does before Nebuchadnezzar. Though half of every line is lost, the scene tells us the whole text is an interpretation of a royal vision."},
+  {"chapter": 1, "verses": "7-9", "title": "One who will be great", "why": "The first column ends by introducing a figure who will be great over the earth and served by all. These broken lines lead directly into the famous titles at the top of column 2."},
+  {"chapter": 2, "verses": "1", "title": "Son of God, son of the Most High", "why": "This line is the reason the fragment is famous. It shows that the titles \u201cson of God\u201d and \u201cson of the Most High\u201d were used in Aramaic in Judea before the time of Jesus."},
+  {"chapter": 2, "verses": "4-10", "title": "An everlasting kingdom", "why": "After a time of violence, the people of God arise and the sword ceases. The language of an everlasting kingdom and dominion closely follows Daniel 7."}
+ ],
+ "bibleConnections": [
+  {"ref": "Luke 1:32-35", "note": "The angel tells Mary that her son \u201cshall be called the Son of the Highest\u201d, that \u201cof his kingdom there shall be no end\u201d, and that he \u201cshall be called the Son of God.\u201d The Son of God Text uses the same three ideas in a similar order, which shows that this language was already at home in Jewish hope before the Gospels."},
+  {"ref": "Daniel 7:14, 27", "note": "Daniel speaks of a dominion that is \u201can everlasting dominion\u201d and a kingdom given to \u201cthe people of the saints of the most High.\u201d The fragment's closing lines echo this wording closely."},
+  {"ref": "Daniel 2:44", "note": "God will set up a kingdom that shall never be destroyed and will break the earlier kingdoms in pieces. The fragment shares this pattern of passing empires followed by a lasting kingdom."},
+  {"ref": "2 Samuel 7:12-16; Psalm 2:7", "note": "God promises David an heir whose throne will last forever, saying \u201cI will be his father, and he shall be my son\u201d, and the Psalm says to the king, \u201cThou art my Son.\u201d These are the Old Testament roots of calling a royal figure God's son."},
+  {"ref": "Isaiah 2:4", "note": "The nations \u201cshall beat their swords into plowshares\u201d and learn war no more. The fragment's promise that the sword will cease from the earth shares this hope."},
+  {"ref": "2 Thessalonians 2:3-4", "note": "Paul describes a coming figure who exalts himself above God. If the fragment's \u201cson of God\u201d is a proud ruler, as some scholars think, this passage offers a contrasting parallel."}
+ ],
+ "uncertain": [
+  "The central question is who is called \u201cson of God\u201d: a coming royal deliverer, a hostile king who claims divine titles, or a figure standing for Israel as a whole.",
+  "In 2:5-10 the word \u201chis\u201d could refer either to the people of God or to the figure of 2:1, and the Aramaic does not settle it.",
+  "Because the left half of column 1 is lost, we do not know who falls before the throne or whose vision is being explained.",
+  "Whether \u201cAssyria\u201d and \u201cEgypt\u201d mean the ancient empires or stand for later kingdoms is not known.",
+  "It is uncertain whether the text was written within the Qumran community or brought there from elsewhere."
+ ],
+ "questions": [
+  "What does the fragment add to our understanding of the words the angel speaks to Mary in Luke 1?",
+  "Why might Jews living under foreign rule have cherished the hope of an everlasting kingdom?",
+  "How does the setting of a seer before a king's throne compare with Daniel 2 and Daniel 4?",
+  "The same titles could belong to a true deliverer or be claimed by a proud ruler. What makes the difference between the two?",
+  "What does it mean that \u201call rest from the sword\u201d only when \u201cthe people of God arises\u201d?",
+  "How do 2 Samuel 7 and Psalm 2 help explain why a king might be called God's son?",
+  "Why do you think so small a fragment has drawn so much attention?"
+ ],
+ "chapterNotes": {
+  "1": "The first column of the fragment, with the left half of every line broken away, so each verse stops mid-sentence. A seer falls before a king's throne, speaks of wrath and of the king's vision, foretells distress and slaughter, names the kings of Assyria and Egypt, and introduces one who will be great over the earth.",
+  "2": "The second column survives whole, top to bottom. It opens with the titles \u201cson of God\u201d and \u201cson of the Most High\u201d, describes a brief and violent reign, and then the rising of the people of God, the end of the sword and an everlasting kingdom. The last line breaks off at \u201cthe depths of\u201d, and the text continued on a column now lost."
+ }
+}

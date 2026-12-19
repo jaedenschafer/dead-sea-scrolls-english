@@ -1,0 +1,284 @@
+{
+ "slug": "genesis-apocryphon",
+ "generated": "2026-12-19",
+ "gaps": {
+  "2:12": [
+   {
+    "gap": 1,
+    "en": "Why is",
+    "he": "למא",
+    "basis": "conjecture",
+    "confidence": "medium",
+    "note": "Bitenosh’s next words are a question, so a “why” is needed here."
+   }
+  ],
+  "2:14": [
+   {
+    "gap": 1,
+    "en": "and asked him to go to",
+    "he": "ובעית מנה די יהך על",
+    "basis": "parallel",
+    "ref": "1 Enoch 106:7",
+    "confidence": "medium",
+    "note": "In 1 Enoch 106:7 Lamech likewise begs Methuselah to go to Enoch and learn the truth from him."
+   }
+  ],
+  "2:15": [
+   {
+    "gap": 1,
+    "en": "and with the angels",
+    "he": "ועם מלאכיא",
+    "basis": "parallel",
+    "ref": "1 Enoch 106:7",
+    "confidence": "low",
+    "note": "1 Enoch 106:7 says Enoch’s dwelling is with the angels; the scroll seems to make the same point."
+   }
+  ],
+  "3:2": [
+   {
+    "gap": 2,
+    "en": "some from heaven transgressed the word of the Lord",
+    "he": "עברו מן שמיא על מאמר מרה",
+    "basis": "parallel",
+    "ref": "1 Enoch 106:13",
+    "confidence": "low",
+    "note": "Enoch says the same about the days of Jared in 1 Enoch 106:13. Only the first words of a longer gap."
+   }
+  ],
+  "3:4": [
+   {
+    "gap": 1,
+    "en": "There will be great destruction",
+    "he": "ויהוה אבדן רב",
+    "basis": "parallel",
+    "ref": "1 Enoch 106:15",
+    "confidence": "low",
+    "note": "In 1 Enoch 106:15 Enoch foretells great destruction over the whole earth."
+   }
+  ],
+  "5:5": [
+   {
+    "gap": 1,
+    "en": "of him",
+    "he": "מנה",
+    "basis": "parallel",
+    "ref": "1 Enoch 106:4",
+    "confidence": "low",
+    "note": "In 1 Enoch 106:4 Lamech is afraid of the newborn child."
+   }
+  ],
+  "5:8": [
+   {
+    "gap": 1,
+    "en": "that this child is truly his son",
+    "he": "די עולימא דן בקושט ברה הוא",
+    "basis": "parallel",
+    "ref": "1 Enoch 106:18",
+    "confidence": "low",
+    "note": "In 1 Enoch 106:18 Enoch sends this same message to Lamech. Only the first words of a longer gap."
+   }
+  ],
+  "5:16": [
+   {
+    "gap": 1,
+    "en": "the words of Enoch his father",
+    "he": "למלי חנוך אבוהי",
+    "basis": "parallel",
+    "ref": "1 Enoch 107:3",
+    "confidence": "low",
+    "note": "1 Enoch 107:3 says Methuselah heard the words of his father Enoch and then went back to Lamech."
+   }
+  ],
+  "11:8": [
+   {
+    "gap": 2,
+    "en": "the Lord",
+    "he": "מרה",
+    "basis": "formula",
+    "ref": "col. 7:7; col. 12:17",
+    "confidence": "medium",
+    "note": "The scroll calls God “the Lord of heaven” elsewhere (our 7:5 and 12:12)."
+   }
+  ],
+  "11:9": [
+   {
+    "gap": 1,
+    "en": "Be fruitful and multiply, and fill",
+    "he": "פרו ורבו ומלאו את",
+    "basis": "bible",
+    "ref": "Genesis 9:1",
+    "confidence": "medium",
+    "note": "God’s words to Noah here follow Genesis 9:1."
+   },
+   {
+    "gap": 2,
+    "en": "seas",
+    "he": "ימיהא",
+    "basis": "formula",
+    "ref": "col. 7:1",
+    "confidence": "medium",
+    "note": "The scroll pairs the seas with the mountains in the same way at col. 7:1."
+   }
+  ],
+  "11:10": [
+   {
+    "gap": 1,
+    "en": "will be upon every beast of the earth",
+    "he": "יהיה על כל חית הארץ",
+    "basis": "bible",
+    "ref": "Genesis 9:2",
+    "confidence": "low",
+    "note": "Genesis 9:2 says the fear and dread of Noah’s family will be on every beast of the earth."
+   }
+  ],
+  "12:1": [
+   {
+    "gap": 1,
+    "en": "He set his bow",
+    "he": "קשתי נתתי",
+    "basis": "bible",
+    "ref": "Genesis 9:13",
+    "confidence": "low",
+    "note": "In Genesis 9:13 God sets his bow in the cloud as a sign of the covenant."
+   }
+  ],
+  "12:4": [
+   {
+    "gap": 1,
+    "en": "to them",
+    "he": "להם",
+    "basis": "bible",
+    "ref": "Genesis 10:1",
+    "confidence": "medium",
+    "note": "The scroll is following Genesis 10:1: sons were born to them after the flood."
+   }
+  ],
+  "19:1": [
+   {
+    "gap": 1,
+    "en": "I built an altar there",
+    "he": "ויבן שם מזבח",
+    "basis": "bible",
+    "ref": "Genesis 12:8",
+    "confidence": "medium",
+    "note": "In Genesis 12:8 Abram builds an altar and calls on the name of the LORD."
+   }
+  ],
+  "19:5": [
+   {
+    "gap": 1,
+    "en": "to sojourn there",
+    "he": "לגור שם",
+    "basis": "bible",
+    "ref": "Genesis 12:10",
+    "confidence": "low",
+    "note": "Genesis 12:10 says Abram went down to Egypt to sojourn there because of the famine."
+   }
+  ],
+  "19:15": [
+   {
+    "gap": 1,
+    "en": "that you must show me",
+    "he": "אשר תעשי עמדי",
+    "basis": "bible",
+    "ref": "Genesis 20:13",
+    "confidence": "medium",
+    "note": "Abram’s words echo Genesis 20:13, where he asks Sarah for this same kindness."
+   },
+   {
+    "gap": 2,
+    "en": "we come to, say",
+    "he": "נבוא שמה אמרי",
+    "basis": "bible",
+    "ref": "Genesis 20:13",
+    "confidence": "medium",
+    "note": "Genesis 20:13: “in every place to which we come, say of me, ‘He is my brother.’”"
+   }
+  ],
+  "19:19": [
+   {
+    "gap": 4,
+    "en": "one",
+    "he": "אנש",
+    "basis": "conjecture",
+    "confidence": "medium",
+    "note": "The sentence needs a subject: no one was to see her."
+   }
+  ],
+  "19:20": [
+   {
+    "gap": 1,
+    "en": "there came",
+    "he": "אתו",
+    "basis": "conjecture",
+    "confidence": "medium",
+    "note": "A verb of coming is needed before “three men.”"
+   }
+  ],
+  "20:35": [
+   {
+    "gap": 1,
+    "en": "known",
+    "he": "ידעהא",
+    "basis": "conjecture",
+    "confidence": "medium",
+    "note": "The king swears he had not slept with her; compare 20:22, where he could not come near her."
+   }
+  ],
+  "20:37": [
+   {
+    "gap": 1,
+    "en": "send me away",
+    "he": "וישלחו אתו",
+    "basis": "bible",
+    "ref": "Genesis 12:20",
+    "confidence": "low",
+    "note": "In Genesis 12:20 Pharaoh’s men send Abram away from Egypt."
+   }
+  ],
+  "21:35": [
+   {
+    "gap": 1,
+    "en": "and those who were left fled to the hill country.",
+    "he": "והנשארים הרה נסו",
+    "basis": "bible",
+    "ref": "Genesis 14:10",
+    "confidence": "low",
+    "note": "The battle story follows Genesis 14:10, which ends this way."
+   }
+  ],
+  "21:36": [
+   {
+    "gap": 1,
+    "en": "and all their food, and went their way.",
+    "he": "ואת כל אכלם וילכו",
+    "basis": "bible",
+    "ref": "Genesis 14:11",
+    "confidence": "low",
+    "note": "Genesis 14:11 says the kings took the goods and food of Sodom and Gomorrah and went their way."
+   }
+  ],
+  "22:29": [
+   {
+    "gap": 1,
+    "en": "Meshek",
+    "he": "משק",
+    "basis": "bible",
+    "ref": "Genesis 15:2",
+    "confidence": "low",
+    "note": "Genesis 15:2 calls Eliezer the “ben-meshek” (heir) of Abram’s house; the scroll may turn this into a father’s name."
+   }
+  ],
+  "22:30": [
+   {
+    "gap": 1,
+    "en": "from your own body; he will inherit from you.",
+    "he": "ממעיך הוא יירשך",
+    "basis": "bible",
+    "ref": "Genesis 15:4",
+    "confidence": "medium",
+    "note": "God’s answer follows Genesis 15:4. The scroll breaks off here."
+   }
+  ]
+ }
+}

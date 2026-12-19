@@ -1,0 +1,869 @@
+{
+ "slug": "temple-scroll",
+ "generated": "2026-12-19",
+ "gaps": {
+  "2:1": [
+   {
+    "gap": 1,
+    "en": "And all the people among whom you are shall see the work of the LORD,",
+    "he": "וראה כל העם אשר אתה בקרבו את מעשה יהוה",
+    "basis": "bible",
+    "ref": "Exod 34:10",
+    "confidence": "medium",
+    "note": "The scroll is reworking Exodus 34:10 here. Only the last words of a longer gap."
+   }
+  ],
+  "3:15": [
+   {
+    "gap": 2,
+    "en": "The laver and its stand",
+    "he": "הכיור וכנו",
+    "basis": "bible",
+    "ref": "Exod 30:18",
+    "confidence": "low",
+    "note": "Exodus 30:18 pairs the bronze laver with its bronze stand."
+   }
+  ],
+  "7:9": [
+   {
+    "gap": 1,
+    "en": "upward",
+    "he": "למעלה",
+    "basis": "bible",
+    "ref": "Exod 25:20",
+    "confidence": "medium",
+    "note": "Exodus 25:20 says the cherubim spread their wings upward."
+   }
+  ],
+  "9:3": [
+   {
+    "gap": 1,
+    "en": "cups shaped like almond blossoms on one branch, a knob",
+    "he": "גבעים משקדים בקנה האחד כפתר",
+    "basis": "bible",
+    "ref": "Exod 25:33",
+    "confidence": "high",
+    "note": "The scroll follows Exodus 25:33 on the lampstand."
+   },
+   {
+    "gap": 2,
+    "en": "and three cups shaped like almond blossoms on the other branch, a knob and flower",
+    "he": "ושלשה גבעים משקדים בקנה האחד כפתר ופרח",
+    "basis": "bible",
+    "ref": "Exod 25:33",
+    "confidence": "high",
+    "note": "The scroll follows Exodus 25:33 on the lampstand."
+   }
+  ],
+  "9:4": [
+   {
+    "gap": 1,
+    "en": "So it shall be for the six branches that go out from the lampstand; and on the lampstand itself four cups shaped like almond blossoms, and the knobs:",
+    "he": "כן לששת הקנים היצאים מן המנרה ובמנרה ארבעה גבעים משקדים כפתריה",
+    "basis": "bible",
+    "ref": "Exod 25:33-35",
+    "confidence": "medium",
+    "note": "The scroll follows Exodus 25:33-35. Only part of a longer gap."
+   }
+  ],
+  "9:7": [
+   {
+    "gap": 1,
+    "en": "And you shall make its seven lamps and its trays",
+    "he": "ועשית את נרתיה שבעה ומחתתיה",
+    "basis": "bible",
+    "ref": "Exod 25:37-38",
+    "confidence": "medium",
+    "note": "Exodus 25:37-38 lists the lamps, tongs and trays of pure gold."
+   }
+  ],
+  "9:8": [
+   {
+    "gap": 1,
+    "en": "Toward the front of it",
+    "he": "אל מול פני המנורה",
+    "basis": "bible",
+    "ref": "Num 8:2",
+    "confidence": "medium",
+    "note": "Numbers 8:2 says the lamps give light toward the front of the lampstand."
+   }
+  ],
+  "9:9": [
+   {
+    "gap": 1,
+    "en": "the lampstand opposite",
+    "he": "את המנרה נכח",
+    "basis": "bible",
+    "ref": "Exod 26:35",
+    "confidence": "medium",
+    "note": "Exodus 26:35 places the lampstand opposite the table."
+   }
+  ],
+  "11:2": [
+   {
+    "gap": 2,
+    "en": "the months",
+    "he": "החודשים",
+    "basis": "formula",
+    "ref": "col. 14:7",
+    "confidence": "medium",
+    "note": "The scroll speaks of the beginnings of the months in column 14."
+   }
+  ],
+  "14:2": [
+   {
+    "gap": 1,
+    "en": "two young bulls, one ram, seven male lambs a year old without blemish,",
+    "he": "פרים בני בקר שנים ואיל אחד כבשים בני שנה שבעה תמימם",
+    "basis": "bible",
+    "ref": "Num 28:11",
+    "confidence": "high",
+    "note": "The scroll follows the new-moon offering in Numbers 28:11."
+   }
+  ],
+  "14:3": [
+   {
+    "gap": 2,
+    "en": "a burnt offering of",
+    "he": "עלה",
+    "basis": "bible",
+    "ref": "Num 28:13",
+    "confidence": "low",
+    "note": "Numbers 28:13 calls this a burnt offering with a pleasing aroma."
+   }
+  ],
+  "14:4": [
+   {
+    "gap": 1,
+    "en": "the beginning of months, the first for you among the months",
+    "he": "ראש חדשים ראשון הוא לכם לחדשי",
+    "basis": "bible",
+    "ref": "Exod 12:2",
+    "confidence": "medium",
+    "note": "The scroll echoes Exodus 12:2, which calls this month the first of the year."
+   }
+  ],
+  "14:5": [
+   {
+    "gap": 1,
+    "en": "And you shall offer one male goat as a sin offering;",
+    "he": "ושעיר עזים אחד חטאת",
+    "basis": "bible",
+    "ref": "Num 28:22",
+    "confidence": "medium",
+    "note": "Numbers 28-29 add one male goat as a sin offering to make atonement."
+   }
+  ],
+  "14:6": [
+   {
+    "gap": 1,
+    "en": "And you shall offer a burnt offering: one young bull,",
+    "he": "ועשיתם עלה פר בן בקר אחד",
+    "basis": "bible",
+    "ref": "Num 29:2",
+    "confidence": "medium",
+    "note": "The list follows Numbers 29:2: one bull, one ram, seven lambs."
+   }
+  ],
+  "14:8": [
+   {
+    "gap": 1,
+    "en": "half a hin, a pleasing aroma to the LORD; and",
+    "he": "חצי ההין ריח ניחח ליהוה",
+    "basis": "bible",
+    "ref": "Num 28:14",
+    "confidence": "medium",
+    "note": "Numbers 28:14 gives half a hin of wine for each bull."
+   },
+   {
+    "gap": 2,
+    "en": "as a food offering, a pleasing aroma to the LORD",
+    "he": "אשה ריח ניחח ליהוה",
+    "basis": "bible",
+    "ref": "Num 28:13",
+    "confidence": "low",
+    "note": "Numbers 28 closes each offering with this phrase."
+   }
+  ],
+  "14:9": [
+   {
+    "gap": 1,
+    "en": "And a tenth of fine flour as a",
+    "he": "ועשרן סלת",
+    "basis": "bible",
+    "ref": "Num 28:13",
+    "confidence": "medium",
+    "note": "Numbers 28:13 gives a tenth of fine flour for each lamb."
+   }
+  ],
+  "15:6": [
+   {
+    "gap": 1,
+    "en": "And from the basket of unleavened bread they shall take one unleavened loaf and",
+    "he": "ומסל המצות יקחו חלת מצה אחת",
+    "basis": "bible",
+    "ref": "Lev 8:26",
+    "confidence": "medium",
+    "note": "The ordination rite follows Leviticus 8:26."
+   }
+  ],
+  "15:7": [
+   {
+    "gap": 1,
+    "en": "And they shall wave",
+    "he": "והניפו",
+    "basis": "bible",
+    "ref": "Lev 8:27",
+    "confidence": "medium",
+    "note": "In Leviticus 8:27 the offerings are waved before the LORD."
+   }
+  ],
+  "15:8": [
+   {
+    "gap": 1,
+    "en": "And they shall burn it all on the altar on top of",
+    "he": "ויקטירו המזבחה על",
+    "basis": "bible",
+    "ref": "Lev 8:28",
+    "confidence": "medium",
+    "note": "In Leviticus 8:28 these portions are burned on the altar on top of the burnt offering."
+   }
+  ],
+  "15:9": [
+   {
+    "gap": 1,
+    "en": "and he shall offer",
+    "he": "ויקריב",
+    "basis": "conjecture",
+    "confidence": "low",
+    "note": "The next words name the bulls he offers."
+   }
+  ],
+  "15:10": [
+   {
+    "gap": 1,
+    "en": "He shall offer the one for the priests",
+    "he": "יקריב את אשר לכוהנים",
+    "basis": "formula",
+    "ref": "col. 16:10-11",
+    "confidence": "low",
+    "note": "Column 16 calls the second bull the one for the people, so the first is for the priests."
+   }
+  ],
+  "16:2": [
+   {
+    "gap": 1,
+    "en": "And they shall slaughter it and take some of its blood,",
+    "he": "וישחטו ויקחו מדמו",
+    "basis": "bible",
+    "ref": "Lev 8:23",
+    "confidence": "medium",
+    "note": "The rite follows Leviticus 8:23, where blood is put on the right ear, thumb and toe."
+   }
+  ],
+  "16:4": [
+   {
+    "gap": 1,
+    "en": "He shall not go in to any dead person; even for his father or his mother",
+    "he": "ועל כל נפשת מת לא יבא לאביו ולאמו לא",
+    "basis": "bible",
+    "ref": "Lev 21:11",
+    "confidence": "high",
+    "note": "The scroll is quoting the rule for the high priest in Leviticus 21:11."
+   }
+  ],
+  "16:7": [
+   {
+    "gap": 1,
+    "en": "And the flesh of the bull",
+    "he": "ואת בשר הפר",
+    "basis": "bible",
+    "ref": "Lev 4:11",
+    "confidence": "medium",
+    "note": "Leviticus 4:11-12 has the bull's flesh, skin and dung burned outside the camp."
+   }
+  ],
+  "18:3": [
+   {
+    "gap": 1,
+    "en": "to make atonement for them;",
+    "he": "לכפר עליהם",
+    "basis": "bible",
+    "ref": "Num 29:5",
+    "confidence": "medium",
+    "note": "Numbers 29:5 gives the goat as a sin offering to make atonement."
+   }
+  ],
+  "18:8": [
+   {
+    "gap": 1,
+    "en": "And the heads of the",
+    "he": "ראשי",
+    "basis": "conjecture",
+    "confidence": "low",
+    "note": "Numbers 30:2 speaks of the heads of the tribes; a likely fit."
+   }
+  ],
+  "20:5": [
+   {
+    "gap": 1,
+    "en": "And their fat",
+    "he": "ואת חלבמה",
+    "basis": "formula",
+    "ref": "col. 22:6",
+    "confidence": "medium",
+    "note": "Column 22 uses the same words: and their fat they shall burn on the altar."
+   },
+   {
+    "gap": 2,
+    "en": "the fat that covers the entrails,",
+    "he": "את החלב המכסה את הקרב",
+    "basis": "bible",
+    "ref": "Lev 3:3",
+    "confidence": "medium",
+    "note": "Leviticus 3:3 lists the fat that covers the entrails first."
+   }
+  ],
+  "20:8": [
+   {
+    "gap": 1,
+    "en": "and the sun shall not go down on it",
+    "he": "ולא תבוא עליו השמש",
+    "basis": "bible",
+    "ref": "Deut 24:15",
+    "confidence": "medium",
+    "note": "The wording matches Deuteronomy 24:15."
+   }
+  ],
+  "22:1": [
+   {
+    "gap": 2,
+    "en": "the LORD",
+    "he": "יהוה",
+    "basis": "formula",
+    "ref": "col. 21:6",
+    "confidence": "medium",
+    "note": "The phrase before the LORD runs through these columns."
+   },
+   {
+    "gap": 3,
+    "en": "of fine flour, three tenths mixed with oil,",
+    "he": "שלשה עשרנים סלת בלולה בשמן",
+    "basis": "bible",
+    "ref": "Num 28:12",
+    "confidence": "medium",
+    "note": "Numbers 28:12 gives three tenths of flour mixed with oil for a bull."
+   }
+  ],
+  "22:6": [
+   {
+    "gap": 2,
+    "en": "an offering by fire,",
+    "he": "אשה",
+    "basis": "formula",
+    "ref": "col. 20:5",
+    "confidence": "medium",
+    "note": "Column 20 has the same phrase: an offering by fire, a pleasing odor."
+   }
+  ],
+  "23:7": [
+   {
+    "gap": 1,
+    "en": "for every",
+    "he": "לכול",
+    "basis": "formula",
+    "ref": "col. 22:8",
+    "confidence": "medium",
+    "note": "Column 22 says the same: for each and every tribe."
+   }
+  ],
+  "24:6": [
+   {
+    "gap": 1,
+    "en": "And so they shall do",
+    "he": "וכן יעשו",
+    "basis": "conjecture",
+    "confidence": "low",
+    "note": "The verse goes on to list each bull, ram and lamb."
+   }
+  ],
+  "25:3": [
+   {
+    "gap": 2,
+    "en": "on the first of the month you shall have a sabbath rest,",
+    "he": "באחד לחדש יהיה לכם שבתון",
+    "basis": "bible",
+    "ref": "Lev 23:24",
+    "confidence": "high",
+    "note": "The scroll is following Leviticus 23:24."
+   }
+  ],
+  "25:4": [
+   {
+    "gap": 1,
+    "en": "You shall offer a burnt offering, a pleasing aroma",
+    "he": "ועשיתם עלה לריח ניחח",
+    "basis": "bible",
+    "ref": "Num 29:2",
+    "confidence": "medium",
+    "note": "The scroll follows Numbers 29:2 for this day."
+   },
+   {
+    "gap": 2,
+    "en": "unblemished, and one male goat as a sin offering,",
+    "he": "תמימם ושעיר עזים אחד חטאת",
+    "basis": "bible",
+    "ref": "Num 29:2,5",
+    "confidence": "high",
+    "note": "Numbers 29:2-5 lists these animals for the first of the seventh month."
+   },
+   {
+    "gap": 3,
+    "en": "besides",
+    "he": "מלבד",
+    "basis": "bible",
+    "ref": "Num 29:6",
+    "confidence": "medium",
+    "note": "Numbers 29:6 says these are besides the new-moon and daily offerings."
+   }
+  ],
+  "25:5": [
+   {
+    "gap": 2,
+    "en": "in all your dwellings",
+    "he": "בכל משבתיכם",
+    "basis": "bible",
+    "ref": "Lev 23:31",
+    "confidence": "medium",
+    "note": "Leviticus 23 ends its festival rules with this phrase."
+   }
+  ],
+  "28:1": [
+   {
+    "gap": 1,
+    "en": "And you shall offer",
+    "he": "והקרבתם",
+    "basis": "bible",
+    "ref": "Num 29:13",
+    "confidence": "low",
+    "note": "Numbers 29:13 begins the offerings of the Festival of Booths this way."
+   },
+   {
+    "gap": 2,
+    "en": "You shall keep a festival to the LORD seven days, and you shall offer them",
+    "he": "וחגתם חג ליהוה שבעת ימים והקרבתם",
+    "basis": "bible",
+    "ref": "Num 29:12-13",
+    "confidence": "medium",
+    "note": "The scroll follows Numbers 29:12-13 on the Festival of Booths."
+   }
+  ],
+  "28:2": [
+   {
+    "gap": 1,
+    "en": "and for the goat, besides the",
+    "he": "ולשעיר מלבד",
+    "basis": "bible",
+    "ref": "Num 29:16",
+    "confidence": "medium",
+    "note": "Numbers 29:16 adds that these are besides the continual burnt offering."
+   },
+   {
+    "gap": 2,
+    "en": "burnt offering",
+    "he": "עלת",
+    "basis": "bible",
+    "ref": "Num 29:16",
+    "confidence": "high",
+    "note": "Numbers 29:16 speaks of the continual burnt offering."
+   },
+   {
+    "gap": 3,
+    "en": "and its drink offering",
+    "he": "ונסכה",
+    "basis": "bible",
+    "ref": "Num 29:16",
+    "confidence": "medium",
+    "note": "Numbers 29:16 adds its grain offering and its drink offering."
+   }
+  ],
+  "29:1": [
+   {
+    "gap": 1,
+    "en": "On the eighth day you shall have a solemn assembly; you shall do no laborious",
+    "he": "ביום השמיני עצרת תהיה לכם כל מלאכת עבדה לא",
+    "basis": "bible",
+    "ref": "Num 29:35",
+    "confidence": "medium",
+    "note": "The scroll follows Numbers 29:35 on the eighth day."
+   },
+   {
+    "gap": 2,
+    "en": "on it.",
+    "he": "בו",
+    "basis": "bible",
+    "ref": "Num 29:35",
+    "confidence": "medium",
+    "note": "The rest of the rule in Numbers 29:35."
+   },
+   {
+    "gap": 3,
+    "en": "You shall offer a burnt offering, an offering by fire, a pleasing aroma to the LORD: one bull, one ram, lambs,",
+    "he": "והקרבתם עלה אשה ריח ניחח ליהוה פר אחד איל אחד כבשים",
+    "basis": "bible",
+    "ref": "Num 29:36",
+    "confidence": "high",
+    "note": "Numbers 29:36 lists one bull, one ram and seven lambs."
+   },
+   {
+    "gap": 4,
+    "en": "and one male goat as a sin offering, and their grain offering",
+    "he": "ושעיר חטאת אחד ומנחתם",
+    "basis": "bible",
+    "ref": "Num 29:38",
+    "confidence": "medium",
+    "note": "Numbers 29:37-38 adds the goat and the grain and drink offerings."
+   }
+  ],
+  "29:2": [
+   {
+    "gap": 1,
+    "en": "for the bull, for the ram, for the lambs, and for the goat, according to their ordinance",
+    "he": "כמשפטמה לפר לאיל ולכבשים ולשעיר",
+    "basis": "formula",
+    "ref": "col. 25:9",
+    "confidence": "medium",
+    "note": "Column 25 uses this same phrase."
+   }
+  ],
+  "29:3": [
+   {
+    "gap": 1,
+    "en": "you shall offer to the LORD at your appointed festivals, besides your vow offerings and your freewill offerings,",
+    "he": "תעשו ליהוה במועדיכם לבד מנדריכם ונדבתיכם",
+    "basis": "bible",
+    "ref": "Num 29:39",
+    "confidence": "high",
+    "note": "The scroll is quoting Numbers 29:39."
+   },
+   {
+    "gap": 2,
+    "en": "and for your peace offerings",
+    "he": "ולשלמיכם",
+    "basis": "bible",
+    "ref": "Num 29:39",
+    "confidence": "high",
+    "note": "Numbers 29:39 ends with the peace offerings."
+   }
+  ],
+  "35:5": [
+   {
+    "gap": 2,
+    "en": "holy",
+    "he": "הקודש",
+    "basis": "formula",
+    "ref": "col. 33:6",
+    "confidence": "medium",
+    "note": "The scroll speaks of the holy garments in column 33."
+   },
+   {
+    "gap": 3,
+    "en": "in which",
+    "he": "אשר בהם",
+    "basis": "conjecture",
+    "confidence": "low",
+    "note": "The garments are the ones in which the priest was ordained."
+   }
+  ],
+  "36:2": [
+   {
+    "gap": 4,
+    "en": "cubits",
+    "he": "באמה",
+    "basis": "formula",
+    "ref": "col. 36:5",
+    "confidence": "high",
+    "note": "Every measurement in this column is given in cubits."
+   }
+  ],
+  "37:5": [
+   {
+    "gap": 1,
+    "en": "inner court",
+    "he": "חצר הפנימית",
+    "basis": "formula",
+    "ref": "col. 36:9",
+    "confidence": "low",
+    "note": "A trace of the word court survives; the inner court is named in column 36."
+   }
+  ],
+  "38:4": [
+   {
+    "gap": 3,
+    "en": "fresh oil",
+    "he": "יצהר",
+    "basis": "formula",
+    "ref": "col. 43:3",
+    "confidence": "medium",
+    "note": "The scroll pairs grain, new wine and fresh oil as firstfruits."
+   }
+  ],
+  "38:8": [
+   {
+    "gap": 1,
+    "en": "the inner court",
+    "he": "חצר הפנימית",
+    "basis": "formula",
+    "ref": "col. 36:9",
+    "confidence": "medium",
+    "note": "A trace of the word inner survives; the inner court is named in column 36."
+   }
+  ],
+  "39:6": [
+   {
+    "gap": 1,
+    "en": "and gives a ransom for",
+    "he": "ונתנו איש כפר נפשו",
+    "basis": "bible",
+    "ref": "Exod 30:12-13",
+    "confidence": "high",
+    "note": "The scroll follows Exodus 30:12-13 on the half-shekel ransom for one's life."
+   }
+  ],
+  "39:8": [
+   {
+    "gap": 1,
+    "en": "The names",
+    "he": "שמות",
+    "basis": "conjecture",
+    "confidence": "medium",
+    "note": "The verse goes on to list the names of the tribes for each gate."
+   }
+  ],
+  "40:5": [
+   {
+    "gap": 3,
+    "en": "to them in the third generation",
+    "he": "להם דור שלישי",
+    "basis": "bible",
+    "ref": "Deut 23:9",
+    "confidence": "medium",
+    "note": "Deuteronomy 23:8-9 lets children born in the third generation enter."
+   }
+  ],
+  "40:6": [
+   {
+    "gap": 3,
+    "en": "hundred",
+    "he": "מאות",
+    "basis": "conjecture",
+    "confidence": "medium",
+    "note": "The number one thousand six hundred is the likely reading."
+   }
+  ],
+  "40:12": [
+   {
+    "gap": 1,
+    "en": "the measure",
+    "he": "מדה",
+    "basis": "formula",
+    "ref": "col. 39:9",
+    "confidence": "medium",
+    "note": "Column 39 uses the same phrase: between gate and gate is the measure."
+   }
+  ],
+  "42:3": [
+   {
+    "gap": 1,
+    "en": "eigh",
+    "he": "שמונה",
+    "basis": "formula",
+    "ref": "col. 42:3",
+    "confidence": "medium",
+    "note": "The same verse gives eighteen chambers, so eighteen storerooms is likely."
+   }
+  ],
+  "46:1": [
+   {
+    "gap": 2,
+    "en": "belonging to",
+    "he": "אשר",
+    "basis": "conjecture",
+    "confidence": "low",
+    "note": "The gates belong to the outer court."
+   }
+  ],
+  "46:2": [
+   {
+    "gap": 1,
+    "en": "unclean bird shall",
+    "he": "עוף טמא",
+    "basis": "formula",
+    "ref": "col. 46:1",
+    "confidence": "medium",
+    "note": "The previous verse forbids unclean birds over the sanctuary."
+   }
+  ],
+  "47:3": [
+   {
+    "gap": 1,
+    "en": "in its midst",
+    "he": "בתוכה",
+    "basis": "formula",
+    "ref": "col. 47:6",
+    "confidence": "medium",
+    "note": "Later in the column the scroll speaks of the city in whose midst God makes his name dwell."
+   }
+  ],
+  "48:1": [
+   {
+    "gap": 1,
+    "en": "The stork and the heron",
+    "he": "החסידה והאנפה",
+    "basis": "bible",
+    "ref": "Deut 14:18",
+    "confidence": "high",
+    "note": "The scroll is quoting the list of unclean birds in Deuteronomy 14:18. Only the last words of a longer gap."
+   }
+  ],
+  "48:2": [
+   {
+    "gap": 1,
+    "en": "These of the",
+    "he": "את אלה מ",
+    "basis": "bible",
+    "ref": "Lev 11:21",
+    "confidence": "medium",
+    "note": "The scroll follows Leviticus 11:21-22 on the insects that may be eaten."
+   },
+   {
+    "gap": 2,
+    "en": "swarming things",
+    "he": "שרץ",
+    "basis": "bible",
+    "ref": "Lev 11:21",
+    "confidence": "high",
+    "note": "Leviticus 11:21 speaks of winged swarming things."
+   }
+  ],
+  "49:2": [
+   {
+    "gap": 1,
+    "en": "And you shall shut",
+    "he": "והסגרתם",
+    "basis": "bible",
+    "ref": "Lev 14:38",
+    "confidence": "medium",
+    "note": "Leviticus 14:38 has the house shut up for seven days."
+   }
+  ],
+  "49:3": [
+   {
+    "gap": 1,
+    "en": "with the blood of the bird and with the running water",
+    "he": "בדם הצפור ובמים החיים",
+    "basis": "bible",
+    "ref": "Lev 14:52",
+    "confidence": "low",
+    "note": "Leviticus 14:52 cleanses a house with these, cedar, hyssop and scarlet."
+   }
+  ],
+  "53:1": [
+   {
+    "gap": 1,
+    "en": "When I enlarge your territory, as I have promised you, and you say, ‘Let me eat meat,’ because",
+    "he": "כי ארחיב את גבולך כאשר דברתי לך ואמרת אכלה בשר כי",
+    "basis": "bible",
+    "ref": "Deut 12:20",
+    "confidence": "high",
+    "note": "The scroll is quoting Deuteronomy 12:20, with God speaking in the first person."
+   }
+  ],
+  "55:1": [
+   {
+    "gap": 1,
+    "en": "And all Israel shall hear and fear, and never again do any such evil thing as this among you.",
+    "he": "וכל ישראל ישמעו ויראון ולא יוספו לעשות כדבר הרע הזה בקרבך",
+    "basis": "bible",
+    "ref": "Deut 13:12",
+    "confidence": "medium",
+    "note": "The scroll follows Deuteronomy 13. Only the last words of a longer gap."
+   }
+  ],
+  "57:2": [
+   {
+    "gap": 2,
+    "en": "they shall take a census of",
+    "he": "ישאו את ראש",
+    "basis": "bible",
+    "ref": "Num 1:2-3",
+    "confidence": "low",
+    "note": "Numbers 1:2-3 counts the men from twenty years old and upward."
+   }
+  ],
+  "61:1": [
+   {
+    "gap": 1,
+    "en": "But the prophet who presumes",
+    "he": "אך הנביא אשר יזיד",
+    "basis": "bible",
+    "ref": "Deut 18:20",
+    "confidence": "high",
+    "note": "The scroll is quoting Deuteronomy 18:20."
+   }
+  ],
+  "62:1": [
+   {
+    "gap": 1,
+    "en": "And who is the man who has betrothed a wife and has not taken her? Let him go and return to",
+    "he": "ומי האיש אשר ארש אשה ולא לקחה ילך וישב ל",
+    "basis": "bible",
+    "ref": "Deut 20:7",
+    "confidence": "high",
+    "note": "The scroll is quoting Deuteronomy 20:7."
+   },
+   {
+    "gap": 2,
+    "en": "lest he die in the battle and another man take her",
+    "he": "פן ימות במלחמה ואיש אחר יקחנה",
+    "basis": "bible",
+    "ref": "Deut 20:7",
+    "confidence": "high",
+    "note": "The scroll is quoting Deuteronomy 20:7."
+   }
+  ],
+  "63:1": [
+   {
+    "gap": 1,
+    "en": "a heifer that has not",
+    "he": "עגלת בקר אשר לא",
+    "basis": "bible",
+    "ref": "Deut 21:3",
+    "confidence": "high",
+    "note": "The scroll is quoting Deuteronomy 21:3."
+   }
+  ],
+  "65:9": [
+   {
+    "gap": 1,
+    "en": "she shall be a wife; he may not divorce her all his days",
+    "he": "תהיה לאשה לא יוכל לשלחה כל ימיו",
+    "basis": "bible",
+    "ref": "Deut 22:19",
+    "confidence": "high",
+    "note": "The scroll is quoting Deuteronomy 22:19."
+   }
+  ],
+  "66:1": [
+   {
+    "gap": 1,
+    "en": "Then you shall bring them both out to the gate of",
+    "he": "והוצאתם את שניהם אל שער",
+    "basis": "bible",
+    "ref": "Deut 22:24",
+    "confidence": "high",
+    "note": "The scroll is quoting Deuteronomy 22:24."
+   }
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "slug": "testimonia",
+ "title": "Testimonia",
+ "summary": "A single sheet from Qumran that strings together four passages from the books of Moses and Joshua about a coming prophet, a star and scepter, a faithful priest, and a cursed builder. It shows how some Jews before Jesus gathered Scripture passages around the hope of figures God would raise up, the same passages New Testament writers also turned to.",
+ "facts": [
+  {"label": "Found", "value": "Qumran Cave 4, 1952"},
+  {"label": "Written", "value": "Copied in the early first century BC (about 100-75 BC)"},
+  {"label": "Language", "value": "Hebrew"},
+  {"label": "Copies", "value": "One (4Q175)"},
+  {"label": "Condition", "value": "Nearly complete; only the lower lines are damaged"}
+ ],
+ "sections": [
+  {
+   "id": "what-it-is",
+   "title": "What it is",
+   "paragraphs": [
+    "The Testimonia is a short anthology. Instead of explaining one book of the Bible line by line, its compiler chose four passages from different places and set them one after another on a single page. Three of them look forward to someone God would raise up: a prophet like Moses, a star and a scepter out of Israel, and a faithful priest from the tribe of Levi. The fourth is a curse on anyone who rebuilds Jericho, followed by a brief comment applying that curse to wicked men of the writer's own day.",
+    "The name Testimonia comes from a later habit. Early Christian writers also gathered collections of proof texts, called testimonia, around the hope of a Messiah. When this page was found, scholars saw that a Jewish compiler had done something similar a century or more before the New Testament was written.",
+    "There is no title, no introduction and almost no commentary. The arrangement itself is the message: put these passages side by side, and they describe what the compiler expected God to do."
+   ]
+  },
+  {
+   "id": "discovery",
+   "title": "Discovery and manuscripts",
+   "paragraphs": [
+    "The sheet came out of Cave 4 at Qumran, the cave that held the largest share of the Dead Sea Scrolls. Unlike most of what was found there, it is not a scrap of a longer scroll but a complete single page, small enough to hold in the hand, with the text written in one column.",
+    "The handwriting is usually dated to the early first century BC. Many scholars think it is the same hand that copied the main manuscript of the Community Rule from Cave 1, which would tie the page closely to the Qumran community's own scribes.",
+    "The scribe did not write out the divine name. Where the Hebrew text of Scripture has God's name, the page has four dots instead, a reverent practice found in some other scrolls. Our translation renders it as \u201cthe LORD\u201d."
+   ]
+  },
+  {
+   "id": "contents",
+   "title": "What it says",
+   "paragraphs": [
+    "The first passage joins two sayings from Deuteronomy as if they were one speech. God approves what Israel said at Sinai and wishes they would always have such a heart (Deuteronomy 5:28-29), then promises a prophet like Moses who will speak God's words, warning that whoever will not listen will answer for it (Deuteronomy 18:18-19). The same joining of these two passages is found in the Samaritan form of Exodus 20, so the compiler may have known a text that already read them together.",
+    "The second passage is Balaam's oracle from Numbers 24:15-17: \u201cA star shall come out of Jacob, and a scepter shall rise out of Israel\u201d (Testimonia 1:6). Among Jews of this period the star and scepter were widely read as a royal deliverer.",
+    "The third is Moses's blessing of Levi from Deuteronomy 33:8-11, which gives the priestly tribe the Urim and Thummim, the teaching of God's law, and the offering of incense and sacrifice. In this sequence it points to a faithful priest.",
+    "The last passage is Joshua's curse on the man who rebuilds Jericho (Joshua 6:26). Here the compiler adds his own words: a \u201cman of Belial\u201d is about to arise who, with another, will rebuild a city and make it \u201ca stronghold of wickedness\u201d, shedding blood in Jerusalem (Testimonia 1:12-14). The hope of three faithful figures thus ends with a warning about a false builder."
+   ]
+  },
+  {
+   "id": "world",
+   "title": "Its world",
+   "paragraphs": [
+    "The Qumran community expected more than one figure at the end of the age. The Community Rule speaks of rules to be kept \u201cuntil the coming of the prophet and the anointed ones of Aaron and Israel\u201d (Community Rule 9:7). The Testimonia lines up neatly with that hope: a prophet like Moses, a royal star and scepter, and a priest of Levi.",
+    "The cursed builder at the end probably reflects the politics of the Hasmonean rulers, the priest-kings who governed Judea in the second and first centuries BC and who carried out building works around Jericho and Jerusalem. The same comment on Joshua's curse also appears in another Qumran work, the Apocryphon of Joshua (4Q379), so the Testimonia may be quoting an existing interpretation rather than composing a new one."
+   ]
+  }
+ ],
+ "keyPassages": [
+  {"chapter": 1, "verses": "3-4", "title": "A prophet like Moses", "why": "God promises to raise up a prophet from among Israel and to put His words in his mouth. Placed first, this promise sets the tone for the whole page and shows that the hope of a prophet like Moses was alive well before the New Testament."},
+  {"chapter": 1, "verses": "5-6", "title": "A star out of Jacob", "why": "Balaam's oracle of the star and scepter was one of the most widely read royal hopes in this period. Its place here, between the prophet and the priest, suggests the compiler read it as a promise of a coming king."},
+  {"chapter": 1, "verses": "7-10", "title": "The blessing of Levi", "why": "Moses's blessing of the priestly tribe speaks of teaching God's law and offering incense and burnt offerings on His altar. In this setting it represents a faithful priest, the third figure in the community's hope."},
+  {"chapter": 1, "verses": "11-14", "title": "The cursed builder", "why": "The only commentary on the page applies Joshua's ancient curse to a \u201cman of Belial\u201d of the writer's own time. It shows how the community read Scripture as speaking directly to the events and rulers around them."}
+ ],
+ "bibleConnections": [
+  {"ref": "Deuteronomy 18:15-19", "note": "The source of the first quotation. Moses tells Israel that God will raise up a prophet like him, and that the people must listen to that prophet."},
+  {"ref": "Acts 3:22-23", "note": "Peter quotes the same promise of a prophet like Moses and applies it to Jesus. The Testimonia shows that this passage was already being read as a promise about a figure still to come."},
+  {"ref": "John 1:21; John 6:14", "note": "People ask John the Baptist whether he is \u201cthat prophet\u201d, and after the feeding of the five thousand the crowd says Jesus is \u201cthat prophet that should come into the world.\u201d Both reflect the same expectation the Testimonia preserves."},
+  {"ref": "Numbers 24:17", "note": "The source of Balaam's oracle. In the KJV: \u201cthere shall come a Star out of Jacob, and a Sceptre shall rise out of Israel.\u201d"},
+  {"ref": "Matthew 2:2; Revelation 22:16", "note": "The wise men follow a star to the newborn King of the Jews, and in Revelation Jesus calls Himself \u201cthe bright and morning star.\u201d These passages share the image of a royal star with Numbers 24 as quoted in the Testimonia, though neither quotes Balaam directly."},
+  {"ref": "Deuteronomy 33:8-11", "note": "The source of the blessing of Levi. The Testimonia's wording differs in small ways from the standard Hebrew text, a reminder that more than one form of the biblical text circulated at this time."},
+  {"ref": "Joshua 6:26; 1 Kings 16:34", "note": "Joshua curses whoever rebuilds Jericho, and 1 Kings records that the curse fell on Hiel of Bethel in the days of Ahab. The Testimonia applies the same curse to a builder of its own era."}
+ ],
+ "uncertain": [
+  "Who the \u201cman of Belial\u201d is: proposals include the Hasmonean rulers Jonathan, Simon and John Hyrcanus, and the evidence does not settle the question.",
+  "The words after \u201cAnd\u201d in 1:13 are lost; editors often restore \u201chis son\u201d, which would point to a ruler and his successor.",
+  "Whether the three passages describe three separate figures, or whether the compiler meant them less precisely, is debated.",
+  "Some words in Balaam's oracle (1:5) and Levi's blessing (1:8-9) differ from the standard Hebrew text, and it is not certain whether these are scribal changes or a different text the scribe was copying.",
+  "Why the page was written is unknown: it may have been a study aid, a collection for teaching, or notes for another work."
+ ],
+ "questions": [
+  "Why do you think the compiler placed the promise of a prophet like Moses first?",
+  "What does the hope for a prophet, a king and a priest tell us about what this community believed God would restore?",
+  "How do the New Testament writers use the promise of Deuteronomy 18 when they speak about Jesus?",
+  "Balaam was an outsider and not an Israelite prophet. Why might his words about a star have been treasured anyway?",
+  "The page ends with a warning about a false builder. Why might it matter to read promises and warnings side by side?",
+  "What is gained, and what might be lost, when passages from different books are gathered into a single list?",
+  "How does seeing this pre-Christian collection change the way you read the Old Testament quotations in the Gospels and Acts?"
+ ],
+ "chapterNotes": {
+  "1": "The whole sheet: four passages copied one after another with no headings or titles. Verses 1-4 join Deuteronomy 5:28-29 to 18:18-19, verses 5-6 give Balaam's oracle, verses 7-10 give the blessing of Levi, and verses 11-14 quote Joshua's curse and apply it to a \u201cman of Belial.\u201d Only the last lines are damaged, so the bracketed gaps fall in the closing comment."
+ }
+}

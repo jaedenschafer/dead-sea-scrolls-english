@@ -1,0 +1,89 @@
+{
+ "slug": "habakkuk-pesher",
+ "title": "Habakkuk Pesher",
+ "summary": "A line-by-line commentary on the first two chapters of Habakkuk, written by the Qumran community, that reads the prophet as speaking about its own teacher, its enemies and the last days. It is one of the best-preserved scrolls and shows how one Jewish group read the very verses of Habakkuk that the New Testament also quotes.",
+ "facts": [
+  {"label": "Found", "value": "Qumran Cave 1, 1947"},
+  {"label": "Written", "value": "Copied in the late first century BC; composed somewhat earlier in the first century BC"},
+  {"label": "Language", "value": "Hebrew"},
+  {"label": "Copies", "value": "One (1QpHab)"},
+  {"label": "Condition", "value": "Thirteen columns survive; the bottom lines of most columns are lost and the first column is badly damaged"}
+ ],
+ "sections": [
+  {"id": "what-it-is", "title": "What it is", "paragraphs": [
+   "The Habakkuk Pesher is a commentary. It quotes a few words or a verse of Habakkuk, then gives its \u201cinterpretation\u201d (in Hebrew, pesher), then quotes the next piece of the prophet. It works steadily through Habakkuk 1 and 2 and stops at the end of chapter 2; the prayer of Habakkuk 3 is not commented on.",
+   "The commentator does not try to explain what Habakkuk meant for his own day, when Babylon was the threat. He assumes the prophet was speaking about the commentator\u2019s own time, which he understands to be the last generation. The Chaldeans of Habakkuk become the Kittim, a foreign power sweeping over the world, and the wicked and righteous of the prophet become figures in the community\u2019s own story.",
+   "Those figures are the Teacher of Righteousness, the community\u2019s revered priestly teacher; the Wicked Priest, a ruler in Jerusalem who persecuted him; and the Man of the Lie (also called the Spouter of the Lie), a rival teacher who led others away. None of them is named, which is part of why the scroll has been studied so closely."
+  ]},
+  {"id": "discovery", "title": "Discovery and manuscripts", "paragraphs": [
+   "The scroll was one of the first seven found in Cave 1 near Qumran in 1947, and it was among the first to be published. It is a single leather scroll in a careful hand, and it is complete enough that whole columns can be read with few gaps except at the bottom edges.",
+   "No other copy is known. Because the handwriting dates to the later first century BC, the copy itself is younger than the events it alludes to, which scholars usually place in the second or early first century BC.",
+   "One small feature stands out on the page: when the scribe writes the divine name in a quotation from Habakkuk, he uses the old Hebrew script rather than the square letters of the rest of the text, a mark of reverence found in several scrolls. Our translation renders it \u201cthe LORD.\u201d",
+   "The scroll\u2019s text of Habakkuk also differs from the standard Hebrew text in a few places, and the commentary sometimes builds on those differences. At Habakkuk 2:15, for example, where the standard text has \u201clook on their nakedness,\u201d the scroll reads \u201cgaze on their festivals\u201d (Habakkuk Pesher 11:2), and the commentary then speaks of a festival."
+  ]},
+  {"id": "contents", "title": "What it says", "paragraphs": [
+   "The first columns follow Habakkuk 1. Habakkuk\u2019s cry against violence and his warning of \u201ca work in your days that you would not believe\u201d are applied to people who would not believe what the Teacher of Righteousness received \u201cfrom the mouth of God\u201d (2:1-3). Habakkuk\u2019s fierce Chaldeans become the Kittim, whose horsemen come \u201cfrom the islands of the sea,\u201d who mock kings and fortresses and who \u201coffer sacrifice to their standards\u201d (3:3-6:5).",
+   "The center of the scroll turns to Habakkuk 2:1-4. The commentator says that God told Habakkuk what would come on the last generation \u201cbut the completion of the age he did not make known to him,\u201d while the Teacher of Righteousness was given \u201call the mysteries of the words of his servants the prophets\u201d (7:1-2). The vision that seems to delay is explained as a last age that \u201cwill be prolonged,\u201d and the faithful are urged not to slacken while they wait (7:4-6). Habakkuk 2:4, \u201cthe righteous shall live by his faith,\u201d is applied to those who do the Torah, whom God will rescue \u201cbecause of their toil and their faithfulness to the Teacher of Righteousness\u201d (8:1).",
+   "The woes of Habakkuk 2 are then read against the Wicked Priest. He was \u201ccalled by the name of truth when he first arose,\u201d but grew proud and greedy when he ruled (8:4-5). He pursued the Teacher to his place of exile and appeared on the Day of Atonement to make the community stumble (11:3), and he defiled the sanctuary and robbed the poor (12:3). The scroll says he was handed over to his enemies (9:4). Alongside him, the Spouter of the Lie is charged with building \u201ca worthless city with bloodshed\u201d and a congregation founded on falsehood (10:4).",
+   "The commentary ends where Habakkuk 2 ends, with idols that cannot speak and the call to silence before the LORD in his holy temple, applied to the day when God will destroy all who serve idols (12:4-13:1)."
+  ]},
+  {"id": "world", "title": "Its world", "paragraphs": [
+   "The scroll comes from the community that produced the Community Rule and the Damascus Document, a group that withdrew from the Jerusalem priesthood of its day and saw itself as the faithful remnant of the last days. Many scholars identify this community with the Essenes described by ancient writers, though that is a view rather than a settled fact.",
+   "The Kittim are usually understood to be the Romans, who took Judea in 63 BC; the detail about sacrificing to standards fits what is known of Roman armies. The Wicked Priest is usually taken to be one of the Hasmonean high priests who ruled Judea in the second and first centuries BC, but scholars disagree about which one, and some think the title was applied to more than one man.",
+   "Above all, the scroll shows a way of reading Scripture: the prophets spoke mysteries about the end, and their meaning was opened by an inspired interpreter to the community living at that end. Bible readers will recognize the conviction that the prophets spoke beyond their own day, even though the scroll applies that conviction to its own teacher and its own conflicts."
+  ]}
+ ],
+ "keyPassages": [
+  {"chapter": 2, "verses": "1-3", "title": "Those who would not believe", "why": "Habakkuk\u2019s warning about a work no one would believe is applied to those who rejected the Teacher of Righteousness and to traitors in the last days. It also describes a priest in whose heart God put understanding to interpret all the words of the prophets, the scroll\u2019s picture of its teacher."},
+  {"chapter": 5, "verses": "4-5", "title": "The house of Absalom kept silent", "why": "Habakkuk\u2019s question about traitors who keep silent while the wicked swallow the righteous is applied to a group that did not help the Teacher when he was rebuked. It is one of the few places the scroll names a group, and no one is sure who \u201cthe house of Absalom\u201d were."},
+  {"chapter": 7, "verses": "1-6", "title": "The vision that waits", "why": "This is the heart of the scroll\u2019s method: Habakkuk wrote what was coming but did not know when the age would end, and the Teacher was given the mysteries of the prophets. It also faces a delay in the end and urges the faithful to keep serving while the last age is drawn out."},
+  {"chapter": 8, "verses": "1", "title": "The righteous shall live by faithfulness", "why": "Here the scroll interprets Habakkuk 2:4 (quoted in the damaged line at 7:8) as speaking of those who do the Torah, rescued because of their toil and their faithfulness to the Teacher. The same verse is quoted three times in the New Testament, so this is a valuable window on how it was read in the same era."},
+  {"chapter": 8, "verses": "4-5", "title": "The Wicked Priest", "why": "The scroll\u2019s fullest portrait of its great opponent: a man who began well, then grew proud, abandoned God and gathered wealth when he ruled over Israel. It is a sober picture of how power and wealth can turn a leader."},
+  {"chapter": 11, "verses": "2-5", "title": "Pursued on the Day of Atonement", "why": "The Wicked Priest came to the Teacher\u2019s place of exile on the Day of Atonement, the community\u2019s fast day. Since a high priest could not leave the temple on that day by the Jerusalem calendar, many take this as evidence that the community kept a different calendar."},
+  {"chapter": 12, "verses": "2-3", "title": "Lebanon, the beasts and the city", "why": "The scroll decodes Habakkuk\u2019s images one by one: Lebanon is the council of the Community, the beasts are the simple ones of Judah who keep the Torah, and the city is Jerusalem, where the sanctuary was defiled. It shows how closely the commentator read each word."}
+ ],
+ "bibleConnections": [
+  {"ref": "Acts 13:40-41", "note": "Paul, speaking in the synagogue at Pisidian Antioch, quotes Habakkuk 1:5: \u201cBehold, ye despisers, and wonder, and perish: for I work a work in your days, a work which ye shall in no wise believe.\u201d The Habakkuk Pesher applies the same verse to those who would not believe the message given to its teacher (2:1-3). Both treat the verse as a warning for their own hearers, each in its own setting."},
+  {"ref": "Romans 1:17", "note": "Paul quotes Habakkuk 2:4, \u201cThe just shall live by faith,\u201d and does so again in Galatians 3:11 and Hebrews 10:38. The pesher reads the same verse as speaking of those who do the Torah and are faithful to the Teacher of Righteousness (8:1). Comparing the two shows how much weight this one line of Habakkuk carried in the period."},
+  {"ref": "Hebrews 10:37", "note": "Hebrews draws on Habakkuk 2:3 to encourage endurance: \u201cFor yet a little while, and he that shall come will come, and will not tarry.\u201d The pesher uses the same verse to tell the faithful not to slacken while the last age is drawn out (7:5-6). Both use Habakkuk\u2019s waiting vision to strengthen people facing delay."},
+  {"ref": "1 Peter 1:10-12", "note": "Peter says the prophets \u201cinquired and searched diligently\u201d about what the Spirit in them was signifying and the time of it, and that it was revealed to them that they ministered not to themselves. The pesher similarly says God did not make known to Habakkuk the completion of the age (7:1). Both hold that the prophets spoke of things beyond their own days."},
+  {"ref": "2 Peter 3:8-9", "note": "Peter answers those troubled by delay: \u201cThe Lord is not slack concerning his promise.\u201d The pesher wrestles with the same question, saying that the last age will be prolonged and that \u201call the ages of God will come in their fixed order\u201d (7:4-6)."},
+  {"ref": "Habakkuk 2:14", "note": "\u201cFor the earth shall be filled with the knowledge of the glory of the LORD, as the waters cover the sea,\u201d close to Isaiah 11:9. The pesher keeps the image, saying that knowledge will be revealed \u201cas plentiful as the waters of the sea\u201d (10:5-11:1)."},
+  {"ref": "Habakkuk 2:15-16", "note": "In the King James Version, verse 15 speaks of looking \u201con their nakedness\u201d and verse 16 says \u201clet thy foreskin be uncovered.\u201d The scroll\u2019s text reads \u201cfestivals\u201d and \u201cstagger\u201d at these points (11:2-4), and its comment that the priest \u201cdid not circumcise the foreskin of his heart\u201d (11:5) seems to draw on both wordings. It is a good example of how the scrolls preserve slightly different forms of the biblical text."},
+  {"ref": "Deuteronomy 10:16", "note": "\u201cCircumcise therefore the foreskin of your heart\u201d (see also Jeremiah 4:4 and Romans 2:29). The pesher uses this biblical phrase for the Wicked Priest\u2019s failure (11:5), showing that the image of a circumcised heart was current in the period."},
+  {"ref": "Leviticus 16:29-31", "note": "The law of the Day of Atonement, a sabbath of rest when the people afflict their souls. The pesher calls it \u201cthe festival of rest\u201d and \u201ctheir sabbath of rest\u201d (11:3), the day on which the Wicked Priest confronted the community."}
+ ],
+ "uncertain": [
+  "The Teacher of Righteousness, the Wicked Priest and the Man of the Lie are never named, and scholars disagree about who they were.",
+  "Most think the Wicked Priest was a Hasmonean high priest, but candidates differ, and some think the title covers more than one man.",
+  "It is debated whether the Man of the Lie and the Spouter of the Lie are the same person, and whether either is the same as the Wicked Priest.",
+  "No one knows who \u201cthe house of Absalom\u201d (5:5) were.",
+  "The Kittim are usually taken to be the Romans, but the scroll never says so.",
+  "The first column is too damaged to show how the commentary began."
+ ],
+ "questions": [
+  "The scroll reads Habakkuk as speaking directly to its own generation. What are the strengths and risks of reading prophecy that way?",
+  "According to 7:1-2, Habakkuk wrote what was coming but did not know the end of the age. How does that compare with 1 Peter 1:10-12?",
+  "How does the pesher\u2019s reading of \u201cthe righteous shall live by his faith\u201d (8:1) compare with the way the verse is used in Romans 1:17 or Hebrews 10:38?",
+  "The Wicked Priest was \u201ccalled by the name of truth when he first arose\u201d (8:4). What does his story suggest about how power and wealth can change a leader?",
+  "The scroll urges the faithful not to slacken \u201cwhen the last age is drawn out for them\u201d (7:6). How do people of faith keep going when God\u2019s promises seem delayed?",
+  "Why might the community have cared so much that the Wicked Priest came to them on the Day of Atonement (11:3)?",
+  "The scroll\u2019s copy of Habakkuk differs from our Bibles in a few words. What does that tell us about how the biblical text was handed down?",
+  "What does the closing call to silence before the LORD in his holy temple (12:6-13:1) add to a commentary so full of conflict?"
+ ],
+ "chapterNotes": {
+  "1": "The opening column is badly damaged, and most of what we print is restored from Habakkuk 1:2-5. Enough survives to see the pattern of quotation and comment, and a mention of the Teacher of Righteousness in verse 7, the first in the scroll.",
+  "2": "The commentary on Habakkuk 1:5 applies the prophet\u2019s warning to three groups who would not believe the words of the Teacher of Righteousness, including traitors in the last days. Verse 3 describes the priest to whom God gave understanding to interpret the prophets. The Chaldeans of Habakkuk 1:6 are then identified as the Kittim.",
+  "3": "Habakkuk 1:6-9 is applied to the Kittim, who spread terror among the nations and come \u201cfrom the islands of the sea\u201d like an eagle. The column is well preserved except for its last lines.",
+  "4": "The commentary on Habakkuk 1:10-11 describes the rulers of the Kittim mocking kings, laughing at fortresses and coming one after another to devastate the land. The column breaks off at the start of Habakkuk 1:12.",
+  "5": "A turning point: the scroll explains that God will not destroy his people by the nations but will give judgment into the hand of his chosen ones. Then Habakkuk 1:13 is applied to the house of Absalom, who kept silent when the Teacher of Righteousness was rebuked by the Man of the Lie.",
+  "6": "The fisherman image of Habakkuk 1:14-17 is applied to the Kittim, who sacrifice to their standards and spare no one, not even little children. The column ends with Habakkuk 2:1-2, the watchman on the rampart and the command to write the vision plainly.",
+  "7": "The most quoted column of the scroll. It says Habakkuk was not told the completion of the age, that the Teacher of Righteousness was given the mysteries of the prophets, and that the last age will be prolonged beyond what the prophets said. The final verse, Habakkuk 2:4b, is lost and restored in brackets.",
+  "8": "Habakkuk 2:4 is applied to those who do the Torah and are faithful to the Teacher. Then the first woe of Habakkuk 2 introduces the Wicked Priest, who began well but grew proud and greedy when he ruled over Israel.",
+  "9": "The column describes the Wicked Priest\u2019s suffering at the hands of his enemies and says the wealth of the last priests of Jerusalem will be handed to the army of the Kittim. It ends with the woe of Habakkuk 2:9-11 on the one who builds his house by evil gain.",
+  "10": "The house built by oppression becomes a \u201chouse of judgment\u201d where God will judge the wicked with fire. Habakkuk 2:12-13 is applied to the Spouter of the Lie and his worthless city, and the column closes with the promise that the earth will be filled with the knowledge of the glory of the LORD.",
+  "11": "Here the Wicked Priest pursues the Teacher of Righteousness to his place of exile on the Day of Atonement. Habakkuk 2:16 is applied to a priest who did not circumcise the foreskin of his heart and who will drink the cup of God\u2019s fury.",
+  "12": "Habakkuk 2:17 is decoded word by word: Lebanon is the council of the Community, the beasts are the simple ones of Judah, the city is Jerusalem. The column then turns to the idols of Habakkuk 2:18-19, which will not save the nations on the day of judgment.",
+  "13": "Only the end of Habakkuk 2:20 and its short interpretation survive in our text: all the earth is to be silent before the LORD, and on the day of judgment God will destroy those who serve idols. The commentary stops here, at the end of Habakkuk 2."
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "slug": "florilegium",
+ "title": "Florilegium",
+ "summary": "A collection of Bible passages, including God\u2019s promise to David in 2 Samuel 7, Amos 9:11 and Psalms 1 and 2, explained as speaking of \u201cthe last days,\u201d a house of God and the Branch of David. Several of the same passages are quoted in the New Testament, which makes this scroll a valuable window on how they were read in the same era.",
+ "facts": [
+  {"label": "Found", "value": "Qumran Cave 4, 1952"},
+  {"label": "Written", "value": "Copied in the late first century BC"},
+  {"label": "Language", "value": "Hebrew"},
+  {"label": "Copies", "value": "One (4Q174)"},
+  {"label": "Condition", "value": "Fragmentary; one large group of joined fragments preserves most of a column, with smaller pieces besides"}
+ ],
+ "sections": [
+  {"id": "what-it-is", "title": "What it is", "paragraphs": [
+   "\u201cFlorilegium\u201d is a Latin word for a gathering of flowers, used by scholars for an anthology of quotations. This scroll strings together passages from several books of the Bible and explains each as describing \u201cthe last days.\u201d Because of that theme it is also called the Midrash on the Last Days.",
+   "Its method is close to that of the pesher commentaries: a passage is quoted and then its meaning is stated (\u201cThat is the house which\u2026\u201d, \u201cHe is the Branch of David\u2026\u201d). But instead of working through one book, it moves from 2 Samuel to Exodus to Amos to the Psalms, and draws in Isaiah, Ezekiel and Daniel along the way.",
+   "The best-preserved part reads God\u2019s promise to David as a promise of a house, meaning both a sanctuary and a dynasty, and of a royal descendant who will arise in the last days. Later fragments come from a section on the blessings of Moses in Deuteronomy 33."
+  ]},
+  {"id": "discovery", "title": "Discovery and manuscripts", "paragraphs": [
+   "The fragments were found in Cave 4 at Qumran and were among the first Cave 4 texts to be published, in the late 1950s. The handwriting is usually dated to the second half of the first century BC.",
+   "Only one copy is known. Some scholars have proposed that 4Q174 and another Cave 4 text (4Q177) are parts of the same work, since they share vocabulary and method, but this remains a proposal.",
+   "Our edition gives one section to each fragment or group of joined fragments. Many of the Bible quotations are partly restored from the biblical text, shown in brackets; the scroll\u2019s own commentary is restored only by a word or two."
+  ]},
+  {"id": "contents", "title": "What it says", "paragraphs": [
+   "The scroll begins (as it survives) with 2 Samuel 7:10-11, where God promises that the wicked will no longer afflict his people. It explains this as \u201cthe house which [\u2026] in the last days,\u201d and quotes Exodus 15:17-18: the sanctuary \u201cyour hands have established. The LORD will reign forever and ever\u201d (Florilegium 1:3). No foreigner or person of forbidden descent will enter that house, \u201cfor my holy ones are there\u201d (1:4).",
+   "Then comes a much-discussed line: God \u201csaid to build for him a sanctuary of men, in which to offer up to him, like the smoke of incense, works of the law\u201d (1:7). The phrase \u201csanctuary of men\u201d may mean a sanctuary made up of people, or a sanctuary \u201cof Adam,\u201d and some read \u201cworks of thanksgiving\u201d rather than \u201cworks of the law.\u201d",
+   "Next the scroll quotes the promise of 2 Samuel 7:11-14, \u201cI will be a father to him, and he shall be a son to me,\u201d and explains: \u201cHe is the Branch of David who will arise with the Interpreter of the Law\u201d in Zion in the last days (1:9-10). It joins this with Amos 9:11, \u201cI will raise up the booth of David that is fallen.\u201d",
+   "Psalm 1:1 is applied to those who turn aside from the way of the people, identified as the sons of Zadok and the community. Psalm 2:1-2, the nations raging \u201cagainst the LORD and against [his anointed],\u201d is applied to the nations and the chosen ones of Israel in the last days (1:16-17), and the following column speaks of \u201cthe time of refining\u201d foretold in Daniel (2:2-4). The remaining fragments include Belial\u2019s hostility to the house of Judah and parts of Moses\u2019 blessings on Levi, Benjamin and Gad."
+  ]},
+  {"id": "world", "title": "Its world", "paragraphs": [
+   "The Florilegium comes from the Qumran community, which saw itself as the faithful remnant of the last days, set apart from the temple leadership of its time. Many scholars identify the community with the Essenes, though that is a view rather than a certainty. The \u201csons of Zadok,\u201d \u201csons of light\u201d and \u201cBelial\u201d of this scroll are familiar from its other writings.",
+   "The scroll looks for two figures: the Branch of David, a royal descendant, and the Interpreter of the Law, a teacher who also appears in the Damascus Document. This pairing of a king and a teacher or priest is typical of the scrolls\u2019 hopes.",
+   "The scroll shows that the promise to David, Amos 9:11 and Psalm 2 were already being read together as words about the last days and a coming son of David. The early Christians read the same passages, and comparing the two helps a Bible reader see what was shared and what was distinct."
+  ]}
+ ],
+ "keyPassages": [
+  {"chapter": 1, "verses": "2-6", "title": "The house of the last days", "why": "The promise of rest in 2 Samuel 7 is joined to Exodus 15:17-18 and explained as a house God will establish in the last days, which no outsider will enter and no enemy will lay waste again. It shows the hope for a holy sanctuary in the coming age."},
+  {"chapter": 1, "verses": "7", "title": "A sanctuary of men", "why": "God commands a \u201csanctuary of men\u201d where works of the law rise like incense. Whether this means a community that serves as a sanctuary, or something else, is one of the most debated lines in the scrolls."},
+  {"chapter": 1, "verses": "9-11", "title": "The Branch of David", "why": "The promise \u201cI will be a father to him, and he shall be a son to me\u201d is applied to the Branch of David who will arise in the last days, linked with Amos 9:11. This is one of the clearest pre-Christian Jewish readings of 2 Samuel 7 as a promise of a coming royal figure."},
+  {"chapter": 1, "verses": "16-17", "title": "Why do the nations rage?", "why": "Psalm 2:1-2 is applied to the nations rising against the chosen ones of Israel in the last days. The same psalm is quoted in Acts 4 and elsewhere in the New Testament."},
+  {"chapter": 2, "verses": "2-4", "title": "The time of refining", "why": "The scroll describes a coming \u201ctime of refining,\u201d drawing on Daniel: the righteous will be purified and \u201cthe people who know God will stand firm.\u201d It shows the community expecting trial before deliverance."},
+  {"chapter": 5, "verses": "3-4", "title": "The blessing of Levi", "why": "Moses\u2019 blessing on Levi, with the Urim and Thummim and the duty to teach the law and offer incense, is quoted and then applied to \u201cthe man.\u201d Little of the commentary survives, but it shows the scroll\u2019s interest in the priesthood."}
+ ],
+ "bibleConnections": [
+  {"ref": "2 Samuel 7:11-14", "note": "God promises David a house and an offspring whose throne will be established forever: \u201cI will be his father, and he shall be my son.\u201d The Florilegium quotes this passage and applies it to the Branch of David of the last days (1:9-10)."},
+  {"ref": "Hebrews 1:5", "note": "Hebrews quotes Psalm 2:7 and 2 Samuel 7:14 side by side of Jesus: \u201cI will be to him a Father, and he shall be to me a Son.\u201d The Florilegium also quotes 2 Samuel 7 and Psalm 2 within a few lines of each other (1:9-16). Both read these passages together as speaking of a coming son of David."},
+  {"ref": "Acts 15:16", "note": "At the council in Jerusalem, James quotes Amos 9:11: \u201cI will build again the tabernacle of David, which is fallen down.\u201d The Florilegium quotes the same verse and says the fallen booth of David \u201cwill arise to save Israel\u201d (1:10-11). The Damascus Document also quotes it."},
+  {"ref": "Acts 4:25-26", "note": "The apostles pray with the words of Psalm 2:1-2: \u201cWhy did the heathen rage ... against the Lord, and against his Christ.\u201d The Florilegium applies the same verses to the nations rising against God\u2019s chosen ones in the last days (1:16-17)."},
+  {"ref": "Jeremiah 23:5", "note": "\u201cI will raise unto David a righteous Branch, and a King shall reign and prosper.\u201d The title \u201cBranch of David\u201d in the Florilegium (1:10) comes from this promise (see also Jeremiah 33:15 and Isaiah 11:1)."},
+  {"ref": "Exodus 15:17-18", "note": "The Song of the Sea ends: \u201cthe Sanctuary, O Lord, which thy hands have established. The LORD shall reign for ever and ever.\u201d The Florilegium quotes this to describe the house of the last days (1:3)."},
+  {"ref": "1 Corinthians 3:16", "note": "Paul tells the Corinthians, \u201cKnow ye not that ye are the temple of God?\u201d (see also 1 Peter 2:5, on spiritual sacrifices). The Florilegium\u2019s \u201csanctuary of men\u201d offering works like incense (1:7) is often compared with this language of a people as God\u2019s dwelling, though what the scroll meant is debated."},
+  {"ref": "Deuteronomy 23:2-3", "note": "The law excludes the Ammonite, the Moabite and one of illegitimate birth from the congregation of the LORD. The Florilegium applies this to the house of the last days (1:4), adding the foreigner and the sojourner, as Ezekiel 44:9 does for the sanctuary."},
+  {"ref": "Daniel 12:10", "note": "\u201cMany shall be purified, and made white, and tried; but the wicked shall do wickedly.\u201d The Florilegium joins this with Daniel 11:32, \u201cthe people that do know their God shall be strong,\u201d in its picture of the time of refining (2:4)."}
+ ],
+ "uncertain": [
+  "The meaning of \u201csanctuary of men\u201d (1:7) is debated: a sanctuary made of people, a human-built sanctuary, or a \u201csanctuary of Adam.\u201d",
+  "Some read \u201cworks of thanksgiving\u201d instead of \u201cworks of the law\u201d in 1:7, because one letter is damaged.",
+  "How the house of the last days relates to the temple in Jerusalem and to the community itself is not settled.",
+  "Whether this scroll and 4Q177 are parts of one work is a proposal, not a consensus.",
+  "Most of the commentary on Deuteronomy 33 is lost, so its interpretation of Levi, Benjamin and Gad is unknown."
+ ],
+ "questions": [
+  "The scroll reads God\u2019s promise to David as speaking of the last days. How does 2 Samuel 7 itself point beyond Solomon?",
+  "Compare the use of 2 Samuel 7:14 and Psalm 2 in the Florilegium with Hebrews 1:5. What do they share?",
+  "Amos 9:11 is quoted both here and by James in Acts 15:16. What does each make of the \u201cfallen booth of David\u201d?",
+  "What might it mean for people themselves to be a sanctuary where works rise to God like incense?",
+  "The scroll pairs the Branch of David with the Interpreter of the Law. Why might a people hope for both a king and a teacher?",
+  "Psalm 1 is read as describing those who turn aside from the way of the people. What does it mean to you to walk apart from the counsel of the wicked?",
+  "The scroll expects a \u201ctime of refining\u201d before deliverance. How do Daniel and the New Testament speak of trials that purify?"
+ ],
+ "chapterNotes": {
+  "1": "The main column of the scroll, from joined fragments 1-2. It moves through 2 Samuel 7, Exodus 15, Amos 9, Psalm 1, Isaiah 8, Ezekiel and Psalm 2, describing the house of the last days, the sanctuary of men and the Branch of David. It is the only section with continuous sense, though line 9 (our verse 8) is badly damaged.",
+  "2": "Continuing from fragments 1 and 3, this next column survives only in part. It speaks of the time of refining coming on Judah, a remnant that will keep the law of Moses, and a quotation joining Daniel 12:10 and 11:32.",
+  "3": "Fragment 4 holds the right-hand ends of several lines about those who bear a grudge, the time when Belial will open hostilities against the house of Judah, and an attempt to scatter them. The beginnings of the lines are lost.",
+  "4": "A tiny piece, fragment 5, mentioning Israel and Aaron and \u201call the seers.\u201d Too little survives to follow the thought.",
+  "5": "Fragments 6-7 preserve parts of Moses\u2019 blessing of Levi (Deuteronomy 33:8-11). Most of the quotation is restored from the Bible, since only scattered words survive, followed by a line about the Urim and Thummim and \u201cthe man.\u201d",
+  "6": "Fragment 8 has a few words and the opening of the blessing of Benjamin, \u201cthe beloved of the LORD\u201d (Deuteronomy 33:12).",
+  "7": "From fragments 9-10: the beloved, \u201cthe sacrifice of righteousness,\u201d and the start of the blessing of Gad (Deuteronomy 33:20-21). A word that may mean \u201ccaptivity\u201d or \u201cthose who return\u201d appears, but the context is lost.",
+  "8": "The last section, fragment 11, keeps two lines with words from Deuteronomy 33:21: something \u201creserved\u201d and people who did all that was commanded."
+ }
+}

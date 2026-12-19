@@ -1,0 +1,28 @@
+{
+ "slug": "florilegium",
+ "generated": "2026-12-19",
+ "gaps": {
+  "5:4": [
+   {
+    "gap": 1,
+    "en": "who is your godly one",
+    "he": "חסידך",
+    "basis": "bible",
+    "ref": "Deuteronomy 33:8",
+    "confidence": "medium",
+    "note": "Repeats the words of Deuteronomy 33:8 just quoted; only the first words of a longer gap."
+   }
+  ],
+  "7:4": [
+   {
+    "gap": 1,
+    "en": "He dwells like a lion and tears off the arm, even the crown of the head. He chose the first part for himself, for there is",
+    "he": "כלביא שכן וטרף זרוע אף קדקד וירא ראשית לו כי שם",
+    "basis": "bible",
+    "ref": "Deuteronomy 33:20–21",
+    "confidence": "medium",
+    "note": "The scroll is quoting the blessing of Gad in Deuteronomy 33:20–21; “a commander’s portion” survives right after."
+   }
+  ]
+ }
+}

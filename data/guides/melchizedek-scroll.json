@@ -1,0 +1,87 @@
+{
+ "slug": "melchizedek-scroll",
+ "title": "Melchizedek Scroll",
+ "summary": "A fragmentary Qumran text that reads the law of the jubilee year, the Psalms and Isaiah as promises about the last days, with Melchizedek as a heavenly deliverer who proclaims liberty and defeats Belial. It gives Bible readers a rare look at how Melchizedek, Isaiah 61 and Isaiah 52:7 were understood in Judea before the New Testament.",
+ "facts": [
+  {"label": "Found", "value": "Qumran Cave 11, 1956"},
+  {"label": "Written", "value": "Copied in the first century BC; composed perhaps in the second or first century BC"},
+  {"label": "Language", "value": "Hebrew"},
+  {"label": "Copies", "value": "One (11Q13)"},
+  {"label": "Condition", "value": "Fragments of three columns; only the second is substantially preserved"}
+ ],
+ "sections": [
+  {
+   "id": "what-it-is",
+   "title": "What it is",
+   "paragraphs": [
+    "The Melchizedek Scroll is an interpretation of Scripture organized around a theme rather than a single book. It begins with the jubilee laws of Leviticus 25 and Deuteronomy 15, which commanded that every fiftieth year land return to its owners and debts be released, and it reads them as a promise of a final release at the end of history.",
+    "At the center stands Melchizedek, the priest-king who met Abraham in Genesis 14. Here he is far more than a figure from the past. He proclaims liberty to the captives, carries out God's judgment on Belial and the spirits of his lot, and leads the godlike beings of heaven. The scroll even applies to him the opening of Psalm 82: \u201cGod has taken his stand in the assembly of God; in the midst of the godlike beings he judges\u201d (Melchizedek Scroll 2:8).",
+    "Along the way the writer weaves in Isaiah 52:7 (\u201cHow beautiful upon the mountains are the feet of the herald\u201d), Isaiah 61 and Daniel 9, all read as speaking of the last days. The method is the same one used in the Qumran pesharim: quote a passage, then give its interpretation."
+   ]
+  },
+  {
+   "id": "discovery",
+   "title": "Discovery and manuscripts",
+   "paragraphs": [
+    "The fragments were found in Cave 11 at Qumran, the last of the caves to yield scrolls, discovered in 1956. They were first published in 1965 and quickly drew attention because of the parallels with the Letter to the Hebrews.",
+    "Only one copy survives. Its second column is the heart of the text; the first holds a few letters around the name of Moses, and the third and the small fragments printed after it hold only broken phrases. Our chapter 3 includes two of these small fragments, labelled in brackets. A tiny piece that preserves part of the name Melchizedek is too small to translate and is not included."
+   ]
+  },
+  {
+   "id": "contents",
+   "title": "What it says",
+   "paragraphs": [
+    "The surviving argument runs like this. The jubilee year and the release of debts (2:1-2) are interpreted as being about captives in the last days, who belong to the inheritance of Melchizedek. He will \u201cproclaim liberty to them, to set them free from the debt of all their iniquities\u201d (2:4). This will happen in the tenth and last jubilee, and the Day of Atonement at its end will bring atonement for the sons of light, \u201cthe people of the lot of Melchizedek\u201d (2:5-6).",
+    "That time is called \u201cthe year of favor for Melchizedek\u201d, an echo of Isaiah 61:2. The Psalms are then cited: God stands in the divine assembly to judge, and the wicked judges of Psalm 82:2 are interpreted as Belial and the spirits of his lot. Melchizedek carries out the vengeance of God's judgments and rescues his people from Belial, with all the godlike beings as his help (2:8-13).",
+    "Next comes Isaiah 52:7, the herald of good news on the mountains. The mountains are the prophets, and the herald is \u201cthe anointed one of the spirit\u201d spoken of by Daniel, who will comfort the mourners (2:14-17). Zion is identified with those who keep the covenant (2:21). The column ends by quoting the jubilee trumpet of Leviticus 25:9: \u201cThen you shall sound the horn throughout all the land\u201d (2:23).",
+    "The third column is too broken to follow, though it still mentions Belial, fire, the walls of Judah and Jerusalem, and the end of a jubilee."
+   ]
+  },
+  {
+   "id": "world",
+   "title": "Its world",
+   "paragraphs": [
+    "Many Jews of this period divided history into fixed periods, such as the seventy weeks of years in Daniel 9 or jubilees of forty-nine years. The Melchizedek Scroll counts ten jubilees, roughly 490 years, the same span as Daniel's seventy weeks, and places the final release at their end.",
+    "The Qumran community saw history as a struggle between the Prince of Light and the forces of Belial, a theme also found in the War Scroll and the Community Rule. Here that struggle has a named champion. Some scholars think Melchizedek in this text is the same heavenly leader elsewhere called Michael or the Prince of Light; others think the writer had a distinct figure in mind."
+   ]
+  }
+ ],
+ "keyPassages": [
+  {"chapter": 2, "verses": "1-4", "title": "Liberty for the captives", "why": "The jubilee law of release is read as a promise for the last days, and Melchizedek proclaims liberty to the captives. This joins Leviticus 25 with the language of Isaiah 61:1, the passage Jesus read in the synagogue at Nazareth."},
+  {"chapter": 2, "verses": "5-7", "title": "The tenth jubilee and the Day of Atonement", "why": "The scroll places the final release on a Day of Atonement at the end of the tenth jubilee. Atonement, release and judgment are drawn together in a single climactic day."},
+  {"chapter": 2, "verses": "8-13", "title": "Melchizedek in the heavenly assembly", "why": "Psalm 82:1 and Psalm 7:8-9 are applied to Melchizedek, who judges among the godlike beings and executes God's judgments on Belial. Few ancient texts give Melchizedek so exalted a role."},
+  {"chapter": 2, "verses": "14-17", "title": "The herald of good news", "why": "Isaiah 52:7 is interpreted: the herald who proclaims peace is \u201cthe anointed one of the spirit.\u201d Isaiah 52:7 and Isaiah 61 are read together, as they are in parts of the New Testament."},
+  {"chapter": 2, "verses": "20-23", "title": "Your God reigns", "why": "The column closes by explaining Zion as those who keep the covenant and by quoting the jubilee trumpet. The broken lines show how the whole argument returns to the jubilee where it began."}
+ ],
+ "bibleConnections": [
+  {"ref": "Genesis 14:18-20", "note": "Melchizedek, king of Salem and \u201cpriest of the most high God\u201d, brings bread and wine and blesses Abram. These three verses are all the Old Testament narrative says of him, which left ample room for later reflection."},
+  {"ref": "Psalm 110:4", "note": "\u201cThou art a priest for ever after the order of Melchizedek.\u201d The surviving text of the scroll does not quote this Psalm, but it is the other Old Testament passage that names Melchizedek."},
+  {"ref": "Hebrews 7:1-3", "note": "Hebrews presents Melchizedek as \u201cwithout father, without mother\u201d and \u201cmade like unto the Son of God\u201d, and builds on Psalm 110 to speak of Christ's priesthood. The scroll shows that Melchizedek was already seen in Judea as more than an ordinary figure from the past, though its picture and that of Hebrews differ in many ways."},
+  {"ref": "Leviticus 25:8-13", "note": "The law of the jubilee: the trumpet sounds on the Day of Atonement, liberty is proclaimed throughout the land, and every man returns to his possession. The scroll quotes this passage at its start and its end."},
+  {"ref": "Isaiah 61:1-2; Luke 4:16-21", "note": "Isaiah's anointed one proclaims \u201cliberty to the captives\u201d and \u201cthe acceptable year of the LORD.\u201d Jesus reads this passage at Nazareth and says it is fulfilled that day. The scroll applies the same words to the last days."},
+  {"ref": "Isaiah 52:7; Romans 10:15", "note": "\u201cHow beautiful upon the mountains are the feet of him that bringeth good tidings.\u201d Paul quotes this verse of those who preach the gospel; the scroll applies it to an anointed herald of the end time."},
+  {"ref": "Daniel 9:24-26", "note": "Daniel's seventy weeks bring an end to sin and the coming of \u201cMessiah the Prince.\u201d The scroll's ten jubilees cover a similar span, and it cites Daniel when it names the herald as an anointed one."},
+  {"ref": "Psalm 82:1, 6; John 10:34-35", "note": "Psalm 82 pictures God standing in the divine assembly. Jesus quotes the same Psalm (\u201cI said, Ye are gods\u201d) in a dispute about His own claims. The scroll applies the Psalm's opening to Melchizedek."}
+ ],
+ "uncertain": [
+  "Whether Melchizedek in this scroll is an angelic figure, identical with Michael, or understood in some other way is debated.",
+  "Who \u201cthe anointed one of the spirit\u201d in 2:16 is: Melchizedek himself, a separate prophetic figure, or someone else.",
+  "Whether the word \u201cGod\u201d in the quotation of Psalm 82:1 at 2:8 is meant to refer to Melchizedek, as many scholars think.",
+  "Much of the jubilee and Isaiah quotations in 2:1-2 and 2:16-17 is restored from the Bible text because the scroll is damaged at those points.",
+  "When the work was composed and how its counting of jubilees fitted the community's calendar of history are not known."
+ ],
+ "questions": [
+  "Why would the jubilee year, with its release of debts and return of land, become a picture of God's final deliverance?",
+  "What does it suggest that the scroll speaks of freedom from \u201cthe debt of all their iniquities\u201d?",
+  "How does the scroll's use of Isaiah 61 compare with Jesus's reading of the same passage in Luke 4?",
+  "Genesis tells us very little about Melchizedek. Why do you think he became the subject of so much later reflection?",
+  "What similarities and differences do you notice between this scroll and Hebrews 7?",
+  "Why might the Day of Atonement be a fitting day for the final release?",
+  "What does the scroll's picture of a heavenly struggle against Belial add to your reading of passages like Ephesians 6:12?"
+ ],
+ "chapterNotes": {
+  "1": "All that survives of the first column is a handful of letters near the name of Moses. Whatever introduced the jubilee theme on this column is lost.",
+  "2": "The main text, and the only column that can be read as a continuous argument. It moves from the jubilee laws to Melchizedek proclaiming liberty, the tenth jubilee and the Day of Atonement, the judgment of Belial drawn from Psalms 82 and 7, the herald of Isaiah 52:7 interpreted as an anointed one, and the jubilee trumpet. Brackets are frequent, and several Bible quotations are restored from the biblical text.",
+  "3": "Verses 1-12 come from the third column, where only the first word or two of each line remain: Belial, fire, the walls of Judah and a \u201cweek\u201d can still be made out. Verses 13-15 are a small separate piece, fragment 5, and verses 16-22 are fragment 7, which mentions the wall of Jerusalem and the end of a jubilee. These pieces cannot be fitted into a continuous text."
+ }
+}

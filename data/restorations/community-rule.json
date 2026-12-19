@@ -1,0 +1,17 @@
+{
+ "slug": "community-rule",
+ "generated": "2026-12-19",
+ "gaps": {
+  "4:20": [
+   {
+    "gap": 1,
+    "en": "of eternity",
+    "he": "עולמים",
+    "basis": "formula",
+    "ref": "col. 4:16",
+    "confidence": "medium",
+    "note": "The same phrase, “all the ages of eternity,” appears a few lines earlier in this column."
+   }
+  ]
+ }
+}

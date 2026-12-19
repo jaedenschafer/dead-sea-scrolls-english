@@ -1,0 +1,81 @@
+{
+ "slug": "messianic-apocalypse",
+ "title": "Messianic Apocalypse",
+ "summary": "A fragmentary Hebrew poem promising that heaven and earth will listen to God\u2019s anointed one and that the Lord will free prisoners, give sight to the blind, heal the wounded, give life to the dead and bring good news to the humble. It is often read beside Jesus\u2019 answer to John the Baptist in Matthew 11 and Luke 7, which joins the same kinds of works.",
+ "facts": [
+  {"label": "Found", "value": "Qumran Cave 4, 1952"},
+  {"label": "Written", "value": "Copied in the early first century BC; when it was composed is unknown"},
+  {"label": "Language", "value": "Hebrew"},
+  {"label": "Copies", "value": "One (4Q521)"},
+  {"label": "Condition", "value": "About sixteen fragments; one large fragment preserves most of the readable text"}
+ ],
+ "sections": [
+  {"id": "what-it-is", "title": "What it is", "paragraphs": [
+   "The Messianic Apocalypse is the modern name for a damaged scroll, 4Q521, that holds a poem or series of poems about what God will do in the coming age. Its best-preserved lines begin with the words \u201cthe heavens and the earth will listen to his anointed one\u201d and then describe the Lord caring for the devout, freeing prisoners, healing, raising the dead and bringing good news to the humble.",
+   "Despite its name, it is not an apocalypse in the sense of a vision with an angel guide. It reads more like a psalm of promise, full of the language of the Psalms and Isaiah, addressed to \u201cyou who seek the Lord\u201d and \u201call you who hope in your hearts.\u201d",
+   "Much of the scroll is lost. What survives is a handful of lines on reward and resurrection, a word about fathers coming to sons, scattered phrases about the covenant and the priesthood, and many small gaps."
+  ]},
+  {"id": "discovery", "title": "Discovery and manuscripts", "paragraphs": [
+   "The fragments come from Cave 4 at Qumran, the cave that held the largest share of the scrolls. They were not published in full until the early 1990s, and the text drew wide attention at once because of its resemblance to the Gospels.",
+   "Only one copy is known. The handwriting is usually dated to the early first century BC. Our edition gives one section to each fragment or group of joined fragments, with the source label at the start of each section, and leaves out scraps with fewer than about four legible words.",
+   "Scholars disagree about whether the Qumran community composed the poem or simply copied it. It lacks most of the community\u2019s distinctive terms, and many think it came from wider Jewish circles of the period."
+  ]},
+  {"id": "contents", "title": "What it says", "paragraphs": [
+   "The heart of the scroll is section 3 (fragment 2, column 2). It opens: \u201c[For the hea]vens and the earth will listen to his anointed one\u201d (Messianic Apocalypse 3:2), then encourages the faithful: \u201cTake courage, you who seek the Lord, in his service!\u201d (3:4). The Lord will look after the devout and call the righteous by name; \u201cover the humble his spirit will hover\u201d (3:7).",
+   "Then come the promises that make the scroll famous. The Lord will honor the devout on the throne of an eternal kingdom, \u201csetting prisoners free, giving sight to the blind, raising up those who are bo[wed down]\u201d (3:9). Then \u201cglorious things such as have never been\u201d: \u201che will heal the wounded, give life to the dead, and bring good news to the humble\u201d (3:12-13), satisfy the poor, guide the uprooted and make the hungry rich (3:14).",
+   "These lines are built from Psalm 146:7-8 and Isaiah 61:1, woven together rather than formally quoted. What is new is that raising the dead stands among them. In the scroll the subject of all these acts is the Lord; the anointed one of verse 2 is the one to whom heaven and earth listen, and the text does not say that he performs the works himself.",
+   "The other sections are fragmentary. Section 4 says \u201cfathers are coming to sons,\u201d an echo of Malachi 4:6. Section 6 again speaks of \u201cthe one who gives life\u201d who \u201c[rais]es the dead of his people\u201d and contrasts the righteous with the accursed. Later sections mention the blessings of Jacob, anointed ones, the covenant and the priesthood, but too little survives to follow the thought."
+  ]},
+  {"id": "world", "title": "Its world", "paragraphs": [
+   "The poem belongs to the hopes of Judaism in the last centuries BC, when many looked for God to act decisively, to raise the dead and to establish his kingdom through one or more anointed figures. Belief in the resurrection, stated in Daniel 12:2, is assumed here without argument.",
+   "Who the \u201canointed one\u201d is remains open. The word can mean a king, a priest or a prophet, and the singular form in 3:2 may even be collective. Because of the Malachi echo and the works of healing, some scholars think of a prophet like Elijah; others think of a royal messiah.",
+   "The scroll is important to Bible readers because it shows that, in the generations before Jesus, the promises of Isaiah 61 and Psalm 146 were already being gathered together, with the raising of the dead, as signs of the coming age."
+  ]}
+ ],
+ "keyPassages": [
+  {"chapter": 3, "verses": "2-7", "title": "Heaven and earth will listen to his anointed one", "why": "The opening lines name the anointed one and call the faithful to take courage in the Lord\u2019s service. The image of God\u2019s spirit hovering over the humble recalls the Spirit moving on the waters in Genesis 1:2."},
+  {"chapter": 3, "verses": "8-9", "title": "Freedom, sight and lifting up", "why": "These lines weave together the phrases of Psalm 146:7-8: the Lord looses the prisoners, opens the eyes of the blind and raises those bowed down. They set the pattern for the promises that follow."},
+  {"chapter": 3, "verses": "12-14", "title": "Glorious things such as have never been", "why": "The best-known lines of the scroll: the Lord will heal the wounded, give life to the dead and bring good news to the humble. The pairing of raising the dead with good news for the humble is what draws comparison with Matthew 11:5 and Luke 7:22."},
+  {"chapter": 4, "verses": "2-3", "title": "Fathers coming to sons", "why": "The phrase echoes Malachi 4:6, the promise attached to the coming of Elijah. It suggests the poem drew on Malachi\u2019s hope for the time before the day of the LORD."},
+  {"chapter": 6, "verses": "3-5", "title": "The one who gives life", "why": "A second fragment speaks again of God raising the dead of his people and contrasts those who do good before the Lord with those who are cursed. It confirms that resurrection is a central theme of the work."}
+ ],
+ "bibleConnections": [
+  {"ref": "Psalm 146:7-8", "note": "\u201cThe LORD looseth the prisoners: The LORD openeth the eyes of the blind: the LORD raiseth them that are bowed down: the LORD loveth the righteous.\u201d The scroll takes up these lines almost phrase by phrase (3:6-9), and its making the hungry rich (3:14) recalls the same psalm\u2019s \u201cwhich giveth food to the hungry.\u201d Psalm 146 does not mention raising the dead."},
+  {"ref": "Isaiah 61:1", "note": "The anointed speaker is sent \u201cto preach good tidings unto the meek ... to proclaim liberty to the captives, and the opening of the prison to them that are bound.\u201d The scroll\u2019s \u201cbring good news to the humble\u201d (3:13) uses the same Hebrew word for the meek or humble. Isaiah 61 does not mention raising the dead either."},
+  {"ref": "Matthew 11:5", "note": "When John the Baptist asks whether Jesus is \u201che that should come,\u201d Jesus answers: \u201cThe blind receive their sight, and the lame walk, the lepers are cleansed, and the deaf hear, and the dead are raised up, and the poor have the gospel preached to them.\u201d Like the scroll, this list places the raising of the dead alongside good news for the poor, a pairing found in neither Isaiah 61 nor Psalm 146. The lame, lepers and deaf are not in the scroll, and in the scroll the Lord does the works, while in the Gospel Jesus points to what is happening in his own ministry. The likeness shows that such a list of signs was already meaningful in the period; it does not show that the Gospel writers knew this scroll."},
+  {"ref": "Luke 7:22", "note": "Luke\u2019s form of the same answer: \u201cthe blind see, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised, to the poor the gospel is preached.\u201d The comparison with the scroll is the same as for Matthew 11:5: the shared feature is the joining of raising the dead with good news to the poor, which goes beyond the wording of Isaiah 61 and Psalm 146."},
+  {"ref": "Luke 4:18", "note": "In the synagogue at Nazareth Jesus reads from Isaiah 61, including \u201cto preach deliverance to the captives, and recovering of sight to the blind.\u201d The scroll too sets freedom for prisoners beside sight for the blind (3:9), though it draws the second phrase from Psalm 146 rather than from Isaiah."},
+  {"ref": "Isaiah 35:5-6", "note": "\u201cThen the eyes of the blind shall be opened, and the ears of the deaf shall be unstopped. Then shall the lame man leap as an hart.\u201d This passage supplies the deaf and lame of Matthew 11:5 and Luke 7:22, which the scroll does not have. It is a reminder that both the scroll and the Gospels draw on several prophetic passages."},
+  {"ref": "Isaiah 26:19", "note": "\u201cThy dead men shall live, together with my dead body shall they arise.\u201d Along with Daniel 12:2, this is one of the Old Testament roots of the hope, found in the scroll, that the Lord will \u201cgive life to the dead\u201d (3:13; 6:4)."},
+  {"ref": "Malachi 4:5-6", "note": "Elijah will come and \u201cturn the heart of the fathers to the children.\u201d The scroll\u2019s \u201cfathers are coming to sons\u201d (4:3) echoes this verse. Luke 1:17 applies the same words to the mission of John the Baptist."},
+  {"ref": "Genesis 1:2", "note": "\u201cThe Spirit of God moved upon the face of the waters.\u201d The scroll\u2019s \u201cover the humble his spirit will hover\u201d (3:7) appears to use the same verb, picturing God\u2019s renewing spirit over his faithful people."}
+ ],
+ "uncertain": [
+  "Who \u201chis anointed one\u201d (3:2) is, whether a prophet, a king, a priest or a collective, is debated, and the word could be read as plural in meaning.",
+  "The scroll does not say whether the anointed one carries out the works of healing and raising the dead; the stated subject is the Lord.",
+  "Whether the Qumran community wrote the poem or only copied it is uncertain.",
+  "The word rendered \u201cthe wounded\u201d (3:13) can also mean \u201cthe slain,\u201d which would change the sense of the line.",
+  "Most of the fragments outside section 3 are too broken to show how the poem was structured."
+ ],
+ "questions": [
+  "The scroll draws on Psalm 146 and Isaiah 61. Read both passages. What does the scroll add, and why might that addition matter?",
+  "Compare 3:12-13 with Matthew 11:5. What do they share, and what is different about who does the works?",
+  "Why do you think Jesus answered John\u2019s question with a list of works rather than a direct statement?",
+  "The scroll urges, \u201cTake courage, you who seek the Lord, in his service!\u201d (3:4). What encouragement does it offer to those who wait?",
+  "What does the image of God\u2019s spirit hovering over the humble (3:7) add to the picture of who God cares for?",
+  "Why might hope in the resurrection have been so important to Jews living under foreign rule?",
+  "The anointed one is mentioned but not explained. How do readers handle a text that leaves its central figure open?"
+ ],
+ "chapterNotes": {
+  "1": "Fragment 1, column 2. Only the beginnings of lines survive: someone heard, crossed toward the sea, and the righteous are many. It is too broken to connect with the main poem.",
+  "2": "Fragment 2, column 1, with fragment 3. A few words speak of judgment, of salvation for those who hope in God, and of being well with us. This is the column just before the scroll\u2019s best-known passage.",
+  "3": "The central passage of the scroll (fragment 2, column 2, with fragment 4). Heaven and earth listen to the Lord\u2019s anointed one, and the Lord frees prisoners, gives sight to the blind, heals the wounded, gives life to the dead and brings good news to the humble. Most of the lines are well preserved.",
+  "4": "Fragment 2, column 3, the next column of the same fragment. It speaks of God\u2019s steadfast love, of setting people free, and says \u201cfathers are coming to sons,\u201d echoing Malachi. The rest is broken phrases of rejoicing for all Israel.",
+  "5": "From fragment 5, column 1, and fragment 6 come a few damaged lines about serving the Lord, dealing with one\u2019s neighbor and the faithful growing great. Little connected sense survives.",
+  "6": "Fragment 7 with fragment 5, column 2. It surveys the earth, seas and waters, contrasts those who do good with the accursed, and names \u201cthe one who gives life\u201d who raises the dead of his people. Later lines mention the valley of death and the angels, but are badly broken.",
+  "7": "A small piece, fragment 8, mentioning a dividing wall, the blessings of Jacob, holy vessels and \u201call its anointed ones,\u201d probably referring to priests. Words for temple and priesthood that editors restore are left out here.",
+  "8": "Fragment 9 preserves three short lines, including a mention of the servant of the Lord and the phrase \u201cby the hand of an anointed one.\u201d The context is lost.",
+  "9": "Only a few words survive on fragment 10: people who keep the covenant and wickedness still found among them.",
+  "10": "Fragment 11 is the last piece in our edition, with a few words about inheriting and about the priesthood. Smaller scraps beyond this are not included."
+ }
+}

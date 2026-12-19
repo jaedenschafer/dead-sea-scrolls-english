@@ -1,0 +1,3208 @@
+{
+ "slug": "book-of-giants",
+ "manuscripts": [
+  {
+   "siglum": "1Q23",
+   "images": [
+    {
+     "id": "B-278283",
+     "width": 6384,
+     "height": 4688,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.547",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-04-01",
+     "manuscripts": [
+      "1Q10",
+      "1Q23",
+      "1Q4"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-278283"
+    },
+    {
+     "id": "B-278238",
+     "width": 4638,
+     "height": 3189,
+     "plate": "652",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.501",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-04-01",
+     "manuscripts": [
+      "1Q23",
+      "1Q4",
+      "1Q69"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-278238"
+    },
+    {
+     "id": "B-277301",
+     "width": 3998,
+     "height": 3093,
+     "plate": "652",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.495",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-04-01",
+     "manuscripts": [
+      "1Q16",
+      "1Q23",
+      "1Q27",
+      "1Q29",
+      "1Q3",
+      "1Q30",
+      "1Q69"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-277301"
+    },
+    {
+     "id": "B-277263",
+     "width": 3789,
+     "height": 2923,
+     "plate": "652",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.447",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-04-01",
+     "manuscripts": [
+      "1Q2",
+      "1Q21",
+      "1Q23",
+      "1Q24",
+      "1Q37",
+      "1Q4",
+      "1Q69"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-277263"
+    },
+    {
+     "id": "B-277287",
+     "width": 3937,
+     "height": 3005,
+     "plate": "647",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.477",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-04-01",
+     "manuscripts": [
+      "1Q2",
+      "1Q21",
+      "1Q23"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-277287"
+    },
+    {
+     "id": "B-278231",
+     "width": 4045,
+     "height": 3229,
+     "plate": "652",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.481",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-04-01",
+     "manuscripts": [
+      "1Q1",
+      "1Q10",
+      "1Q2",
+      "1Q23",
+      "1Q29",
+      "1Q4",
+      "1Q41",
+      "1Q48",
+      "1Q6",
+      "1Q62",
+      "1Q65",
+      "1Q69",
+      "1Q9"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-278231"
+    },
+    {
+     "id": "B-278274",
+     "width": 6418,
+     "height": 4688,
+     "plate": "652",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.538",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-04-01",
+     "manuscripts": [
+      "1Q16",
+      "1Q18",
+      "1Q19",
+      "1Q2",
+      "1Q21",
+      "1Q23",
+      "1Q24",
+      "1Q27",
+      "1Q29",
+      "1Q32",
+      "1Q36",
+      "1Q4",
+      "1Q41",
+      "1Q42",
+      "1Q60",
+      "1Q63",
+      "1Q67",
+      "1Q68",
+      "1Q69",
+      "1Q9999"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-278274"
+    },
+    {
+     "id": "B-278237",
+     "width": 4032,
+     "height": 3093,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.499",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-04-01",
+     "manuscripts": [
+      "1Q23",
+      "1Q39",
+      "1Q56"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-278237"
+    },
+    {
+     "id": "B-277258",
+     "width": 3856,
+     "height": 2990,
+     "plate": "653",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.441",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-04-01",
+     "manuscripts": [
+      "1Q23",
+      "1Q42",
+      "1Q65"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-277258"
+    },
+    {
+     "id": "B-278275",
+     "width": 6418,
+     "height": 4688,
+     "plate": "663",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.539",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-04-01",
+     "manuscripts": [
+      "1Q21",
+      "1Q23",
+      "1Q29",
+      "1Q36",
+      "1Q38",
+      "1Q63",
+      "1Q9"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-278275"
+    },
+    {
+     "id": "B-277253",
+     "width": 3855,
+     "height": 3003,
+     "plate": "647",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.436",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-04-01",
+     "manuscripts": [
+      "1Q16",
+      "1Q2",
+      "1Q21",
+      "1Q23",
+      "1Q3",
+      "1Q30",
+      "1Q4",
+      "1Q9"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-277253"
+    }
+   ]
+  },
+  {
+   "siglum": "2Q26",
+   "images": [
+    {
+     "id": "B-284852",
+     "width": 4434,
+     "height": 6268,
+     "plate": "740",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.954",
+     "photographer": "Najib Anton Albina",
+     "date": "1959-04-01",
+     "manuscripts": [
+      "2Q25",
+      "2Q26",
+      "2Q27",
+      "2Q28",
+      "2Q29",
+      "2Q30",
+      "2Q31",
+      "2Q32",
+      "2Q33"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-284852"
+    },
+    {
+     "id": "B-278289",
+     "width": 6282,
+     "height": 4544,
+     "plate": "62",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.553",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-04-01",
+     "manuscripts": [
+      "1Q8",
+      "2Q11",
+      "2Q13",
+      "2Q16",
+      "2Q17",
+      "2Q18",
+      "2Q2",
+      "2Q20",
+      "2Q21",
+      "2Q23",
+      "2Q24",
+      "2Q25",
+      "2Q26",
+      "2Q27",
+      "2Q28",
+      "2Q29",
+      "2Q30",
+      "2Q31",
+      "2Q32",
+      "2Q33",
+      "2Q8"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-278289"
+    }
+   ]
+  },
+  {
+   "siglum": "4Q203",
+   "images": [
+    {
+     "id": "B-298192",
+     "width": 3234,
+     "height": 4152,
+     "plate": "188",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-01-01",
+     "manuscripts": [
+      "4Q203",
+      "4Q204"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-298192"
+    },
+    {
+     "id": "B-298193",
+     "width": 3078,
+     "height": 3816,
+     "plate": "189",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-01-01",
+     "manuscripts": [
+      "4Q203",
+      "4Q204"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-298193"
+    },
+    {
+     "id": "B-371247",
+     "width": 3312,
+     "height": 4284,
+     "plate": "205",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-11-21",
+     "manuscripts": [
+      "4Q203",
+      "4Q213",
+      "4Q529",
+      "4Q531",
+      "4Q555",
+      "4Q584",
+      "4Q585",
+      "4Q9999"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-371247"
+    },
+    {
+     "id": "B-496240",
+     "width": 3144,
+     "height": 4134,
+     "plate": "348",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2015-04-08",
+     "manuscripts": [
+      "4Q203",
+      "4Q535",
+      "4Q9999"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-496240"
+    },
+    {
+     "id": "B-298335",
+     "width": 3157,
+     "height": 4154,
+     "plate": "906",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-01-01",
+     "manuscripts": [
+      "4Q203"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-298335"
+    },
+    {
+     "id": "B-359415",
+     "width": 2412,
+     "height": 2412,
+     "plate": "189",
+     "fragment": "4",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-07-09",
+     "manuscripts": [
+      "4Q203"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-359415"
+    },
+    {
+     "id": "B-359416",
+     "width": 2412,
+     "height": 2412,
+     "plate": "189",
+     "fragment": "4",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-07-09",
+     "manuscripts": [
+      "4Q203"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-359416"
+    },
+    {
+     "id": "B-359429",
+     "width": 2838,
+     "height": 2838,
+     "plate": "189",
+     "fragment": "11",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-07-09",
+     "manuscripts": [
+      "4Q203"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-359429"
+    },
+    {
+     "id": "B-359430",
+     "width": 2838,
+     "height": 2838,
+     "plate": "189",
+     "fragment": "11",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-07-09",
+     "manuscripts": [
+      "4Q203"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-359430"
+    },
+    {
+     "id": "B-474662",
+     "width": 2495,
+     "height": 2495,
+     "plate": "348",
+     "fragment": "3",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-08-25",
+     "manuscripts": [
+      "4Q203"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-474662"
+    },
+    {
+     "id": "B-474663",
+     "width": 2495,
+     "height": 2495,
+     "plate": "348",
+     "fragment": "3",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-08-25",
+     "manuscripts": [
+      "4Q203"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-474663"
+    },
+    {
+     "id": "B-295412",
+     "width": 2877,
+     "height": 1918,
+     "plate": "906",
+     "fragment": "1",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-03-06",
+     "manuscripts": [
+      "4Q203"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-295412"
+    },
+    {
+     "id": "B-295413",
+     "width": 3780,
+     "height": 2520,
+     "plate": "906",
+     "fragment": "2",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-03-06",
+     "manuscripts": [
+      "4Q203"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-295413"
+    },
+    {
+     "id": "B-295414",
+     "width": 3372,
+     "height": 2248,
+     "plate": "906",
+     "fragment": "3",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-03-06",
+     "manuscripts": [
+      "4Q203"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-295414"
+    },
+    {
+     "id": "B-295415",
+     "width": 4957,
+     "height": 6606,
+     "plate": "906",
+     "fragment": "4",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-03-06",
+     "manuscripts": [
+      "4Q203"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-295415"
+    },
+    {
+     "id": "B-295416",
+     "width": 2844,
+     "height": 1896,
+     "plate": "906",
+     "fragment": "5",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-03-06",
+     "manuscripts": [
+      "4Q203"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-295416"
+    },
+    {
+     "id": "B-295417",
+     "width": 5472,
+     "height": 3648,
+     "plate": "906",
+     "fragment": "6",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-03-06",
+     "manuscripts": [
+      "4Q203"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-295417"
+    },
+    {
+     "id": "B-295418",
+     "width": 3933,
+     "height": 2622,
+     "plate": "906",
+     "fragment": "7",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-03-06",
+     "manuscripts": [
+      "4Q203"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-295418"
+    },
+    {
+     "id": "B-295419",
+     "width": 3437,
+     "height": 4581,
+     "plate": "906",
+     "fragment": "8",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-03-06",
+     "manuscripts": [
+      "4Q203"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-295419"
+    },
+    {
+     "id": "B-295420",
+     "width": 4610,
+     "height": 3074,
+     "plate": "906",
+     "fragment": "9",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-03-06",
+     "manuscripts": [
+      "4Q203"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-295420"
+    },
+    {
+     "id": "B-295421",
+     "width": 2710,
+     "height": 1807,
+     "plate": "906",
+     "fragment": "10",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-03-06",
+     "manuscripts": [
+      "4Q203"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-295421"
+    },
+    {
+     "id": "B-295422",
+     "width": 2274,
+     "height": 1494,
+     "plate": "906",
+     "fragment": "11",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-03-06",
+     "manuscripts": [
+      "4Q203"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-295422"
+    },
+    {
+     "id": "B-295423",
+     "width": 2316,
+     "height": 1544,
+     "plate": "906",
+     "fragment": "12",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-03-06",
+     "manuscripts": [
+      "4Q203"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-295423"
+    },
+    {
+     "id": "B-284600",
+     "width": 4497,
+     "height": 6215,
+     "plate": "348",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M43.572",
+     "photographer": "Najib Anton Albina",
+     "date": "1960-06-01",
+     "manuscripts": [
+      "4Q203",
+      "4Q529",
+      "4Q535",
+      "4Q9999"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-284600"
+    },
+    {
+     "id": "B-285387",
+     "width": 4431,
+     "height": 6197,
+     "plate": "159",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M43.610",
+     "photographer": "Najib Anton Albina",
+     "date": "1960-06-01",
+     "manuscripts": [
+      "4Q203",
+      "4Q213",
+      "4Q555",
+      "4Q563",
+      "4Q570",
+      "4Q584",
+      "4Q585"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-285387"
+    },
+    {
+     "id": "B-284650",
+     "width": 4449,
+     "height": 6181,
+     "plate": "191",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M43.202",
+     "photographer": "Najib Anton Albina",
+     "date": "1960-01-01",
+     "manuscripts": [
+      "4Q203",
+      "4Q204"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-284650"
+    },
+    {
+     "id": "B-284649",
+     "width": 4450,
+     "height": 6176,
+     "plate": "189",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M43.201",
+     "photographer": "Najib Anton Albina",
+     "date": "1960-01-01",
+     "manuscripts": [
+      "4Q203",
+      "4Q204"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-284649"
+    },
+    {
+     "id": "B-283922",
+     "width": 6174,
+     "height": 4510,
+     "plate": "199",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.436",
+     "photographer": "Najib Anton Albina",
+     "date": "1957-01-01",
+     "manuscripts": [
+      "4Q203",
+      "4Q204",
+      "4Q531",
+      "4Q544"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-283922"
+    },
+    {
+     "id": "B-283926",
+     "width": 6174,
+     "height": 4442,
+     "plate": "414",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.440",
+     "photographer": "Najib Anton Albina",
+     "date": "1957-01-01",
+     "manuscripts": [
+      "4Q203",
+      "4Q511",
+      "4Q531",
+      "4Q543",
+      "4Q547"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-283926"
+    },
+    {
+     "id": "B-280721",
+     "width": 6163,
+     "height": 4432,
+     "plate": "319/1",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.081",
+     "photographer": "Najib Anton Albina",
+     "date": "1956-01-01",
+     "manuscripts": [
+      "4Q112",
+      "4Q203",
+      "4Q522",
+      "4Q523",
+      "4Q529",
+      "4Q530",
+      "4Q538",
+      "4Q539",
+      "4Q548",
+      "4Q550",
+      "4Q554",
+      "4Q555",
+      "4Q557",
+      "4Q560",
+      "4Q565",
+      "4Q567",
+      "4Q570",
+      "4Q577",
+      "4Q580",
+      "4Q584",
+      "4Q585",
+      "4Q586"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-280721"
+    },
+    {
+     "id": "B-281077",
+     "width": 6228,
+     "height": 4447,
+     "plate": "191",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.230",
+     "photographer": "Najib Anton Albina",
+     "date": "1956-01-01",
+     "manuscripts": [
+      "4Q203",
+      "4Q204"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-281077"
+    },
+    {
+     "id": "B-281079",
+     "width": 6201,
+     "height": 4483,
+     "plate": "189",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.232",
+     "photographer": "Najib Anton Albina",
+     "date": "1956-01-01",
+     "manuscripts": [
+      "4Q203",
+      "4Q206"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-281079"
+    },
+    {
+     "id": "B-298868",
+     "width": 6237,
+     "height": 4478,
+     "plate": "189",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M41.444",
+     "photographer": "Najib Anton Albina",
+     "date": "1955-01-01",
+     "manuscripts": [
+      "4Q203",
+      "4Q224",
+      "4Q243",
+      "4Q530",
+      "4Q543",
+      "4Q550",
+      "4Q552"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-298868"
+    },
+    {
+     "id": "B-298916",
+     "width": 6164,
+     "height": 4453,
+     "plate": "229",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M41.370",
+     "photographer": "Najib Anton Albina",
+     "date": "1954-11-01",
+     "manuscripts": [
+      "4Q203",
+      "4Q209",
+      "4Q210"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-298916"
+    },
+    {
+     "id": "B-298789",
+     "width": 4219,
+     "height": 3107,
+     "plate": "199",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M41.354",
+     "photographer": "Najib Anton Albina",
+     "date": "1954-10-01",
+     "manuscripts": [
+      "4Q203",
+      "4Q204"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-298789"
+    },
+    {
+     "id": "B-278426",
+     "width": 6262,
+     "height": 4537,
+     "plate": "443",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.622",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-05-01",
+     "manuscripts": [
+      "4Q179",
+      "4Q203",
+      "4Q209",
+      "4Q222",
+      "4Q244",
+      "4Q245",
+      "4Q26",
+      "4Q271",
+      "4Q37",
+      "4Q477",
+      "4Q53",
+      "4Q531",
+      "4Q537",
+      "4Q58",
+      "4Q583"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-278426"
+    },
+    {
+     "id": "B-278421",
+     "width": 6286,
+     "height": 4493,
+     "plate": "516",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.617",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-05-01",
+     "manuscripts": [
+      "4Q156",
+      "4Q159",
+      "4Q203",
+      "4Q23",
+      "4Q259",
+      "4Q27",
+      "4Q321a-190",
+      "4Q35",
+      "4Q368",
+      "4Q416",
+      "4Q424",
+      "4Q429",
+      "4Q437",
+      "4Q460",
+      "4Q525",
+      "4Q544",
+      "4Q65"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-278421"
+    }
+   ]
+  },
+  {
+   "siglum": "4Q530",
+   "images": [
+    {
+     "id": "B-371348",
+     "width": 3193,
+     "height": 4136,
+     "plate": "437",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-11-21",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-371348"
+    },
+    {
+     "id": "B-363378",
+     "width": 7169,
+     "height": 4572,
+     "plate": "437",
+     "fragment": "1",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-30",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363378"
+    },
+    {
+     "id": "B-363379",
+     "width": 7169,
+     "height": 4572,
+     "plate": "437",
+     "fragment": "1",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-30",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363379"
+    },
+    {
+     "id": "B-363380",
+     "width": 3250,
+     "height": 3250,
+     "plate": "437",
+     "fragment": "2",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-30",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363380"
+    },
+    {
+     "id": "B-363381",
+     "width": 3250,
+     "height": 3250,
+     "plate": "437",
+     "fragment": "2",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-30",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363381"
+    },
+    {
+     "id": "B-363382",
+     "width": 5718,
+     "height": 4128,
+     "plate": "437",
+     "fragment": "3",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-30",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363382"
+    },
+    {
+     "id": "B-363383",
+     "width": 5718,
+     "height": 4128,
+     "plate": "437",
+     "fragment": "3",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-30",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363383"
+    },
+    {
+     "id": "B-363384",
+     "width": 3048,
+     "height": 3048,
+     "plate": "437",
+     "fragment": "4",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363384"
+    },
+    {
+     "id": "B-363385",
+     "width": 3048,
+     "height": 3048,
+     "plate": "437",
+     "fragment": "4",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363385"
+    },
+    {
+     "id": "B-363386",
+     "width": 3665,
+     "height": 4673,
+     "plate": "437",
+     "fragment": "5",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363386"
+    },
+    {
+     "id": "B-363387",
+     "width": 3665,
+     "height": 4673,
+     "plate": "437",
+     "fragment": "5",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363387"
+    },
+    {
+     "id": "B-363388",
+     "width": 3720,
+     "height": 4488,
+     "plate": "437",
+     "fragment": "6",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363388"
+    },
+    {
+     "id": "B-363389",
+     "width": 3720,
+     "height": 4488,
+     "plate": "437",
+     "fragment": "6",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363389"
+    },
+    {
+     "id": "B-363390",
+     "width": 3600,
+     "height": 3600,
+     "plate": "437",
+     "fragment": "7",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363390"
+    },
+    {
+     "id": "B-363391",
+     "width": 3600,
+     "height": 3600,
+     "plate": "437",
+     "fragment": "7",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363391"
+    },
+    {
+     "id": "B-363394",
+     "width": 2830,
+     "height": 2830,
+     "plate": "437",
+     "fragment": "10",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363394"
+    },
+    {
+     "id": "B-363395",
+     "width": 2830,
+     "height": 2830,
+     "plate": "437",
+     "fragment": "10",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363395"
+    },
+    {
+     "id": "B-363396",
+     "width": 2794,
+     "height": 2794,
+     "plate": "437",
+     "fragment": "11",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363396"
+    },
+    {
+     "id": "B-363397",
+     "width": 2794,
+     "height": 2794,
+     "plate": "437",
+     "fragment": "11",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363397"
+    },
+    {
+     "id": "B-363398",
+     "width": 2890,
+     "height": 2890,
+     "plate": "437",
+     "fragment": "12",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363398"
+    },
+    {
+     "id": "B-363399",
+     "width": 2890,
+     "height": 2890,
+     "plate": "437",
+     "fragment": "12",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363399"
+    },
+    {
+     "id": "B-363400",
+     "width": 2544,
+     "height": 2544,
+     "plate": "437",
+     "fragment": "13",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363400"
+    },
+    {
+     "id": "B-363401",
+     "width": 2544,
+     "height": 2544,
+     "plate": "437",
+     "fragment": "13",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363401"
+    },
+    {
+     "id": "B-363402",
+     "width": 3096,
+     "height": 3096,
+     "plate": "437",
+     "fragment": "14",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363402"
+    },
+    {
+     "id": "B-363403",
+     "width": 3096,
+     "height": 3096,
+     "plate": "437",
+     "fragment": "14",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363403"
+    },
+    {
+     "id": "B-363404",
+     "width": 2844,
+     "height": 2844,
+     "plate": "437",
+     "fragment": "15",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363404"
+    },
+    {
+     "id": "B-363405",
+     "width": 2844,
+     "height": 2844,
+     "plate": "437",
+     "fragment": "15",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363405"
+    },
+    {
+     "id": "B-363406",
+     "width": 2148,
+     "height": 2148,
+     "plate": "437",
+     "fragment": "16",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363406"
+    },
+    {
+     "id": "B-363407",
+     "width": 2148,
+     "height": 2148,
+     "plate": "437",
+     "fragment": "16",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363407"
+    },
+    {
+     "id": "B-363408",
+     "width": 2784,
+     "height": 2784,
+     "plate": "437",
+     "fragment": "17",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363408"
+    },
+    {
+     "id": "B-363409",
+     "width": 2784,
+     "height": 2784,
+     "plate": "437",
+     "fragment": "17",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-01-31",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-363409"
+    },
+    {
+     "id": "B-284596",
+     "width": 4490,
+     "height": 6289,
+     "plate": "437",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M43.568",
+     "photographer": "Najib Anton Albina",
+     "date": "1960-06-01",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-284596"
+    },
+    {
+     "id": "B-284617",
+     "width": 6231,
+     "height": 4404,
+     "plate": "437",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M43.170",
+     "photographer": "Najib Anton Albina",
+     "date": "1959-11-01",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-284617"
+    },
+    {
+     "id": "B-283986",
+     "width": 6230,
+     "height": 4455,
+     "plate": "437",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.496",
+     "photographer": "Najib Anton Albina",
+     "date": "1957-01-01",
+     "manuscripts": [
+      "4Q530"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-283986"
+    },
+    {
+     "id": "B-283925",
+     "width": 6163,
+     "height": 4438,
+     "plate": "319/1",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.439",
+     "photographer": "Najib Anton Albina",
+     "date": "1957-01-01",
+     "manuscripts": [
+      "4Q365",
+      "4Q504",
+      "4Q513",
+      "4Q522",
+      "4Q524",
+      "4Q530",
+      "4Q546",
+      "4Q550",
+      "4Q554",
+      "4Q577",
+      "4Q584"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-283925"
+    },
+    {
+     "id": "B-280480",
+     "width": 4228,
+     "height": 3205,
+     "plate": "414",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.028",
+     "photographer": "Najib Anton Albina",
+     "date": "1956-04-01",
+     "manuscripts": [
+      "4Q103",
+      "4Q511",
+      "4Q513",
+      "4Q53",
+      "4Q530",
+      "4Q531",
+      "4Q547",
+      "4Q570",
+      "4Q577",
+      "4Q90",
+      "4Q91"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-280480"
+    },
+    {
+     "id": "B-280690",
+     "width": 4228,
+     "height": 3128,
+     "plate": "1083",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.050",
+     "photographer": "Najib Anton Albina",
+     "date": "1956-04-01",
+     "manuscripts": [
+      "4Q27",
+      "4Q339",
+      "4Q530",
+      "4Q60"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-280690"
+    },
+    {
+     "id": "B-280482",
+     "width": 4179,
+     "height": 3073,
+     "plate": "519",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.030",
+     "photographer": "Najib Anton Albina",
+     "date": "1956-04-01",
+     "manuscripts": [
+      "4Q238",
+      "4Q469",
+      "4Q530",
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-280482"
+    },
+    {
+     "id": "B-280460",
+     "width": 4180,
+     "height": 3147,
+     "plate": "414",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.010",
+     "photographer": "Najib Anton Albina",
+     "date": "1956-04-01",
+     "manuscripts": [
+      "4Q480",
+      "4Q504",
+      "4Q511",
+      "4Q523",
+      "4Q530",
+      "4Q57",
+      "4Q584",
+      "4Q585"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-280460"
+    },
+    {
+     "id": "B-280686",
+     "width": 4156,
+     "height": 3126,
+     "plate": "505",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.046",
+     "photographer": "Najib Anton Albina",
+     "date": "1956-04-01",
+     "manuscripts": [
+      "4Q364",
+      "4Q417",
+      "4Q418",
+      "4Q460",
+      "4Q530",
+      "4Q536"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-280686"
+    },
+    {
+     "id": "B-280721",
+     "width": 6163,
+     "height": 4432,
+     "plate": "319/1",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.081",
+     "photographer": "Najib Anton Albina",
+     "date": "1956-01-01",
+     "manuscripts": [
+      "4Q112",
+      "4Q203",
+      "4Q522",
+      "4Q523",
+      "4Q529",
+      "4Q530",
+      "4Q538",
+      "4Q539",
+      "4Q548",
+      "4Q550",
+      "4Q554",
+      "4Q555",
+      "4Q557",
+      "4Q560",
+      "4Q565",
+      "4Q567",
+      "4Q570",
+      "4Q577",
+      "4Q580",
+      "4Q584",
+      "4Q585",
+      "4Q586"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-280721"
+    },
+    {
+     "id": "B-280383",
+     "width": 4196,
+     "height": 3125,
+     "plate": "414",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M41.941",
+     "photographer": "Najib Anton Albina",
+     "date": "1956-01-01",
+     "manuscripts": [
+      "4Q511",
+      "4Q530",
+      "4Q531",
+      "4Q534",
+      "4Q545",
+      "4Q562",
+      "4Q584",
+      "4Q586"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-280383"
+    },
+    {
+     "id": "B-298958",
+     "width": 6298,
+     "height": 4526,
+     "plate": "435",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M41.512",
+     "photographer": "Najib Anton Albina",
+     "date": "1955-03-01",
+     "manuscripts": [
+      "4Q204",
+      "4Q27",
+      "4Q530",
+      "4Q543",
+      "4Q545",
+      "4Q550",
+      "4Q552",
+      "4Q555",
+      "4Q570",
+      "4Q571"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-298958"
+    },
+    {
+     "id": "B-298868",
+     "width": 6237,
+     "height": 4478,
+     "plate": "189",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M41.444",
+     "photographer": "Najib Anton Albina",
+     "date": "1955-01-01",
+     "manuscripts": [
+      "4Q203",
+      "4Q224",
+      "4Q243",
+      "4Q530",
+      "4Q543",
+      "4Q550",
+      "4Q552"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-298868"
+    },
+    {
+     "id": "B-278389",
+     "width": 3275,
+     "height": 4315,
+     "plate": "600",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.585",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-05-01",
+     "manuscripts": [
+      "4Q171",
+      "4Q348",
+      "4Q417",
+      "4Q530",
+      "4Q550"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-278389"
+    },
+    {
+     "id": "B-278424",
+     "width": 6337,
+     "height": 4557,
+     "plate": "1112/1",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.620",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-05-01",
+     "manuscripts": [
+      "4Q115",
+      "4Q27",
+      "4Q366",
+      "4Q416",
+      "4Q530",
+      "4Q543",
+      "4Q7",
+      "4Q73",
+      "4Q98g"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-278424"
+    }
+   ]
+  },
+  {
+   "siglum": "4Q531",
+   "images": [
+    {
+     "id": "B-371247",
+     "width": 3312,
+     "height": 4284,
+     "plate": "205",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-11-21",
+     "manuscripts": [
+      "4Q203",
+      "4Q213",
+      "4Q529",
+      "4Q531",
+      "4Q555",
+      "4Q584",
+      "4Q585",
+      "4Q9999"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-371247"
+    },
+    {
+     "id": "B-371298",
+     "width": 3384,
+     "height": 4332,
+     "plate": "328",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-11-21",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-371298"
+    },
+    {
+     "id": "B-359723",
+     "width": 1998,
+     "height": 1998,
+     "plate": "205",
+     "fragment": "56",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-07-25",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-359723"
+    },
+    {
+     "id": "B-359724",
+     "width": 1998,
+     "height": 1998,
+     "plate": "205",
+     "fragment": "56",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-07-25",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-359724"
+    },
+    {
+     "id": "B-359725",
+     "width": 1830,
+     "height": 1830,
+     "plate": "205",
+     "fragment": "57",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-07-25",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-359725"
+    },
+    {
+     "id": "B-359726",
+     "width": 1830,
+     "height": 1830,
+     "plate": "205",
+     "fragment": "57",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-07-25",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-359726"
+    },
+    {
+     "id": "B-359737",
+     "width": 1950,
+     "height": 1950,
+     "plate": "205",
+     "fragment": "63",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-08-06",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-359737"
+    },
+    {
+     "id": "B-359738",
+     "width": 1950,
+     "height": 1950,
+     "plate": "205",
+     "fragment": "63",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-08-06",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-359738"
+    },
+    {
+     "id": "B-359741",
+     "width": 1848,
+     "height": 1848,
+     "plate": "205",
+     "fragment": "65",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-08-06",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-359741"
+    },
+    {
+     "id": "B-359742",
+     "width": 1848,
+     "height": 1848,
+     "plate": "205",
+     "fragment": "65",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-08-06",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-359742"
+    },
+    {
+     "id": "B-361628",
+     "width": 3708,
+     "height": 4416,
+     "plate": "328",
+     "fragment": "1",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-10",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361628"
+    },
+    {
+     "id": "B-361629",
+     "width": 3708,
+     "height": 4416,
+     "plate": "328",
+     "fragment": "1",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-10",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361629"
+    },
+    {
+     "id": "B-361630",
+     "width": 3096,
+     "height": 3096,
+     "plate": "328",
+     "fragment": "2",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-10",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361630"
+    },
+    {
+     "id": "B-361631",
+     "width": 3096,
+     "height": 3096,
+     "plate": "328",
+     "fragment": "2",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-10",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361631"
+    },
+    {
+     "id": "B-361632",
+     "width": 5443,
+     "height": 3324,
+     "plate": "328",
+     "fragment": "3",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-10",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361632"
+    },
+    {
+     "id": "B-361633",
+     "width": 5443,
+     "height": 3324,
+     "plate": "328",
+     "fragment": "3",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-10",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361633"
+    },
+    {
+     "id": "B-361634",
+     "width": 3776,
+     "height": 2796,
+     "plate": "328",
+     "fragment": "4",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361634"
+    },
+    {
+     "id": "B-361635",
+     "width": 3776,
+     "height": 2796,
+     "plate": "328",
+     "fragment": "4",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361635"
+    },
+    {
+     "id": "B-361636",
+     "width": 2122,
+     "height": 3024,
+     "plate": "328",
+     "fragment": "5",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361636"
+    },
+    {
+     "id": "B-361637",
+     "width": 2122,
+     "height": 3024,
+     "plate": "328",
+     "fragment": "5",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361637"
+    },
+    {
+     "id": "B-361638",
+     "width": 1752,
+     "height": 2832,
+     "plate": "328",
+     "fragment": "6",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361638"
+    },
+    {
+     "id": "B-361639",
+     "width": 1752,
+     "height": 2832,
+     "plate": "328",
+     "fragment": "6",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361639"
+    },
+    {
+     "id": "B-361640",
+     "width": 2782,
+     "height": 2782,
+     "plate": "328",
+     "fragment": "7",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361640"
+    },
+    {
+     "id": "B-361641",
+     "width": 2782,
+     "height": 2782,
+     "plate": "328",
+     "fragment": "7",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361641"
+    },
+    {
+     "id": "B-361642",
+     "width": 2928,
+     "height": 5730,
+     "plate": "328",
+     "fragment": "8",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361642"
+    },
+    {
+     "id": "B-361643",
+     "width": 2928,
+     "height": 5730,
+     "plate": "328",
+     "fragment": "8",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361643"
+    },
+    {
+     "id": "B-361644",
+     "width": 4436,
+     "height": 3688,
+     "plate": "328",
+     "fragment": "9",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361644"
+    },
+    {
+     "id": "B-361645",
+     "width": 4436,
+     "height": 3688,
+     "plate": "328",
+     "fragment": "9",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361645"
+    },
+    {
+     "id": "B-361646",
+     "width": 1943,
+     "height": 3624,
+     "plate": "328",
+     "fragment": "10",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361646"
+    },
+    {
+     "id": "B-361647",
+     "width": 1943,
+     "height": 3624,
+     "plate": "328",
+     "fragment": "10",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361647"
+    },
+    {
+     "id": "B-361648",
+     "width": 2578,
+     "height": 2578,
+     "plate": "328",
+     "fragment": "11",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361648"
+    },
+    {
+     "id": "B-361649",
+     "width": 2578,
+     "height": 2578,
+     "plate": "328",
+     "fragment": "11",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361649"
+    },
+    {
+     "id": "B-361650",
+     "width": 2710,
+     "height": 2710,
+     "plate": "328",
+     "fragment": "12",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361650"
+    },
+    {
+     "id": "B-361651",
+     "width": 2710,
+     "height": 2710,
+     "plate": "328",
+     "fragment": "12",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361651"
+    },
+    {
+     "id": "B-361652",
+     "width": 3357,
+     "height": 3357,
+     "plate": "328",
+     "fragment": "13",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361652"
+    },
+    {
+     "id": "B-361653",
+     "width": 3357,
+     "height": 3357,
+     "plate": "328",
+     "fragment": "13",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361653"
+    },
+    {
+     "id": "B-361654",
+     "width": 3142,
+     "height": 3142,
+     "plate": "328",
+     "fragment": "14",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361654"
+    },
+    {
+     "id": "B-361655",
+     "width": 3142,
+     "height": 3142,
+     "plate": "328",
+     "fragment": "14",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361655"
+    },
+    {
+     "id": "B-361656",
+     "width": 2422,
+     "height": 3444,
+     "plate": "328",
+     "fragment": "15",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361656"
+    },
+    {
+     "id": "B-361657",
+     "width": 2422,
+     "height": 3444,
+     "plate": "328",
+     "fragment": "15",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361657"
+    },
+    {
+     "id": "B-361658",
+     "width": 2400,
+     "height": 2400,
+     "plate": "328",
+     "fragment": "16",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361658"
+    },
+    {
+     "id": "B-361659",
+     "width": 2400,
+     "height": 2400,
+     "plate": "328",
+     "fragment": "16",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361659"
+    },
+    {
+     "id": "B-361660",
+     "width": 1224,
+     "height": 1992,
+     "plate": "328",
+     "fragment": "17",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361660"
+    },
+    {
+     "id": "B-361661",
+     "width": 1224,
+     "height": 1992,
+     "plate": "328",
+     "fragment": "17",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-12-12",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-361661"
+    },
+    {
+     "id": "B-284597",
+     "width": 4370,
+     "height": 6190,
+     "plate": "328",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M43.569",
+     "photographer": "Najib Anton Albina",
+     "date": "1960-06-01",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-284597"
+    },
+    {
+     "id": "B-284598",
+     "width": 4397,
+     "height": 6211,
+     "plate": "328",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M43.570",
+     "photographer": "Najib Anton Albina",
+     "date": "1960-06-01",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-284598"
+    },
+    {
+     "id": "B-284033",
+     "width": 6267,
+     "height": 4439,
+     "plate": "474",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.622",
+     "photographer": "Najib Anton Albina",
+     "date": "1958-07-01",
+     "manuscripts": [
+      "4Q159",
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-284033"
+    },
+    {
+     "id": "B-283922",
+     "width": 6174,
+     "height": 4510,
+     "plate": "199",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.436",
+     "photographer": "Najib Anton Albina",
+     "date": "1957-01-01",
+     "manuscripts": [
+      "4Q203",
+      "4Q204",
+      "4Q531",
+      "4Q544"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-283922"
+    },
+    {
+     "id": "B-283985",
+     "width": 6236,
+     "height": 4456,
+     "plate": "159",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.495",
+     "photographer": "Najib Anton Albina",
+     "date": "1957-01-01",
+     "manuscripts": [
+      "4Q400",
+      "4Q531",
+      "4Q562",
+      "4Q563"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-283985"
+    },
+    {
+     "id": "B-283926",
+     "width": 6174,
+     "height": 4442,
+     "plate": "414",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.440",
+     "photographer": "Najib Anton Albina",
+     "date": "1957-01-01",
+     "manuscripts": [
+      "4Q203",
+      "4Q511",
+      "4Q531",
+      "4Q543",
+      "4Q547"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-283926"
+    },
+    {
+     "id": "B-280480",
+     "width": 4228,
+     "height": 3205,
+     "plate": "414",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.028",
+     "photographer": "Najib Anton Albina",
+     "date": "1956-04-01",
+     "manuscripts": [
+      "4Q103",
+      "4Q511",
+      "4Q513",
+      "4Q53",
+      "4Q530",
+      "4Q531",
+      "4Q547",
+      "4Q570",
+      "4Q577",
+      "4Q90",
+      "4Q91"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-280480"
+    },
+    {
+     "id": "B-280482",
+     "width": 4179,
+     "height": 3073,
+     "plate": "519",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.030",
+     "photographer": "Najib Anton Albina",
+     "date": "1956-04-01",
+     "manuscripts": [
+      "4Q238",
+      "4Q469",
+      "4Q530",
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-280482"
+    },
+    {
+     "id": "B-280484",
+     "width": 4159,
+     "height": 3137,
+     "plate": "330",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.032",
+     "photographer": "Najib Anton Albina",
+     "date": "1956-04-01",
+     "manuscripts": [
+      "4Q27",
+      "4Q521",
+      "4Q524",
+      "4Q531",
+      "4Q570"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-280484"
+    },
+    {
+     "id": "B-280398",
+     "width": 4199,
+     "height": 3117,
+     "plate": "1006",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M41.956",
+     "photographer": "Najib Anton Albina",
+     "date": "1956-02-01",
+     "manuscripts": [
+      "4Q211",
+      "4Q531",
+      "4Q534",
+      "4Q536",
+      "4Q544",
+      "4Q549",
+      "4Q550",
+      "4Q552",
+      "4Q567"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-280398"
+    },
+    {
+     "id": "B-280719",
+     "width": 6159,
+     "height": 4454,
+     "plate": "347",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.079",
+     "photographer": "Najib Anton Albina",
+     "date": "1956-01-01",
+     "manuscripts": [
+      "4Q513",
+      "4Q528",
+      "4Q531",
+      "4Q543",
+      "4Q545",
+      "4Q560",
+      "4Q568"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-280719"
+    },
+    {
+     "id": "B-280391",
+     "width": 4180,
+     "height": 3112,
+     "plate": "1083",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M41.949",
+     "photographer": "Najib Anton Albina",
+     "date": "1956-01-01",
+     "manuscripts": [
+      "4Q27",
+      "4Q525",
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-280391"
+    },
+    {
+     "id": "B-280386",
+     "width": 4184,
+     "height": 3045,
+     "plate": "439",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M41.944",
+     "photographer": "Najib Anton Albina",
+     "date": "1956-01-01",
+     "manuscripts": [
+      "4Q205",
+      "4Q522",
+      "4Q523",
+      "4Q531",
+      "4Q541",
+      "4Q544",
+      "4Q551",
+      "4Q557",
+      "4Q561",
+      "4Q564",
+      "4Q584",
+      "4Q586"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-280386"
+    },
+    {
+     "id": "B-280383",
+     "width": 4196,
+     "height": 3125,
+     "plate": "414",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M41.941",
+     "photographer": "Najib Anton Albina",
+     "date": "1956-01-01",
+     "manuscripts": [
+      "4Q511",
+      "4Q530",
+      "4Q531",
+      "4Q534",
+      "4Q545",
+      "4Q562",
+      "4Q584",
+      "4Q586"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-280383"
+    },
+    {
+     "id": "B-280093",
+     "width": 6234,
+     "height": 4454,
+     "plate": "414",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M41.678",
+     "photographer": "Najib Anton Albina",
+     "date": "1955-01-01",
+     "manuscripts": [
+      "4Q27",
+      "4Q511",
+      "4Q525",
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-280093"
+    },
+    {
+     "id": "B-276541",
+     "width": 2753,
+     "height": 2176,
+     "plate": "328",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M41.361",
+     "photographer": "Najib Anton Albina",
+     "date": "1954-11-01",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-276541"
+    },
+    {
+     "id": "B-298906",
+     "width": 6269,
+     "height": 4565,
+     "plate": "328",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M41.361",
+     "photographer": "Najib Anton Albina",
+     "date": "1954-11-01",
+     "manuscripts": [
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-298906"
+    },
+    {
+     "id": "B-278396",
+     "width": 3275,
+     "height": 4298,
+     "plate": "472",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.592",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-05-01",
+     "manuscripts": [
+      "4Q11",
+      "4Q299",
+      "4Q381",
+      "4Q418",
+      "4Q491",
+      "4Q531",
+      "4Q534"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-278396"
+    },
+    {
+     "id": "B-278411",
+     "width": 6224,
+     "height": 4548,
+     "plate": "659",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.607",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-05-01",
+     "manuscripts": [
+      "4Q109",
+      "4Q13",
+      "4Q184",
+      "4Q213a",
+      "4Q286",
+      "4Q365",
+      "4Q400",
+      "4Q47",
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-278411"
+    },
+    {
+     "id": "B-278290",
+     "width": 6259,
+     "height": 4529,
+     "plate": "398",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.626",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-05-01",
+     "manuscripts": [
+      "4Q11",
+      "4Q27",
+      "4Q362",
+      "4Q531"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-278290"
+    },
+    {
+     "id": "B-278423",
+     "width": 6308,
+     "height": 4543,
+     "plate": "505",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.619",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-05-01",
+     "manuscripts": [
+      "4Q1",
+      "4Q174",
+      "4Q211",
+      "4Q320",
+      "4Q372",
+      "4Q38",
+      "4Q396",
+      "4Q418",
+      "4Q448",
+      "4Q531",
+      "4Q57",
+      "4Q6",
+      "4Q83"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-278423"
+    },
+    {
+     "id": "B-278426",
+     "width": 6262,
+     "height": 4537,
+     "plate": "443",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M40.622",
+     "photographer": "Najib Anton Albina",
+     "date": "1953-05-01",
+     "manuscripts": [
+      "4Q179",
+      "4Q203",
+      "4Q209",
+      "4Q222",
+      "4Q244",
+      "4Q245",
+      "4Q26",
+      "4Q271",
+      "4Q37",
+      "4Q477",
+      "4Q53",
+      "4Q531",
+      "4Q537",
+      "4Q58",
+      "4Q583"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-278426"
+    }
+   ]
+  },
+  {
+   "siglum": "4Q532",
+   "images": [
+    {
+     "id": "B-371224",
+     "width": 4404,
+     "height": 3330,
+     "plate": "148",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2013-11-21",
+     "manuscripts": [
+      "4Q532",
+      "4Q582"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-371224"
+    },
+    {
+     "id": "B-358656",
+     "width": 5412,
+     "height": 6241,
+     "plate": "148",
+     "fragment": "1",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-07-19",
+     "manuscripts": [
+      "4Q532"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-358656"
+    },
+    {
+     "id": "B-358657",
+     "width": 5412,
+     "height": 6241,
+     "plate": "148",
+     "fragment": "1",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-07-19",
+     "manuscripts": [
+      "4Q532"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-358657"
+    },
+    {
+     "id": "B-358660",
+     "width": 5412,
+     "height": 7216,
+     "plate": "148",
+     "fragment": "4",
+     "side": "Recto",
+     "type": "Full Spectrum Color Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-07-19",
+     "manuscripts": [
+      "4Q532"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-358660"
+    },
+    {
+     "id": "B-358661",
+     "width": 5412,
+     "height": 7216,
+     "plate": "148",
+     "fragment": "4",
+     "side": "Recto",
+     "type": "Infrared Image",
+     "pam": null,
+     "photographer": "Shai Halevi",
+     "date": "2012-07-19",
+     "manuscripts": [
+      "4Q532"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-358661"
+    },
+    {
+     "id": "B-284601",
+     "width": 4439,
+     "height": 6205,
+     "plate": "435",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M43.573",
+     "photographer": "Najib Anton Albina",
+     "date": "1960-06-01",
+     "manuscripts": [
+      "4Q532",
+      "4Q538",
+      "4Q582"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-284601"
+    },
+    {
+     "id": "B-280387",
+     "width": 4214,
+     "height": 3121,
+     "plate": "435",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M41.945",
+     "photographer": "Najib Anton Albina",
+     "date": "1956-01-01",
+     "manuscripts": [
+      "4Q157",
+      "4Q199",
+      "4Q214",
+      "4Q532",
+      "4Q536",
+      "4Q538",
+      "4Q569",
+      "4Q581",
+      "4Q582",
+      "4Q584"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-280387"
+    }
+   ]
+  },
+  {
+   "siglum": "6Q8",
+   "images": [
+    {
+     "id": "B-284840",
+     "width": 4447,
+     "height": 6132,
+     "plate": "892",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M42.942",
+     "photographer": "Najib Anton Albina",
+     "date": "1959-04-01",
+     "manuscripts": [
+      "6Q8",
+      "6Q9"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-284840"
+    },
+    {
+     "id": "B-280156",
+     "width": 4183,
+     "height": 3139,
+     "plate": "784",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M41.736",
+     "photographer": "Najib Anton Albina",
+     "date": "1955-01-01",
+     "manuscripts": [
+      "6Q30",
+      "6Q7",
+      "6Q8"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-280156"
+    },
+    {
+     "id": "B-280160",
+     "width": 4162,
+     "height": 3184,
+     "plate": "784",
+     "fragment": null,
+     "side": "Recto",
+     "type": "Scanned Infrared Negative",
+     "pam": "M41.740",
+     "photographer": "Najib Anton Albina",
+     "date": "1955-01-01",
+     "manuscripts": [
+      "6Q10",
+      "6Q22",
+      "6Q23",
+      "6Q24",
+      "6Q26",
+      "6Q27",
+      "6Q28",
+      "6Q31",
+      "6Q8"
+     ],
+     "page": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-280160"
+    }
+   ]
+  }
+ ]
+}

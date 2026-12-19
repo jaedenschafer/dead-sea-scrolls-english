@@ -1,0 +1,95 @@
+{
+ "slug": "war-scroll",
+ "title": "War Scroll",
+ "summary": "A detailed plan for the final war between the 'sons of light' and the 'sons of darkness', in which priests, angels and the armies of Israel fight together until God defeats Belial forever. It shows how one Jewish community of the time imagined the end of history, drawing heavily on Daniel, the Torah and the prophets.",
+ "facts": [
+  {"label": "Found", "value": "Qumran Cave 1, 1947 (one of the first seven scrolls discovered); related fragments in Cave 4"},
+  {"label": "Written", "value": "This copy around the late first century BC or early first century AD; the work was probably composed in the second or first century BC"},
+  {"label": "Language", "value": "Hebrew"},
+  {"label": "Copies", "value": "The main scroll (1QM), plus several fragmentary manuscripts from Cave 4 (4Q491-496), some of which differ from it"},
+  {"label": "Condition", "value": "Nineteen columns survive, but the bottom of every column is lost and the end of the scroll is missing"},
+  {"label": "Also called", "value": "The War of the Sons of Light against the Sons of Darkness; 1QM (from milhamah, 'war')"}
+ ],
+ "sections": [
+  {"id": "what-it-is", "title": "What it is", "paragraphs": [
+   "The War Scroll is a rule book for a war that had not yet happened. It describes the final conflict of history, a forty-year war in which 'the sons of light' fight against 'the lot of the sons of darkness, the army of Belial' (1:1). It gives the order of battle, the inscriptions on trumpets, standards and shields, the size and decoration of weapons, the ages of soldiers, the signals the priests sound, and the prayers and hymns spoken before, during and after battle.",
+   "Its picture of the war is at once military and liturgical. Priests in white linen direct the fighting with trumpets; Levites blow rams' horns; the camp must be kept pure 'for holy angels are together with their armies' (7:5). Angels and human beings fight side by side, and the archangel Michael leads the heavenly forces. Victory comes, after setbacks, when 'the great hand of God' is raised against Belial in the seventh lot (1:10; 18:1).",
+   "For a Bible reader the scroll is a window into the hopes of some Jews in the last centuries before Christ. It shows how passages such as Daniel 11-12, Numbers 24, Isaiah 31 and Ezekiel 38-39 were being read as predictions of a coming battle, and it shares with the New Testament the language of light and darkness, of Michael and his angels, and of a final victory of God over evil."
+  ]},
+  {"id": "discovery", "title": "Discovery and manuscripts", "paragraphs": [
+   "The War Scroll was among the seven scrolls found in Cave 1 in 1947 and was acquired by Eleazar Sukenik of the Hebrew University. Yigael Yadin, Sukenik's son, published a major study of it in 1955, comparing its weapons and tactics with those of Greek and Roman armies.",
+   "Several manuscripts from Cave 4 contain related material. Some match parts of 1QM, while others seem to come from different versions of a war rule, which suggests that the text was revised over time. Our edition translates 1QM only.",
+   "Each chapter of our edition is one column of the scroll. Because the bottom of every column is lost, most chapters end in broken lines. Long restorations proposed by editors are marked as gaps, except for passages that repeat elsewhere in the scroll, such as the hymn in columns 12 and 19."
+  ]},
+  {"id": "contents", "title": "What it says", "paragraphs": [
+   "Column 1 introduces the war. The sons of Levi, Judah and Benjamin, 'the exiles of the wilderness', fight against Edom, Moab, Ammon, Philistia and 'the Kittim of Asshur', together with 'those who act wickedly against the covenant'. It will be 'a time of distress' unlike any before (1:8), with seven lots of battle in which each side prevails three times until God decides the seventh.",
+   "Columns 2 to 9 are the war rules. The temple service is restored and continues through the war. The thirty-five years of service, with sabbath years of rest, are divided into campaigns against all the nations listed in Genesis 10. The scroll then lists the inscriptions on trumpets ('The called of God', 'God has gathered') and on standards ('The truth of God', 'The salvation of God'), describes ornate shields, spears and swords, gives the ages of soldiers and officers, excludes the impure from the camp, and lays out the signals by which the priests direct each wave of slingers and infantry. Towers of shields bear the names of the archangels Michael, Gabriel, Sariel and Raphael (9:7).",
+   "Columns 10 to 14 are mostly prayers and hymns. The priest's speech from Deuteronomy 20 opens the series, followed by praise of God as Creator, the confession 'the battle is yours' recalling David and Goliath (11:1), and the hope that God will deliver the enemies 'into the hand of the poor' (11:8). A hymn calls on God as the 'Mighty One' to arise and fill Zion with glory (12:6-9). The priests bless God and curse Belial and the spirits of his lot (13:1-7), and a hymn of return is sung after battle (14:2-11).",
+   "Columns 15 to 19 describe the final battle against the Kittim as a drama in several rounds. The high priest reads the prayer for the time of war, a priest encourages the troops, and the fighting begins. When the sons of light begin to fall, the high priest reminds them that God 'tests in the crucible' (16:8) and promises that God will raise up 'the authority of Michael' among the divine beings and 'the dominion of Israel over all flesh' (17:5-6). In the seventh lot God's hand prevails; the scroll ends with thanksgiving at sunset and the army gathering on the battlefield to praise the God of Israel."
+  ]},
+  {"id": "world", "title": "Its world", "paragraphs": [
+   "The War Scroll draws above all on the book of Daniel. Its 'king of the Kittim' in Egypt and the 'kings of the north', its 'time of distress' and its role for Michael echo Daniel 11:40-12:1. 'Kittim', originally a name for people of Cyprus, was used in this period for foreign powers from the west, and most scholars think the scroll's Kittim are the Romans, though some think of the Seleucid Greeks.",
+   "The scroll's dualism of light and darkness, the Prince of Light and Belial, is the same as in the Community Rule's Treatise on the Two Spirits. Its concern for purity, priestly leadership, the calendar of sabbath years and the restored temple service marks it as a work of the Qumran community or a related priestly circle.",
+   "It is a document of hope as much as of war. Its hymns stress that victory belongs to God and not to human strength: 'It is not our strength or the power of our hands that has done mighty deeds, but your strength' (11:3). Its fighters are 'the poor', 'those bowed to the dust' and 'the broken in spirit', through whom God brings down the mighty."
+  ]}
+ ],
+ "keyPassages": [
+  {"chapter": 1, "verses": "1-10", "title": "The war of the sons of light", "why": "The opening sets out the whole drama: the enemies, the time of distress, the seven lots of battle, and the final triumph of light. It draws closely on Daniel 11-12."},
+  {"chapter": 3, "verses": "2-9", "title": "Words on the trumpets", "why": "Every trumpet bears a phrase such as 'The called of God' or 'God has gathered'. The trumpets of Numbers 10 become a way of proclaiming that every stage of the battle belongs to God."},
+  {"chapter": 7, "verses": "3-7", "title": "A holy camp", "why": "Only those clean in body and spirit may go to battle, 'for holy angels are together with their armies'. The rule applies the purity laws of Deuteronomy 23:9-14 and shows the war imagined as a sacred act led by priests in linen."},
+  {"chapter": 10, "verses": "2-6", "title": "Do not be afraid", "why": "The priest's speech from Deuteronomy 20:2-4 and the trumpet law of Numbers 10:9 are recalled as God's own promise. The people are described as those who 'hear the glorious voice and see the holy angels'."},
+  {"chapter": 11, "verses": "1-8", "title": "The battle is yours", "why": "The hymn recalls David's victory over Goliath, quotes Balaam's prophecy of the star and scepter, and declares that God will deliver the enemies 'into the hand of the poor'. It is the heart of the scroll's theology of victory by God's power."},
+  {"chapter": 13, "verses": "1-9", "title": "Blessing God and cursing Belial", "why": "The priests and Levites bless God and curse Belial, 'made for the pit, an angel of hostility'. The Prince of Light helps the sons of righteousness, and the community rejoices to be 'in the lot of your truth'."},
+  {"chapter": 17, "verses": "1-6", "title": "Michael and the crucible", "why": "When the sons of light suffer losses, the high priest calls the battle a testing in 'the crucible of God' and promises everlasting help through 'the authority of Michael'. It closely parallels Daniel 12:1 and invites comparison with Revelation 12:7."}
+ ],
+ "bibleConnections": [
+  {"ref": "Daniel 11:40-12:1", "note": "Daniel describes the king of the north, a campaign into Egypt, Michael standing up for his people, and 'a time of trouble, such as never was'. The War Scroll's opening and its picture of Michael draw directly on this passage. Jesus also speaks of 'great tribulation, such as was not since the beginning of the world' (Matthew 24:21)."},
+  {"ref": "Revelation 12:7-9", "note": "'Michael and his angels fought against the dragon.' The War Scroll also pictures Michael leading the heavenly forces and raised up 'among the divine beings' as Belial is subdued (17:4-6). Both draw on Daniel; Revelation describes the dragon cast out of heaven, while the scroll describes a battle fought on earth by angels and men together."},
+  {"ref": "2 Corinthians 6:14-15", "note": "'What communion hath light with darkness? And what concord hath Christ with Belial?' This is the only place the New Testament uses the name Belial, which is the War Scroll's name for the leader of the forces of darkness. Paul's pairing of light and darkness with Christ and Belial closely resembles the scroll's language."},
+  {"ref": "Ephesians 6:10-17", "note": "Paul tells believers to put on 'the whole armour of God' because 'we wrestle not against flesh and blood, but against… spiritual wickedness in high places.' The War Scroll also sees human battle as part of a conflict with evil spirits, though it describes a literal war while Paul uses the armor as an image for faith, truth and the word of God."},
+  {"ref": "Numbers 10:9", "note": "'If ye go to war… then ye shall blow an alarm with the trumpets; and ye shall be remembered before the LORD your God.' The scroll quotes this verse (10:4) and builds its whole system of priestly trumpet signals on it."},
+  {"ref": "Deuteronomy 20:2-4", "note": "The priest's speech before battle, 'let not your hearts faint, fear not… For the LORD your God is he that goeth with you', is quoted in the scroll (10:2) and echoed in the speeches of columns 15 and 16."},
+  {"ref": "1 Samuel 17:45-47", "note": "David tells Goliath, 'the battle is the LORD'S.' The scroll repeats 'For the battle is yours!' and recalls that David trusted in God's name 'and not in sword and spear' (11:1)."},
+  {"ref": "Numbers 24:17", "note": "Balaam's prophecy of 'a Star out of Jacob' and 'a Sceptre… out of Israel' is quoted in full (11:4) as a prediction of victory. The same verse is applied to future leaders in the Damascus Document and is often linked with the star of Matthew 2."},
+  {"ref": "Isaiah 31:8", "note": "'Then shall the Assyrian fall with the sword, not of a mighty man.' The scroll quotes this verse (11:7) and applies 'Asshur' to the Kittim, its enemy of the last days."},
+  {"ref": "Isaiah 60:10-14; Revelation 21:24-26", "note": "Isaiah pictures Zion's gates 'open continually' so that the wealth of the nations may be brought in, and her oppressors bowing at her feet. The scroll's victory hymn (12:8; 19:3) uses the same words, and Revelation applies the image to the New Jerusalem."}
+ ],
+ "uncertain": [
+  "Who the Kittim are is debated: most scholars think of the Romans, others of the Seleucid Greeks.",
+  "Whether the community expected to fight a literal war, or used the scroll mainly as a liturgical and theological vision, is uncertain.",
+  "The scroll seems to combine several earlier sources, and the Cave 4 manuscripts show different versions; how they relate is debated.",
+  "The dating of the work's composition is uncertain, partly because its weapons and tactics resemble both Hellenistic and Roman practice.",
+  "Several technical details, such as the weapon descriptions in column 5, the trumpet notes in column 8 and the formations in column 9, are difficult to translate with confidence."
+ ],
+ "questions": [
+  "The scroll calls its people 'sons of light' and their enemies 'sons of darkness'. How do John 12:35-36, Ephesians 5:8 and 1 Thessalonians 5:4-8 use similar language, and what do they ask of believers?",
+  "Every trumpet and standard bears words about God. What does that suggest about how the writers wanted to see every part of life?",
+  "The hymns insist, 'It is not our strength or the power of our hands… but your strength.' Where in Scripture do you see God's people learning this lesson?",
+  "God delivers the enemies 'into the hand of the poor' and 'those bowed to the dust'. How does this compare with Mary's song in Luke 1:51-53?",
+  "When the sons of light begin to fall, the high priest calls it a testing 'in the crucible of God'. How do 1 Peter 1:6-7 and James 1:2-4 speak of trials?",
+  "The scroll imagines angels fighting alongside human beings. What do 2 Kings 6:15-17 and Hebrews 1:14 teach about the help of angels?",
+  "Compare the War Scroll's picture of the final victory with Revelation 19:11-16. What is similar, and what is different about who fights and how the victory is won?",
+  "How does Paul's teaching in Ephesians 6:12 help a reader think about spiritual conflict today?"
+ ],
+ "chapterNotes": {
+  "1": "The opening announces 'the book of the rule of the war' and names the enemies: Edom, Moab, Ammon, Philistia and the Kittim of Asshur. It describes the time of distress, the seven lots of battle and the final shining of the sons of light.",
+  "2": "The temple service is ordered for the war years, with chief priests, Levites and heads of tribes serving continually. The column then plans the thirty-five years of service, resting in sabbath years, with campaigns year by year against the nations descended from Shem, Ham and Japheth.",
+  "3": "The rule for the trumpets lists the inscription for each kind of trumpet, from 'The called of God' to 'The rejoicings of God at a return in peace'. The column ends with the great standard at the head of the people bearing the names of Israel, Aaron and the twelve tribes.",
+  "4": "The inscriptions on the standards of each unit, from Merari down to the ten, and the changing words written on them when going out to battle, drawing near and returning. The column ends with the lengths of the standards.",
+  "5": "The shield of 'the prince of the whole congregation', then the arrangement of the battle lines and a detailed description of the decorated shields, spears and swords. The weapon descriptions are among the hardest passages to translate.",
+  "6": "The infantry divisions hurl javelins inscribed with words of God's might, and the cavalry takes position on the flanks. The column gives the numbers of horsemen and the qualities and ages of riders and horses, and declares, 'The kingship shall belong to the God of Israel.'",
+  "7": "The ages of the officers and support troops, and the rules that keep the camp pure: no boys or women, no one with a blemish or impurity, a latrine far outside the camp, because holy angels are present. Seven priests in linen and seven Levites with rams' horns go out between the lines.",
+  "8": "The trumpet signals that direct each stage of the attack: summoning, formation, advance, the sharp notes for the slain, and withdrawal. The Levites and people raise a great war cry while the javelins fly.",
+  "9": "The pursuit of the enemy, the rule that priests must not defile themselves among the slain, and the alternative formations of the army. The towers of shields bear the names of the four archangels, Michael, Gabriel, Sariel and Raphael.",
+  "10": "The prayers begin. The priest's speech of Deuteronomy 20 and the trumpet promise of Numbers 10:9 are recalled, followed by praise of God who chose Israel and created heaven, earth, the seas and the peoples.",
+  "11": "The confession 'The battle is yours!' runs through this column. It recalls David and Goliath, quotes Balaam's star and scepter and Isaiah 31:8, and looks to the defeat of Gog through the hand of the poor.",
+  "12": "God's holy ones and angels in heaven fight together with his chosen on earth. The column contains the great victory hymn, 'Arise, O Mighty One!', calling for glory to fill Zion and the wealth of the nations to come through its open gates.",
+  "13": "The high priest and the elders bless God and curse Belial and the spirits of his lot. The prayer declares that God appointed the Prince of Light to help his people and made Belial 'for the pit', and asks, 'Who is like you in strength, O God of Israel?'",
+  "14": "After the battle the army sings the hymn of return and purifies itself. The hymn blesses God who raises those who stumble, strengthens the weak, and has kept a remnant faithful under the dominion of Belial.",
+  "15": "The final war against the king of the Kittim begins. The high priest reads the prayer for the time of war, and the priest appointed for battle encourages the troops: 'Be strong and courageous… Do not be afraid.'",
+  "16": "The battle against the Kittim opens with trumpets and war cries. When Belial strengthens the sons of darkness and the sons of light begin to fall, a reserve line goes out and the high priest steps forward to strengthen their hearts.",
+  "17": "The high priest's speech recalls Nadab and Abihu, urges courage, and promises that God will raise up the authority of Michael among the divine beings and the dominion of Israel over all flesh. The fighting resumes in the third lot.",
+  "18": "In the seventh lot God's hand is raised against Belial and the Kittim are crushed. As the sun sets, the high priest and the army bless 'the God of gods' who has done wonder upon wonder and kept his covenant.",
+  "19": "The victory hymn of column 12 is repeated with small differences. The next morning the leaders go to the battlefield to see the fallen Kittim and praise the God of Israel; the rest of the scroll is lost."
+ }
+}

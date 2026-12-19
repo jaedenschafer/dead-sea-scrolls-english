@@ -1,0 +1,16 @@
+{
+ "slug": "nahum-pesher",
+ "generated": "2026-12-19",
+ "gaps": {
+  "1:6": [
+   {
+    "gap": 2,
+    "en": "Bashan",
+    "he": "בשן",
+    "basis": "conjecture",
+    "confidence": "low",
+    "note": "The verse being explained names Bashan, Carmel and Lebanon; only the first word of a longer gap."
+   }
+  ]
+ }
+}

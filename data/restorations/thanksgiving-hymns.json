@@ -1,0 +1,526 @@
+{
+ "slug": "thanksgiving-hymns",
+ "generated": "2026-12-19",
+ "gaps": {
+  "4:4": [
+   {
+    "gap": 2,
+    "en": "breaks out",
+    "he": "בקעה",
+    "basis": "conjecture",
+    "confidence": "medium",
+    "note": "The damaged letters on the scroll seem to read “breaks out”."
+   }
+  ],
+  "4:6": [
+   {
+    "gap": 2,
+    "en": "and great mercy",
+    "he": "ורב חסד",
+    "basis": "formula",
+    "ref": "col. 8:34",
+    "confidence": "low",
+    "note": "The phrase “slow to anger and great in mercy” recurs in these hymns."
+   }
+  ],
+  "4:9": [
+   {
+    "gap": 1,
+    "en": "To hold back",
+    "he": "לחשוך",
+    "basis": "formula",
+    "ref": "col. 4:34",
+    "confidence": "low",
+    "note": "The verse seems to echo the hymn’s earlier line about holding the servant back from sin."
+   },
+   {
+    "gap": 2,
+    "en": "of wickedness, and",
+    "he": "רשעה",
+    "basis": "formula",
+    "ref": "col. 25:6",
+    "confidence": "low",
+    "note": "“Spirits of wickedness” is a phrase these hymns use elsewhere."
+   }
+  ],
+  "5:2": [
+   {
+    "gap": 1,
+    "en": "Blessed are",
+    "he": "ברוך",
+    "basis": "formula",
+    "ref": "col. 8:26",
+    "confidence": "medium",
+    "note": "Many hymns in this scroll open with “Blessed are you, O Lord”."
+   }
+  ],
+  "6:1": [
+   {
+    "gap": 4,
+    "en": "wonderful mysteries;",
+    "he": "רזי פלא",
+    "basis": "formula",
+    "ref": "col. 9:23",
+    "confidence": "medium",
+    "note": "Elsewhere the hymns say God opened the singer’s ears “to wonderful mysteries”; only the first words of a longer gap."
+   }
+  ],
+  "7:2": [
+   {
+    "gap": 3,
+    "en": "of joyful song",
+    "he": "רנה",
+    "basis": "formula",
+    "ref": "col. 19:28-29",
+    "confidence": "medium",
+    "note": "The hymns speak of proclaiming together “with a voice of joyful song”."
+   },
+   {
+    "gap": 5,
+    "en": "in the abundance of",
+    "he": "ברוב",
+    "basis": "formula",
+    "ref": "col. 5:34",
+    "confidence": "low",
+    "note": "“The abundance of your compassion” is a stock phrase in these hymns."
+   },
+   {
+    "gap": 9,
+    "en": "the sons of",
+    "he": "בני",
+    "basis": "formula",
+    "ref": "col. 19:9",
+    "confidence": "medium",
+    "note": "“Among the sons of Adam” is a common phrase in these hymns."
+   }
+  ],
+  "7:3": [
+   {
+    "gap": 6,
+    "en": "the day of slaughter",
+    "he": "יום הרגה",
+    "basis": "formula",
+    "ref": "col. 7:30",
+    "confidence": "medium",
+    "note": "The next hymn speaks of the wicked being set apart “for the day of slaughter”."
+   }
+  ],
+  "8:3": [
+   {
+    "gap": 5,
+    "en": "the earth",
+    "he": "הארץ",
+    "basis": "bible",
+    "ref": "Isaiah 6:3",
+    "confidence": "low",
+    "note": "This seems to echo Isaiah 6:3, “the whole earth is full of his glory”."
+   }
+  ],
+  "8:4": [
+   {
+    "gap": 3,
+    "en": "from your commandments",
+    "he": "ממצותיך",
+    "basis": "bible",
+    "ref": "Psalm 119:10",
+    "confidence": "medium",
+    "note": "This echoes Psalm 119:10, “let me not stray from your commandments”."
+   }
+  ],
+  "10:2": [
+   {
+    "gap": 1,
+    "en": "Healing",
+    "he": "מרפא",
+    "basis": "conjecture",
+    "confidence": "low",
+    "note": "Healing “the wound of the blow” is language from Isaiah 30:26; only part of a longer gap."
+   }
+  ],
+  "11:1": [
+   {
+    "gap": 4,
+    "en": "the worthless council",
+    "he": "סוד שוא",
+    "basis": "formula",
+    "ref": "col. 10:24",
+    "confidence": "medium",
+    "note": "The hymns call the singer’s enemies “a worthless council” elsewhere."
+   }
+  ],
+  "11:2": [
+   {
+    "gap": 1,
+    "en": "You have saved",
+    "he": "הושעתה",
+    "basis": "conjecture",
+    "confidence": "medium",
+    "note": "The last letters of the verb survive and fit “you have saved”."
+   }
+  ],
+  "11:19": [
+   {
+    "gap": 4,
+    "en": "that shield, and",
+    "he": "מגן",
+    "basis": "formula",
+    "ref": "col. 14:30",
+    "confidence": "medium",
+    "note": "A later hymn uses the same picture of “shielding doors” and “bars”."
+   }
+  ],
+  "13:1": [
+   {
+    "gap": 2,
+    "en": "indignation and",
+    "he": "זעם",
+    "basis": "conjecture",
+    "confidence": "medium",
+    "note": "Part of the word survives and fits “indignation”, often paired with “wrath”."
+   },
+   {
+    "gap": 3,
+    "en": "the abundance of",
+    "he": "רוב",
+    "basis": "formula",
+    "ref": "col. 17:34",
+    "confidence": "medium",
+    "note": "“Abundant pardons” is a set phrase in these hymns."
+   }
+  ],
+  "14:7": [
+   {
+    "gap": 3,
+    "en": "seas",
+    "he": "ימים",
+    "basis": "formula",
+    "ref": "col. 16:18",
+    "confidence": "medium",
+    "note": "Damaged letters fit “seas”, and the hymns elsewhere speak of “seas beyond searching out”."
+   }
+  ],
+  "15:8": [
+   {
+    "gap": 3,
+    "en": "rebellion",
+    "he": "פשע",
+    "basis": "conjecture",
+    "confidence": "low",
+    "note": "Only the first letter of the word survives; “rebellion” fits the thought."
+   }
+  ],
+  "17:11": [
+   {
+    "gap": 1,
+    "en": "me, and healing for",
+    "he": "לי ומרפא",
+    "basis": "conjecture",
+    "confidence": "low",
+    "note": "Light and healing “the wound of the blow” go together in Isaiah 30:26."
+   }
+  ],
+  "17:17": [
+   {
+    "gap": 1,
+    "en": "Blessed are you, O Lord,",
+    "he": "ברוך אתה אדוני",
+    "basis": "formula",
+    "ref": "col. 18:16",
+    "confidence": "medium",
+    "note": "Traces of “Blessed are you” survive, a common hymn opening; only the first words of a longer gap."
+   },
+   {
+    "gap": 4,
+    "en": "and according to",
+    "he": "ולפי",
+    "basis": "formula",
+    "ref": "col. 9:33",
+    "confidence": "medium",
+    "note": "The hymns say the faithful praise God “according to their insight”."
+   },
+   {
+    "gap": 5,
+    "en": "your name",
+    "he": "שמכה",
+    "basis": "formula",
+    "ref": "col. 19:27-28",
+    "confidence": "medium",
+    "note": "“To praise your name” is a recurring phrase in these hymns."
+   }
+  ],
+  "20:1": [
+   {
+    "gap": 3,
+    "en": "gladness;",
+    "he": "ששון",
+    "basis": "formula",
+    "ref": "col. 17:24",
+    "confidence": "medium",
+    "note": "“Joy and gladness” is a pair the hymns use elsewhere."
+   }
+  ],
+  "20:5": [
+   {
+    "gap": 2,
+    "en": "those who fear you,",
+    "he": "יראיכה",
+    "basis": "formula",
+    "ref": "col. 20:6",
+    "confidence": "medium",
+    "note": "The hymn uses “among those who fear you” a few lines earlier."
+   }
+  ],
+  "21:6": [
+   {
+    "gap": 6,
+    "en": "before the fire",
+    "he": "מפני אש",
+    "basis": "bible",
+    "ref": "Psalm 68:3 (Hebrew)",
+    "confidence": "medium",
+    "note": "“Like wax melting before the fire” comes from Psalm 68:2; only the first words of a longer gap."
+   }
+  ],
+  "22:1": [
+   {
+    "gap": 3,
+    "en": "recount",
+    "he": "לספר",
+    "basis": "formula",
+    "ref": "col. 9:35",
+    "confidence": "medium",
+    "note": "The hymns often speak of being able “to recount your wonders”."
+   }
+  ],
+  "22:3": [
+   {
+    "gap": 2,
+    "en": "and your word does not turn",
+    "he": "ודברך לא ישוב",
+    "basis": "formula",
+    "ref": "col. 5:35-36",
+    "confidence": "medium",
+    "note": "An earlier hymn says twice that God’s word “does not turn back”."
+   }
+  ],
+  "22:7": [
+   {
+    "gap": 4,
+    "en": "your wrath",
+    "he": "חרונכה",
+    "basis": "formula",
+    "ref": "col. 22:9",
+    "confidence": "low",
+    "note": "The same hymn speaks of “the ages of wrath”."
+   }
+  ],
+  "23:5": [
+   {
+    "gap": 1,
+    "en": "a herald, and",
+    "he": "מבשר",
+    "basis": "conjecture",
+    "confidence": "medium",
+    "note": "The damaged word seems to be “herald”, echoing Isaiah 61:1."
+   }
+  ],
+  "23:7": [
+   {
+    "gap": 2,
+    "en": "at all",
+    "he": "בכול",
+    "basis": "formula",
+    "ref": "col. 23:26",
+    "confidence": "medium",
+    "note": "The line before says “at all my steps” in the same way."
+   },
+   {
+    "gap": 3,
+    "en": "and what is",
+    "he": "ומה",
+    "basis": "conjecture",
+    "confidence": "medium",
+    "note": "The question seems to repeat its opening words."
+   }
+  ],
+  "26:1": [
+   {
+    "gap": 1,
+    "en": "Sing praise, you beloved ones; sing to the King of glory.",
+    "he": "זמרו ידידים שירו למלך הכבוד",
+    "basis": "parallel",
+    "ref": "4Q427 (4QHa) frag. 7",
+    "confidence": "medium",
+    "note": "Another copy of this hymn from Cave 4 preserves these words. Only the last words of a longer gap."
+   },
+   {
+    "gap": 2,
+    "en": "in the congregation of God; shout for joy in the tents of salvation; give praise in the holy dwelling.",
+    "he": "בעדת אל הרנינו באהלי ישועה הללו במעון קודש",
+    "basis": "parallel",
+    "ref": "4Q427 (4QHa) frag. 7",
+    "confidence": "medium",
+    "note": "Another copy of this hymn from Cave 4 preserves these words."
+   },
+   {
+    "gap": 3,
+    "en": "him together with the everlasting host; ascribe greatness to our God and glory to our King; sanctify",
+    "he": "יחד בצבא עולם הבו גדול לאלנו וכבוד למלכנו הקדישו",
+    "basis": "parallel",
+    "ref": "4Q427 (4QHa) frag. 7",
+    "confidence": "medium",
+    "note": "Another copy of this hymn from Cave 4 preserves these words."
+   },
+   {
+    "gap": 4,
+    "en": "with mighty lips and an everlasting tongue; lift up your voice by itself at all times.",
+    "he": "בשפתי עוז ולשון נצח הרימו לבד קולכם בכול קצים",
+    "basis": "parallel",
+    "ref": "4Q427 (4QHa) frag. 7",
+    "confidence": "medium",
+    "note": "Another copy of this hymn from Cave 4 preserves these words."
+   },
+   {
+    "gap": 5,
+    "en": "the sound of joyful song; burst out with everlasting joys without ceasing; bow down",
+    "he": "הגי רנה הביעו בשמחות עולמים ואין השבת השתחוו",
+    "basis": "parallel",
+    "ref": "4Q427 (4QHa) frag. 7",
+    "confidence": "medium",
+    "note": "Another copy of this hymn from Cave 4 preserves these words."
+   },
+   {
+    "gap": 6,
+    "en": "as an assembly. Bless the one who does majestic wonders and makes known the strength of his hand, sealing up",
+    "he": "קהל ברכו המפליא גאות ומודיע עוז ידו לחתום",
+    "basis": "parallel",
+    "ref": "4Q427 (4QHa) frag. 7",
+    "confidence": "medium",
+    "note": "Another copy of this hymn from Cave 4 preserves these words."
+   },
+   {
+    "gap": 7,
+    "en": "those who stumble",
+    "he": "כושלים",
+    "basis": "parallel",
+    "ref": "4Q427 (4QHa) frag. 7",
+    "confidence": "medium",
+    "note": "Another copy of this hymn from Cave 4 preserves these words. Only the first words of a longer gap."
+   }
+  ],
+  "26:2": [
+   {
+    "gap": 1,
+    "en": "Injustice is gathered in, and guilt will not exist",
+    "he": "נאספה עולה ואשמה לוא תהיה",
+    "basis": "parallel",
+    "ref": "4Q427 (4QHa) frag. 7",
+    "confidence": "medium",
+    "note": "Another copy of this hymn from Cave 4 preserves these words. Only the last words of a longer gap."
+   },
+   {
+    "gap": 2,
+    "en": "Proclaim it",
+    "he": "השמיעו",
+    "basis": "parallel",
+    "ref": "4Q427 (4QHa) frag. 7",
+    "confidence": "medium",
+    "note": "Another copy of this hymn from Cave 4 preserves these words."
+   },
+   {
+    "gap": 3,
+    "en": "Great is God, who does wonders! For he brings low the loftiness of",
+    "he": "גדול אל עושה פלא כיא השפיל גבהות",
+    "basis": "parallel",
+    "ref": "4Q427 (4QHa) frag. 7",
+    "confidence": "medium",
+    "note": "Another copy of this hymn from Cave 4 preserves these words."
+   },
+   {
+    "gap": 4,
+    "en": "the needy from the dust to everlasting height, and to the clouds",
+    "he": "מעפר אביון לרום עולם ועד שחקים",
+    "basis": "parallel",
+    "ref": "4Q427 (4QHa) frag. 7",
+    "confidence": "medium",
+    "note": "Another copy of this hymn from Cave 4 preserves these words. Compare 1 Samuel 2:8."
+   },
+   {
+    "gap": 6,
+    "en": "beyond measure, and everlasting might is in their steps,",
+    "he": "לאין מחיר וגבורת עד עם מצעדם",
+    "basis": "parallel",
+    "ref": "4Q427 (4QHa) frag. 7",
+    "confidence": "medium",
+    "note": "Another copy of this hymn from Cave 4 preserves these words."
+   },
+   {
+    "gap": 7,
+    "en": "everlasting glory without ceasing, for ever and ever.",
+    "he": "כבוד נצח ואין השבת לעולמי עד",
+    "basis": "parallel",
+    "ref": "4Q427 (4QHa) frag. 7",
+    "confidence": "medium",
+    "note": "Another copy of this hymn from Cave 4 preserves these words."
+   }
+  ],
+  "26:3": [
+   {
+    "gap": 2,
+    "en": "all his works with knowledge, and is good to them",
+    "he": "בדעת לכול מעשיו וטוב על פניהם",
+    "basis": "parallel",
+    "ref": "4Q427 (4QHa) frag. 7",
+    "confidence": "low",
+    "note": "Another copy of this hymn from Cave 4 preserves these words."
+   },
+   {
+    "gap": 3,
+    "en": "and the multitude of his compassion for all the sons of his truth. We know you, O",
+    "he": "והמון רחמיו לכול בני אמתו ידענוכה",
+    "basis": "parallel",
+    "ref": "4Q427 (4QHa) frag. 7",
+    "confidence": "medium",
+    "note": "Another copy of this hymn from Cave 4 preserves these words."
+   },
+   {
+    "gap": 4,
+    "en": "O King of glory; for we have seen your zeal",
+    "he": "מלך הכבוד כיא ראינו קנאתכה",
+    "basis": "parallel",
+    "ref": "4Q427 (4QHa) frag. 7",
+    "confidence": "medium",
+    "note": "Another copy of this hymn from Cave 4 preserves these words."
+   },
+   {
+    "gap": 5,
+    "en": "your judgments in great compassion and wonderful pardons.",
+    "he": "משפטיכה בהמון רחמים והפלא סליחות",
+    "basis": "parallel",
+    "ref": "4Q427 (4QHa) frag. 7",
+    "confidence": "medium",
+    "note": "Another copy of this hymn from Cave 4 preserves these words."
+   }
+  ],
+  "26:4": [
+   {
+    "gap": 1,
+    "en": "is dust and ashes accounted, that it should recount these things from age to age and",
+    "he": "יחשב עפר ואפר לספר אלה מקץ לקץ",
+    "basis": "parallel",
+    "ref": "4Q427 (4QHa) frag. 7",
+    "confidence": "medium",
+    "note": "Another copy of this hymn from Cave 4 preserves these words."
+   },
+   {
+    "gap": 2,
+    "en": "before you and enter into community with the sons of heaven? There is no interpreter",
+    "he": "לפניכה ולבוא ביחד עם בני שמים ואין מליץ",
+    "basis": "parallel",
+    "ref": "4Q427 (4QHa) frag. 7",
+    "confidence": "medium",
+    "note": "Another copy of this hymn from Cave 4 preserves these words."
+   }
+  ]
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "slug": "book-of-giants",
+ "generated": "2026-12-19",
+ "gaps": {
+  "2:5": [
+   {
+    "gap": 2,
+    "en": "a hundred",
+    "he": "מאה",
+    "basis": "conjecture",
+    "confidence": "low",
+    "note": "The damaged letters after “men” may read “a hundred.”"
+   }
+  ],
+  "12:5": [
+   {
+    "gap": 1,
+    "en": ", and everything is revealed",
+    "he": "וכולא גלא",
+    "basis": "conjecture",
+    "confidence": "low",
+    "note": "A guess based on the similar prayer in 1 Enoch 9:5, which says that everything is open and revealed before God."
+   }
+  ],
+  "15:3": [
+   {
+    "gap": 1,
+    "en": "hazah",
+    "he": "חזה",
+    "basis": "formula",
+    "ref": "11:3 (4Q203 frag. 8)",
+    "confidence": "medium",
+    "note": "The name is most likely Shemihazah, the leader of the Watchers, who is named in full at 11:3."
+   }
+  ],
+  "19:11": [
+   {
+    "gap": 1,
+    "en": "heaven",
+    "he": "שמיא",
+    "basis": "conjecture",
+    "confidence": "low",
+    "note": "Fire coming down from heaven fits the dream, whose gardeners are later said to have come down from heaven (20:12)."
+   }
+  ],
+  "30:2": [
+   {
+    "gap": 2,
+    "en": "attendants",
+    "he": "משמשין",
+    "basis": "bible",
+    "ref": "Daniel 7:10",
+    "confidence": "medium",
+    "note": "The line echoes Daniel 7:10, where a thousand thousands serve the Ancient of Days."
+   }
+  ],
+  "34:10": [
+   {
+    "gap": 2,
+    "en": "and there has fled from me",
+    "he": "ונדת מני",
+    "basis": "formula",
+    "ref": "19:6 (4Q530 frag. 2 col. 2 line 4)",
+    "confidence": "medium",
+    "note": "Elsewhere the book says of the giants’ dreams that “the sleep of their eyes fled from them” (19:6)."
+   }
+  ]
+ }
+}
