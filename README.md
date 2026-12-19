@@ -2,13 +2,13 @@
 
 Free English texts of writings found among the **Dead Sea Scrolls**, ready to drop into an app, a website, a study tool or a research project. No sign-up, no API key, no scraping.
 
-**129,000 words · 7 books · 249 chapters · 3,278 verses · JSON, CSV and Markdown**
+**168,000 words · 20 books · 529 chapters, columns and fragments · 5,731 verses · JSON, CSV and Markdown**
 
 Maintained by [Learn of Christ](https://learnofchrist.com), a free Bible study site. Read every text online at **[learnofchrist.com/ancient-writings](https://learnofchrist.com/ancient-writings)**.
 
 ## Why this exists
 
-The Dead Sea Scrolls are roughly 2,000 years old, but the English translations most people read are modern and under copyright, so you can't ship them in your own project. This repository collects English texts that you **can** use: two public-domain translations, and five new translations released under an open license.
+The Dead Sea Scrolls are roughly 2,000 years old, but the English translations most people read are modern and under copyright, so you can't ship them in your own project. This repository collects English texts that you **can** use: two public-domain translations, and eighteen new translations released under an open license, including the Temple Scroll, the Melchizedek Scroll, the Genesis Apocryphon, the Copper Scroll and the Halakhic Letter (MMT).
 
 ## What's inside
 
@@ -21,6 +21,19 @@ The Dead Sea Scrolls are roughly 2,000 years old, but the English translations m
 | **Thanksgiving Hymns** | 1QHa, Hodayot | 28 columns | Learn of Christ, 2026 | CC BY 4.0 | [JSON](data/json/thanksgiving-hymns.json) · [Markdown](text/thanksgiving-hymns.md) · [Online](https://learnofchrist.com/ancient-writings/thanksgiving-hymns) |
 | **War Scroll** | 1QM, War of the Sons of Light | 19 columns | Learn of Christ, 2026 | CC BY 4.0 | [JSON](data/json/war-scroll.json) · [Markdown](text/war-scroll.md) · [Online](https://learnofchrist.com/ancient-writings/war-scroll) |
 | **Habakkuk Pesher** | 1QpHab, Habakkuk Commentary | 13 columns | Learn of Christ, 2026 | CC BY 4.0 | [JSON](data/json/habakkuk-pesher.json) · [Markdown](text/habakkuk-pesher.md) · [Online](https://learnofchrist.com/ancient-writings/habakkuk-pesher) |
+| **Temple Scroll** | 11Q19, Temple Scroll | 66 columns | Learn of Christ, 2026 | CC BY 4.0 | [JSON](data/json/temple-scroll.json) · [Markdown](text/temple-scroll.md) · [Online](https://learnofchrist.com/ancient-writings/temple-scroll) |
+| **Melchizedek Scroll** | 11Q13, 11QMelch | 3 columns | Learn of Christ, 2026 | CC BY 4.0 | [JSON](data/json/melchizedek-scroll.json) · [Markdown](text/melchizedek-scroll.md) · [Online](https://learnofchrist.com/ancient-writings/melchizedek-scroll) |
+| **Genesis Apocryphon** | 1Q20, 1QapGen | 22 columns | Learn of Christ, 2026 | CC BY 4.0 | [JSON](data/json/genesis-apocryphon.json) · [Markdown](text/genesis-apocryphon.md) · [Online](https://learnofchrist.com/ancient-writings/genesis-apocryphon) |
+| **Halakhic Letter** | 4QMMT, 4Q394–399 | 27 sections | Learn of Christ, 2026 | CC BY 4.0 | [JSON](data/json/halakhic-letter.json) · [Markdown](text/halakhic-letter.md) · [Online](https://learnofchrist.com/ancient-writings/halakhic-letter) |
+| **Copper Scroll** | 3Q15 | 12 columns | Learn of Christ, 2026 | CC BY 4.0 | [JSON](data/json/copper-scroll.json) · [Markdown](text/copper-scroll.md) · [Online](https://learnofchrist.com/ancient-writings/copper-scroll) |
+| **Songs of the Sabbath Sacrifice** | 4Q400–407, 11Q17, Angelic Liturgy | 76 sections | Learn of Christ, 2026 | CC BY 4.0 | [JSON](data/json/songs-of-the-sabbath-sacrifice.json) · [Markdown](text/songs-of-the-sabbath-sacrifice.md) · [Online](https://learnofchrist.com/ancient-writings/songs-of-the-sabbath-sacrifice) |
+| **Rule of the Congregation** | 1QSa, Messianic Rule | 2 columns | Learn of Christ, 2026 | CC BY 4.0 | [JSON](data/json/rule-of-the-congregation.json) · [Markdown](text/rule-of-the-congregation.md) · [Online](https://learnofchrist.com/ancient-writings/rule-of-the-congregation) |
+| **Messianic Apocalypse** | 4Q521, On Resurrection | 10 sections | Learn of Christ, 2026 | CC BY 4.0 | [JSON](data/json/messianic-apocalypse.json) · [Markdown](text/messianic-apocalypse.md) · [Online](https://learnofchrist.com/ancient-writings/messianic-apocalypse) |
+| **Son of God Text** | 4Q246, Aramaic Apocalypse | 2 columns | Learn of Christ, 2026 | CC BY 4.0 | [JSON](data/json/son-of-god-text.json) · [Markdown](text/son-of-god-text.md) · [Online](https://learnofchrist.com/ancient-writings/son-of-god-text) |
+| **Florilegium** | 4Q174, Midrash on the Last Days | 8 sections | Learn of Christ, 2026 | CC BY 4.0 | [JSON](data/json/florilegium.json) · [Markdown](text/florilegium.md) · [Online](https://learnofchrist.com/ancient-writings/florilegium) |
+| **Testimonia** | 4Q175 | 1 column | Learn of Christ, 2026 | CC BY 4.0 | [JSON](data/json/testimonia.json) · [Markdown](text/testimonia.md) · [Online](https://learnofchrist.com/ancient-writings/testimonia) |
+| **Nahum Pesher** | 4Q169, 4QpNah | 6 sections | Learn of Christ, 2026 | CC BY 4.0 | [JSON](data/json/nahum-pesher.json) · [Markdown](text/nahum-pesher.md) · [Online](https://learnofchrist.com/ancient-writings/nahum-pesher) |
+| **Book of Giants** | 1Q23, 4Q203, 4Q530–532 | 45 sections | Learn of Christ, 2026 | CC BY 4.0 | [JSON](data/json/book-of-giants.json) · [Markdown](text/book-of-giants.md) · [Online](https://learnofchrist.com/ancient-writings/book-of-giants) |
 
 Also included: [31 cross-references](cross-references/bible-to-scrolls.json) from Bible verses to these texts (Jude 14 → 1 Enoch 1:9, Isaiah 40:3 → Community Rule 8:7, and so on).
 
@@ -28,8 +41,8 @@ And [nine variant notes](variants/bible-variants.json): places where a Dead Sea 
 
 ## Read this before you rely on it
 
-- **The five Learn of Christ translations were made with AI assistance** (Anthropic's Claude, working from the Hebrew) **and have not yet been reviewed by a Hebrew scholar.** They are careful, readable working translations, not a critical edition. Passages where the Hebrew is disputed are listed in [docs/TRANSLATION-NOTES.md](docs/TRANSLATION-NOTES.md). Corrections are welcome: [open an issue](../../issues/new/choose).
-- **Verse numbers in those five texts are our own.** One chapter is one column (or page) of the manuscript, and verses are sense units. They are not the column:line references scholars cite.
+- **The eighteen Learn of Christ translations were made with AI assistance** (Anthropic's Claude, working from the Hebrew and Aramaic) **and have not yet been reviewed by a Hebrew scholar.** They are careful, readable working translations, not a critical edition. Passages where the Hebrew is disputed are listed in [docs/TRANSLATION-NOTES.md](docs/TRANSLATION-NOTES.md) and, for the newer texts, in per-book notes under [docs/notes/](docs/notes/) (chapter maps, uncertain readings, and fragments left out). Corrections are welcome: [open an issue](../../issues/new/choose).
+- **Verse numbers in the Learn of Christ texts are our own.** One chapter is one column (or page) of the manuscript; for very fragmentary works (the "section" books) one chapter is one fragment, named in brackets in verse 1, and verses are sense units. They are not the column:line references scholars cite.
 - **1 Enoch and Jubilees are translated from the Ethiopic**, the only language in which the complete books survive, not from the Qumran fragments.
 - **These writings are not part of the Bible** most readers use. They are historical background: what many Jews were reading in the centuries around the life of Jesus.
 

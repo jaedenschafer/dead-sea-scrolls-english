@@ -42,3 +42,20 @@ advice; if your use depends on it, form your own view.
 
 **Review status.** Not yet reviewed by a Hebrew scholar. See
 [TRANSLATION-NOTES.md](TRANSLATION-NOTES.md).
+
+## Temple Scroll, Melchizedek Scroll, Genesis Apocryphon, Halakhic Letter, Copper Scroll, Songs of the Sabbath Sacrifice, Rule of the Congregation, Messianic Apocalypse, Son of God Text, Florilegium, Testimonia, Nahum Pesher, Book of Giants
+
+Added December 2026, made the same way: new translations with AI assistance
+(Anthropic's Claude) from the Hebrew and Aramaic as read from the ETCBC/CACCHT
+dataset (version 2.0.10). No published English translation was consulted.
+Editors' long reconstructions are left as `[…]`.
+
+**Halakhic Letter (MMT).** This is deliberately not the composite text of
+Elisha Qimron and John Strugnell (sections A, B and C). In *Qimron v. Shanks*
+(2000) the Supreme Court of Israel held that Qimron's reconstruction of the
+composite text was protected by copyright. Here each of the six manuscripts
+(4Q394–4Q399) is translated as it survives, fragment by fragment.
+
+**Per-book notes.** For each of these texts, [docs/notes/](notes/) gives the
+chapter-to-manuscript map, readings that are judgment calls, and the small
+fragments that were left out.

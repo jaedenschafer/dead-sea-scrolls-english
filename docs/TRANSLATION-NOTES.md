@@ -1,6 +1,6 @@
 # Translation notes
 
-These notes cover the five Learn of Christ translations.
+These notes cover the first five Learn of Christ translations. Notes for the thirteen texts added later are in [notes/](notes/), one file per book.
 
 ## Conventions
 
