@@ -36,6 +36,38 @@
   {
    "id": "B-283986",
    "role": "secondary"
+  },
+  {
+   "id": "B-284600",
+   "role": "primary"
+  },
+  {
+   "id": "B-284649",
+   "role": "primary"
+  },
+  {
+   "id": "B-283922",
+   "role": "primary"
+  },
+  {
+   "id": "B-284597",
+   "role": "primary"
+  },
+  {
+   "id": "B-284598",
+   "role": "primary"
+  },
+  {
+   "id": "B-280156",
+   "role": "primary"
+  },
+  {
+   "id": "B-284852",
+   "role": "primary"
+  },
+  {
+   "id": "B-280387",
+   "role": "primary"
   }
  ],
  "columns": [
@@ -555,9 +587,33 @@
    ]
   },
   {
-   "label": "4Q530 fragment 7, column 2, lines 3–11 (Mahaway flies to Enoch; read from B-363379, rechecked on the 1957 plate B-283986)",
+   "label": "4Q530 fragment 7, column 2, lines 1–11 (Mahaway flies to Enoch; read from B-363379, rechecked on the 1957 plate B-283986; lines 1–2 read from B-363379 only)",
    "image": "B-363379",
    "lines": [
+    {
+     "n": 1,
+     "he": "הן…",
+     "en": "If […]",
+     "box": [
+      0.42,
+      0.12,
+      0.446,
+      0.153
+     ],
+     "uncertain": "Only the first word, at the right margin, survives"
+    },
+    {
+     "n": 2,
+     "he": "ע°ו°ד°…",
+     "en": "again(?) […]",
+     "box": [
+      0.401,
+      0.198,
+      0.441,
+      0.234
+     ],
+     "uncertain": "The three letters are blurred on the modern infrared image; we did not find this corner on the 1950s plates"
+    },
     {
      "n": 3,
      "he": "ב°עו°ת ארכת גבריא",
@@ -659,6 +715,1704 @@
       0.865,
       0.28,
       0.915
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q203 fragment 1, lines 1–4 (Enoch(?) before Baraqel; read from the 1960 plate B-284600, rechecked on the 1957 plate B-283922)",
+   "image": "B-284600",
+   "lines": [
+    {
+     "n": 1,
+     "he": "כ°די אק°…",
+     "en": "When I [drew ne]ar […]",
+     "box": [
+      0.714,
+      0.645,
+      0.766,
+      0.653
+     ],
+     "uncertain": "The first letter and the end of אק… are worn"
+    },
+    {
+     "n": 2,
+     "he": "ב°רקאל",
+     "en": "Baraqel […]",
+     "box": [
+      0.721,
+      0.664,
+      0.766,
+      0.674
+     ],
+     "uncertain": "The first letter is drawn as a closed square, like a final mem, on both old plates; read as ב in view of the name"
+    },
+    {
+     "n": 3,
+     "he": "אנפי עו°…",
+     "en": "my face, still […]",
+     "box": [
+      0.714,
+      0.685,
+      0.761,
+      0.694
+     ]
+    },
+    {
+     "n": 4,
+     "he": "°אנה קא°…",
+     "en": "I am stand[ing …]",
+     "box": [
+      0.714,
+      0.706,
+      0.757,
+      0.714
+     ],
+     "uncertain": "The last letters run into the broken edge"
+    }
+   ]
+  },
+  {
+   "label": "4Q203 fragment 3, lines 2–4 (Hobabish; read from the 1960 plate B-284649)",
+   "image": "B-284649",
+   "lines": [
+    {
+     "n": 2,
+     "he": "חברוה",
+     "en": "his companions […]",
+     "box": [
+      0.393,
+      0.325,
+      0.431,
+      0.335
+     ]
+    },
+    {
+     "n": 3,
+     "he": "חובבש וא°דכ° °…",
+     "en": "Hobabish and […]",
+     "box": [
+      0.346,
+      0.348,
+      0.431,
+      0.358
+     ],
+     "uncertain": "After וא the letters are crowded against a crack; אדכ is not certain"
+    },
+    {
+     "n": 4,
+     "he": "ומה תתנו°נ°י לק°…",
+     "en": "And what will you give me to […]",
+     "box": [
+      0.346,
+      0.366,
+      0.433,
+      0.379
+     ],
+     "uncertain": "The second נ is cramped; the word after לק is lost"
+    }
+   ]
+  },
+  {
+   "label": "4Q203 fragment 4, lines 1–7 (Ohyah speaks; read from the 1960 plate B-284649)",
+   "image": "B-284649",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…ב°ה°ון°…",
+     "en": "[…] among them(?) […]",
+     "box": [
+      0.767,
+      0.71,
+      0.793,
+      0.717
+     ],
+     "uncertain": "Only the tops of the letters survive at the upper edge"
+    },
+    {
+     "n": 3,
+     "he": "…°אמר אוהיה לה°…",
+     "en": "[…] Ohyah said to […]",
+     "box": [
+      0.713,
+      0.746,
+      0.804,
+      0.756
+     ]
+    },
+    {
+     "n": 4,
+     "he": "…°מן עלוי ארעא וש°…",
+     "en": "[…] from upon the earth, and […]",
+     "box": [
+      0.677,
+      0.769,
+      0.801,
+      0.78
+     ]
+    },
+    {
+     "n": 5,
+     "he": "…ע°א כ°…",
+     "en": "[…] … […]",
+     "box": [
+      0.677,
+      0.792,
+      0.771,
+      0.801
+     ],
+     "uncertain": "Only two or three letters remain"
+    },
+    {
+     "n": 6,
+     "he": "…ש°ויו ובכו קו°…",
+     "en": "[…] they bowed down and wept befo[re …]",
+     "box": [
+      0.677,
+      0.812,
+      0.754,
+      0.822
+     ],
+     "uncertain": "The first letter of שויו is broken"
+    },
+    {
+     "n": 7,
+     "he": "…ל°…",
+     "en": "[…]",
+     "box": [
+      0.713,
+      0.823,
+      0.721,
+      0.83
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q203 fragment 7a, lines 3–7 (Ohyah, Hahyah and Azazel; read from the 1960 plate B-284649)",
+   "image": "B-284649",
+   "lines": [
+    {
+     "n": 3,
+     "he": "ותוקפ°…",
+     "en": "and the strength of […]",
+     "box": [
+      0.524,
+      0.694,
+      0.552,
+      0.704
+     ],
+     "uncertain": "The ending after תוקפ (the dataset restores כה, \"your\") is lost"
+    },
+    {
+     "n": 5,
+     "he": "באד°… °והיה להה°…",
+     "en": "The[n …] Ohyah […] to Hah[yah …]",
+     "box": [
+      0.41,
+      0.735,
+      0.552,
+      0.744
+     ],
+     "uncertain": "The first letter of אוהיה is in the break"
+    },
+    {
+     "n": 6,
+     "he": "לנא … °ה לעזא°…°ל ועבד ל°…",
+     "en": "to us […] to Azazel, and did to […]",
+     "box": [
+      0.404,
+      0.749,
+      0.552,
+      0.761
+     ],
+     "uncertain": "The ז of עזאזל falls in a crack"
+    },
+    {
+     "n": 7,
+     "he": "גבריא °… °א יתנשון כול ח°…",
+     "en": "the giants […] … all their com[panions …] will be forgotten",
+     "box": [
+      0.39,
+      0.775,
+      0.551,
+      0.786
+     ],
+     "uncertain": "After גבריא only a trace remains; the dataset reads וע[ירין]"
+    }
+   ]
+  },
+  {
+   "label": "4Q203 fragment 7b, column 1, lines 3–5 (ends of the lines; read from the 1957 plate B-283922)",
+   "image": "B-283922",
+   "lines": [
+    {
+     "n": 3,
+     "he": "…אדין ענו ילד°ו°",
+     "en": "[…] Then the offspring answered",
+     "box": [
+      0.45,
+      0.721,
+      0.513,
+      0.751
+     ],
+     "uncertain": "The line slopes steeply upward to the left; the last letters of ילדו are faint"
+    },
+    {
+     "n": 4,
+     "he": "…עירין",
+     "en": "[…] the Watchers",
+     "box": [
+      0.45,
+      0.752,
+      0.473,
+      0.765
+     ]
+    },
+    {
+     "n": 5,
+     "he": "…°לה עגננא ותקף ל°…",
+     "en": "[…] … and your strength […]",
+     "box": [
+      0.437,
+      0.776,
+      0.522,
+      0.808
+     ],
+     "uncertain": "The meaning of עגננא is unclear; the letter after ותקף is a ל with only a trace following"
+    }
+   ]
+  },
+  {
+   "label": "4Q203 fragment 7b, column 2, lines 1–3 (beginnings of the lines; read from the 1957 plate B-283922)",
+   "image": "B-283922",
+   "lines": [
+    {
+     "n": 1,
+     "he": "ל°כה ב°…",
+     "en": "to you […]",
+     "box": [
+      0.351,
+      0.698,
+      0.381,
+      0.711
+     ],
+     "uncertain": "The top of the ל is cut by the upper edge"
+    },
+    {
+     "n": 2,
+     "he": "לתרי לוחיא °…",
+     "en": "to the two tablets […]",
+     "box": [
+      0.347,
+      0.718,
+      0.408,
+      0.744
+     ]
+    },
+    {
+     "n": 3,
+     "he": "ותנינא עד כען לא קר°…",
+     "en": "and the second has not been rea[d] until now […]",
+     "box": [
+      0.322,
+      0.736,
+      0.404,
+      0.766
+     ],
+     "uncertain": "The letter after קר is at the broken edge"
+    }
+   ]
+  },
+  {
+   "label": "4Q203 fragment 8, lines 1–15 (Enoch's letter to Shemihazah and his companions; read from the 1957 plate B-283922)",
+   "image": "B-283922",
+   "lines": [
+    {
+     "n": 1,
+     "he": "ס°פ°…",
+     "en": "The bo[ok …]",
+     "box": [
+      0.514,
+      0.247,
+      0.53,
+      0.257
+     ],
+     "uncertain": "Two letters at the top edge"
+    },
+    {
+     "n": 3,
+     "he": "…°שגן לוחא תנ°…°נא די אי…",
+     "en": "[…] a copy of the second tablet of the le[tter …]",
+     "box": [
+      0.425,
+      0.263,
+      0.522,
+      0.285
+     ],
+     "uncertain": "The first letters of פרשגן are in the break; the left piece is slightly displaced"
+    },
+    {
+     "n": 4,
+     "he": "…°ב יד חנוך ספ°ר° פ°ר°ש°א°…",
+     "en": "[writt]en by the hand of Enoch, the expert scribe, […]",
+     "box": [
+      0.421,
+      0.296,
+      0.522,
+      0.317
+     ],
+     "uncertain": "After חנוך the letters of ספר פרשא are on a broken, darker strip and are not all certain"
+    },
+    {
+     "n": 5,
+     "he": "וקדישא לשמיח°ז°ה° ולכול ח°…",
+     "en": "and holy one, to Shemihazah and to all his co[mpanions …]",
+     "box": [
+      0.441,
+      0.325,
+      0.515,
+      0.341
+     ],
+     "uncertain": "The middle of the name is worn"
+    },
+    {
+     "n": 6,
+     "he": "ידיע להוא לכון ד°…",
+     "en": "Let it be known to you that […]",
+     "box": [
+      0.441,
+      0.341,
+      0.515,
+      0.356
+     ]
+    },
+    {
+     "n": 7,
+     "he": "ועוב°ד°כון ודי נש° …",
+     "en": "and your deeds, and that […]",
+     "box": [
+      0.438,
+      0.394,
+      0.511,
+      0.408
+     ],
+     "uncertain": "The letters after נש are crushed"
+    },
+    {
+     "n": 8,
+     "he": "אנון … ש°יא ד°…",
+     "en": "they […] the wives o[f …]",
+     "box": [
+      0.412,
+      0.422,
+      0.505,
+      0.434
+     ],
+     "uncertain": "The traces between אנון and שיא cannot be confirmed"
+    },
+    {
+     "n": 9,
+     "he": "בזנותכון בא°ר°ע°א והות …°ל°…",
+     "en": "through your fornication on the earth; and there has come up[on you …]",
+     "box": [
+      0.414,
+      0.447,
+      0.509,
+      0.46
+     ]
+    },
+    {
+     "n": 10,
+     "he": "וקבלה עליכו°ן° …°ל עובד בניכון…",
+     "en": "and a complaint against you, [and ag]ainst the deeds of your sons […]",
+     "box": [
+      0.413,
+      0.469,
+      0.508,
+      0.482
+     ]
+    },
+    {
+     "n": 11,
+     "he": "חבלא די חבלתון בה",
+     "en": "the ruin that you have brought about on it,",
+     "box": [
+      0.425,
+      0.497,
+      0.508,
+      0.508
+     ]
+    },
+    {
+     "n": 12,
+     "he": "עד רפאל מטה ׃ ארו אבד°…",
+     "en": "until Raphael arrives. Look, destruc[tion …]",
+     "box": [
+      0.413,
+      0.524,
+      0.508,
+      0.535
+     ]
+    },
+    {
+     "n": 13,
+     "he": "ודי במדבריא ו°ד°… ב°י°מ°יא ופש°ר צבות°…",
+     "en": "and what is in the deserts and wha[t] is in the seas. And the meaning of the matter […]",
+     "box": [
+      0.371,
+      0.547,
+      0.509,
+      0.559
+     ],
+     "uncertain": "The middle of the line is on a cracked, slightly shifted piece"
+    },
+    {
+     "n": 14,
+     "he": "עליכון לבאיש ׃ וכען ש°רו° אסירכון מ°…",
+     "en": "against you for evil. And now, loose your bonds […]",
+     "box": [
+      0.366,
+      0.57,
+      0.509,
+      0.584
+     ],
+     "uncertain": "Only the first letter after אסירכון is visible"
+    },
+    {
+     "n": 15,
+     "he": "וצלו",
+     "en": "and pray.",
+     "box": [
+      0.491,
+      0.597,
+      0.511,
+      0.609
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q531 fragments 2 + 3, lines 1–9 (a list of the creatures; read from the 1960 plate B-284597)",
+   "image": "B-284597",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…°שהרא°…",
+     "en": "[…] the moon […]",
+     "box": [
+      0.828,
+      0.152,
+      0.859,
+      0.159
+     ]
+    },
+    {
+     "n": 2,
+     "he": "…א°ר°עא עבדת°…",
+     "en": "[…] the earth; you made […]",
+     "box": [
+      0.787,
+      0.172,
+      0.857,
+      0.184
+     ],
+     "uncertain": "The first letters are rubbed"
+    },
+    {
+     "n": 3,
+     "he": "…°נוניא רבר°…",
+     "en": "[…] the great fish […]",
+     "box": [
+      0.796,
+      0.194,
+      0.852,
+      0.208
+     ],
+     "uncertain": "Only the left half of the line is on this piece"
+    },
+    {
+     "n": 4,
+     "he": "…ו°כול ע°ו°ף שמי°ם° עם כ°ול די° פרא°…",
+     "en": "[…] and every bird of the sky, with all that […]",
+     "box": [
+      0.752,
+      0.217,
+      0.854,
+      0.23
+     ],
+     "uncertain": "The last letter of שמים could also be a final nun"
+    },
+    {
+     "n": 5,
+     "he": "…ע°א וכול דגנא וכול אילני°…",
+     "en": "[…] … and all the grain and all the trees […]",
+     "box": [
+      0.676,
+      0.244,
+      0.843,
+      0.255
+     ],
+     "uncertain": "Only the end of ארעא is visible at the right"
+    },
+    {
+     "n": 6,
+     "he": "…°נא בעירא {דמו} דקדקא עם°…",
+     "en": "[… the] flock, the cattle, […] the small creatures, with […]",
+     "box": [
+      0.676,
+      0.266,
+      0.85,
+      0.278
+     ],
+     "uncertain": "The erased letters are faint"
+    },
+    {
+     "n": 7,
+     "he": "…°ל שרצי° ארעא ואחר°י° כ°…",
+     "en": "[…] the creeping things of the earth. And after all […]",
+     "box": [
+      0.673,
+      0.287,
+      0.827,
+      0.3
+     ]
+    },
+    {
+     "n": 8,
+     "he": "…°ל עובד קשה וממרא מ°…",
+     "en": "[…] every harsh deed and word […]",
+     "box": [
+      0.673,
+      0.313,
+      0.818,
+      0.326
+     ]
+    },
+    {
+     "n": 9,
+     "he": "…°°°° ונקבה ובאנשא ל°…",
+     "en": "[…] and female, and among humankind […]",
+     "box": [
+      0.673,
+      0.336,
+      0.815,
+      0.347
+     ],
+     "uncertain": "The first word (dataset דכר) is only traces"
+    }
+   ]
+  },
+  {
+   "label": "4Q531 fragment 22, lines 1–12 (a giant's boast, Ohyah's dream and Gilgamesh; read from the 1960 plate B-284598)",
+   "image": "B-284598",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…°ו ימינא …כול בית …לא…",
+     "en": "[…] and the right […] every house […] not […]",
+     "box": [
+      0.561,
+      0.16,
+      0.802,
+      0.169
+     ],
+     "uncertain": "Three pieces of the line stand on separate strips"
+    },
+    {
+     "n": 2,
+     "he": "…°עהון",
+     "en": "[…] their […]",
+     "box": [
+      0.791,
+      0.18,
+      0.82,
+      0.189
+     ]
+    },
+    {
+     "n": 3,
+     "he": "…°גבר ובתקוף חיל דרעי ובחסן גברות°י°",
+     "en": "[…] mighty, and by the strength and power of my arm and by the might of my strength",
+     "box": [
+      0.522,
+      0.201,
+      0.82,
+      0.216
+     ]
+    },
+    {
+     "n": 4,
+     "he": "…°ל בשר ועבדת עמהון קרב ברם לא",
+     "en": "[…] all flesh, and I made war with them; but I was not",
+     "box": [
+      0.524,
+      0.219,
+      0.82,
+      0.234
+     ]
+    },
+    {
+     "n": 5,
+     "he": "…°שכח אנה עמן לאשתררה דבעלי דינ°י°",
+     "en": "[…] able to stand firm, for my adversaries",
+     "box": [
+      0.524,
+      0.24,
+      0.82,
+      0.258
+     ]
+    },
+    {
+     "n": 6,
+     "he": "…°א יתבין ובקדשיא אנון שרין ולא",
+     "en": "[…] dwell […], and they live among the holy ones, and they were not",
+     "box": [
+      0.524,
+      0.264,
+      0.82,
+      0.279
+     ]
+    },
+    {
+     "n": 7,
+     "he": "…°ן תק°יפין מני",
+     "en": "[…] stronger than I.",
+     "box": [
+      0.729,
+      0.288,
+      0.827,
+      0.298
+     ]
+    },
+    {
+     "n": 8,
+     "he": "…°ה די חיות ברא אתה ואיש ברא קרין°",
+     "en": "[…] of the wild beasts has come, and the wild man is calling",
+     "box": [
+      0.536,
+      0.313,
+      0.834,
+      0.324
+     ]
+    },
+    {
+     "n": 9,
+     "he": "…°ו°כ°דן א°מר לה° אוהיה חלמי אנסנ°…",
+     "en": "[…] and so Ohyah said to him: My dream has overpowered me […]",
+     "box": [
+      0.52,
+      0.337,
+      0.811,
+      0.348
+     ],
+     "uncertain": "The beginning of the line is worn"
+    },
+    {
+     "n": 10,
+     "he": "…°נת עיני למחזא …°ו°ה ׃ ארו ידע אנה די על°",
+     "en": "[…] the sleep of my eyes, to see a vision. Now I know that concerning",
+     "box": [
+      0.52,
+      0.351,
+      0.831,
+      0.369
+     ],
+     "uncertain": "The word חזוה is mostly lost"
+    },
+    {
+     "n": 11,
+     "he": "…°°°° ולא א°ב°ע° ל°ה°…",
+     "en": "[…] and I will not seek(?) […]",
+     "box": [
+      0.72,
+      0.379,
+      0.847,
+      0.388
+     ],
+     "uncertain": "Only the right part of the line survives and it is faint"
+    },
+    {
+     "n": 12,
+     "he": "…ל°ג°מיש אמר … למכה …°…",
+     "en": "[…] Gilgamesh said: […] your dream […]",
+     "box": [
+      0.72,
+      0.399,
+      0.843,
+      0.413
+     ],
+     "uncertain": "The first letters of the name are on the broken edge (a ל ascender is clear); between אמר and למכה the surface is damaged and no ink is visible"
+    }
+   ]
+  },
+  {
+   "label": "6Q8 fragment 1, lines 2–6 (Ohya and Mahawai; read from the 1955 plate B-280156)",
+   "image": "B-280156",
+   "lines": [
+    {
+     "n": 2,
+     "he": "…°ה אוהיא ואמר למהוי °…",
+     "en": "[…] Ohya answered and said to Mahawai […]",
+     "box": [
+      0.157,
+      0.46,
+      0.267,
+      0.476
+     ]
+    },
+    {
+     "n": 3,
+     "he": "…ולא מרתת מן אחזיך כלא א°…",
+     "en": "[…] and not trembling. Who showed you all this […]",
+     "box": [
+      0.142,
+      0.486,
+      0.286,
+      0.505
+     ]
+    },
+    {
+     "n": 4,
+     "he": "…ברקאל אבי עמי הוה",
+     "en": "[…] Baraqel my father was with me.",
+     "box": [
+      0.178,
+      0.522,
+      0.3,
+      0.538
+     ]
+    },
+    {
+     "n": 5,
+     "he": "…ל°… °יצי °° מהוי …°שתעיה מה די…",
+     "en": "[…] … Mahawai […] told it, what […]",
+     "box": [
+      0.111,
+      0.546,
+      0.245,
+      0.564
+     ],
+     "uncertain": "The middle of the line is broken by a hole"
+    },
+    {
+     "n": 6,
+     "he": "…°ה ארו° תמהין שמעת הן ילדת ס°…",
+     "en": "[…] Look, I have heard wonders. If a b[arren woman] gives birth […]",
+     "box": [
+      0.111,
+      0.575,
+      0.243,
+      0.594
+     ]
+    }
+   ]
+  },
+  {
+   "label": "6Q8 fragment 2, lines 1–3 (the dream of the garden; read from the 1955 plate B-280156)",
+   "image": "B-280156",
+   "lines": [
+    {
+     "n": 1,
+     "he": "תלתת שרשוהי…",
+     "en": "three of its roots […]",
+     "box": [
+      0.336,
+      0.505,
+      0.41,
+      0.521
+     ]
+    },
+    {
+     "n": 2,
+     "he": "הוית עד די אתו…",
+     "en": "I was [watching] until there came […]",
+     "box": [
+      0.319,
+      0.535,
+      0.408,
+      0.552
+     ]
+    },
+    {
+     "n": 3,
+     "he": "פרדסא דן כלה מ°…",
+     "en": "this whole garden […]",
+     "box": [
+      0.315,
+      0.567,
+      0.408,
+      0.586
+     ]
+    }
+   ]
+  },
+  {
+   "label": "2Q26 fragment 1, lines 1–4 (the tablet in the water; read from the 1959 plate B-284852)",
+   "image": "B-284852",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…°דיחו לוחא למ°…",
+     "en": "[…] they rinsed the tablet to […]",
+     "box": [
+      0.263,
+      0.155,
+      0.376,
+      0.165
+     ]
+    },
+    {
+     "n": 2,
+     "he": "…°ו סלקו מיא עלא מן …°א…",
+     "en": "[…] and the water rose up above […]",
+     "box": [
+      0.211,
+      0.178,
+      0.387,
+      0.189
+     ]
+    },
+    {
+     "n": 3,
+     "he": "…°°°ו נ°טלו לוחא מן מיא °°°°א די°…",
+     "en": "[…] and they lifted the tablet out of the water […] that […]",
+     "box": [
+      0.188,
+      0.202,
+      0.382,
+      0.213
+     ],
+     "uncertain": "At the left the second לוחא of the dataset is only traces"
+    },
+    {
+     "n": 4,
+     "he": "…°°° … כ°ו°ל°…",
+     "en": "[…] all […]",
+     "box": [
+      0.222,
+      0.226,
+      0.373,
+      0.237
+     ],
+     "uncertain": "Only the tops of the letters survive"
+    }
+   ]
+  },
+  {
+   "label": "4Q532 fragment 2, lines 2–14 (the giants on the earth; read from the 1956 plate B-280387)",
+   "image": "B-280387",
+   "lines": [
+    {
+     "n": 2,
+     "he": "…ב° בש°…",
+     "en": "[…] fle[sh …]",
+     "box": [
+      0.134,
+      0.127,
+      0.151,
+      0.138
+     ]
+    },
+    {
+     "n": 3,
+     "he": "…°נ°פ°י°ל°…",
+     "en": "[…] Nephil[im …]",
+     "box": [
+      0.128,
+      0.154,
+      0.147,
+      0.168
+     ],
+     "uncertain": "Small, worn letters at the tip of the fragment"
+    },
+    {
+     "n": 4,
+     "he": "…°הוו קא°…",
+     "en": "[…] were stand[ing …]",
+     "box": [
+      0.121,
+      0.184,
+      0.158,
+      0.197
+     ]
+    },
+    {
+     "n": 5,
+     "he": "…ארעא תר°…",
+     "en": "[…] the earth … […]",
+     "box": [
+      0.122,
+      0.215,
+      0.163,
+      0.227
+     ]
+    },
+    {
+     "n": 6,
+     "he": "…(^°וו^) עשיתין ל°…",
+     "en": "[…] (written above the line: […]were) … […]",
+     "box": [
+      0.12,
+      0.232,
+      0.164,
+      0.26
+     ],
+     "uncertain": "The meaning of עשיתין is unclear"
+    },
+    {
+     "n": 7,
+     "he": "…ד°י מן עירין על°…",
+     "en": "[…] which from the Watchers […]",
+     "box": [
+      0.112,
+      0.276,
+      0.176,
+      0.287
+     ]
+    },
+    {
+     "n": 8,
+     "he": "…°ף ואבד ומית ו°…",
+     "en": "[…] … and perished and died, and […]",
+     "box": [
+      0.112,
+      0.301,
+      0.185,
+      0.314
+     ]
+    },
+    {
+     "n": 9,
+     "he": "…°בל רב חנבלו בא°…",
+     "en": "[…] great [ruin] they wrought on the ea[rth …]",
+     "box": [
+      0.114,
+      0.33,
+      0.184,
+      0.344
+     ],
+     "uncertain": "חנבלו is written with an extra nun, as on the leather"
+    },
+    {
+     "n": 10,
+     "he": "שפק ל°ה°ן° למ°…",
+     "en": "[… not] enough for them to e[at …]",
+     "box": [
+      0.119,
+      0.359,
+      0.181,
+      0.376
+     ],
+     "uncertain": "A crease runs through להן"
+    },
+    {
+     "n": 11,
+     "he": "…°י ארעא ועד °…",
+     "en": "[…] the earth, and until […]",
+     "box": [
+      0.114,
+      0.393,
+      0.182,
+      0.405
+     ]
+    },
+    {
+     "n": 12,
+     "he": "…°ארעא בכל ב°…",
+     "en": "[…] on the earth, in all […]",
+     "box": [
+      0.128,
+      0.42,
+      0.184,
+      0.433
+     ]
+    },
+    {
+     "n": 13,
+     "he": "…°א וכען לא ש°…",
+     "en": "[…] And now not […]",
+     "box": [
+      0.126,
+      0.452,
+      0.184,
+      0.465
+     ]
+    },
+    {
+     "n": 14,
+     "he": "…°ו אסור תקי°…",
+     "en": "[…] a strong bond […]",
+     "box": [
+      0.128,
+      0.484,
+      0.187,
+      0.497
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q203 fragment 2, lines 2–4 (beginnings of the lines, with the right margin; read from the 1960 plate B-284649)",
+   "image": "B-284649",
+   "lines": [
+    {
+     "n": 2,
+     "he": "עליהון…",
+     "en": "upon them […]",
+     "box": [
+      0.214,
+      0.352,
+      0.253,
+      0.364
+     ]
+    },
+    {
+     "n": 4,
+     "he": "…ה° מהו°י…",
+     "en": "[…] … Mahaway […]",
+     "box": [
+      0.185,
+      0.393,
+      0.226,
+      0.403
+     ],
+     "uncertain": "Only the tops of the letters survive along the lower edge; the name fits מהוי but the last letters are worn. Line 3 is blank on the leather"
+    }
+   ]
+  },
+  {
+   "label": "4Q203 fragment 5, lines 1–3 (read from the 1960 plate B-284649)",
+   "image": "B-284649",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…°°…",
+     "en": "[…]",
+     "box": [
+      0.262,
+      0.765,
+      0.287,
+      0.773
+     ],
+     "uncertain": "Two specks of ink on the upper edge"
+    },
+    {
+     "n": 2,
+     "he": "…ח°מס אנ°…",
+     "en": "[…] violence. They(?) […]",
+     "box": [
+      0.253,
+      0.782,
+      0.301,
+      0.792
+     ],
+     "uncertain": "The ח stands at the broken right edge; after אנ the leather breaks off (the dataset reads אנון)"
+    },
+    {
+     "n": 3,
+     "he": "…°°°°ל°…",
+     "en": "[…]",
+     "box": [
+      0.268,
+      0.795,
+      0.302,
+      0.806
+     ],
+     "uncertain": "Only the tops of the letters survive; a ל ascender is clear. The dataset reads קטילו"
+    }
+   ]
+  },
+  {
+   "label": "4Q203 fragment 10, lines 1–4 (read from the 1960 plate B-284600)",
+   "image": "B-284600",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…° וכען מרי°…",
+     "en": "[…] and now, my lord […]",
+     "box": [
+      0.562,
+      0.644,
+      0.636,
+      0.654
+     ],
+     "uncertain": "There is a trace of a letter before וכען at the right edge"
+    },
+    {
+     "n": 2,
+     "he": "…°ש°גית ו°ה°ן°…",
+     "en": "[…] you have increased(?), and if(?) […]",
+     "box": [
+      0.558,
+      0.666,
+      0.636,
+      0.678
+     ],
+     "uncertain": "The first word is crowded and worn; the second word is faint"
+    },
+    {
+     "n": 3,
+     "he": "…°°…",
+     "en": "[…]",
+     "box": [
+      0.567,
+      0.689,
+      0.658,
+      0.699
+     ],
+     "uncertain": "Broken traces only, including a small detached piece at the right"
+    },
+    {
+     "n": 4,
+     "he": "…°°°°°…",
+     "en": "[…]",
+     "box": [
+      0.562,
+      0.71,
+      0.616,
+      0.72
+     ],
+     "uncertain": "Only the tops of the letters remain along the torn lower edge; the dataset reads תצבא וכ here"
+    }
+   ]
+  },
+  {
+   "label": "4Q203 fragment 13, lines 1–4 (read from the 1960 plate B-284649)",
+   "image": "B-284649",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…יו מן °°…",
+     "en": "[…] … from […]",
+     "box": [
+      0.564,
+      0.323,
+      0.62,
+      0.333
+     ]
+    },
+    {
+     "n": 2,
+     "he": "…ין אמר ל°…",
+     "en": "[…] … said to […]",
+     "box": [
+      0.551,
+      0.34,
+      0.616,
+      0.35
+     ],
+     "uncertain": "The letter after ל is lost at the edge (the dataset reads לה)"
+    },
+    {
+     "n": 3,
+     "he": "…איתי לכ°ה°…",
+     "en": "[…] there is for you […]",
+     "box": [
+      0.544,
+      0.358,
+      0.609,
+      0.368
+     ],
+     "uncertain": "The ה at the left edge is damaged"
+    },
+    {
+     "n": 4,
+     "he": "…ל°…°°°…",
+     "en": "[…]",
+     "box": [
+      0.542,
+      0.375,
+      0.593,
+      0.384
+     ],
+     "uncertain": "Worn traces along the lower edge"
+    }
+   ]
+  },
+  {
+   "label": "4Q531 fragment 1, lines 1–8 (giants and Nephilim; read from the 1960 plate B-284597)",
+   "image": "B-284597",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…°ן° אטמיו…",
+     "en": "[…] … they defiled […]",
+     "box": [
+      0.738,
+      0.45,
+      0.791,
+      0.458
+     ]
+    },
+    {
+     "n": 2,
+     "he": "…ג°ברין ונפילין °…",
+     "en": "[…] giants and Nephilim […]",
+     "box": [
+      0.741,
+      0.473,
+      0.833,
+      0.481
+     ]
+    },
+    {
+     "n": 3,
+     "he": "…אולדו ואלו כ°ג°…",
+     "en": "[…] they begot, and behold, like […]",
+     "box": [
+      0.723,
+      0.495,
+      0.824,
+      0.504
+     ],
+     "uncertain": "The last two letters are at the broken edge"
+    },
+    {
+     "n": 4,
+     "he": "…°ב דמה ועל יד מה°…",
+     "en": "[…] … his blood, and by the hand of […]",
+     "box": [
+      0.708,
+      0.513,
+      0.821,
+      0.521
+     ]
+    },
+    {
+     "n": 5,
+     "he": "…°ין די לא שפק להון ו°…",
+     "en": "[…] … that it was not enough for them, and […]",
+     "box": [
+      0.699,
+      0.535,
+      0.863,
+      0.544
+     ]
+    },
+    {
+     "n": 6,
+     "he": "…ובעין למאכל שגיא מ°…",
+     "en": "[…] and they were seeking to eat a great deal […]",
+     "box": [
+      0.696,
+      0.558,
+      0.848,
+      0.565
+     ]
+    },
+    {
+     "n": 8,
+     "he": "…°תחוה נפיליא",
+     "en": "[…] … it, the Nephilim",
+     "box": [
+      0.714,
+      0.6,
+      0.794,
+      0.608
+     ],
+     "uncertain": "Line 7 is left blank on the leather. The first letters of the first word are worn (the dataset restores פתחוה, they opened it)"
+    }
+   ]
+  },
+  {
+   "label": "4Q531 fragment 7, lines 1–7 (the names of the slain; read from the 1960 plate B-284597)",
+   "image": "B-284597",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…ולאחירם ו°…",
+     "en": "[…] and to Ahiram, and […]",
+     "box": [
+      0.296,
+      0.192,
+      0.372,
+      0.201
+     ]
+    },
+    {
+     "n": 2,
+     "he": "…°נאל ול°°°°…",
+     "en": "[…] -nael, and to […]",
+     "box": [
+      0.276,
+      0.21,
+      0.375,
+      0.219
+     ],
+     "uncertain": "The upper edge of the piece cuts through this line; only ascenders and letter feet are left after ול (the dataset reads ענאל and ברקאל here)"
+    },
+    {
+     "n": 3,
+     "he": "…ל ולנעמאל ול° … ולעמי°אל…",
+     "en": "[…] -el, and to Naamael, and to […] and to Ammiel […]",
+     "box": [
+      0.191,
+      0.238,
+      0.378,
+      0.247
+     ],
+     "uncertain": "The last name is on the separate left-hand piece"
+    },
+    {
+     "n": 4,
+     "he": "…°ל אלין גבריא מה חט° … לכה די קטל°…",
+     "en": "[…] all these giants. What … […] to you, that you killed […]",
+     "box": [
+      0.157,
+      0.266,
+      0.417,
+      0.275
+     ]
+    },
+    {
+     "n": 5,
+     "he": "…הלא כול אלין אזלו בחרבכ°ה°…",
+     "en": "[…] Did not all these go down by your sword […]",
+     "box": [
+      0.214,
+      0.288,
+      0.392,
+      0.297
+     ]
+    },
+    {
+     "n": 6,
+     "he": "…כ°נ°הרין רברבין על א°…",
+     "en": "[…] like great rivers over the […]",
+     "box": [
+      0.223,
+      0.308,
+      0.372,
+      0.319
+     ],
+     "uncertain": "The first word is partly broken at the crack"
+    },
+    {
+     "n": 7,
+     "he": "…ע°ליכה °…",
+     "en": "[…] upon you […]",
+     "box": [
+      0.33,
+      0.334,
+      0.372,
+      0.343
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q531 fragment 17, lines 1–5 (read from the 1960 plate B-284597)",
+   "image": "B-284597",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…°יטין ה(^ק^)דשתה…",
+     "en": "[…] …, you have sanctified […]",
+     "box": [
+      0.771,
+      0.701,
+      0.86,
+      0.71
+     ],
+     "uncertain": "A ק is written above the first letter of the second word, which on this photograph is a ה; the dataset sees a ו corrected to ה. Read with the correction: קדשתה"
+    },
+    {
+     "n": 2,
+     "he": "…עלם לי עבדתה…",
+     "en": "[…] for ever; for me you have made […]",
+     "box": [
+      0.753,
+      0.722,
+      0.86,
+      0.731
+     ]
+    },
+    {
+     "n": 3,
+     "he": "…למאבל כול עדני…",
+     "en": "[…] to mourning, all the times of […]",
+     "box": [
+      0.753,
+      0.742,
+      0.86,
+      0.751
+     ]
+    },
+    {
+     "n": 4,
+     "he": "…שלחתה ל°…",
+     "en": "[…] you sent […]",
+     "box": [
+      0.767,
+      0.763,
+      0.853,
+      0.772
+     ],
+     "uncertain": "The ל ascender stands on the small left-hand piece"
+    },
+    {
+     "n": 5,
+     "he": "…בשרא ול°…",
+     "en": "[…] the flesh, and […]",
+     "box": [
+      0.792,
+      0.787,
+      0.86,
+      0.796
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q531 fragment 18, lines 1–4 (read from the 1960 plate B-284597)",
+   "image": "B-284597",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…°קדיש רי°ם מקם…",
+     "en": "[…] the Holy and exalted(?) … place […]",
+     "box": [
+      0.602,
+      0.703,
+      0.716,
+      0.712
+     ],
+     "uncertain": "There is a stroke of ink at the right edge before קדיש; the yod of the second word is not certain"
+    },
+    {
+     "n": 2,
+     "he": "…°אור חרבן אבדן…",
+     "en": "[…] … ruin and destruction […]",
+     "box": [
+      0.602,
+      0.726,
+      0.714,
+      0.736
+     ],
+     "uncertain": "The first word is broken at the right edge (the dataset reads מאור)"
+    },
+    {
+     "n": 3,
+     "he": "…°א אנחנא די חטי°…",
+     "en": "[…] … we, who have sinn[ed …]",
+     "box": [
+      0.595,
+      0.747,
+      0.705,
+      0.756
+     ]
+    },
+    {
+     "n": 4,
+     "he": "…°ה מחבל ויב°…",
+     "en": "[…] … a destroyer, and they will pe[rish …]",
+     "box": [
+      0.588,
+      0.766,
+      0.68,
+      0.775
+     ],
+     "uncertain": "Below this line only the tops of a fifth line survive"
+    }
+   ]
+  },
+  {
+   "label": "4Q531 fragment 19, lines 2–5 (read from the 1960 plate B-284597)",
+   "image": "B-284597",
+   "lines": [
+    {
+     "n": 2,
+     "he": "…°י חמס שגיא ב°…",
+     "en": "[…] … great violence in […]",
+     "box": [
+      0.457,
+      0.699,
+      0.558,
+      0.712
+     ]
+    },
+    {
+     "n": 3,
+     "he": "…גרמין אנחנא ולא בשר",
+     "en": "[…] we are bones and not flesh",
+     "box": [
+      0.4,
+      0.724,
+      0.546,
+      0.734
+     ],
+     "uncertain": "The right edge before גרמין is broken; we do not see the ל[א] the dataset reads there"
+    },
+    {
+     "n": 4,
+     "he": "…°ר ונתמחה מן צורתנא",
+     "en": "[…] … and we shall be blotted out from our form",
+     "box": [
+      0.391,
+      0.745,
+      0.544,
+      0.755
+     ]
+    },
+    {
+     "n": 5,
+     "he": "…°°ק°ד°ישיכה ל°נ°א°…",
+     "en": "[…] your holy ones … to us […]",
+     "box": [
+      0.395,
+      0.767,
+      0.519,
+      0.778
+     ],
+     "uncertain": "The letters along the lower edge are worn"
+    }
+   ]
+  },
+  {
+   "label": "4Q530 fragment 2, column 1 + fragment 3, lines 1–6 (ends of the lines; read from the 1957 plate B-283986)",
+   "image": "B-283986",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…°°תבה",
+     "en": "[…] his seat(?)",
+     "box": [
+      0.253,
+      0.114,
+      0.293,
+      0.129
+     ],
+     "uncertain": "The first letters are faint"
+    },
+    {
+     "n": 2,
+     "he": "…°א עם",
+     "en": "[…] … with",
+     "box": [
+      0.253,
+      0.161,
+      0.293,
+      0.176
+     ]
+    },
+    {
+     "n": 3,
+     "he": "…ב°כל",
+     "en": "[…] in every",
+     "box": [
+      0.27,
+      0.203,
+      0.293,
+      0.219
+     ]
+    },
+    {
+     "n": 4,
+     "he": "…°תחשבו בחשבן שניא למן",
+     "en": "[…] they will be reckoned by the count of the years, to(?)",
+     "box": [
+      0.256,
+      0.24,
+      0.381,
+      0.257
+     ],
+     "uncertain": "Most of this line is on the joined piece (fragment 3); its last word למן is on fragment 2"
+    },
+    {
+     "n": 5,
+     "he": "…°ת יומיא אלן במטרהו°…",
+     "en": "[…] … these days, in their watch(?) […]",
+     "box": [
+      0.294,
+      0.282,
+      0.394,
+      0.3
+     ]
+    },
+    {
+     "n": 6,
+     "he": "…°°°ן ואל°…",
+     "en": "[…] … and do not […]",
+     "box": [
+      0.311,
+      0.317,
+      0.353,
+      0.337
+     ],
+     "uncertain": "Worn; the dataset reads אל תחדון ואל תת"
+    }
+   ]
+  },
+  {
+   "label": "4Q530 fragment 2, column 2, lines 1–6 (right part: beginnings of the lines; read from the 1957 plate B-283986)",
+   "image": "B-283986",
+   "lines": [
+    {
+     "n": 1,
+     "he": "על מות נפשנא…",
+     "en": "concerning the death of our souls […]",
+     "box": [
+      0.146,
+      0.106,
+      0.215,
+      0.119
+     ]
+    },
+    {
+     "n": 2,
+     "he": "גלגמיס ו°°…",
+     "en": "Gilgamesh and […]",
+     "box": [
+      0.152,
+      0.132,
+      0.213,
+      0.145
+     ],
+     "uncertain": "After the ו only broken traces remain on this photograph"
+    },
+    {
+     "n": 3,
+     "he": "וח°דו עלוה°י°…",
+     "en": "and they rejoiced over him […]",
+     "box": [
+      0.156,
+      0.166,
+      0.213,
+      0.179
+     ]
+    },
+    {
+     "n": 4,
+     "he": "ונדת שנת…",
+     "en": "and sleep fled […]",
+     "box": [
+      0.157,
+      0.198,
+      0.213,
+      0.211
+     ]
+    },
+    {
+     "n": 5,
+     "he": "ואתו על…",
+     "en": "and they came to […]",
+     "box": [
+      0.17,
+      0.224,
+      0.213,
+      0.237
+     ]
+    },
+    {
+     "n": 6,
+     "he": "נפילי°…",
+     "en": "the Nephilim […]",
+     "box": [
+      0.177,
+      0.256,
+      0.213,
+      0.269
      ]
     }
    ]
@@ -808,6 +2562,114 @@
    "ours": "לשהוין",
    "dataset": "לשהוין",
    "decision": "Checked on PAM M42.496 (B-283986, 1957 infrared negative of plate 437): the second and third letters still look rather like א and ח, as on the modern image; we keep the place-name Shahwin but a specialist should confirm."
+  },
+  {
+   "line": "4Q203 1 2",
+   "ours": "ב°רקאל",
+   "dataset": "ברקאל",
+   "decision": "Same word; we mark the first letter as damaged because on both the 1957 and 1960 plates it is closed like a final mem."
+  },
+  {
+   "line": "4Q203 7a 7",
+   "ours": "גבריא °…",
+   "dataset": "גברי א ו ע##[ ירי ]א#",
+   "decision": "After גבריא we see only a trace; the ו and ע of the dataset are not confirmed."
+  },
+  {
+   "line": "4Q203 8 4",
+   "ours": "…°ב יד חנוך ספ°ר° פ°ר°ש°א°…",
+   "dataset": "ב## כ##[ ת ]ב יד חנוך ספ#ר# פרש א#",
+   "decision": "Same reading; we also mark פרשא as damaged, as the strip it stands on is broken and dark on the 1957 plate."
+  },
+  {
+   "line": "4Q203 8 8",
+   "ours": "אנון … ש°יא ד°…",
+   "dataset": "א#נון [ ו ]ב##נ#?י#?[ ׳הון ו נ ]ש#י א ד##[ י",
+   "decision": "The traces of ובניהון between אנון and שיא cannot be confirmed; left as lost."
+  },
+  {
+   "line": "4Q203 8 14",
+   "ours": "… אסירכון מ°…",
+   "dataset": "… אסיר׳כון? מה#[",
+   "decision": "Only the מ after אסירכון is visible to us."
+  },
+  {
+   "line": "4Q531 2+3 5",
+   "ours": "…ע°א וכול דגנא וכול אילני°…",
+   "dataset": "ע#שב זרע א##ר##ע א ו כול דגנ א ו כול אילני א#",
+   "decision": "We see only the end of ארעא at the right edge of this piece on the 1960 plate; עשב זרע is not confirmed."
+  },
+  {
+   "line": "4Q531 2+3 4",
+   "ours": "שמי°ם°",
+   "dataset": "שמים",
+   "decision": "The last letter could equally be a final nun (שמין); marked damaged."
+  },
+  {
+   "line": "4Q531 22 11",
+   "ours": "…°°°° ולא א°ב°ע° ל°ה°…",
+   "dataset": "]דמו?ך ו לא א##בע# ל׳ה##[ ון דין כנש ]ת# א#[",
+   "decision": "The first word (דמוך) is too faint to confirm and the left part of the line is lost on the 1960 plate."
+  },
+  {
+   "line": "2Q26 1 3",
+   "ours": "…°°°ו נ°טלו לוחא מן מיא °°°°א די°…",
+   "dataset": "] # # ו#? נ?ט#לו לוח א מן מי א לוח א די#?[",
+   "decision": "The second לוחא is only traces at the edge; not confirmed."
+  },
+  {
+   "line": "4Q203 10 1",
+   "ours": "…° וכען מרי°…",
+   "dataset": "ו]כען מר׳י?[",
+   "decision": "The ו of וכען is on the leather, with a further trace before it; ours"
+  },
+  {
+   "line": "4Q203 10 3–4",
+   "ours": "line 3: broken traces; line 4: worn letter tops",
+   "dataset": "line 3: תצבא וכ (three lines in all)",
+   "decision": "The 1960 plate shows four evenly spaced lines on this piece. We could not confirm תצבא וכ on either of the last two; flagged for a specialist"
+  },
+  {
+   "line": "4Q203 5 3",
+   "ours": "…°°°°ל°…",
+   "dataset": "ק##ט#י?ל#ו#?",
+   "decision": "Only letter tops survive; we leave them unread"
+  },
+  {
+   "line": "4Q531 17 1",
+   "ours": "ה(^ק^)דשתה",
+   "dataset": "{{ו}}(<<ה>>)(^ק^)דשתה",
+   "decision": "We see a ה with ק written above it; a ו under the ה cannot be seen on this photograph"
+  },
+  {
+   "line": "4Q531 17 4",
+   "ours": "…שלחתה ל°…",
+   "dataset": "[שלחתה ]ל# #",
+   "decision": "The word שלחתה is written on the leather in the 1960 plate (PAM M43.569); ours"
+  },
+  {
+   "line": "4Q531 19 3",
+   "ours": "…גרמין אנחנא ולא בשר",
+   "dataset": "די ]ל##[א] גרמין אנחנא ו#? לא בשר",
+   "decision": "The traces before גרמין are not visible to us; omitted"
+  },
+  {
+   "line": "4Q531 7 2",
+   "ours": "…°נאל ול°°°°…",
+   "dataset": "ו ל ]ע#נאל ו ל ב#ר#ק#א#[ל",
+   "decision": "The name after ול is cut by the upper edge; we leave it unread"
+  },
+  {
+   "line": "4Q530 2 ii 2",
+   "ours": "גלגמיס ו°°…",
+   "dataset": "גלגמיס# ו#? ח##[ו]ב##בס אפחא",
+   "decision": "Only traces follow the ו on the 1957 plate (PAM M42.496); the name חובבס cannot be confirmed there"
+  },
+  {
+   "line": "4Q530 2 i 6",
+   "ours": "…°°°ן ואל°…",
+   "dataset": "א]ל## ת##חדון ו אל ת##ל##[",
+   "decision": "The line is worn; we print only the final ן and ואל"
   }
  ]
 }

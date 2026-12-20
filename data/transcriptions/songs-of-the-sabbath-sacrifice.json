@@ -45,6 +45,146 @@
   {
    "id": "B-370916",
    "role": "secondary"
+  },
+  {
+   "id": "B-364314",
+   "role": "primary"
+  },
+  {
+   "id": "B-364322",
+   "role": "primary"
+  },
+  {
+   "id": "B-284205",
+   "role": "primary"
+  },
+  {
+   "id": "B-364132",
+   "role": "secondary"
+  },
+  {
+   "id": "B-364142",
+   "role": "primary"
+  },
+  {
+   "id": "B-364136",
+   "role": "secondary"
+  },
+  {
+   "id": "B-364144",
+   "role": "secondary"
+  },
+  {
+   "id": "B-364146",
+   "role": "secondary"
+  },
+  {
+   "id": "B-363596",
+   "role": "primary"
+  },
+  {
+   "id": "B-363594",
+   "role": "primary"
+  },
+  {
+   "id": "B-295904",
+   "role": "primary"
+  },
+  {
+   "id": "B-295903",
+   "role": "primary"
+  },
+  {
+   "id": "B-363576",
+   "role": "primary"
+  },
+  {
+   "id": "B-360334",
+   "role": "primary"
+  },
+  {
+   "id": "B-364320",
+   "role": "primary"
+  },
+  {
+   "id": "B-364312",
+   "role": "primary"
+  },
+  {
+   "id": "B-364316",
+   "role": "primary"
+  },
+  {
+   "id": "B-299787",
+   "role": "primary"
+  },
+  {
+   "id": "B-285331",
+   "role": "primary"
+  },
+  {
+   "id": "B-285330",
+   "role": "primary"
+  },
+  {
+   "id": "B-285329",
+   "role": "primary"
+  },
+  {
+   "id": "B-365350",
+   "role": "secondary"
+  },
+  {
+   "id": "B-365352",
+   "role": "secondary"
+  },
+  {
+   "id": "B-365354",
+   "role": "secondary"
+  },
+  {
+   "id": "B-284774",
+   "role": "secondary"
+  },
+  {
+   "id": "B-288558",
+   "role": "primary"
+  },
+  {
+   "id": "B-284243",
+   "role": "primary"
+  },
+  {
+   "id": "B-364803",
+   "role": "primary"
+  },
+  {
+   "id": "B-364815",
+   "role": "primary"
+  },
+  {
+   "id": "B-364817",
+   "role": "primary"
+  },
+  {
+   "id": "B-364821",
+   "role": "primary"
+  },
+  {
+   "id": "B-364825",
+   "role": "primary"
+  },
+  {
+   "id": "B-295506",
+   "role": "primary"
+  },
+  {
+   "id": "B-295507",
+   "role": "primary"
+  },
+  {
+   "id": "B-280294",
+   "role": "secondary"
   }
  ],
  "columns": [
@@ -526,6 +666,387 @@
       0.841,
       0.31,
       0.877
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q400 fragment 2 (second song: the praise of the angels and the lowliness of human priests) (infrared photograph B-295904, 2012)",
+   "image": "B-295904",
+   "lines": [
+    {
+     "n": 1,
+     "he": "להלל כבודכה פלא בא°י °עת ותשבוחות מלכותכה בק°ושי ק°…",
+     "en": "to praise your glory wondrously among the gods of knowledge, and the praises of your kingship among the holy ones of […]",
+     "box": [
+      0.11,
+      0.175,
+      0.85,
+      0.22
+     ],
+     "uncertain": "The leather is rubbed at באלי דעת and at the end of the line; ל of באלי, ד of דעת and ד of בקדושי are only traces."
+    },
+    {
+     "n": 2,
+     "he": "המה נכבדים בכול מחני אל°הים ונוראים למוסדי אנשים…",
+     "en": "They are honoured in all the camps of the gods, and feared by the councils of men […]",
+     "box": [
+      0.11,
+      0.226,
+      0.85,
+      0.272
+     ],
+     "uncertain": "ו of אלוהים is damaged."
+    },
+    {
+     "n": 3,
+     "he": "מאלוהים{ים} ואנשים יספרו הוד מלכותו כדעתם ורו°°°…",
+     "en": "more than gods and men. They tell the splendour of his kingship according to their knowledge, and exalt […]",
+     "box": [
+      0.11,
+      0.28,
+      0.85,
+      0.326
+     ],
+     "uncertain": "After מאלוהים the scribe wrote ים again; the extra letters look erased. The end of ורוממו is rubbed."
+    },
+    {
+     "n": 4,
+     "he": "שמי מלכותו ובכול מרומי רום תהלי פלא לפי כול…",
+     "en": "the heavens of his kingship; and in all the heights of the height, wondrous praises according to all […]",
+     "box": [
+      0.11,
+      0.328,
+      0.85,
+      0.374
+     ]
+    },
+    {
+     "n": 5,
+     "he": "כבוד מלך אלוהים יספרו במעוני עומדם °…",
+     "en": "the glory of the King of the gods they tell in the dwellings where they stand […]",
+     "box": [
+      0.11,
+      0.378,
+      0.85,
+      0.424
+     ]
+    },
+    {
+     "n": 6,
+     "he": "מה נתחשב […]°° וכוהנתנו מה במעוניהם וק°…",
+     "en": "How shall we be counted among them? And our priesthood, what is it in their dwellings? And […]",
+     "box": [
+      0.11,
+      0.43,
+      0.85,
+      0.476
+     ],
+     "uncertain": "Between נתחשב and וכוהנתנו a hole takes one short word; only the tails of two letters remain."
+    },
+    {
+     "n": 7,
+     "he": "°°°°° […] תרומת לשון עפרנו בדעת א°…",
+     "en": "[…] the offering of our tongue of dust in the knowledge of the g[ods …]",
+     "box": [
+      0.2,
+      0.48,
+      0.84,
+      0.53
+     ],
+     "uncertain": "The first word (their holiness) survives only as tops of letters on the lower edge of the hole."
+    },
+    {
+     "n": 8,
+     "he": "…°נתנו נרוממה לאלוהי דעת…",
+     "en": "[…] our […] let us exalt the God of knowledge […]",
+     "box": [
+      0.27,
+      0.545,
+      0.8,
+      0.595
+     ]
+    },
+    {
+     "n": 9,
+     "he": "…°ודש ובינתו מכול יד°°…",
+     "en": "[…] holiness; and his understanding is beyond all who know […]",
+     "box": [
+      0.32,
+      0.598,
+      0.62,
+      0.648
+     ],
+     "uncertain": "The last word is broken; only יד and a trace are left."
+    },
+    {
+     "n": 10,
+     "he": "…קודש קודש ראיש…",
+     "en": "[…] holy of holies, first […]",
+     "box": [
+      0.36,
+      0.65,
+      0.66,
+      0.698
+     ]
+    },
+    {
+     "n": 11,
+     "he": "…°רו °°°°°°° °°°ק…",
+     "en": "[…] […]",
+     "box": [
+      0.36,
+      0.7,
+      0.68,
+      0.748
+     ],
+     "uncertain": "Only the tops of the letters survive along the broken lower edge; the published text reads 'tongues of knowledge with statute' here, which I cannot confirm."
+    },
+    {
+     "n": 12,
+     "he": "…°ת כב°…",
+     "en": "[…] glo[ry …]",
+     "box": [
+      0.58,
+      0.752,
+      0.67,
+      0.8
+     ]
+    },
+    {
+     "n": 13,
+     "he": "…°°°…",
+     "en": "[…]",
+     "box": [
+      0.6,
+      0.805,
+      0.68,
+      0.85
+     ],
+     "uncertain": "Two or three damaged letters on the narrow tongue of leather."
+    },
+    {
+     "n": 14,
+     "he": "…תם…",
+     "en": "[…]",
+     "box": [
+      0.64,
+      0.86,
+      0.71,
+      0.905
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q400 fragment 3, column i (line ends) (infrared photograph B-295903, 2012)",
+   "image": "B-295903",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…°בעד לרום הפלא",
+     "en": "[…] for the height of wonder",
+     "box": [
+      0.6,
+      0.175,
+      0.84,
+      0.215
+     ]
+    },
+    {
+     "n": 2,
+     "he": "…לשון הטו°°",
+     "en": "[…] the tongue of puri[ty]",
+     "box": [
+      0.62,
+      0.24,
+      0.71,
+      0.28
+     ],
+     "uncertain": "The last two letters are damaged by a stain."
+    },
+    {
+     "n": 3,
+     "he": "…°לוהים שבעה",
+     "en": "[…] gods, seven",
+     "box": [
+      0.57,
+      0.31,
+      0.71,
+      0.35
+     ]
+    },
+    {
+     "n": 4,
+     "he": "…°ת",
+     "en": "[…]",
+     "box": [
+      0.68,
+      0.38,
+      0.71,
+      0.42
+     ]
+    },
+    {
+     "n": 5,
+     "he": "…°ולות",
+     "en": "[… gr]eat things",
+     "box": [
+      0.54,
+      0.43,
+      0.59,
+      0.47
+     ]
+    },
+    {
+     "n": 8,
+     "he": "…°",
+     "en": "[…]",
+     "box": [
+      0.54,
+      0.645,
+      0.56,
+      0.68
+     ]
+    },
+    {
+     "n": 9,
+     "he": "…°שבעה",
+     "en": "[…] seven",
+     "box": [
+      0.49,
+      0.69,
+      0.57,
+      0.73
+     ]
+    },
+    {
+     "n": 11,
+     "he": "…°רי",
+     "en": "[… wor]ds",
+     "box": [
+      0.5,
+      0.835,
+      0.52,
+      0.875
+     ]
+    },
+    {
+     "n": 12,
+     "he": "…°בע",
+     "en": "[… se]ven",
+     "box": [
+      0.5,
+      0.9,
+      0.54,
+      0.94
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q400 fragment 3, column ii, and fragment 5 (end of the second song and heading of the third) (infrared photograph B-295903, 2012)",
+   "image": "B-295903",
+   "lines": [
+    {
+     "n": 1,
+     "he": "זמרות קודשו…",
+     "en": "the songs of his holiness […]",
+     "box": [
+      0.27,
+      0.17,
+      0.49,
+      0.21
+     ]
+    },
+    {
+     "n": 2,
+     "he": "לנשיאי משנה…",
+     "en": "to the second-rank princes […]",
+     "box": [
+      0.27,
+      0.235,
+      0.49,
+      0.275
+     ]
+    },
+    {
+     "n": 3,
+     "he": "אמתו צורי ב°…",
+     "en": "his truth, the figures of [… ]",
+     "box": [
+      0.27,
+      0.3,
+      0.49,
+      0.34
+     ]
+    },
+    {
+     "n": 4,
+     "he": "ושבעה דברי…",
+     "en": "and seven words of […]",
+     "box": [
+      0.27,
+      0.36,
+      0.49,
+      0.4
+     ]
+    },
+    {
+     "n": 5,
+     "he": "לברך לידעי…",
+     "en": "to bless those who know […]",
+     "box": [
+      0.27,
+      0.42,
+      0.49,
+      0.465
+     ]
+    },
+    {
+     "n": 6,
+     "he": "דברי פל°…",
+     "en": "words of won[der …]",
+     "box": [
+      0.27,
+      0.485,
+      0.49,
+      0.525
+     ],
+     "uncertain": "The line is on the broken lower edge of the upper piece; the bottom halves of the letters are lost."
+    },
+    {
+     "n": 8,
+     "he": "למשכיל ש°…",
+     "en": "For the Instructor. So[ng …]",
+     "box": [
+      0.34,
+      0.61,
+      0.44,
+      0.65
+     ],
+     "uncertain": "Line 7 is blank (the space between songs). Lines 8–10 are on the lower piece (fragment 5)."
+    },
+    {
+     "n": 9,
+     "he": "הנכ°…",
+     "en": "the honoured […]",
+     "box": [
+      0.37,
+      0.685,
+      0.44,
+      0.725
+     ]
+    },
+    {
+     "n": 10,
+     "he": "°…",
+     "en": "[…]",
+     "box": [
+      0.41,
+      0.75,
+      0.43,
+      0.79
      ]
     }
    ]
@@ -1339,6 +1860,507 @@
    ]
   },
   {
+   "label": "4Q403 fragment 1, column 2, lines 24–48 (the seven tongues of praise, end of the eighth song) (infrared photograph B-499636; checked against the 1958 negative B-284774)",
+   "image": "B-499636",
+   "lines": [
+    {
+     "n": 24,
+     "he": "רוש מכוהן קורב ׃ וראשי ע(^ד^)ת המלך בקהל °[…]",
+     "en": "a chief from the priest who draws near. And the heads of the congregation of the King in the assembly […]",
+     "box": [
+      0.115,
+      0.528,
+      0.357,
+      0.546
+     ],
+     "uncertain": "The ד of עדת is written small above the line; the letter after בקהל is a trace only."
+    },
+    {
+     "n": 25,
+     "he": "ותשבחות רומם למלך הכבוד ומגד°°[…]",
+     "en": "and praises of exaltation for the King of glory, and magnifying […]",
+     "box": [
+      0.115,
+      0.546,
+      0.357,
+      0.564
+     ],
+     "uncertain": "The end of ומגדל is broken."
+    },
+    {
+     "n": 26,
+     "he": "לאל אלים מ°ל°ך הטהור ותרומת לשונ°°[…]",
+     "en": "to the God of godlike beings, the King of purity. And the offering of [their] tongue[s …]",
+     "box": [
+      0.13,
+      0.563,
+      0.357,
+      0.581
+     ],
+     "uncertain": "מלך is darkened; the yod of אלים is short and the final mem has a long left leg (it can look like אלוהי at first sight; the 1958 negative PAM 42.807 confirms אלים)."
+    },
+    {
+     "n": 27,
+     "he": "שבע רזי דעת ברז° הפלא לשבעת גבולי קוד°[…]",
+     "en": "seven mysteries of knowledge in the wonderful mystery, for the seven boundaries of holi[ness …]",
+     "box": [
+      0.115,
+      0.581,
+      0.357,
+      0.599
+     ],
+     "uncertain": "A crack runs through ברז."
+    },
+    {
+     "n": 28,
+     "he": "שבע מ°°°°שי ל°[…]°° °°°°[…]°°ר שבע°[…]",
+     "en": "seven[fold] from […] […] […] seven[…]",
+     "box": [
+      0.115,
+      0.599,
+      0.357,
+      0.617
+     ],
+     "uncertain": "Only scattered traces between שבע and שי; the middle of the line is on the broken lower edge of the left piece. The dataset reads שבע משלישי לו … ולשון השלישי תגבר שבעה, which the traces fit but do not prove."
+    },
+    {
+     "n": 29,
+     "he": "הששי ל°ו ולשו°[…]",
+     "en": "the sixth for it. And the tong[ue …]",
+     "box": [
+      0.268,
+      0.617,
+      0.357,
+      0.635
+     ],
+     "uncertain": "The ascender of ל in לו is faint; I see no division mark after it."
+    },
+    {
+     "n": 30,
+     "he": "ולפי שובועי ד°[…]",
+     "en": "and according to the sevens of […]",
+     "box": [
+      0.268,
+      0.634,
+      0.357,
+      0.652
+     ]
+    },
+    {
+     "n": 31,
+     "he": "בתהלי °לא ב°[…]",
+     "en": "with praises of [won]der in […]",
+     "box": [
+      0.268,
+      0.652,
+      0.357,
+      0.67
+     ],
+     "uncertain": "The first letter of the second word is narrow, more like ו than פ (also in the 1958 negative); the dataset reads פלא."
+    },
+    {
+     "n": 32,
+     "he": "הפלא […] °רך ב°[…]",
+     "en": "of wonder. […] […] in […]",
+     "box": [
+      0.22,
+      0.67,
+      0.357,
+      0.688
+     ],
+     "uncertain": "A hole follows הפלא; before רך only a trace."
+    },
+    {
+     "n": 33,
+     "he": "הפלא והלל לאדון כול א°[…]",
+     "en": "of wonder; and praise the Lord of all the god[s …]",
+     "box": [
+      0.22,
+      0.687,
+      0.357,
+      0.705
+     ]
+    },
+    {
+     "n": 34,
+     "he": "ראוש פלאיו להלל גדו°[…]",
+     "en": "the head of his wonders, to praise [his] great[ness …]",
+     "box": [
+      0.22,
+      0.705,
+      0.357,
+      0.723
+     ]
+    },
+    {
+     "n": 35,
+     "he": "למאירי דעת בכול אלי אור[…]",
+     "en": "for those who shine with knowledge among all the gods of light […]",
+     "box": [
+      0.22,
+      0.723,
+      0.357,
+      0.741
+     ]
+    },
+    {
+     "n": 36,
+     "he": "תשבחות […] °שון הרביעי[…]",
+     "en": "praises […] the fourth [ton]gue […]",
+     "box": [
+      0.24,
+      0.74,
+      0.357,
+      0.758
+     ],
+     "uncertain": "The leather between תשבחות and שון is rubbed and shows no ink; of the first letter of שון only the left part survives."
+    },
+    {
+     "n": 37,
+     "he": "°לא °°[…]",
+     "en": "[won]der […]",
+     "box": [
+      0.33,
+      0.758,
+      0.36,
+      0.776
+     ],
+     "uncertain": "Before לא only a trace; after it a stroke and a faint letter."
+    },
+    {
+     "n": 38,
+     "he": "°וד°[…]",
+     "en": "[…]",
+     "box": [
+      0.33,
+      0.776,
+      0.36,
+      0.794
+     ],
+     "uncertain": "The first letter has a long left leg: ה or ק. The dataset reads הוד[ות]."
+    },
+    {
+     "n": 39,
+     "he": "ת°[…]",
+     "en": "[…]",
+     "box": [
+      0.33,
+      0.793,
+      0.36,
+      0.811
+     ],
+     "uncertain": "One letter (ת) and the edge of a second."
+    },
+    {
+     "n": 40,
+     "he": "°[…]",
+     "en": "[…]",
+     "box": [
+      0.33,
+      0.811,
+      0.36,
+      0.829
+     ],
+     "uncertain": "A single ink dot."
+    },
+    {
+     "n": 45,
+     "he": "[…]°עונ°[…]",
+     "en": "[…] […]",
+     "box": [
+      0.2,
+      0.9,
+      0.25,
+      0.918
+     ],
+     "uncertain": "Lines 45–48 are on the lower part of the fragment below blank leather; their numbering follows the dataset (my own count from line 40 gives about the same). The first letter is broken; the dataset reads מעונ[י] (dwellings)."
+    },
+    {
+     "n": 46,
+     "he": "[…]° ב°°[…]",
+     "en": "[…]",
+     "box": [
+      0.2,
+      0.917,
+      0.25,
+      0.935
+     ]
+    },
+    {
+     "n": 47,
+     "he": "[…]°ל °°°° °°[…]",
+     "en": "[…]",
+     "box": [
+      0.19,
+      0.935,
+      0.25,
+      0.953
+     ],
+     "uncertain": "Traces only; I cannot confirm the dataset's כו."
+    },
+    {
+     "n": 48,
+     "he": "[…]°°[…]",
+     "en": "[…]",
+     "box": [
+      0.19,
+      0.953,
+      0.25,
+      0.971
+     ],
+     "uncertain": "Traces on the bottom edge."
+    }
+   ]
+  },
+  {
+   "label": "4Q405 fragment 18 (the stillness of the gods; twelfth song) (infrared photograph B-364320, plate 507 fragment 11, 2012)",
+   "image": "B-364320",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…°°ות…",
+     "en": "[…] spirits? […]",
+     "box": [
+      0.35,
+      0.3,
+      0.5,
+      0.335
+     ],
+     "uncertain": "Only the end of the word is clear; the published text reads רוחות."
+    },
+    {
+     "n": 2,
+     "he": "…°לכ° קדושים דביר מ°…",
+     "en": "[…] sustaining the holy ones, an inner sanctuary […]",
+     "box": [
+      0.21,
+      0.385,
+      0.8,
+      0.43
+     ],
+     "uncertain": "The right-hand piece is cracked; כלכל is only partly preserved."
+    },
+    {
+     "n": 3,
+     "he": "…°שים ברוח דממת אל°°…",
+     "en": "[… ho]ly ones in the spirit of the stillness of the g[ods …]",
+     "box": [
+      0.16,
+      0.47,
+      0.78,
+      0.515
+     ]
+    },
+    {
+     "n": 4,
+     "he": "…°°ר ימהרו מקול הכבו°…",
+     "en": "[… the inner sanc]tuary; they hasten at the sound of the glo[ry …]",
+     "box": [
+      0.16,
+      0.56,
+      0.75,
+      0.605
+     ]
+    },
+    {
+     "n": 5,
+     "he": "…°לי פלא בדממת ק…",
+     "en": "[… prai]ses of wonder in a stillness of vo[ice …]",
+     "box": [
+      0.16,
+      0.655,
+      0.58,
+      0.7
+     ]
+    },
+    {
+     "n": 6,
+     "he": "…°°…",
+     "en": "[…]",
+     "box": [
+      0.16,
+      0.765,
+      0.25,
+      0.8
+     ],
+     "uncertain": "Traces along the bottom edge."
+    }
+   ]
+  },
+  {
+   "label": "4Q405 fragment 19, right-hand piece (the line beginnings; the figures in the inner sanctuary; twelfth song) (infrared photograph B-364312, plate 507 fragment 7, 2012)",
+   "image": "B-364312",
+   "lines": [
+    {
+     "n": 2,
+     "he": "ושבחוהו בדני אלוהים רוחי ק°…",
+     "en": "And the forms of the gods praise him, the spirits of ho[liness …]",
+     "box": [
+      0.05,
+      0.3,
+      0.79,
+      0.36
+     ]
+    },
+    {
+     "n": 3,
+     "he": "דבירי פלא רוחי אלי עולמים כ°…",
+     "en": "the inner sanctuaries of wonder, the spirits of the everlasting gods, a[ll …]",
+     "box": [
+      0.06,
+      0.385,
+      0.79,
+      0.445
+     ]
+    },
+    {
+     "n": 4,
+     "he": "ממולח טוהר […]°חי דעת אמ°…",
+     "en": "is blended with purity, [spir]its of knowledge, tru[th …]",
+     "box": [
+      0.06,
+      0.485,
+      0.79,
+      0.545
+     ],
+     "uncertain": "A hole between טוהר and the left piece takes about one word."
+    },
+    {
+     "n": 5,
+     "he": "מאירים כ°[…]°ם […]°שי ד°…",
+     "en": "shining. [A]ll […] their […] holy […]",
+     "box": [
+      0.06,
+      0.575,
+      0.79,
+      0.635
+     ],
+     "uncertain": "The middle of the line is lost in the hole; only ם and the end of the next word survive."
+    },
+    {
+     "n": 6,
+     "he": "סביב ללבני […]°ודם צורות כבוד למעשי…",
+     "en": "all around their [glori]ous bricks, figures of glory for the works of […]",
+     "box": [
+      0.03,
+      0.68,
+      0.79,
+      0.74
+     ]
+    },
+    {
+     "n": 7,
+     "he": "וצורות בדניהם מ°[…]°כי קודש מתחת ל°…",
+     "en": "and the figures of their forms are [an]gels of holiness. From beneath the […]",
+     "box": [
+      0.07,
+      0.77,
+      0.79,
+      0.83
+     ],
+     "uncertain": "Two letters of מלאכי are lost in the crack."
+    },
+    {
+     "n": 8,
+     "he": "…°לך…",
+     "en": "[…] King […]",
+     "box": [
+      0.55,
+      0.84,
+      0.62,
+      0.895
+     ],
+     "uncertain": "A single word on a small tongue of leather at the bottom."
+    }
+   ]
+  },
+  {
+   "label": "4Q405 fragment 19, left-hand piece (the line ends) (infrared photograph B-364316, plate 507 fragment 9, 2012)",
+   "image": "B-364316",
+   "lines": [
+    {
+     "n": 2,
+     "he": "…°בוד מדרס",
+     "en": "[… gl]ory, the floor of",
+     "box": [
+      0.2,
+      0.275,
+      0.44,
+      0.325
+     ]
+    },
+    {
+     "n": 3,
+     "he": "…°יר מלך מעשי רו°…רקיע פל°",
+     "en": "[… the inner sanctu]ary of the King. The works of the spi[rits of the] wondrous vault",
+     "box": [
+      0.2,
+      0.38,
+      0.9,
+      0.43
+     ]
+    },
+    {
+     "n": 4,
+     "he": "…°ורות אלוהים חיים צו°° רוחות",
+     "en": "[… fi]gures of living gods, figures? of spirits",
+     "box": [
+      0.2,
+      0.475,
+      0.9,
+      0.525
+     ],
+     "uncertain": "The word before רוחות is damaged; the published reading צורי fits what is left."
+    },
+    {
+     "n": 5,
+     "he": "…°° צורות אלוהים מחוקקי",
+     "en": "[…] figures of gods engraved",
+     "box": [
+      0.2,
+      0.56,
+      0.9,
+      0.61
+     ],
+     "uncertain": "The first word is only traces; the published text reads בדני."
+    },
+    {
+     "n": 6,
+     "he": "…אלוהים חיים כול מעשיהם",
+     "en": "[…] living gods, all their works",
+     "box": [
+      0.2,
+      0.645,
+      0.9,
+      0.695
+     ]
+    },
+    {
+     "n": 7,
+     "he": "…דממת שק°[…] (^מ^)ברכים",
+     "en": "[… a] still [voice of] quiet […] blessing",
+     "box": [
+      0.2,
+      0.735,
+      0.9,
+      0.785
+     ],
+     "uncertain": "The מ of מברכים is written above the line as a correction."
+    },
+    {
+     "n": 8,
+     "he": "…°ל°…",
+     "en": "[…]",
+     "box": [
+      0.3,
+      0.825,
+      0.36,
+      0.87
+     ]
+    }
+   ]
+  },
+  {
    "label": "4Q405 fragments 20 ii–22, lines 7–14 (the chariot throne; twelfth song) (infrared photograph B-370975)",
    "image": "B-370975",
    "lines": [
@@ -1550,6 +2572,2147 @@
       0.9
      ],
      "uncertain": "Only the tops of a few tall letters (ל) survive above the bottom break."
+    }
+   ]
+  },
+  {
+   "label": "4Q405 fragments 20 ii–22, lines 2–6, right-hand piece (frg. 20 ii: the line beginnings; twelfth song) (infrared photograph B-364314, 2012)",
+   "image": "B-364314",
+   "lines": [
+    {
+     "n": 2,
+     "he": "ב… …°כלו ל°…",
+     "en": "In […] they […] to […]",
+     "box": [
+      0.1,
+      0.37,
+      0.53,
+      0.43
+     ],
+     "uncertain": "Only the first letter ב survives at the right edge; the middle of the line is torn away. Before כלו is the foot of a letter (probably ל)."
+    },
+    {
+     "n": 3,
+     "he": "מרכבות כבודו…",
+     "en": "the chariots of his glory […]",
+     "box": [
+      0.18,
+      0.48,
+      0.53,
+      0.54
+     ]
+    },
+    {
+     "n": 4,
+     "he": "קודש מעשי פנ…",
+     "en": "holiness, the works of […]",
+     "box": [
+      0.14,
+      0.58,
+      0.53,
+      0.64
+     ],
+     "uncertain": "The leather breaks off after פנ; the next letter is lost on this photograph."
+    },
+    {
+     "n": 5,
+     "he": "אמת וצדק עולמ°…",
+     "en": "truth and righteousness, eter[nal …]",
+     "box": [
+      0.1,
+      0.68,
+      0.53,
+      0.75
+     ]
+    },
+    {
+     "n": 6,
+     "he": "… למ°…",
+     "en": "[blank space] For the In[structor …]",
+     "box": [
+      0.1,
+      0.78,
+      0.2,
+      0.84
+     ],
+     "uncertain": "The right part of the line is blank leather (the end of the eleventh song); the heading begins further left with ל and a damaged מ."
+    }
+   ]
+  },
+  {
+   "label": "4Q405 fragments 20 ii–22, lines 1–6, middle piece (frg. 21: the chariot throne; twelfth song) (infrared photograph B-364322, 2012)",
+   "image": "B-364322",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…°י כול כוהני קו°°…",
+     "en": "[…] … all the priests of the in[ner sanctum …]",
+     "box": [
+      0.24,
+      0.29,
+      0.66,
+      0.34
+     ],
+     "uncertain": "The tops of the letters are cut by the upper edge; the last two letters (probably רב of קורב) are only traces."
+    },
+    {
+     "n": 2,
+     "he": "…מושב ככסא מלכותו ב°…",
+     "en": "[…] a seat like the throne of his kingship, in […]",
+     "box": [
+      0.17,
+      0.38,
+      0.71,
+      0.44
+     ]
+    },
+    {
+     "n": 3,
+     "he": "…°רובי קודש אופני אור ב°…",
+     "en": "[…] holy [che]rubim, wheels of light, in […]",
+     "box": [
+      0.19,
+      0.48,
+      0.84,
+      0.54
+     ],
+     "uncertain": "The כ of כרובי sits on a crack at the right edge."
+    },
+    {
+     "n": 4,
+     "he": "…°מלכות מושבי כבוד למרכב°…",
+     "en": "[… k]ingdoms, seats of glory for the chari[ots …]",
+     "box": [
+      0.15,
+      0.58,
+      0.83,
+      0.64
+     ]
+    },
+    {
+     "n": 5,
+     "he": "…מרכבות כבודו בלכתמה ל°…",
+     "en": "[…] the chariots of his glory; when they go, to […]",
+     "box": [
+      0.17,
+      0.69,
+      0.8,
+      0.74
+     ]
+    },
+    {
+     "n": 6,
+     "he": "…°שתים עשרא…",
+     "en": "[… Sabbath] twelve […]",
+     "box": [
+      0.34,
+      0.79,
+      0.66,
+      0.84
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q405 fragment 23, column ii, lines 1–6 (thirteenth song: the angels' high-priestly service) (1959 infrared negative B-284205, PAM 42.967; checked on the 2012 infrared image B-364132)",
+   "image": "B-284205",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…°תפארת לפתוחי…",
+     "en": "[…] splendour, for engravings […]",
+     "box": [
+      0.501,
+      0.146,
+      0.575,
+      0.207
+     ],
+     "uncertain": "The first letter is only a trace at the broken edge."
+    },
+    {
+     "n": 2,
+     "he": "°°בו מלכ בשרתם ל°…",
+     "en": "[they come ne]ar the King when they minister be[fore …]",
+     "box": [
+      0.489,
+      0.173,
+      0.579,
+      0.244
+     ],
+     "uncertain": "The first two letters are worn (ק and ר are expected). מלכ is written with an ordinary כ, not final ך: clear on both photographs."
+    },
+    {
+     "n": 3,
+     "he": "מ°ך וחרת כבודו{ה} ה°…",
+     "en": "the King, and he engraved his glory […]",
+     "box": [
+      0.482,
+      0.2,
+      0.581,
+      0.276
+     ],
+     "uncertain": "A ה after כבודו has a cancelling dot above it; the ל of מלך is lost in a crack."
+    },
+    {
+     "n": 4,
+     "he": "קדוש מקדש כול…",
+     "en": "holy one(s), the sanctuary of all […]",
+     "box": [
+      0.48,
+      0.227,
+      0.57,
+      0.299
+     ]
+    },
+    {
+     "n": 5,
+     "he": "אפודיהם יפרוש…",
+     "en": "their ephods they spread […]",
+     "box": [
+      0.47,
+      0.251,
+      0.559,
+      0.322
+     ]
+    },
+    {
+     "n": 6,
+     "he": "°°ושים רצון…",
+     "en": "[… h]oly ones, favour […]",
+     "box": [
+      0.471,
+      0.28,
+      0.536,
+      0.339
+     ],
+     "uncertain": "Further left on this line there are only faint traces, which I could not read."
+    }
+   ]
+  },
+  {
+   "label": "4Q405 fragment 23, column ii, lines 7–13 (the angels' wondrous garments) (2012 infrared image B-364142, which holds the right and middle of each line; the line ends were read on B-364136, B-364144 and B-364146, and the whole column was checked on the 1959 negative B-284205)",
+   "image": "B-364142",
+   "lines": [
+    {
+     "n": 7,
+     "he": "°ד°°הם °מעמד פלאיהם רוחות… °°ה כמעשי אורג פ°תוחי צורות הדר",
+     "en": "their [hol]y [places]. In their wondrous station, spirits […] like the work of a weaver, engravings of glorious figures.",
+     "box": [
+      0.125,
+      0.267,
+      0.897,
+      0.337
+     ],
+     "uncertain": "The first word is worn (קדשיהם is expected); the joins between the pieces fall at רוחות / […]ה and at אורג / פתוחי."
+    },
+    {
+     "n": 8,
+     "he": "°תוך כבוד מראי °ני צבעי אור רוח °°ש קדשים מח°קות מעמד קודשם לפנ°…",
+     "en": "In the midst of the glory of the appearance of scarlet, colours of light, a spirit of [ho]ly of holies keeping firm the station of their holiness befo[re …]",
+     "box": [
+      0.125,
+      0.35,
+      0.9,
+      0.42
+     ],
+     "uncertain": "The third letter of מחזקות could be ז or ו; I read ז as the sense requires but could not confirm it."
+    },
+    {
+     "n": 9,
+     "he": "°לכ רוחי צבעי… °תוך מראי חור °ות רוח °…° כמעשי אופירים מאיר°…",
+     "en": "[the K]ing, spirits of colours […] in the midst of an appearance of whiteness; [the like]ness of a spirit […] like works of Ophir gold, shining […]",
+     "box": [
+      0.125,
+      0.436,
+      0.897,
+      0.51
+     ],
+     "uncertain": "The letter after רוח is cut by the edge of the left-hand piece."
+    },
+    {
+     "n": 10,
+     "he": "°ר וכול מחשב°… °°ול° טוהר חשב… °°שי אור° אל° ראש°… לבושי פלא לשר°°…",
+     "en": "[…] And all [their] designs […] purely [blen]ded, design […] the [wo]rk of a weaver. These are the heads of […] wondrous garments for minis[try …]",
+     "box": [
+      0.331,
+      0.529,
+      0.868,
+      0.593
+     ],
+     "uncertain": "The middle words (on the piece B-364146) have the tops of their letters cut by the edge: אורג, אלה, ראשי are probable but not certain."
+    },
+    {
+     "n": 11,
+     "he": "ראשי ממלכות ממלכות קדושים למ°… °קודש בכול מרומי מ°… °קדשי מלכות",
+     "en": "heads of kingdoms, kingdoms of holy ones for the K[ing of] holiness in all the heights of the sanctuaries of the kingdom of",
+     "box": [
+      0.347,
+      0.631,
+      0.893,
+      0.695
+     ],
+     "uncertain": "מקדשי is split between two pieces (מ° on B-364146, °קדשי on B-364144); I have not confirmed that they join directly."
+    },
+    {
+     "n": 12,
+     "he": "°בודו בראשי תרומות לשוני דעת… °רכו לאלוהי דעת ב°… °ל מעשי כבודו",
+     "en": "his [g]lory. With the choicest offerings of tongues of knowledge […] they bless the God of knowledge in [al]l the works of his glory.",
+     "box": [
+      0.353,
+      0.722,
+      0.884,
+      0.786
+     ]
+    },
+    {
+     "n": 13,
+     "he": "°ות מסר(^ו^)ת° בכול… °ר°… °עת בינתו ובשכל…",
+     "en": "[…] their bonds(?) in all […] … [kn]owledge, his understanding, and with insight […]",
+     "box": [
+      0.424,
+      0.804,
+      0.842,
+      0.871
+     ],
+     "uncertain": "The ו of מסרות is written above the line; the last letter is cut. ובשכל: the כ is split by a crack."
+    }
+   ]
+  },
+  {
+   "label": "4Q401 fragment 14, column i, lines 4–8, right-hand piece (infrared photograph B-363596, 2012)",
+   "image": "B-363596",
+   "lines": [
+    {
+     "n": 4,
+     "he": "…רומה רם על…",
+     "en": "[…] his height(?), exalted above […]",
+     "box": [
+      0.29,
+      0.34,
+      0.53,
+      0.38
+     ]
+    },
+    {
+     "n": 5,
+     "he": "…°יא נכבדת °…",
+     "en": "[… f]or you are honoured in […]",
+     "box": [
+      0.29,
+      0.41,
+      0.54,
+      0.45
+     ],
+     "uncertain": "Only the base of כ in כיא and a trace of the last letter (ב?) survive."
+    },
+    {
+     "n": 6,
+     "he": "…°°אשי ממ°°°ות…",
+     "en": "[… to the c]hiefs of dominions […]",
+     "box": [
+      0.44,
+      0.45,
+      0.71,
+      0.49
+     ],
+     "uncertain": "A dark stain covers the middle of ממשלות; ל and ר before אשי are only traces."
+    },
+    {
+     "n": 7,
+     "he": "…להלל כבודכה פלא…",
+     "en": "[…] to praise your glory wondrously […]",
+     "box": [
+      0.42,
+      0.52,
+      0.74,
+      0.56
+     ]
+    },
+    {
+     "n": 8,
+     "he": "…°מה נכבדים בכו° מחני °לוהים ונ°…",
+     "en": "[…th]ey are honoured in all the camps of God, and [awe]some […]",
+     "box": [
+      0.16,
+      0.57,
+      0.75,
+      0.62
+     ],
+     "uncertain": "The ascender of ל in בכול is not visible; °לוהים and ונ° are on the small piece at the left."
+    }
+   ]
+  },
+  {
+   "label": "4Q401 fragment 14, column i, lines 5–8, line ends (infrared photograph B-363594, 2012)",
+   "image": "B-363594",
+   "lines": [
+    {
+     "n": 5,
+     "he": "…°°י אלים לר°…",
+     "en": "[… go]d of gods to […]",
+     "box": [
+      0.67,
+      0.42,
+      0.91,
+      0.47
+     ]
+    },
+    {
+     "n": 6,
+     "he": "…°מי מלכות כב°…°כה",
+     "en": "[… the hea]vens of the kingdom of [your] glory",
+     "box": [
+      0.59,
+      0.49,
+      0.92,
+      0.54
+     ],
+     "uncertain": "The last letters (°כה) are on a separate small piece at the left edge."
+    },
+    {
+     "n": 7,
+     "he": "…°מלכותכה בקדש°י ק°…",
+     "en": "[…] your kingdom among the holiest of h[oly ones …]",
+     "box": [
+      0.59,
+      0.55,
+      0.92,
+      0.6
+     ],
+     "uncertain": "ש is split by a crack between the two pieces."
+    },
+    {
+     "n": 8,
+     "he": "…°סדי אנשים °…",
+     "en": "[… foun]dations of men […]",
+     "box": [
+      0.59,
+      0.61,
+      0.93,
+      0.66
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q401 fragment 14, column ii, lines 1–8 (infrared photograph B-363594, 2012)",
+   "image": "B-363594",
+   "lines": [
+    {
+     "n": 1,
+     "he": "°°…",
+     "en": "…",
+     "box": [
+      0.29,
+      0.17,
+      0.35,
+      0.2
+     ],
+     "uncertain": "Two letters cut by the top edge."
+    },
+    {
+     "n": 2,
+     "he": "°… °פלאותי°…",
+     "en": "… […] his wonders […]",
+     "box": [
+      0.21,
+      0.21,
+      0.42,
+      0.25
+     ],
+     "uncertain": "The first letter of the line is a single stroke; נ of נפלאותיו is lost at the break."
+    },
+    {
+     "n": 3,
+     "he": "קול רנו°…",
+     "en": "a sound of jubilation […]",
+     "box": [
+      0.27,
+      0.28,
+      0.42,
+      0.32
+     ]
+    },
+    {
+     "n": 4,
+     "he": "לוא יכ°…",
+     "en": "they cannot […]",
+     "box": [
+      0.29,
+      0.34,
+      0.42,
+      0.39
+     ]
+    },
+    {
+     "n": 5,
+     "he": "°°בר…",
+     "en": "[… prev]ails […]",
+     "box": [
+      0.28,
+      0.41,
+      0.42,
+      0.45
+     ],
+     "uncertain": "The line is cut through by a crack; only בר is clear."
+    },
+    {
+     "n": 6,
+     "he": "נשיאי °…",
+     "en": "the princes of […]",
+     "box": [
+      0.27,
+      0.48,
+      0.42,
+      0.52
+     ]
+    },
+    {
+     "n": 7,
+     "he": "השמיעו נסתרות…",
+     "en": "they made hidden things heard […]",
+     "box": [
+      0.11,
+      0.54,
+      0.42,
+      0.58
+     ]
+    },
+    {
+     "n": 8,
+     "he": "למוצא שפתי מלך ב°…",
+     "en": "at the utterance of the lips of the King, in […]",
+     "box": [
+      0.07,
+      0.59,
+      0.42,
+      0.63
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q401 fragment 5 (line beginnings; seventh song) (infrared photograph B-363576, 2012)",
+   "image": "B-363576",
+   "lines": [
+    {
+     "n": 1,
+     "he": "°…",
+     "en": "[…]",
+     "box": [
+      0.47,
+      0.285,
+      0.5,
+      0.315
+     ],
+     "uncertain": "One stroke near the top edge."
+    },
+    {
+     "n": 2,
+     "he": "°…",
+     "en": "[…]",
+     "box": [
+      0.46,
+      0.355,
+      0.5,
+      0.39
+     ],
+     "uncertain": "A single letter, ס or ם; the published text has ס."
+    },
+    {
+     "n": 3,
+     "he": "שבע בש°…",
+     "en": "seven times in [seven …]",
+     "box": [
+      0.34,
+      0.405,
+      0.47,
+      0.445
+     ]
+    },
+    {
+     "n": 4,
+     "he": "בסוד °…",
+     "en": "in the council of […]",
+     "box": [
+      0.34,
+      0.48,
+      0.47,
+      0.52
+     ]
+    },
+    {
+     "n": 5,
+     "he": "כול ממל°…",
+     "en": "all the king[doms …]",
+     "box": [
+      0.34,
+      0.56,
+      0.47,
+      0.6
+     ],
+     "uncertain": "The letters after ממל are lost in the crack."
+    },
+    {
+     "n": 6,
+     "he": "בתעוד°…",
+     "en": "with the testimon[ies …]",
+     "box": [
+      0.34,
+      0.625,
+      0.47,
+      0.665
+     ]
+    },
+    {
+     "n": 7,
+     "he": "°…",
+     "en": "[…]",
+     "box": [
+      0.36,
+      0.71,
+      0.42,
+      0.745
+     ],
+     "uncertain": "Only traces along the lower edge."
+    }
+   ]
+  },
+  {
+   "label": "4Q402 fragment 4 (the wars of heaven and God's foreknowledge) (infrared photograph B-360334, 2012)",
+   "image": "B-360334",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…°…",
+     "en": "[…]",
+     "box": [
+      0.4,
+      0.23,
+      0.44,
+      0.255
+     ]
+    },
+    {
+     "n": 2,
+     "he": "…ים ויפלג דעת…",
+     "en": "[…] and he divided knowledge […]",
+     "box": [
+      0.4,
+      0.255,
+      0.66,
+      0.29
+     ]
+    },
+    {
+     "n": 3,
+     "he": "…°נתו חרת °…",
+     "en": "[… by] his [under]standing he engraved […]",
+     "box": [
+      0.42,
+      0.305,
+      0.65,
+      0.345
+     ]
+    },
+    {
+     "n": 4,
+     "he": "…היותו טמא…",
+     "en": "[…] when it is unclean […]",
+     "box": [
+      0.43,
+      0.355,
+      0.65,
+      0.395
+     ]
+    },
+    {
+     "n": 5,
+     "he": "…°ה ולוא יה°…",
+     "en": "[…] and it shall not be […]",
+     "box": [
+      0.43,
+      0.41,
+      0.6,
+      0.45
+     ]
+    },
+    {
+     "n": 6,
+     "he": "…°לי מחש°…",
+     "en": "[… who sus]tain the though[ts …]",
+     "box": [
+      0.43,
+      0.455,
+      0.58,
+      0.495
+     ],
+     "uncertain": "Only the right-hand letters of the first word are clear."
+    },
+    {
+     "n": 7,
+     "he": "…°יהם מלחמת…",
+     "en": "[…] their […], the war of […]",
+     "box": [
+      0.34,
+      0.51,
+      0.59,
+      0.548
+     ]
+    },
+    {
+     "n": 8,
+     "he": "…°יא לאלוהי א°…",
+     "en": "[…] for to the God of […]",
+     "box": [
+      0.34,
+      0.56,
+      0.59,
+      0.6
+     ]
+    },
+    {
+     "n": 9,
+     "he": "…°ים ירוצו לפק°…",
+     "en": "[… god]s run to the muste[r …]",
+     "box": [
+      0.34,
+      0.61,
+      0.59,
+      0.65
+     ]
+    },
+    {
+     "n": 10,
+     "he": "…°ם במלחמת שח°…",
+     "en": "[…] in the war of the s[kies …]",
+     "box": [
+      0.34,
+      0.655,
+      0.59,
+      0.695
+     ]
+    },
+    {
+     "n": 11,
+     "he": "…°י חדשות פל°…",
+     "en": "[… work]s new and wondr[ous …]",
+     "box": [
+      0.34,
+      0.7,
+      0.58,
+      0.74
+     ],
+     "uncertain": "The letter before חדשות is damaged; it looks like ר but the published reading מעשי (with י) fits the space."
+    },
+    {
+     "n": 12,
+     "he": "…°יא מאלוהי ד°…",
+     "en": "[…] for from the God of [knowledge …]",
+     "box": [
+      0.34,
+      0.745,
+      0.56,
+      0.785
+     ]
+    },
+    {
+     "n": 13,
+     "he": "…°ם עושה ראי°…",
+     "en": "[…] he makes the fir[st things …]",
+     "box": [
+      0.33,
+      0.795,
+      0.56,
+      0.835
+     ]
+    },
+    {
+     "n": 14,
+     "he": "…°בין לפני °…",
+     "en": "[… to under]stand before […]",
+     "box": [
+      0.33,
+      0.84,
+      0.55,
+      0.875
+     ],
+     "uncertain": "The line is cracked; the first word is only partly preserved."
+    },
+    {
+     "n": 15,
+     "he": "…°ה לפ°…",
+     "en": "[…] before […]",
+     "box": [
+      0.35,
+      0.885,
+      0.5,
+      0.925
+     ]
+    }
+   ]
+  },
+  {
+   "label": "11Q17 column 7, lines 2–10, right part of the lines (end of the eleventh song and heading of the twelfth) (infrared negative B-285331, PAM 43.991, 1956)",
+   "image": "B-285331",
+   "lines": [
+    {
+     "n": 2,
+     "he": "°°°[…]",
+     "en": "[…]",
+     "box": [
+      0.136,
+      0.238,
+      0.177,
+      0.268
+     ],
+     "uncertain": "A darkened strip at the top of the piece; letters are present but not legible."
+    },
+    {
+     "n": 3,
+     "he": "°° יתמהמהו בעומדם[…]",
+     "en": "[…] […] they linger in their standing […]",
+     "box": [
+      0.116,
+      0.303,
+      0.302,
+      0.333
+     ],
+     "uncertain": "Before יתמהמהו only a trace at the edge; I cannot confirm the negative לוא that the dataset restores, so the English leaves it out."
+    },
+    {
+     "n": 4,
+     "he": "°ם בחוק יתכ°[…]לו לשרת ל°[…]",
+     "en": "[…] by statute they are sus[tai]ned to serve […]",
+     "box": [
+      0.097,
+      0.354,
+      0.369,
+      0.384
+     ],
+     "uncertain": "A hole after יתכ; the ascender of the lost ל is visible above it."
+    },
+    {
+     "n": 5,
+     "he": "°ת כבודו […]°בי קו°[…]",
+     "en": "[…] his glory […] […] holy […]",
+     "box": [
+      0.052,
+      0.414,
+      0.35,
+      0.444
+     ],
+     "uncertain": "Two arms of the V-shaped wad piece; the left arm continues the line."
+    },
+    {
+     "n": 6,
+     "he": "°עשי פנ°ת […]°ת מו°[…]",
+     "en": "[…] the works of the corners […] […]",
+     "box": [
+      0.052,
+      0.469,
+      0.35,
+      0.499
+     ]
+    },
+    {
+     "n": 7,
+     "he": "°דק עולמ° […]כבוד°[…]",
+     "en": "[righ]teousness everlast[ing …] glory […]",
+     "box": [
+      0.052,
+      0.531,
+      0.35,
+      0.561
+     ],
+     "uncertain": "Line 8 below is blank (an empty ruled line before the new song)."
+    },
+    {
+     "n": 9,
+     "he": "°°ל שיר[…]",
+     "en": "[For the wise le]ader. Song […]",
+     "box": [
+      0.308,
+      0.642,
+      0.376,
+      0.672
+     ],
+     "uncertain": "Heading of the twelfth song; only the end of משכיל survives."
+    },
+    {
+     "n": 10,
+     "he": "°ממוהו[…]",
+     "en": "[…] exalt him […]",
+     "box": [
+      0.328,
+      0.696,
+      0.376,
+      0.726
+     ]
+    }
+   ]
+  },
+  {
+   "label": "11Q17 column 7, lines 2–12, left part of the lines (twelfth song: the throne-chariot) (infrared negative B-285330, PAM 43.990, 1961)",
+   "image": "B-285330",
+   "lines": [
+    {
+     "n": 2,
+     "he": "°ל מרום כסא[…]",
+     "en": "[ab]ove the height of the throne […]",
+     "box": [
+      0.66,
+      0.157,
+      0.757,
+      0.187
+     ],
+     "uncertain": "The first letter is cut by the edge (ע in the dataset)."
+    },
+    {
+     "n": 4,
+     "he": "°בדבירי כבו°ו לוא ישב°[…]",
+     "en": "[…] in the inner shrines of his glory. They do not sit […]",
+     "box": [
+      0.621,
+      0.277,
+      0.789,
+      0.307
+     ],
+     "uncertain": "Line 3 is blank on this piece. A small blot after כבו."
+    },
+    {
+     "n": 5,
+     "he": "רוחות א°[…]°והר ב°[…]",
+     "en": "spirits of god[like beings …] [pu]rity in […]",
+     "box": [
+      0.543,
+      0.33,
+      0.838,
+      0.36
+     ]
+    },
+    {
+     "n": 6,
+     "he": "כנפי דע° […]°בו°ת פלא",
+     "en": "wings of knowledge […] wonderful [mi]ght",
+     "box": [
+      0.543,
+      0.387,
+      0.838,
+      0.417
+     ],
+     "uncertain": "The letter between בו and ת is damaged (ר in the dataset)."
+    },
+    {
+     "n": 7,
+     "he": "°בו לכול °[…]°שרו ל°[…]",
+     "en": "[…] turn to any […] […] go straight to […]",
+     "box": [
+      0.543,
+      0.447,
+      0.838,
+      0.477
+     ],
+     "uncertain": "Line 8 below is blank."
+    },
+    {
+     "n": 9,
+     "he": "השלישי° […]°שנ°[…]",
+     "en": "the third […] […] second(?) […]",
+     "box": [
+      0.543,
+      0.563,
+      0.838,
+      0.593
+     ],
+     "uncertain": "End of the date in the heading of the twelfth song; the left arm has only the start of a word (שני in the dataset)."
+    },
+    {
+     "n": 10,
+     "he": "°רכו בהרומם°[…]",
+     "en": "[…] they bless as they rise […]",
+     "box": [
+      0.812,
+      0.635,
+      0.903,
+      0.665
+     ]
+    },
+    {
+     "n": 12,
+     "he": "[…]°°א ומבין[…]",
+     "en": "[…] … and from between […]",
+     "box": [
+      0.796,
+      0.709,
+      0.88,
+      0.739
+     ],
+     "uncertain": "On the separate darkened piece below the V; two more lines of traces follow on it that I cannot read (the dataset places ברוקמת כב[וד] and ב]רך בהמון there)."
+    }
+   ]
+  },
+  {
+   "label": "11Q17 column 8, lines 2–10, beginning and middle of the lines (thirteenth song) (infrared negative B-285330, PAM 43.990, 1961)",
+   "image": "B-285330",
+   "lines": [
+    {
+     "n": 2,
+     "he": "[…]°א °עת ובינ°[…]",
+     "en": "[…] knowledge and understand[ing …]",
+     "box": [
+      0.245,
+      0.198,
+      0.339,
+      0.234
+     ],
+     "uncertain": "The first word is cut by the edge; ד of דעת is damaged."
+    },
+    {
+     "n": 3,
+     "he": "[…]°באור אור(^י^)ם הוד[…]",
+     "en": "[…] in the light of lights, majesty […]",
+     "box": [
+      0.233,
+      0.263,
+      0.363,
+      0.299
+     ],
+     "uncertain": "The yod of אורים is added above the line."
+    },
+    {
+     "n": 4,
+     "he": "[…]°לוהים נוראי כוח כול[…]",
+     "en": "[…] godlike beings, awesome in strength, all […]",
+     "box": [
+      0.22,
+      0.312,
+      0.373,
+      0.348
+     ]
+    },
+    {
+     "n": 5,
+     "he": "[…]°ים ומ°°ממים גבורות אלו°[…]",
+     "en": "[…] and exalting the mighty deeds of the Go[d of …]",
+     "box": [
+      0.204,
+      0.375,
+      0.411,
+      0.411
+     ],
+     "uncertain": "A dark patch covers the middle of ומרוממים."
+    },
+    {
+     "n": 6,
+     "he": "°פלא °ש°[…]° מקול מ°א אלוהים[…]",
+     "en": "[…] wonder. They [make heard …] from the sound of the uplifting of the godlike beings […]",
+     "box": [
+      0.136,
+      0.435,
+      0.444,
+      0.471
+     ],
+     "uncertain": "The right arm begins at the ruled margin. The stroke before ש is long, like ו (the dataset reads ישמ[י]עו). The middle words are on a small separate piece; between it and the left arm a letter may be lost (the dataset reads משא)."
+    },
+    {
+     "n": 7,
+     "he": "אלים המ°[…]מרומ°[…]",
+     "en": "godlike beings […] the heights of […]",
+     "box": [
+      0.136,
+      0.491,
+      0.444,
+      0.527
+     ]
+    },
+    {
+     "n": 8,
+     "he": "למשא מ°[…]°י אלוה°[…]",
+     "en": "for the uplifting of […] godlike beings […]",
+     "box": [
+      0.136,
+      0.549,
+      0.444,
+      0.585
+     ]
+    },
+    {
+     "n": 9,
+     "he": "קודשי°[…]° במש°[…]",
+     "en": "of holiness […] at the uplifting of […]",
+     "box": [
+      0.136,
+      0.605,
+      0.444,
+      0.641
+     ],
+     "uncertain": "The left arm is darkened; ב, מ and ש are clear."
+    },
+    {
+     "n": 10,
+     "he": "וקר°[…]",
+     "en": "and they call […]",
+     "box": [
+      0.387,
+      0.662,
+      0.436,
+      0.698
+     ]
+    }
+   ]
+  },
+  {
+   "label": "11Q17 column 8, lines 2–10, end of the lines (thirteenth song) (infrared negative B-285329, PAM 43.989, 1956)",
+   "image": "B-285329",
+   "lines": [
+    {
+     "n": 2,
+     "he": "[…]°°עי פ°[…]",
+     "en": "[…] […]",
+     "box": [
+      0.719,
+      0.293,
+      0.799,
+      0.329
+     ],
+     "uncertain": "Darkened top of the piece; ע and י are probable."
+    },
+    {
+     "n": 3,
+     "he": "[…]°ול תבנית רוחי פל°[…]",
+     "en": "[…] all the forms of the spirits of won[der …]",
+     "box": [
+      0.709,
+      0.361,
+      0.828,
+      0.397
+     ]
+    },
+    {
+     "n": 4,
+     "he": "[…]°י פלאיהם בכוח אלוהי",
+     "en": "[…] their wonders, by the strength of the God of",
+     "box": [
+      0.679,
+      0.422,
+      0.848,
+      0.458
+     ]
+    },
+    {
+     "n": 5,
+     "he": "[…]מארבעת מוסדי רקיע",
+     "en": "[…] from the four foundations of the firmament",
+     "box": [
+      0.679,
+      0.474,
+      0.848,
+      0.51
+     ]
+    },
+    {
+     "n": 6,
+     "he": "[…]°יר מבר°°° ו°°ללים לאלוהי",
+     "en": "[…] blessing and praising the God of",
+     "box": [
+      0.616,
+      0.529,
+      0.904,
+      0.565
+     ],
+     "uncertain": "The two arms of the piece overlap here; מברכים and ומהללים are partly hidden in the fold."
+    },
+    {
+     "n": 7,
+     "he": "[…]°לך הכבוד °[…]ל מ°°°°[…] פלא",
+     "en": "[…] the King of glory […] […] wonder",
+     "box": [
+      0.616,
+      0.59,
+      0.904,
+      0.626
+     ],
+     "uncertain": "On the left arm only ל and a few traces before פלא; I cannot confirm the dataset's מוסדי."
+    },
+    {
+     "n": 8,
+     "he": "[…]°ול אושיהם °[…]°°ש",
+     "en": "[…] all their foundations […] […]",
+     "box": [
+      0.616,
+      0.645,
+      0.904,
+      0.681
+     ]
+    },
+    {
+     "n": 9,
+     "he": "[…]°נפיהם °°[…]",
+     "en": "[…] their wings […]",
+     "box": [
+      0.616,
+      0.7,
+      0.904,
+      0.736
+     ]
+    },
+    {
+     "n": 10,
+     "he": "[…]°°ע°°[…]",
+     "en": "[…]",
+     "box": [
+      0.828,
+      0.788,
+      0.898,
+      0.824
+     ],
+     "uncertain": "Faint traces only."
+    }
+   ]
+  },
+  {
+   "label": "11Q17 column 10, lines 2–9 (thirteenth song, the end of the work) (infrared negative B-299787, 1997; read mainly from PAM 43.991 B-285331, 1956, and the 2012 infrared images)",
+   "image": "B-299787",
+   "lines": [
+    {
+     "n": 2,
+     "he": "[…]°ומי כ°[…]°ודו בא°[…]°מת",
+     "en": "[…] heights of […] his [glo]ry in […] […]",
+     "box": [
+      0.25,
+      0.349,
+      0.82,
+      0.385
+     ],
+     "uncertain": "Three pieces (fragments 4, 3 and 2 on plate 618) give the right, middle and left parts of each line; […] marks the gaps between them. Only ומי of the first word survives (the dataset reads מרומי)."
+    },
+    {
+     "n": 3,
+     "he": "°מיו במשפט°[…]רחמיו ביקר °[…]°עודותיו",
+     "en": "[…] his […] in the judgments of […] his mercies in the splendour of […] his [testim]onies",
+     "box": [
+      0.25,
+      0.393,
+      0.82,
+      0.429
+     ]
+    },
+    {
+     "n": 4,
+     "he": "°ול ברכות שלו°[…]°וד מעשיו ובאו°[…]°לה ובהדר",
+     "en": "and all the blessings of [his] peace […] [the gl]ory of his works, and in the li[ght of …] […] and in the majesty of",
+     "box": [
+      0.25,
+      0.433,
+      0.82,
+      0.469
+     ],
+     "uncertain": "An ink spot after the ד of וד."
+    },
+    {
+     "n": 5,
+     "he": "תשבוחותו בכול רקי°[…]°ם אור וחושך ובדנ°[…]°ודש מ°לך",
+     "en": "his praises in all the vault[s of …] […] light and darkness, and the figures of […] [ho]liness; the King of",
+     "box": [
+      0.25,
+      0.48,
+      0.82,
+      0.516
+     ],
+     "uncertain": "The line begins at the right margin. On fragment 2 the מ of מלך is smudged."
+    },
+    {
+     "n": 6,
+     "he": "°הכבוד לכול מעשי אמ°[…]°ל מלאכי הדעת בכול מ°[…]°הו משאי קודש",
+     "en": "glory, for all the works of [his] tru[th …] […] the angels of knowledge in all […] […] holy offerings",
+     "box": [
+      0.25,
+      0.524,
+      0.82,
+      0.56
+     ]
+    },
+    {
+     "n": 7,
+     "he": "לכסאי כבודו ולהדום °[…]°כבות ה°°ו ולדבירי ק°[…]°י ולפתחי מבואי",
+     "en": "for the thrones of his glory and for the footstool of [his feet …] [the cha]riots of his majesty, and for the inner shrines of [his] ho[liness …] and for the doorways of the entrances of",
+     "box": [
+      0.25,
+      0.568,
+      0.82,
+      0.604
+     ],
+     "uncertain": "The middle piece is darkened and torn through הדרו; the 2012 infrared images (B-365352) show כבות and the ו of הדרו."
+    },
+    {
+     "n": 8,
+     "he": "[…]עם כול מוצא°[…]°ות מבנ°ת°° ולכול ז°[…]להיכלי כב°°°° °ל°°°ע°",
+     "en": "[…] together with all the exits of […] […] of his structure, and for all the dw[ellings of …] for the palaces of [his] glo[ry …] […]",
+     "box": [
+      0.25,
+      0.612,
+      0.82,
+      0.648
+     ],
+     "uncertain": "The lower parts of all three pieces are darkened; read with the 2012 infrared images B-365350 and B-365352. At the end of the line only ל and ע-י traces survive under the fold (the dataset reads ולרקיעי)."
+    },
+    {
+     "n": 9,
+     "he": "[…]°ל כול ד°[…]",
+     "en": "[…] all […]",
+     "box": [
+      0.3,
+      0.645,
+      0.45,
+      0.681
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q401 fragment 1 (right margin and line beginnings; heading of a Sabbath song) (infrared negative B-288558, PAM 41.320, 1954; checked on PAM 42.809, 1958)",
+   "image": "B-288558",
+   "lines": [
+    {
+     "n": 1,
+     "he": "למשכיל ש°…",
+     "en": "For the Instructor. Song of […]",
+     "box": [
+      0.735,
+      0.13,
+      0.795,
+      0.155
+     ]
+    },
+    {
+     "n": 2,
+     "he": "הללו לא°…",
+     "en": "Praise the G[od of …]",
+     "box": [
+      0.735,
+      0.148,
+      0.79,
+      0.17
+     ],
+     "uncertain": "The letter after לא is cut by the break."
+    },
+    {
+     "n": 3,
+     "he": "ויש°…",
+     "en": "and … […]",
+     "box": [
+      0.77,
+      0.166,
+      0.79,
+      0.185
+     ]
+    },
+    {
+     "n": 4,
+     "he": "מלכ°…",
+     "en": "king[dom …]",
+     "box": [
+      0.775,
+      0.18,
+      0.79,
+      0.2
+     ]
+    },
+    {
+     "n": 5,
+     "he": "מלך אל°…",
+     "en": "King of go[ds …]",
+     "box": [
+      0.738,
+      0.193,
+      0.79,
+      0.215
+     ],
+     "uncertain": "The letter after אל is only partly preserved (probably ו)."
+    },
+    {
+     "n": 6,
+     "he": "°°א…",
+     "en": "[…]",
+     "box": [
+      0.745,
+      0.21,
+      0.785,
+      0.225
+     ],
+     "uncertain": "Traces along the lower edge."
+    }
+   ]
+  },
+  {
+   "label": "4Q401 fragment 2 (the middle of the same lines: date of the song and call to praise) (infrared negative B-284243, PAM 43.003, 1959)",
+   "image": "B-284243",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…°°עשרים ב°…",
+     "en": "[…] … twenty, in […]",
+     "box": [
+      0.64,
+      0.18,
+      0.71,
+      0.197
+     ],
+     "uncertain": "The letters before עשרים are faint traces; the published text has ו there."
+    },
+    {
+     "n": 2,
+     "he": "…°ו ברו°…",
+     "en": "[…] … bless[…]",
+     "box": [
+      0.66,
+      0.196,
+      0.7,
+      0.21
+     ]
+    },
+    {
+     "n": 3,
+     "he": "…עמדו לפנ°…",
+     "en": "[…] they stand before […]",
+     "box": [
+      0.645,
+      0.207,
+      0.69,
+      0.222
+     ]
+    },
+    {
+     "n": 4,
+     "he": "…°כול °…",
+     "en": "[…] all […]",
+     "box": [
+      0.655,
+      0.22,
+      0.68,
+      0.232
+     ],
+     "uncertain": "Cut by the lower edge."
+    }
+   ]
+  },
+  {
+   "label": "4Q404 fragment 2 (the blessings of the chief princes; seventh song) (infrared photograph B-364803, plate 517 fragment 1, 2012; checked on PAM 41.852, 1955)",
+   "image": "B-364803",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…°ברי פ°א ו°°ך לכ°°…",
+     "en": "[… w]ords of wonder; and he blesses all […]",
+     "box": [
+      0.16,
+      0.255,
+      0.6,
+      0.29
+     ],
+     "uncertain": "ד, ל, ב and ר are rubbed; the reading follows the outlines."
+    },
+    {
+     "n": 2,
+     "he": "…רוש °°°ך בשם גבור°…",
+     "en": "[…] chief … blesses in the name of the might[…]",
+     "box": [
+      0.11,
+      0.305,
+      0.6,
+      0.345
+     ],
+     "uncertain": "A hole takes the middle of the second word; only ך at its end is clear."
+    },
+    {
+     "n": 3,
+     "he": "…פלאי° וברך לכול תמ°°…",
+     "en": "[…] his wonders, and he blesses all the perfect […]",
+     "box": [
+      0.12,
+      0.37,
+      0.6,
+      0.41
+     ]
+    },
+    {
+     "n": 4,
+     "he": "ו°°ך לכול חוכי ל°…",
+     "en": "and he blesses all who wait for [him …]",
+     "box": [
+      0.22,
+      0.435,
+      0.57,
+      0.475
+     ]
+    },
+    {
+     "n": 5,
+     "he": "…°וש °ב°°…",
+     "en": "[… ch]ief … bless[es …]",
+     "box": [
+      0.4,
+      0.495,
+      0.6,
+      0.53
+     ]
+    },
+    {
+     "n": 6,
+     "he": "…°ברך לכ°°…",
+     "en": "[… and he] blesses al[l …]",
+     "box": [
+      0.39,
+      0.555,
+      0.61,
+      0.59
+     ]
+    },
+    {
+     "n": 7,
+     "he": "…° מהל°…",
+     "en": "[…] … who praise […]",
+     "box": [
+      0.4,
+      0.625,
+      0.61,
+      0.66
+     ]
+    },
+    {
+     "n": 8,
+     "he": "…עולמ°…",
+     "en": "[…] eternal […]",
+     "box": [
+      0.47,
+      0.705,
+      0.62,
+      0.74
+     ]
+    },
+    {
+     "n": 9,
+     "he": "…°ל שובועי תעו°…",
+     "en": "[… a]ll the seven-periods of [the appointed] tim[es …]",
+     "box": [
+      0.47,
+      0.745,
+      0.86,
+      0.78
+     ],
+     "uncertain": "°ל שובועי is on the small piece joined at the left of the photograph; תעו° on the strip next to it."
+    },
+    {
+     "n": 10,
+     "he": "…°ים °°…",
+     "en": "[…] … […]",
+     "box": [
+      0.45,
+      0.82,
+      0.62,
+      0.855
+     ]
+    },
+    {
+     "n": 11,
+     "he": "…°ברכ°°…",
+     "en": "[…] bless[…]",
+     "box": [
+      0.51,
+      0.88,
+      0.63,
+      0.915
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q404 fragment 4 (call to praise; seventh song) (infrared photograph B-364815, plate 517 fragment 7, 2012; checked on PAM 41.852, 1955)",
+   "image": "B-364815",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…° °°…",
+     "en": "[…]",
+     "box": [
+      0.44,
+      0.24,
+      0.54,
+      0.275
+     ],
+     "uncertain": "Traces only."
+    },
+    {
+     "n": 2,
+     "he": "…° °עתו…",
+     "en": "[…] … his [know]ledge […]",
+     "box": [
+      0.37,
+      0.33,
+      0.54,
+      0.365
+     ]
+    },
+    {
+     "n": 3,
+     "he": "…° באל°…",
+     "en": "[…] … among the go[ds …]",
+     "box": [
+      0.35,
+      0.45,
+      0.5,
+      0.49
+     ]
+    },
+    {
+     "n": 4,
+     "he": "…°ת רנו°…",
+     "en": "[…] … songs of […]",
+     "box": [
+      0.36,
+      0.555,
+      0.55,
+      0.595
+     ],
+     "uncertain": "The last letter of רנו° has a tall stroke on both photographs; the published text has רנות."
+    },
+    {
+     "n": 5,
+     "he": "אלוהים לכ°…",
+     "en": "the gods, to al[l …]",
+     "box": [
+      0.36,
+      0.665,
+      0.62,
+      0.705
+     ],
+     "uncertain": "The א of אלוהים and the הו of line 6 are on a small piece joined on the right in the 2012 photograph; it is not on the 1955 plate."
+    },
+    {
+     "n": 6,
+     "he": "הודו כול אל°…",
+     "en": "Give thanks, all you go[ds …]",
+     "box": [
+      0.33,
+      0.755,
+      0.62,
+      0.795
+     ]
+    },
+    {
+     "n": 7,
+     "he": "…° דעת וכ°…",
+     "en": "[…] … knowledge, and al[l …]",
+     "box": [
+      0.32,
+      0.84,
+      0.55,
+      0.88
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q404 fragment 5 (the sanctuary of light; eleventh song) (infrared photograph B-364817, plate 517 fragment 8, 2012; checked on PAM 41.852, 1955)",
+   "image": "B-364817",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…רוח °ודש קודשים",
+     "en": "[…] the spirit of the holy of holies",
+     "box": [
+      0.28,
+      0.24,
+      0.75,
+      0.28
+     ],
+     "uncertain": "The ק of the second word is damaged."
+    },
+    {
+     "n": 2,
+     "he": "…°ודש עולמים ממעל",
+     "en": "[… ho]liness of eternity, from above",
+     "box": [
+      0.2,
+      0.33,
+      0.72,
+      0.37
+     ]
+    },
+    {
+     "n": 3,
+     "he": "…° פלא נפלא הוד",
+     "en": "[…] … wonder, wondrous majesty",
+     "box": [
+      0.3,
+      0.41,
+      0.71,
+      0.45
+     ]
+    },
+    {
+     "n": 4,
+     "he": "…°° באור אורותם דעת",
+     "en": "[…] … in the light of their lights, knowledge",
+     "box": [
+      0.24,
+      0.51,
+      0.75,
+      0.55
+     ],
+     "uncertain": "Two damaged letters at the right edge, compatible with ...וד."
+    },
+    {
+     "n": 5,
+     "he": "…מקדשי פלא רוחות אלוהי°",
+     "en": "[…] the sanctuaries of wonder, spirits of the god[s]",
+     "box": [
+      0.18,
+      0.6,
+      0.77,
+      0.65
+     ]
+    },
+    {
+     "n": 6,
+     "he": "…°לך אמת °צדק כול קירותו",
+     "en": "[… k]ing of truth [and] righteousness, all its walls",
+     "box": [
+      0.24,
+      0.7,
+      0.77,
+      0.745
+     ]
+    },
+    {
+     "n": 7,
+     "he": "בקודש …°ר",
+     "en": "in holiness […] …",
+     "box": [
+      0.17,
+      0.795,
+      0.77,
+      0.84
+     ],
+     "uncertain": "Between the two legs of the fragment the leather is lost; °ר is on the left leg."
+    },
+    {
+     "n": 8,
+     "he": "…°בנ°…",
+     "en": "[…] … […]",
+     "box": [
+      0.6,
+      0.88,
+      0.75,
+      0.93
+     ],
+     "uncertain": "Two letters, perhaps of תבנית \"pattern\"."
+    }
+   ]
+  },
+  {
+   "label": "4Q404 fragment 6 (the footstool of the King) (infrared photograph B-364821, plate 517 fragment 10, 2012; checked on PAM 41.852, 1955)",
+   "image": "B-364821",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…°תוך…",
+     "en": "[…] from the midst of […]",
+     "box": [
+      0.44,
+      0.335,
+      0.55,
+      0.37
+     ]
+    },
+    {
+     "n": 2,
+     "he": "…°לך כ°…",
+     "en": "[… k]ing of […]",
+     "box": [
+      0.38,
+      0.445,
+      0.55,
+      0.485
+     ]
+    },
+    {
+     "n": 3,
+     "he": "…°גליו ג°…",
+     "en": "[…] his [f]eet … […]",
+     "box": [
+      0.36,
+      0.56,
+      0.55,
+      0.6
+     ]
+    },
+    {
+     "n": 4,
+     "he": "…פלא…",
+     "en": "[…] wonder […]",
+     "box": [
+      0.41,
+      0.655,
+      0.47,
+      0.695
+     ],
+     "uncertain": "The leather to the right of פלא is blank on both photographs."
+    },
+    {
+     "n": 5,
+     "he": "…תבנ°…",
+     "en": "[…] the pattern of […]",
+     "box": [
+      0.37,
+      0.76,
+      0.5,
+      0.8
+     ],
+     "uncertain": "The last letter is ו or י."
+    },
+    {
+     "n": 6,
+     "he": "…°…",
+     "en": "[…]",
+     "box": [
+      0.39,
+      0.88,
+      0.42,
+      0.905
+     ],
+     "uncertain": "One stroke at the lower edge."
+    }
+   ]
+  },
+  {
+   "label": "4Q404 fragment 11 (infrared photograph B-364825, plate 517 fragment 12, 2012)",
+   "image": "B-364825",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…בשבעה…",
+     "en": "[…] with seven […]",
+     "box": [
+      0.36,
+      0.43,
+      0.55,
+      0.47
+     ]
+    },
+    {
+     "n": 2,
+     "he": "…בשובוע…",
+     "en": "[…] in the seven-period of […]",
+     "box": [
+      0.35,
+      0.54,
+      0.55,
+      0.58
+     ]
+    },
+    {
+     "n": 3,
+     "he": "…° לכבוד…",
+     "en": "[…] … for the glory of […]",
+     "box": [
+      0.35,
+      0.65,
+      0.58,
+      0.7
+     ]
+    },
+    {
+     "n": 4,
+     "he": "…°עת…",
+     "en": "[… kno]wledge(?) […]",
+     "box": [
+      0.36,
+      0.775,
+      0.44,
+      0.81
+     ],
+     "uncertain": "Cut by the lower edge; the first letter is damaged."
+    }
+   ]
+  },
+  {
+   "label": "4Q407 fragment 1 (the holy angels) (infrared photograph B-295506, plate 127 fragment 3, 2011)",
+   "image": "B-295506",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…°א",
+     "en": "[…] …",
+     "box": [
+      0.51,
+      0.31,
+      0.6,
+      0.345
+     ]
+    },
+    {
+     "n": 2,
+     "he": "…°°דשיהם",
+     "en": "[…] their holy ones",
+     "box": [
+      0.31,
+      0.405,
+      0.6,
+      0.445
+     ],
+     "uncertain": "The first letters are at the join of the two pieces and partly lost in the hole."
+    },
+    {
+     "n": 3,
+     "he": "…°אכי קודש",
+     "en": "[… an]gels of holiness",
+     "box": [
+      0.38,
+      0.5,
+      0.76,
+      0.54
+     ]
+    },
+    {
+     "n": 4,
+     "he": "…בקרו°…",
+     "en": "[…] among those called […]",
+     "box": [
+      0.54,
+      0.58,
+      0.75,
+      0.62
+     ],
+     "uncertain": "The last letter is damaged."
+    },
+    {
+     "n": 5,
+     "he": "…°°°°…",
+     "en": "[…]",
+     "box": [
+      0.54,
+      0.67,
+      0.75,
+      0.71
+     ],
+     "uncertain": "Faded letters; the published text reads ב קודע here, which I cannot confirm."
+    }
+   ]
+  },
+  {
+   "label": "4Q407 fragment 2 (infrared photograph B-295507, plate 127 fragment 4, 2011)",
+   "image": "B-295507",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…°°…",
+     "en": "[…]",
+     "box": [
+      0.45,
+      0.265,
+      0.56,
+      0.3
+     ],
+     "uncertain": "Traces along the top edge."
+    },
+    {
+     "n": 2,
+     "he": "…°ודש…",
+     "en": "[… ho]liness […]",
+     "box": [
+      0.43,
+      0.43,
+      0.57,
+      0.49
+     ]
+    },
+    {
+     "n": 3,
+     "he": "…°° °°…",
+     "en": "[…]",
+     "box": [
+      0.42,
+      0.62,
+      0.6,
+      0.67
+     ],
+     "uncertain": "Faded traces."
+    },
+    {
+     "n": 4,
+     "he": "…°°°…",
+     "en": "[…]",
+     "box": [
+      0.42,
+      0.74,
+      0.56,
+      0.78
+     ],
+     "uncertain": "Traces along the lower edge."
+    }
+   ]
+  },
+  {
+   "label": "11Q17 column 9, lines 3–9, right part of the lines (thirteenth song: the sacrifices and the vestments) (infrared negative B-285329, PAM 43.989, 1956, left-hand piece)",
+   "image": "B-285329",
+   "lines": [
+    {
+     "n": 3,
+     "he": "…°ת רצון ה°…",
+     "en": "[…] of favour, the […]",
+     "box": [
+      0.168,
+      0.324,
+      0.265,
+      0.348
+     ],
+     "uncertain": "The first letter at the break is damaged."
+    },
+    {
+     "n": 4,
+     "he": "…°לזבחי קדושים…",
+     "en": "[…] for the sacrifices of the holy ones […]",
+     "box": [
+      0.165,
+      0.385,
+      0.27,
+      0.405
+     ]
+    },
+    {
+     "n": 5,
+     "he": "…°ם ור°ח נסכיהם למס°…",
+     "en": "[…] … and the scent of their drink offerings for […]",
+     "box": [
+      0.128,
+      0.44,
+      0.29,
+      0.475
+     ],
+     "uncertain": "The י of ריח is lost in a gap."
+    },
+    {
+     "n": 6,
+     "he": "…°ולמים ב°… …°הדר ל°…",
+     "en": "[…] eternal, in […] […] splendour, for […]",
+     "box": [
+      0.075,
+      0.495,
+      0.29,
+      0.53
+     ],
+     "uncertain": "The two parts are on the right and left legs of the piece."
+    },
+    {
+     "n": 7,
+     "he": "…°ארת… …רוקמה כ°…",
+     "en": "[… sple]ndour […] embroidered, like […]",
+     "box": [
+      0.08,
+      0.555,
+      0.275,
+      0.585
+     ],
+     "uncertain": "°ארת is on the right leg, רוקמה כ° on the left leg."
+    },
+    {
+     "n": 8,
+     "he": "…°° לצורו°…",
+     "en": "[…] … for the figures of […]",
+     "box": [
+      0.1,
+      0.605,
+      0.16,
+      0.64
+     ]
+    },
+    {
+     "n": 9,
+     "he": "…°ל°°°…",
+     "en": "[…]",
+     "box": [
+      0.08,
+      0.66,
+      0.14,
+      0.695
+     ],
+     "uncertain": "Damaged letters at the lower edge; the published text has מלאכי."
+    }
+   ]
+  },
+  {
+   "label": "11Q17 column 9, lines 3–8, left part of the lines (the breastpieces and the ephod) (infrared negative B-285329, PAM 43.989, 1956, middle piece)",
+   "image": "B-285329",
+   "lines": [
+    {
+     "n": 3,
+     "he": "…°ול מעשיה°…",
+     "en": "[…] all their works […]",
+     "box": [
+      0.405,
+      0.318,
+      0.483,
+      0.342
+     ]
+    },
+    {
+     "n": 4,
+     "he": "…°יח מנחותם °…",
+     "en": "[… sc]ent of their offerings […]",
+     "box": [
+      0.39,
+      0.37,
+      0.505,
+      0.397
+     ]
+    },
+    {
+     "n": 5,
+     "he": "…°°ם הטוהר ברוח קו°°…",
+     "en": "[…] … the purity, by the spirit of holi[ness …]",
+     "box": [
+      0.38,
+      0.43,
+      0.535,
+      0.457
+     ]
+    },
+    {
+     "n": 6,
+     "he": "…פלא ותבנ°° חשנ°…",
+     "en": "[…] wonder, and the pattern of the breastpieces of […]",
+     "box": [
+      0.365,
+      0.495,
+      0.505,
+      0.52
+     ],
+     "uncertain": "After ותבנ only two specks remain; the published text has ותבנית."
+    },
+    {
+     "n": 7,
+     "he": "…°ממולח טוהר °צבעי…",
+     "en": "[…] blended in purity, colours of […]",
+     "box": [
+      0.37,
+      0.545,
+      0.52,
+      0.578
+     ],
+     "uncertain": "ממולח טוהר is faint, to the right of the crack; צבעי is darker, below it."
+    },
+    {
+     "n": 8,
+     "he": "…°ש° אפוד…",
+     "en": "[…] … ephod […]",
+     "box": [
+      0.36,
+      0.61,
+      0.395,
+      0.64
+     ]
     }
    ]
   }
@@ -2561,7 +5724,7 @@
    "line": "4Q405 20ii-22 1–6",
    "ours": "(not on this photograph)",
    "dataset": "lines 1–6 (frg. 20 ii)",
-   "decision": "Not read: frg. 20 ii is not on B-370975; it needs a separate image."
+   "decision": "Not on B-370975. Lines 1–6 are now read separately from frg. 20 ii (B-364314) and frg. 21 (B-364322); see those columns."
   },
   {
    "line": "4Q405 20ii-22 7",
@@ -2748,6 +5911,498 @@
    "ours": "[…]°ל […] °ל […]",
    "dataset": "]ל#[ ε ]ל#[ … ׃",
    "decision": "Agree: only the tops of tall letters survive."
+  },
+  {
+   "line": "4Q405 20ii-22 2",
+   "ours": "ב… …°כלו ל°…",
+   "dataset": "ב ח##[וק ית]כלכלו ל ש##[רת",
+   "decision": "Ours: on B-364314 only ב survives at the line start; the ח is not visible to me. Before כלו I see the foot of one letter only. Editors' restorations not copied."
+  },
+  {
+   "line": "4Q405 20ii-22 4",
+   "ours": "פנ…",
+   "dataset": "פנו[ת׳ו",
+   "decision": "Ours: the leather breaks after נ on B-364314; I cannot confirm the ו."
+  },
+  {
+   "line": "4Q405 20ii-22 1",
+   "ours": "…°י כול כוהני קו°°…",
+   "dataset": "]י#?ר##י כול כוהני? קור#ב#",
+   "decision": "Agree on the words; the letters cut by the top edge (ר before י, and רב at the end) are marked damaged."
+  },
+  {
+   "line": "4Q405 20ii-22 3",
+   "ours": "°רובי",
+   "dataset": "כרוב#י?",
+   "decision": "Ours: the כ is on a crack at the right edge of frg. 21; marked damaged. Otherwise agree."
+  },
+  {
+   "line": "4Q405 20ii-22 6",
+   "ours": "… למ°… / °שתים עשרא",
+   "dataset": "]ל מש[ כיל ... ש]ב##ת## שתים עשרא",
+   "decision": "Agree. Frg. 20 shows blank leather before the heading. Only the last stroke of שבת is visible."
+  },
+  {
+   "line": "4Q405 23 ii 2",
+   "ours": "°°בו מלכ",
+   "dataset": "ק##ר##בו מלכ",
+   "decision": "Agree, including the non-final כ in מלכ (checked on B-364132). The first two letters are worn on both photographs."
+  },
+  {
+   "line": "4Q405 23 ii 6",
+   "ours": "°°ושים רצון…",
+   "dataset": "ק##ד#ושים רצון ] … ]ר#ו?ח#ו?ת# קד##[ושי",
+   "decision": "Ours stops at רצון: the faint traces further left could not be read with confidence on either photograph."
+  },
+  {
+   "line": "4Q405 23 ii 7",
+   "ours": "°ד°°הם °מעמד",
+   "dataset": "ק##דשי#?׳הם ׃ ב מעמד",
+   "decision": "Agree on the reading; I could not see the separator ׃ and mark ק, ש, י and ב damaged."
+  },
+  {
+   "line": "4Q405 23 ii 8",
+   "ours": "מח°קות",
+   "dataset": "מחזקות",
+   "decision": "Adopted מחזקות but marked the ז damaged: on B-364136 it is not clearly distinct from ו."
+  },
+  {
+   "line": "4Q405 23 ii 10",
+   "ours": "°°שי אור° אל° ראש°",
+   "dataset": "כ## מ#עשי אורג? ׃ אלה ראשי",
+   "decision": "Agree in substance; on B-364146 the tops of these letters are cut by the edge, so I mark them damaged and could not see the ׃."
+  },
+  {
+   "line": "4Q405 23 ii 11",
+   "ours": "מ°… °קדשי",
+   "dataset": "מקדשי",
+   "decision": "Same word, split between two pieces (B-364146 and B-364144); I mark the split because the join is not certain."
+  },
+  {
+   "line": "4Q405 23 ii 13",
+   "ours": "°ות מסר(^ו^)ת° בכול… °ר°… °עת בינתו ובשכל…",
+   "dataset": "]ק#ות מסר(^ו^)ת#׳ם ב כול … ]ר## … ד#עת בינת׳ו ו ב שכל [כב]ו?ד#׳ו#?",
+   "decision": "Agree; the editors' restoration after ובשכל is not copied, and the edge of B-364146 shows nothing after ל."
+  },
+  {
+   "line": "4Q401 14 i 6",
+   "ours": "°°אשי ממ°°°ות",
+   "dataset": "ל# ר##אשי ממש##לות",
+   "decision": "Agree on the words; a dark stain covers ש and ל in ממשלות, so those letters are marked damaged."
+  },
+  {
+   "line": "4Q401 14 i 8",
+   "ours": "בכו°",
+   "dataset": "ב כול",
+   "decision": "Adopted בכול, marking the ל damaged: its ascender is not visible on B-363596."
+  },
+  {
+   "line": "4Q401 14 i 6",
+   "ours": "כב°…°כה",
+   "dataset": "כב[וד]׳כה",
+   "decision": "Agree; the editors' restoration is not copied. °כה is on a small separate piece."
+  },
+  {
+   "line": "4Q401 14 ii 2",
+   "ours": "°… °פלאותי°",
+   "dataset": "ר##ז#?[י ]נפלאותי׳ו[",
+   "decision": "Ours: only one stroke of the first word survives, so I do not read רזי; נ and the final ו are marked damaged/lost."
+  },
+  {
+   "line": "4Q401 14 ii 5",
+   "ours": "°°בר",
+   "dataset": "יגבר א#[",
+   "decision": "Ours: a crack runs through the line; only בר is clear to me."
+  },
+  {
+   "line": "4Q403 1 ii 28",
+   "ours": "שבע מ°°°°שי ל°[…]°° °°°°[…]°°ר שבע°",
+   "dataset": "שבע מ ש##ל#י?שי ל׳[ו ׃ ו לש]ון ה ש#ל#[ישי ת]ג#?בר שבע[ה",
+   "decision": "Ours: only scattered traces survive between שבע and שי and in the middle of the line; I do not read משלישי, השלישי or תגבר."
+  },
+  {
+   "line": "4Q403 1 ii 29",
+   "ours": "הששי ל°ו ולשו°",
+   "dataset": "ה ששי ל#׳ו ׃ ו לשו[ ן",
+   "decision": "Same words; I see no division mark after לו, so none is printed."
+  },
+  {
+   "line": "4Q403 1 ii 31",
+   "ours": "בתהלי °לא",
+   "dataset": "ב תהלי פ#לא",
+   "decision": "Ours: the first letter is narrow, like ו, in both the 2014 and 1958 photographs; marked damaged rather than read as פ. The English follows the sense of פלא."
+  },
+  {
+   "line": "4Q403 1 ii 38",
+   "ours": "°וד°",
+   "dataset": "הוד##[ות",
+   "decision": "Ours: the first letter has a long left leg and may be ק; marked damaged."
+  },
+  {
+   "line": "4Q403 1 ii 39",
+   "ours": "ת°",
+   "dataset": "תה##[לת",
+   "decision": "Ours: only ת and the edge of a second letter are visible."
+  },
+  {
+   "line": "4Q403 1 ii 45",
+   "ours": "°עונ°",
+   "dataset": "מעונ#?[י",
+   "decision": "Ours: the first letter is broken; I do not confirm מ."
+  },
+  {
+   "line": "4Q403 1 ii 47",
+   "ours": "°ל °°°° °°",
+   "dataset": "ל #  #   # כו[",
+   "decision": "Ours: traces only; I do not confirm כו."
+  },
+  {
+   "line": "11Q17 VII 3",
+   "ours": "°° יתמהמהו בעומדם",
+   "dataset": "לו ]א# יתמהמהו ב עומד׳ם",
+   "decision": "Ours: only a trace survives before יתמהמהו, so the negative is not printed or translated."
+  },
+  {
+   "line": "11Q17 VIII 2",
+   "ours": "°°עי פ°",
+   "dataset": "רקיעי פל[ א",
+   "decision": "Ours: the top of the piece is darkened; only עי and פ are reasonably clear."
+  },
+  {
+   "line": "11Q17 VIII 6",
+   "ours": "°פלא °ש°",
+   "dataset": "ה## פלא ׃ ישמ##[ י ]ע##ו#?",
+   "decision": "Ours: the stroke before ש is as long as a ו; marked damaged. I see no division mark after פלא."
+  },
+  {
+   "line": "11Q17 VIII 7",
+   "ours": "ל מ°°°°[…] פלא",
+   "dataset": "ל מו?סד##י פלא",
+   "decision": "Ours: only ל, a trace of מ and faint marks; I cannot confirm מוסדי."
+  },
+  {
+   "line": "11Q17 X 2",
+   "ours": "°ומי",
+   "dataset": "מרומי",
+   "decision": "Ours: only ומי survives at the broken right edge of the piece."
+  },
+  {
+   "line": "11Q17 X 8",
+   "ours": "°ות מבנ°ת°° … להיכלי כב°°°° °ל°°°ע°",
+   "dataset": "פנ ]ות מבנית׳ו … ו  ]ל היכלי כבוד׳ו ו ל רקיעי",
+   "decision": "Ours: the lower parts of the pieces are darkened; the end of the line is under a fold and only a few letters are certain."
+  },
+  {
+   "line": "4Q400 2 1",
+   "ours": "בא°י °עת",
+   "dataset": "ב אל#י דעת",
+   "decision": "Agree on the words; I mark both ל and ד as damaged because the surface is rubbed."
+  },
+  {
+   "line": "4Q400 2 3",
+   "ours": "ורו°°°",
+   "dataset": "ו רוממו#?",
+   "decision": "Agree in substance; the end of the word is too rubbed for me to confirm."
+  },
+  {
+   "line": "4Q400 2 6",
+   "ours": "נתחשב […]°°",
+   "dataset": "נתחשב [ ב׳ ]ם",
+   "decision": "Ours: the editors' 'among them' is a restoration of the hole; only two letter traces are visible."
+  },
+  {
+   "line": "4Q400 2 7",
+   "ours": "°°°°° […] תרומת",
+   "dataset": "ק##ודש##[ י ]׳ה#ם# [ מה ] תרומת",
+   "decision": "Ours: the first word is only letter-tops on the photograph and מה is restored; I do not reproduce either."
+  },
+  {
+   "line": "4Q400 2 9",
+   "ours": "יד°°",
+   "dataset": "ידע#[ י",
+   "decision": "Agree; ע is not certain to me."
+  },
+  {
+   "line": "4Q400 2 10",
+   "ours": "קודש קודש ראיש",
+   "dataset": "ה## קודש קודש ראיש[ון",
+   "decision": "Ours: I see no ה before the first קודש on this photograph."
+  },
+  {
+   "line": "4Q400 2 11",
+   "ours": "°רו °°°°°°° °°°ק",
+   "dataset": "]רו לש##[ וני ] ד##ע##ת## ע##ם## חוק",
+   "decision": "Ours: the line is only letter-tops; I keep it as damaged letters rather than confirm the editors' words."
+  },
+  {
+   "line": "4Q400 2 13",
+   "ours": "°°°",
+   "dataset": "] # תם[   ]ל##[",
+   "decision": "Ours: two or three traces only."
+  },
+  {
+   "line": "4Q400 3 i 1",
+   "ours": "°בעד לרום הפלא",
+   "dataset": "]בעד ל רום ה פלא",
+   "decision": "Agree; the first letter is only a trace."
+  },
+  {
+   "line": "4Q400 3 i 3",
+   "ours": "°לוהים שבעה",
+   "dataset": "]ל# אלוהים## שבעה",
+   "decision": "Agree in substance; I see no separate ל before אלוהים, only the damaged א."
+  },
+  {
+   "line": "4Q400 3 i 4",
+   "ours": "°ת",
+   "dataset": "]לת[   ]י",
+   "decision": "Ours: only ת and a trace are visible to me."
+  },
+  {
+   "line": "4Q400 3 ii 3",
+   "ours": "אמתו צורי ב°",
+   "dataset": "אמת׳ו צורי ב##ד##[ ני",
+   "decision": "Agree; only the first letter of the next word survives."
+  },
+  {
+   "line": "4Q400 3 ii 9",
+   "ours": "הנכ°",
+   "dataset": "ה נכבד##[ ים",
+   "decision": "Ours: the leather breaks after כ; the ב is not clear to me."
+  },
+  {
+   "line": "4Q401 5 5",
+   "ours": "כול ממל°",
+   "dataset": "כול ממלכו#?[ ת",
+   "decision": "Ours: on the 2012 infrared image the leather is cracked after ממל and I cannot confirm כו."
+  },
+  {
+   "line": "4Q401 5 7",
+   "ours": "°",
+   "dataset": "מ##ל##[ ך",
+   "decision": "Ours: the traces are too slight for me to read מלך."
+  },
+  {
+   "line": "4Q402 4 3",
+   "ours": "°נתו חרת °",
+   "dataset": "ב##ינת׳ו חרת ח[ וקי",
+   "decision": "Agree; I do not reproduce the restoration and mark the first and last letters as damaged."
+  },
+  {
+   "line": "4Q402 4 4",
+   "ours": "היותו טמא",
+   "dataset": "]היות׳ו טמא[   ]ת ו#? ל#וא  #  #  #",
+   "decision": "Ours: on this photograph the line breaks after טמא; I see nothing further on this piece."
+  },
+  {
+   "line": "4Q402 4 6",
+   "ours": "°לי מחש°",
+   "dataset": "מכ ]לכלי מחשב##[ ת׳ו ] ו דעת קדו[ שי",
+   "decision": "Ours: only the end of the first word and מחש are on this piece; the rest of the published line is not visible to me here."
+  },
+  {
+   "line": "4Q402 4 8",
+   "ours": "°יא לאלוהי א°",
+   "dataset": "כיא ל אלוהי אלים [ כל ]י#? מ[ ל ]ח##מו#?[ ת",
+   "decision": "Agree on what is visible; the rest of the line is not on this piece."
+  },
+  {
+   "line": "4Q402 4 11",
+   "ours": "°י חדשות פל°",
+   "dataset": "]מעשי חדשות פל[ א ] ׃ כ##[ ו ]ל אלה",
+   "decision": "Agree on what is visible; the damaged letter before חדשות looks like ר on the photograph."
+  },
+  {
+   "line": "4Q402 4 14",
+   "ours": "°בין לפני °",
+   "dataset": "]ל הבין ל פני ע#[",
+   "decision": "Agree in substance; the ל and ה are lost in the crack for me."
+  },
+  {
+   "line": "4Q405 18 1",
+   "ours": "°°ות",
+   "dataset": "]ר##ו(# ח #)ות[",
+   "decision": "Agree; only ות is clear to me."
+  },
+  {
+   "line": "4Q405 18 2",
+   "ours": "°לכ° קדושים דביר מ°",
+   "dataset": "]ל## כלכל# קדושים דביר מ # [",
+   "decision": "Agree in substance; the first ל of כלכל is not visible to me."
+  },
+  {
+   "line": "4Q405 18 3",
+   "ours": "דממת אל°°",
+   "dataset": "דממת א#לוהי#?[ ם",
+   "decision": "Agree; the end of the word is damaged."
+  },
+  {
+   "line": "4Q405 18 6",
+   "ours": "°°",
+   "dataset": "]ל#[  ε  ]ה##מ#ו?ן?",
+   "decision": "Ours: only traces on this photograph; I cannot confirm המון."
+  },
+  {
+   "line": "4Q405 19 2",
+   "ours": "רוחי ק°[…]°בוד מדרס",
+   "dataset": "רוחי ק#[ ודש קודשים ε  ]ם##[   ]ר#י[  ל בדני  ]כ##ב#וד מדרס",
+   "decision": "Ours: the two 2012 photographs show only the beginning and the end of the line; I do not reproduce the restorations or the traces between."
+  },
+  {
+   "line": "4Q405 19 4",
+   "ours": "צו°° רוחות",
+   "dataset": "צורי? רוחות",
+   "decision": "Agree; the word is damaged."
+  },
+  {
+   "line": "4Q405 19 5",
+   "ours": "מאירים כ°[…]°ם […]°שי ד°",
+   "dataset": "מאירים ׃ כ#[ ו ]ל#[  מעשי ]׳ה##ם ק##[ וד ]שי דב##ק#י פ#לא#",
+   "decision": "Ours: דבקי פלא is not on the piece photographed in B-364312; I read only °שי ד°."
+  },
+  {
+   "line": "4Q405 19 5 (left piece)",
+   "ours": "°° צורות",
+   "dataset": "[ ב ]ד#ני צורות",
+   "decision": "Ours: the first word is only traces to me."
+  },
+  {
+   "line": "4Q405 19 7",
+   "ours": "מ°[…]°כי קודש מתחת ל°",
+   "dataset": "מלא##כי קודש ׃ מ תחת ל ד##[",
+   "decision": "Agree; two letters of מלאכי are lost in the crack."
+  },
+  {
+   "line": "4Q405 19 7 (left piece)",
+   "ours": "דממת שק°[…] (^מ^)ברכים",
+   "dataset": "קול דממת שקט## א##ל#[ והי ]ם# (^ מ ^)ברכים",
+   "decision": "Agree on what is visible; the ט and the following word are not preserved on this photograph."
+  },
+  {
+   "line": "4Q405 19 8",
+   "ours": "°לך",
+   "dataset": "ה## מ#לך",
+   "decision": "Agree; only לך is clear."
+  },
+  {
+   "line": "4Q401 1 4",
+   "ours": "מלכ°",
+   "dataset": "מלכו?[ת",
+   "decision": "Agree; after מלכ the leather is lost."
+  },
+  {
+   "line": "4Q401 1–2 1",
+   "ours": "°°עשרים ב°",
+   "dataset": "ו#? ע#שרים ב## ח##[ ודש",
+   "decision": "Ours: the ו and the ח of בחודש are not legible on the 1959 photograph; marked damaged."
+  },
+  {
+   "line": "4Q401 1–2 4",
+   "ours": "°כול °",
+   "dataset": "ב## כול רא##[ שי",
+   "decision": "Ours: the letters after כול are cut by the edge; ר and א not confirmed."
+  },
+  {
+   "line": "4Q404 2 2",
+   "ours": "רוש °°°ך",
+   "dataset": "רוש יב#רך",
+   "decision": "Ours: a hole takes most of the word; only ך is clear, so the rest is marked damaged."
+  },
+  {
+   "line": "4Q404 2 7",
+   "ours": "° מהל°",
+   "dataset": "צד ]ק## מהללי[",
+   "decision": "Ours: the second ל and the י are not visible."
+  },
+  {
+   "line": "4Q404 2 9",
+   "ours": "°ל שובועי תעו°",
+   "dataset": "ב  ]כ#ול שובועי תעודו#?[ ת׳ם",
+   "decision": "Agree on שובועי; ד of תעודות not confirmed on this photograph."
+  },
+  {
+   "line": "4Q404 4 2",
+   "ours": "° °עתו",
+   "dataset": "ב רצ ]ו#?ן? [ ד ]עת׳ו",
+   "decision": "Agree; only a trace of the ן and no ד."
+  },
+  {
+   "line": "4Q404 4 4",
+   "ours": "°ת רנו°",
+   "dataset": "דע ]ת רנות#[",
+   "decision": "Last letter left uncertain: it has a tall stroke on both the 1955 and 2012 photographs, which suits ל better than ת."
+  },
+  {
+   "line": "4Q404 5 1",
+   "ours": "רוח °ודש קודשים",
+   "dataset": "רוח קודש קודשים",
+   "decision": "Agree; the first ק of the second word is damaged."
+  },
+  {
+   "line": "4Q404 5 4",
+   "ours": "°° באור",
+   "dataset": "כ ]ב##ו?ד## ב אור",
+   "decision": "Ours: the letters at the right edge are too damaged to confirm כבוד."
+  },
+  {
+   "line": "4Q404 5 6",
+   "ours": "°לך אמת °צדק",
+   "dataset": "מ##לך אמת [ ו  ]צדק",
+   "decision": "Agree; the ו before צדק is lost."
+  },
+  {
+   "line": "4Q404 5 7",
+   "ours": "בקודש …°ר",
+   "dataset": "ב קודש ε  ]ה## כ##ו#?[ ל ε  ]ור",
+   "decision": "Ours: ה כו is not preserved on the 2012 photograph (lost between the two legs of the fragment)."
+  },
+  {
+   "line": "4Q404 5 8",
+   "ours": "°בנ°",
+   "dataset": "ת#בני[ ת",
+   "decision": "Marked damaged; the ת is lost and the last letter could be ו or י."
+  },
+  {
+   "line": "4Q404 6 3",
+   "ours": "°גליו ג°",
+   "dataset": "הדום  ]ר#גלי׳ו ג[",
+   "decision": "Agree."
+  },
+  {
+   "line": "4Q407 1 2",
+   "ours": "°°דשיהם",
+   "dataset": "ק##ו#?דשי׳הם",
+   "decision": "Ours: ק and ו are at the join and partly in the hole; marked damaged."
+  },
+  {
+   "line": "4Q407 1 5",
+   "ours": "°°°°",
+   "dataset": "ב## קודע[",
+   "decision": "Ours: faded; not confirmed on the 2011 photograph."
+  },
+  {
+   "line": "11Q17 9 5",
+   "ours": "°°ם הטוהר ברוח קו°°",
+   "dataset": "]ם## ה טוהר ב רוח קוד[ ש ]",
+   "decision": "Agree; the ד is not clear."
+  },
+  {
+   "line": "11Q17 9 6",
+   "ours": "°ולמים ב° … °הדר ל° … פלא ותבנ°° חשנ°",
+   "dataset": "]עולמים ב#[ הוד ו ]ה##דר ל # [ ε ] # פלא ו תבנית חשני",
+   "decision": "Ours: ית of תבנית reduced to specks; marked damaged."
+  },
+  {
+   "line": "11Q17 9 7",
+   "ours": "°ארת … רוקמה כ° … °ממולח טוהר °צבעי",
+   "dataset": "פ ]ת#ילי תפ##ארת[ ε ]רוקמה כ מ##[ עשי אורג ε ]ממולח טוהר צבעי",
+   "decision": "Agree on what is preserved; the editors' restoration כמעשי אורג is not reproduced."
+  },
+  {
+   "line": "11Q17 9 9",
+   "ours": "°ל°°°",
+   "dataset": "מלא##כ##י#?[",
+   "decision": "Ours: only the ל is clear at the lower edge."
   }
  ]
 }
