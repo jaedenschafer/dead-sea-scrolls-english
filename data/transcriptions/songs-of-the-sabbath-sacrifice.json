@@ -1,0 +1,2753 @@
+{
+ "slug": "songs-of-the-sabbath-sacrifice",
+ "manuscript": "4Q400–4Q407, 11Q17",
+ "license": "CC BY 4.0",
+ "status": "AI reading from photographs, checked against the published transcription for disagreements; not yet reviewed by a specialist",
+ "notation": {
+  "°": "damaged but probable letter",
+  "?": "illegible letter",
+  "…": "lost text",
+  "(^ ^)": "written above the line",
+  "{ }": "letters erased by the scribe",
+  "••••": "the divine name written as four dots",
+  "׃": "scribe's space / break",
+  "[…]": "lost text (editors' restorations are not reproduced)"
+ },
+ "images": [
+  {
+   "id": "B-295905",
+   "role": "primary"
+  },
+  {
+   "id": "B-499636",
+   "role": "primary"
+  },
+  {
+   "id": "B-370975",
+   "role": "primary"
+  },
+  {
+   "id": "B-370917",
+   "role": "primary"
+  },
+  {
+   "id": "B-295361",
+   "role": "secondary"
+  },
+  {
+   "id": "B-499635",
+   "role": "secondary"
+  },
+  {
+   "id": "B-370974",
+   "role": "secondary"
+  },
+  {
+   "id": "B-370916",
+   "role": "secondary"
+  }
+ ],
+ "columns": [
+  {
+   "label": "4Q400 fragment 1, column i (first song; infrared photograph B-295905, 2012)",
+   "image": "B-295905",
+   "lines": [
+    {
+     "n": 1,
+     "he": "[…]ת הראישונה בארבעה לחודש הראישון הללו",
+     "en": "[…] the first [Sabbath], on the fourth of the first month. Praise",
+     "box": [
+      0.3,
+      0.091,
+      0.87,
+      0.127
+     ]
+    },
+    {
+     "n": 2,
+     "he": "[…]ה אלוהי כול קדושי קדושים ובאלוהות{ו}",
+     "en": "[…] the God of all the holiest holy ones, and in godhead",
+     "box": [
+      0.3,
+      0.129,
+      0.87,
+      0.164
+     ]
+    },
+    {
+     "n": 3,
+     "he": "[…]ב קדושי עד קדושי קדושים ויהיו לו לכוהני",
+     "en": "[…] the eternal holy ones, the holiest holy ones; and they have become for him priests",
+     "box": [
+      0.3,
+      0.166,
+      0.87,
+      0.202
+     ]
+    },
+    {
+     "n": 4,
+     "he": "[…] משרתי פנים בדביר כבודו בעדה לכול אלי°",
+     "en": "[…] ministers of the Presence in the inner sanctum of his glory. In the assembly of all the gods",
+     "box": [
+      0.3,
+      0.203,
+      0.87,
+      0.239
+     ],
+     "uncertain": "Last letter of אלי is a long stroke that could equally be ו; the leather breaks just after it."
+    },
+    {
+     "n": 5,
+     "he": "[…]°לוהים חרת חוקיו לכול מעשי רוח ומשפטי",
+     "en": "[…] God; he engraved his statutes for all the works of spirit, and judgments",
+     "box": [
+      0.3,
+      0.241,
+      0.87,
+      0.277
+     ]
+    },
+    {
+     "n": 6,
+     "he": "[…]°עת עמ בינות כבודי אלוהים לקרובי דעת",
+     "en": "[…] knowledge, a people of insight, honoured by God, to those who draw near to knowledge",
+     "box": [
+      0.3,
+      0.278,
+      0.87,
+      0.315
+     ],
+     "uncertain": "עמ is written with a medial mem at the end of the word."
+    },
+    {
+     "n": 7,
+     "he": "[…]עולמים וממקור הקודש למקדשי קודש",
+     "en": "[…] everlasting, and from the source of holiness for the sanctuaries of holiness",
+     "box": [
+      0.3,
+      0.316,
+      0.87,
+      0.352
+     ]
+    },
+    {
+     "n": 8,
+     "he": "[…]°וה[…] קורב משרתי פני מלך קודש",
+     "en": "[…] priests of the inner presence, ministers of the Presence of the King, the holiest",
+     "box": [
+      0.3,
+      0.353,
+      0.87,
+      0.39
+     ]
+    },
+    {
+     "n": 9,
+     "he": "[…] כבודו וחוק בחוק יגברו לשבעה",
+     "en": "[…] his glory. And statute upon statute they make strong for seven",
+     "box": [
+      0.3,
+      0.391,
+      0.87,
+      0.427
+     ]
+    },
+    {
+     "n": 10,
+     "he": "[…]°דם […]° לקו°[…] […]ודש קודשים",
+     "en": "[…] … for the holiest […] holy of holies",
+     "box": [
+      0.3,
+      0.428,
+      0.87,
+      0.464
+     ],
+     "uncertain": "Two separate pieces; the right one has only scattered letters at the start of the line."
+    },
+    {
+     "n": 11,
+     "he": "[…]°בו בם לפי סוד[…] מדעת",
+     "en": "[…] in them, according to the council of […] from the knowledge",
+     "box": [
+      0.3,
+      0.466,
+      0.87,
+      0.502
+     ]
+    },
+    {
+     "n": 12,
+     "he": "[…]קודש קו°ש°ים כו[…] […]°ה שרי",
+     "en": "[…] holy of holies, pri[ests …] princes of",
+     "box": [
+      0.3,
+      0.503,
+      0.87,
+      0.539
+     ]
+    },
+    {
+     "n": 13,
+     "he": "[…]°ים בהיכלי מלך […] בגבולם ובנחלתם",
+     "en": "[…] in the temples of the King […] in their territory and in their inheritance",
+     "box": [
+      0.3,
+      0.541,
+      0.87,
+      0.577
+     ]
+    },
+    {
+     "n": 14,
+     "he": "[…]°°°° לוא יכלכלו כו°[…] דרך °°°° טמא בקודשיהם",
+     "en": "[…] they shall not tolerate any[one … of perverse] way; [there is] nothing unclean in their holy places",
+     "box": [
+      0.3,
+      0.579,
+      0.87,
+      0.615
+     ],
+     "uncertain": "Between דרך and טמא only traces survive, consistent with ואין."
+    },
+    {
+     "n": 15,
+     "he": "[…]שים חרת למו בם יתקדשו כול קדושי עד ויטהר טהורי",
+     "en": "[…] he engraved for them; by them all the eternal holy ones sanctify themselves, and he purifies the pure",
+     "box": [
+      0.3,
+      0.616,
+      0.87,
+      0.652
+     ]
+    },
+    {
+     "n": 16,
+     "he": "[…]° כול נעוי דרך ויכפרו רצונו בעד כול שבי פשע",
+     "en": "[…] all who are perverse of way. And they appease his favour for all who turn from transgression",
+     "box": [
+      0.3,
+      0.653,
+      0.87,
+      0.69
+     ]
+    },
+    {
+     "n": 17,
+     "he": "[…]ת בכוהני קורב ומפיהם הורות כול קדושים עם משפטי",
+     "en": "[… knowledge] among the priests of the inner presence, and from their mouths the teachings of all the holy ones, with the judgments of",
+     "box": [
+      0.3,
+      0.691,
+      0.87,
+      0.727
+     ]
+    },
+    {
+     "n": 18,
+     "he": "[…]°סדיו לסליחות רחמי עולמים ובנקמת קנאתו",
+     "en": "[… his] mercies for forgiveness, everlasting compassion; and in the vengeance of his jealousy",
+     "box": [
+      0.3,
+      0.728,
+      0.87,
+      0.764
+     ]
+    },
+    {
+     "n": 19,
+     "he": "[…]°ות יסד לו כוהני קורב קדושי קדושים",
+     "en": "[…] he established for himself priests of the inner presence, the holiest holy ones",
+     "box": [
+      0.3,
+      0.766,
+      0.87,
+      0.802
+     ]
+    },
+    {
+     "n": 20,
+     "he": "[…]° אלים כוהני מרומי רו°ם °[…]°ים",
+     "en": "[…] gods, priests of the highest heights […]",
+     "box": [
+      0.3,
+      0.803,
+      0.87,
+      0.84
+     ],
+     "uncertain": "The last letter of רום is not clearly a closed final mem in the infrared; it could be read as ח."
+    },
+    {
+     "n": 21,
+     "he": "[…]° […]° […]°חות",
+     "en": "[… praise]s",
+     "box": [
+      0.3,
+      0.841,
+      0.87,
+      0.877
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q400 fragment 1, column ii (infrared photograph B-295905, 2012)",
+   "image": "B-295905",
+   "lines": [
+    {
+     "n": 1,
+     "he": "רום מ°°°[…]",
+     "en": "the height of [your] king[dom …]",
+     "box": [
+      0.06,
+      0.091,
+      0.31,
+      0.127
+     ]
+    },
+    {
+     "n": 2,
+     "he": "מרומים וה°[…]",
+     "en": "heights, and […]",
+     "box": [
+      0.06,
+      0.129,
+      0.31,
+      0.164
+     ]
+    },
+    {
+     "n": 3,
+     "he": "תפארת מלכותכ°ה°[…]",
+     "en": "the splendour of your kingdom […]",
+     "box": [
+      0.06,
+      0.166,
+      0.31,
+      0.202
+     ],
+     "uncertain": "The last two letters are crowded at the broken edge."
+    },
+    {
+     "n": 4,
+     "he": "בשערי מרוםי רו°[…]",
+     "en": "in the gates of the highest heights […]",
+     "box": [
+      0.06,
+      0.203,
+      0.31,
+      0.239
+     ],
+     "uncertain": "The scribe wrote מרום with a final mem before the yod."
+    },
+    {
+     "n": 5,
+     "he": "ב°[…]°° רוח כול ר°[…]",
+     "en": "[…] spirit of all […]",
+     "box": [
+      0.06,
+      0.241,
+      0.31,
+      0.277
+     ]
+    },
+    {
+     "n": 6,
+     "he": "קדושי קודש קוד°[…]",
+     "en": "the holy ones of the holiest holi[ness …]",
+     "box": [
+      0.06,
+      0.278,
+      0.31,
+      0.315
+     ]
+    },
+    {
+     "n": 7,
+     "he": "מלך אלוהים לשבעת מ[…]",
+     "en": "the King of gods, for the seven […]",
+     "box": [
+      0.06,
+      0.316,
+      0.31,
+      0.352
+     ]
+    },
+    {
+     "n": 8,
+     "he": "כבוד המלך ש°[…]",
+     "en": "the glory of the King […]",
+     "box": [
+      0.06,
+      0.353,
+      0.31,
+      0.39
+     ]
+    },
+    {
+     "n": 9,
+     "he": "כבודו בסוד א°[…]",
+     "en": "his glory in the council of the go[ds …]",
+     "box": [
+      0.06,
+      0.391,
+      0.31,
+      0.427
+     ]
+    },
+    {
+     "n": 10,
+     "he": "לשבע נתיב°[…]",
+     "en": "for the seven paths […]",
+     "box": [
+      0.06,
+      0.428,
+      0.31,
+      0.464
+     ]
+    },
+    {
+     "n": 11,
+     "he": "למשפטי °קט °[…]",
+     "en": "for judgments of quiet […]",
+     "box": [
+      0.06,
+      0.466,
+      0.31,
+      0.502
+     ],
+     "uncertain": "Only the lower parts of ש and of the following ב survive."
+    },
+    {
+     "n": 12,
+     "he": "עולמים […]",
+     "en": "everlasting […]",
+     "box": [
+      0.06,
+      0.503,
+      0.31,
+      0.539
+     ]
+    },
+    {
+     "n": 13,
+     "he": "ורוממו כבודו °[…]",
+     "en": "and they exalt his glory […]",
+     "box": [
+      0.06,
+      0.541,
+      0.31,
+      0.577
+     ]
+    },
+    {
+     "n": 14,
+     "he": "מלך נשיאי[…]",
+     "en": "the King; the princes of […]",
+     "box": [
+      0.06,
+      0.579,
+      0.31,
+      0.615
+     ]
+    },
+    {
+     "n": 15,
+     "he": "קדושים°[…]",
+     "en": "holy ones […]",
+     "box": [
+      0.06,
+      0.616,
+      0.31,
+      0.652
+     ]
+    },
+    {
+     "n": 16,
+     "he": "קודשי[…]",
+     "en": "the holy [ones of …]",
+     "box": [
+      0.06,
+      0.653,
+      0.31,
+      0.69
+     ]
+    },
+    {
+     "n": 17,
+     "he": "אלים ו°[…]",
+     "en": "gods, and […]",
+     "box": [
+      0.06,
+      0.691,
+      0.31,
+      0.727
+     ]
+    },
+    {
+     "n": 18,
+     "he": "צדק […]",
+     "en": "righteousness […]",
+     "box": [
+      0.06,
+      0.728,
+      0.31,
+      0.764
+     ]
+    },
+    {
+     "n": 19,
+     "he": "כוהונו°[…]",
+     "en": "priesthood[s …]",
+     "box": [
+      0.06,
+      0.766,
+      0.31,
+      0.802
+     ]
+    },
+    {
+     "n": 20,
+     "he": "חסדי אל°[…]",
+     "en": "the mercies of Go[d …]",
+     "box": [
+      0.06,
+      0.803,
+      0.31,
+      0.84
+     ]
+    },
+    {
+     "n": 21,
+     "he": "להתקדש בא°[…]",
+     "en": "to sanctify themselves in […]",
+     "box": [
+      0.06,
+      0.841,
+      0.31,
+      0.877
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q403 fragment 1, column i (lines 1–23) (infrared photograph B-499636)",
+   "image": "B-499636",
+   "lines": [
+    {
+     "n": 1,
+     "he": "השלישי לנשיאי רוש רו°מ°ם לאלוה°י° […]°°°י° רו°ם° שבעה בשבעה דברי רו°מ°י פלא",
+     "en": "[…] the third of the chief princes, an extolling of the God of […] on high, sevenfold with seven words of wondrous extolling.",
+     "box": [
+      0.37,
+      0.092,
+      0.95,
+      0.125
+     ],
+     "uncertain": "רומם: third letter unclear (ק-like); רומי: the third letter could be ז. The words between לאלוהי and רום are only traces."
+    },
+    {
+     "n": 2,
+     "he": "תהלת שבח בלשון הרב°°[…] לגבור על כ°[…] בש°°ע גבורות פלאה ושבח לאלוהי",
+     "en": "A psalm of praise in the tongue of the fo[urth] to the Mighty One over a[ll …] with seven wonderful mighty deeds; and praise to the God of",
+     "box": [
+      0.37,
+      0.11,
+      0.95,
+      0.144
+     ],
+     "uncertain": "The end of הרביעי and the שב of בשבע are damaged; no word divider seen before ושבח."
+    },
+    {
+     "n": 3,
+     "he": "גבורות שבעה בשב°[…] °°רי תשב(^ו^)ח […] °°°ת בלשון החמ°י°ש°י […] ה°כ°בו°ד°",
+     "en": "mighty deeds, seven with seve[n …] words of praise […] in the tongue of the fifth […] the glory",
+     "box": [
+      0.37,
+      0.129,
+      0.95,
+      0.162
+     ],
+     "uncertain": "הכבוד fits the traces. The left half of the line is on a piece that sits higher than the right half."
+    },
+    {
+     "n": 4,
+     "he": "בשבעת הו°[…]°ת °לאי°ה י°ו°דה לאל הנ°ב°ד ש°[…] […]°רי הו°דות פל{ו}א […] רנן",
+     "en": "with seven wonderful [glori]es; he will praise the God who is honoured […] words of wonderful glories. […] joyful song",
+     "box": [
+      0.37,
+      0.148,
+      0.95,
+      0.181
+     ],
+     "uncertain": "הנבד: the editors read a כ written above the line (הנ(^כ^)בד); I could not confirm it. הודות: I see a ו after ה that the dataset does not have."
+    },
+    {
+     "n": 5,
+     "he": "°לשון השש°י […]°ו°ב בשבעה רנות […] […]°ו°ב שבעה ב°ש°[…] רנות",
+     "en": "[in] the tongue of the sixth […] good, with seven joyful songs […] good, seven with se[ven …] joyful songs.",
+     "box": [
+      0.37,
+      0.167,
+      0.95,
+      0.2
+     ],
+     "uncertain": "The words לאל and ורנן למלך between these pieces are not legible to me."
+    },
+    {
+     "n": 6,
+     "he": "°לא תהלת […]°ון השב°י°ע°י לנ°ש°[…] °מ°ר ע°ו°ז° […]",
+     "en": "wonder. A psalm […] tongue of the seventh of the ch[ief princes …] a mighty song […]",
+     "box": [
+      0.37,
+      0.185,
+      0.95,
+      0.219
+     ],
+     "uncertain": "זמר עוז is very uncertain: I read °יר וי°."
+    },
+    {
+     "n": 7,
+     "he": "[…]°ו°ת°י°ו […] °ו°ש שבעה ב°[…] °°ר° °°[…]",
+     "en": "[…] his [won]ders […] holy, seven with [seven …] words […]",
+     "box": [
+      0.37,
+      0.204,
+      0.95,
+      0.237
+     ],
+     "uncertain": "Only scattered words; the left trace (ודר ע°) is read by the editors as ברי זמ[רי]."
+    },
+    {
+     "n": 8,
+     "he": "[…] רו°ם° מ°לכו°[…] ת°ה°°[…]",
+     "en": "[…] the height of [his] kingdom […] psalms […]",
+     "box": [
+      0.37,
+      0.223,
+      0.95,
+      0.256
+     ],
+     "uncertain": "the dataset reading fits the traces better."
+    },
+    {
+     "n": 9,
+     "he": "[…]°° ש°ב°ע° […]ת קו°ד°[…]",
+     "en": "[…] seven […] his holiness […]",
+     "box": [
+      0.37,
+      0.299,
+      0.95,
+      0.333
+     ],
+     "uncertain": "קודשו: the ק's tail is clear;"
+    },
+    {
+     "n": 10,
+     "he": "[…]ם לנשיא°[…] […]°ד אלוהי°ם° […]",
+     "en": "[…] to the chief prin[ces …] the glory of God […]",
+     "box": [
+      0.37,
+      0.318,
+      0.95,
+      0.351
+     ],
+     "uncertain": "The piece with אלוהי sits on a separately mounted scrap; its placement on this line follows the content."
+    },
+    {
+     "n": 11,
+     "he": "[…]°ם° ב°מ°ק°ד°ש° […]°י פל°[…] […] עול°[…]",
+     "en": "[…] in the sanctuary of […] wondrous [words …] eternal […]",
+     "box": [
+      0.37,
+      0.337,
+      0.95,
+      0.37
+     ],
+     "uncertain": "במקדש is damaged;"
+    },
+    {
+     "n": 12,
+     "he": "[…]°ו לכול מ°[…] […]°שבעה דברי […]",
+     "en": "[…] his […] to all […] with seven words of […]",
+     "box": [
+      0.37,
+      0.356,
+      0.95,
+      0.389
+     ]
+    },
+    {
+     "n": 13,
+     "he": "[…]°לך בשבעת […] […]°ו°ר°י עולמי°ם ה°[…]",
+     "en": "[…] King with seven […] the pure ones of eternity. The th[ird …]",
+     "box": [
+      0.37,
+      0.374,
+      0.95,
+      0.408
+     ]
+    },
+    {
+     "n": 14,
+     "he": "[…] רו°ם° מ°לכות° […] […]ברי° ר°[…] °ל°כ°[…]",
+     "en": "[…] the height of his kingdom […] words of height, and to all […]",
+     "box": [
+      0.37,
+      0.393,
+      0.95,
+      0.426
+     ]
+    },
+    {
+     "n": 16,
+     "he": "[…] °י°ברכ° בשב°[…]ה° דברי פל°[…] °ב°ר°[…] […]ברי פל°[…]",
+     "en": "[…] will bless with seven wondrous words, and bless […] wondrous words […]",
+     "box": [
+      0.37,
+      0.431,
+      0.95,
+      0.464
+     ],
+     "uncertain": "Line 15 of the published numbering has nothing preserved here; the gap between lines 14 and 16 on the leather is about one and a half lines."
+    },
+    {
+     "n": 17,
+     "he": "בנש[…] יברך ב°[…] […] °הול[…]שר ב°[…]°ע°ה דברי […] °ר°ך ל°י°ו°ס°ד°י° […] שב°[…]",
+     "en": "of the ch[ief princes] will bless in the na[me …] those who walk upright, with seven words of [glory], and bless those who found [glory] with sev[en]",
+     "box": [
+      0.37,
+      0.449,
+      0.95,
+      0.483
+     ]
+    },
+    {
+     "n": 18,
+     "he": "דבר[…] ברך לכול א°[…] °ב°י°{ם°} דעת א°מ°[…] °ה° דברי צדק לרחמי […] °°מ°י°ש°[…]",
+     "en": "words of […] and bless all […] near (to) knowledge of [his] tru[th …] with seven words of righteousness for the mercies of [his glory …] the fifth",
+     "box": [
+      0.37,
+      0.468,
+      0.95,
+      0.501
+     ],
+     "uncertain": "The last word I read as ואמרי; the editors read החמישי. The erasure of ם is the editors' reading; I could not confirm the dots."
+    },
+    {
+     "n": 19,
+     "he": "בנ°[…] °ברך בשם […] נפ(^ל^)אותיו […] טוהר בשבעה °[…] °ר°ו°ם°",
+     "en": "of the chi[ef princes] will bless in the name of […] his wonders […] purity with seven [words of] height",
+     "box": [
+      0.37,
+      0.487,
+      0.95,
+      0.52
+     ],
+     "uncertain": "The ל above the line in נפלאותיו is faint."
+    },
+    {
+     "n": 20,
+     "he": "אמת°[…] לכול נ°°רי רצונו °שבעה […] […]ל°כ°ו°ל מ°ו°ד°י° ל°ו° בשבעה […]°י° הוד",
+     "en": "of his truth […] all who hasten to his will, with seven [wondrous words …] to all who give thanks to him with seven words of glory",
+     "box": [
+      0.37,
+      0.506,
+      0.95,
+      0.539
+     ],
+     "uncertain": "נמהרי or נבחרי: the 2nd and 3rd letters are ambiguous (מ/ב, ה/ח). Before שבעה there is a large round blot, not a clear ב."
+    },
+    {
+     "n": 21,
+     "he": "[…]°ה° […] הששי בנשיאי רוש °ברך בשם […] א°ל°ים לכול ג°ב°ו°רי שכל °שבעה",
+     "en": "[…] wondrous [glories]. The sixth of the chief princes will bless in the name of [the mighty deeds of] the gods all who are mighty in understanding, with seven",
+     "box": [
+      0.37,
+      0.524,
+      0.95,
+      0.558
+     ],
+     "uncertain": "on enlargement it is הששי. First letter of יברך uncertain (ו/י)."
+    },
+    {
+     "n": 22,
+     "he": "°ב°ר°י° גבורות פלאו וברך לכול תמימי דרך ב°[…]בעה °ד°ב°רי פלא ל°[…]°מ°יד עם כול ה°ו°י°י°",
+     "en": "words of his wondrous mighty deeds; and he will bless all whose way is perfect with seven wondrous words, for an everlasting [place] with all who exist",
+     "box": [
+      0.37,
+      0.543,
+      0.95,
+      0.576
+     ],
+     "uncertain": "it is probably a damaged ב. I read the last word as הוד; the editors read הויי."
+    },
+    {
+     "n": 23,
+     "he": "[…]ם° וברך לכול חוכי לו בשבעה דבר[…] פ°לא ל°[…]ש°וב ר°[…] […] °°נ°ש°י°א°י° רוש",
+     "en": "[eterni]ty; and he will bless all who wait for him with seven wondrous words, for a return of [the mercies of his kindness …] the chief princes",
+     "box": [
+      0.37,
+      0.562,
+      0.95,
+      0.595
+     ],
+     "uncertain": "on enlargement חוכי. The end of the line is scattered traces."
+    }
+   ]
+  },
+  {
+   "label": "4Q403 fragment 1, column i (lines 24–46) (infrared photograph B-499636)",
+   "image": "B-499636",
+   "lines": [
+    {
+     "n": 24,
+     "he": "וברך בשם קודשו לכול קדושים מ°מ°י°ס°ד°י° ד° […] בשב[…] ד°ברי קודש פ°ל°א°[…]°ול מ°ר°ימ°י",
+     "en": "And he will bless in the name of his holiness all the holy ones who lay the foundations of kn[owledge …] with se[ven] words of holiness, [his] wonder […] all who exalt",
+     "box": [
+      0.37,
+      0.584,
+      0.948,
+      0.6
+     ],
+     "uncertain": "First letter read as ו (dataset י). The left-hand pieces of this line sit on leather displaced upward along a crack; their attribution to line 24 rests on the continuous phrase בשב[עה] דברי. מ°מ°י°ס°ד°י° faint;"
+    },
+    {
+     "n": 25,
+     "he": "משפטיו ב°ש°[…]°רי פלא למ°גני ע°ו°ז ויברך לכול נ°ו°[…]צ°ד°[…]ל°לי מלכות כבודו […] נצח",
+     "en": "his judgments, with se[ven words] of wonder for those who shield with might. And he will bless all […] righteous[ness …] who praise his glorious kingdom […] for ever.",
+     "box": [
+      0.37,
+      0.598,
+      0.948,
+      0.613
+     ],
+     "uncertain": "First word and למגני עוז very worn; A further descending stroke after נצח at the far left is unexplained."
+    },
+    {
+     "n": 26,
+     "he": "בשבעה ד°[…]שלום עולמים וכול נשיאי°ו […]°ד ל°[…]ל°[…]הי אלים ב[…]°כול",
+     "en": "with seven wor[ds of …] eternal peace. And all his princes […] to the God of gods, in […] all",
+     "box": [
+      0.37,
+      0.613,
+      0.948,
+      0.628
+     ],
+     "uncertain": "A final ו after נשיאי seems visible before the break; the dataset does not record it. The middle of the line is abraded."
+    },
+    {
+     "n": 27,
+     "he": "שובועי ת°[…]ברכו לנועדי צ(^ד^)ק וכול ברוכיו °[…]°כי עו[…]מ°[…]",
+     "en": "his sevenfold […] they will bless those appointed for righteousness, and all his blessed ones […] blessed for ever […]",
+     "box": [
+      0.37,
+      0.63,
+      0.948,
+      0.645
+     ],
+     "uncertain": "ד written above the line in צדק."
+    },
+    {
+     "n": 28,
+     "he": "למו ברוך […]א°ד°[…]ן° מל°[…]כול מעלה לכול ברכה ות[…]°ש°ים מברכ[…]°קי°[…]",
+     "en": "[…] for ever. Blessed be [the] Lo[r]d, the Ki[ng of] all, high above every blessing and [praise …] the holy ones who bless [him …] righteous […]",
+     "box": [
+      0.37,
+      0.647,
+      0.948,
+      0.663
+     ],
+     "uncertain": "Right end and middle of line damaged;"
+    },
+    {
+     "n": 29,
+     "he": "בשם כבודו […]רך לכו°ל° ברוכי עד",
+     "en": "in the name of his glory. [And he will] bless all who are blessed for ever.",
+     "box": [
+      0.715,
+      0.664,
+      0.948,
+      0.679
+     ],
+     "uncertain": "Small mark after לכו (dataset: ל marked as a correction). Rest of line blank (end of the sixth song)."
+    },
+    {
+     "n": 30,
+     "he": "למשכיל שיר עולת השבת השב°יע°ית בשש עשר לחוד°ש° הללו אלוהי מרומימ הרמים ב°כול",
+     "en": "For the Instructor. Song of the sacrifice of the seventh Sabbath, on the sixteenth of the month. Praise the God of the heights, you exalted ones among all",
+     "box": [
+      0.37,
+      0.68,
+      0.948,
+      0.696
+     ],
+     "uncertain": "בשש עשר appears written without a space. The final mem of מרומימ is non-final according to the dataset; I could not confirm the letter form. A small hole after לחוד."
+    },
+    {
+     "n": 31,
+     "he": "אלי דעת יקדילו קדושי אלוהים למלך הכבוד המקדיש בקודעו לכול קדושו ראשי תושבחות",
+     "en": "the gods of knowledge. Let the holy ones of God magnify the King of glory, who sanctifies by his holiness all his holy ones. Chiefs of praise",
+     "box": [
+      0.37,
+      0.695,
+      0.948,
+      0.711
+     ],
+     "uncertain": "יקדילו (so the scroll, for יגדילו?) and קדושי are hard to read; בקודעו has ע for ש on the leather (a scribal slip, confirmed on enlargement)."
+    },
+    {
+     "n": 32,
+     "he": "כול אלוהים שבחו לאלו°ה°[…]שבחות הוד כי בה°ד°ר תשבחות כבוד מלכותו בה תשבחות כול",
+     "en": "of all the gods, praise the God of […] praises of majesty; for in splendour are the praises of the glory of his kingdom, in it the praises of all",
+     "box": [
+      0.37,
+      0.714,
+      0.948,
+      0.729
+     ],
+     "uncertain": "תשבחות: the fourth letter could be read as א."
+    },
+    {
+     "n": 33,
+     "he": "אלוהים עם הדר כול מלכ[…]ר°וממו רוממו למרום אלוהים מ°אלי רום ואלוהות כבודו מעל",
+     "en": "the gods, with the splendour of all [his] king[ship …] exalt, exalt him to the height, O godlike ones among the exalted, and his glorious divinity above",
+     "box": [
+      0.37,
+      0.73,
+      0.948,
+      0.745
+     ],
+     "uncertain": "מאלי: first letter could be ב/כ. כבודו first misread as גבורתו."
+    },
+    {
+     "n": 34,
+     "he": "לכול מרומי רום כיא ה°ו°[…]ל כול ראשי מרומים ומלך מלכ°[…]ל° כול סודי עולמים {ברצון}",
+     "en": "all the highest heights. For he is […] over all the chiefs of the heights, and King of kin[gs …] of all the eternal councils. {by the will}",
+     "box": [
+      0.37,
+      0.745,
+      0.948,
+      0.76
+     ],
+     "uncertain": "{ברצון} and {דעתו} (line 35) are cancelled by the scribe with dots, and the text goes on in a different wording."
+    },
+    {
+     "n": 35,
+     "he": "{דעתו} לאמרי פיהו יהיו כ°[…]ל מ°וצא שפתיו כול רוחי עולמ°י°ם […]צון דעתו כול מעשיו",
+     "en": "{of his knowledge} At the words of his mouth all [the exalted gods] come into being, at the utterance of his lips all the eternal spirits; [by the] will of his knowledge all his works",
+     "box": [
+      0.37,
+      0.758,
+      0.948,
+      0.774
+     ],
+     "uncertain": "Dots above דעתו are visible. לאמרי פיהו was first misread as לגבורתו; the letters are compatible with the dataset."
+    },
+    {
+     "n": 36,
+     "he": "במשלחם רננו מ°ר°נני […]ר°ונן באלוהי פלא ו°הגו כבודו בלשון כול הוגי דעת רנות פלאו",
+     "en": "in their missions. Sing for joy, you who sing for joy […] rejoicing in the God of wonder, and declare his glory with the tongue of all who declare knowledge, the joyful songs of his wonder",
+     "box": [
+      0.37,
+      0.774,
+      0.948,
+      0.789
+     ],
+     "uncertain": "There are dots under פלאו."
+    },
+    {
+     "n": 37,
+     "he": "בפי כול הוגי […]א°לוהים° לכול מרנני {דעת} עד ושופט בגבורתו לכול רוחי בין",
+     "en": "in the mouth of all who declare […] God of all who sing for joy {knowledge} for ever, and Judge in his might of all the spirits of understanding.",
+     "box": [
+      0.37,
+      0.791,
+      0.948,
+      0.807
+     ],
+     "uncertain": "דעת is cancelled with dots above."
+    },
+    {
+     "n": 38,
+     "he": "הודו כ°ל אלי הוד ל° מ°[…]ך° ההוד כיא לכבודו יודו כול אילי° דעת וכול רוחו°ת צדק יודו באמתו",
+     "en": "Give thanks, all you majestic gods, to the K[in]g of majesty; for all the gods of knowledge give thanks to his glory, and all the spirits of righteousness give thanks for his truth.",
+     "box": [
+      0.37,
+      0.808,
+      0.948,
+      0.824
+     ]
+    },
+    {
+     "n": 39,
+     "he": "וירצו דעתם במש°פ°טי פיהו והודותם במשוב יד גבורתו למשפטי שלומים זמרו לא°לוהי עז",
+     "en": "And they make their knowledge acceptable through the judgments of his mouth, and their thanksgiving at the return of his mighty hand for judgments of recompense. Sing to the mighty God",
+     "box": [
+      0.37,
+      0.826,
+      0.948,
+      0.841
+     ],
+     "uncertain": "on enlargement the dataset forms fit. במשפטי פיהו is damaged."
+    },
+    {
+     "n": 40,
+     "he": "במ°נת רוח רוש° ל°[…]ר בשמחת אלוהים וגיל בכול קדושים לזמרות פלא בשמחת ע°ו°ל°[…]",
+     "en": "with the choicest spirit […] in the joy of God, and rejoicing among all the holy ones, for wonderful songs with eter[nal] joy.",
+     "box": [
+      0.37,
+      0.844,
+      0.948,
+      0.859
+     ],
+     "uncertain": "The second letter of במנת looks like ב on the photograph."
+    },
+    {
+     "n": 41,
+     "he": "באלה יהללו כול י°[…]ש° קודשים עמודי משא לזבול רום רומים וכול פנות מבניתו זמ°[…]",
+     "en": "With these let all the [foundations of the holy] of holies praise, the uplifting pillars of the most exalted abode, and all the corners of its structure. Sing",
+     "box": [
+      0.37,
+      0.864,
+      0.948,
+      0.879
+     ],
+     "uncertain": "יהללו: first letter could be ו. The right half is partly lost in a hole."
+    },
+    {
+     "n": 42,
+     "he": "אלו°[…]ו°רא כוח[…]ל°[…]א יחד רקיע {זו} טוהר° טהורים למק°ד°ש קודש°[…]",
+     "en": "to Go[d who is] awesome in power […] together, the firmament of purity of the pure ones for the sanctuary of [his] holiness.",
+     "box": [
+      0.37,
+      0.883,
+      0.948,
+      0.898
+     ],
+     "uncertain": "זו is cancelled with dots above. The middle of the line is blank or abraded leather."
+    },
+    {
+     "n": 43,
+     "he": "[…]ו° רוחי אל°ו°ה°[…]ל הו°ד°[…]ו°למים רקיע רוש מרו°[…]י°ם כול ק°[…]ו קירותו כ°[…]ל°",
+     "en": "[…] spirits of Go[d …] praise […] eternal; the firmament of the highest heights, all [its beams] and its walls, a[l]l",
+     "box": [
+      0.37,
+      0.902,
+      0.948,
+      0.918
+     ],
+     "uncertain": "Holes in the middle;"
+    },
+    {
+     "n": 44,
+     "he": "[…]יתו מעשי תב°נ°[…]ח°י ק°ו°ד°[…] קודשים אלוהים חיים […]ח°י קוד°[…]ל°מים ממעל",
+     "en": "[…] its [struc]ture, the works of [its] constru[ction …] spirits of holi[ness], holy of holies, living gods, [spi]rits of [eternal] holi[ness] above",
+     "box": [
+      0.37,
+      0.922,
+      0.948,
+      0.937
+     ],
+     "uncertain": "אלוהים חיים was first misread as אלוהי ראשונים; on enlargement it is clear."
+    },
+    {
+     "n": 45,
+     "he": "[…]כ°ו°ל ק°ד°ו°[…]ב°וד באור אורתם ד°[…]",
+     "en": "[…] all the holy [ones …] glory in the light of their lights, kn[owledge …]",
+     "box": [
+      0.37,
+      0.941,
+      0.664,
+      0.956
+     ],
+     "uncertain": "Only traces at the right end. The last letter before the break is ד or א."
+    },
+    {
+     "n": 46,
+     "he": "[…]",
+     "en": "[…]",
+     "box": [
+      0.37,
+      0.958,
+      0.563,
+      0.973
+     ],
+     "uncertain": "The dataset records one damaged ל here; I see no ink on B-499636 (the leather edge)."
+    }
+   ]
+  },
+  {
+   "label": "4Q403 fragment 1, column ii (lines 1–23) (infrared photograph B-499636)",
+   "image": "B-499636",
+   "lines": [
+    {
+     "n": 1,
+     "he": "אורת°ם רוקמת ר°ח קודש קודש°[…]",
+     "en": "their […], embroidered, the spirit of the holy of holies […]",
+     "box": [
+      0.12,
+      0.127,
+      0.356,
+      0.145
+     ],
+     "uncertain": "Lines 1 run under a fold: the left half sits on a displaced strip above line 1; the last letter of the first word has a descender I could not reconcile with final mem."
+    },
+    {
+     "n": 2,
+     "he": "ב°°ת° דעת ובה°ו° רגל°° […]",
+     "en": "[…] of knowledge, and at the footstool of his feet […]",
+     "box": [
+      0.12,
+      0.145,
+      0.356,
+      0.163
+     ],
+     "uncertain": "First word and the word after ובה- are damaged;"
+    },
+    {
+     "n": 3,
+     "he": "מרא° ת°בנית כבוד לראש° ממלכות רו°[…]",
+     "en": "the appearance of the form of glory, for the chiefs of the kingdoms of the spirit[s …]",
+     "box": [
+      0.12,
+      0.162,
+      0.356,
+      0.18
+     ],
+     "uncertain": "adopted the published letter values where the strokes allow, but the last letter of לראש° looks like waw."
+    },
+    {
+     "n": 4,
+     "he": "°°°ו ובכול °הפכ°הם ש°°° […]",
+     "en": "[…] his […]. And in all their turnings […]",
+     "box": [
+      0.12,
+      0.179,
+      0.356,
+      0.197
+     ],
+     "uncertain": "Most of the line is faint; first word not legible."
+    },
+    {
+     "n": 5,
+     "he": "ל°ת °רקי°[…]°°ה לדוש °°°°[…]",
+     "en": "[…] firmament(?) […] to the holy one(?) […]",
+     "box": [
+      0.12,
+      0.197,
+      0.356,
+      0.215
+     ],
+     "uncertain": "Line crosses a hole;"
+    },
+    {
+     "n": 6,
+     "he": "°בינות° °רוצו […]°°ראי […]",
+     "en": "from among them run […] appearances of […]",
+     "box": [
+      0.12,
+      0.214,
+      0.356,
+      0.232
+     ],
+     "uncertain": "Left half of the line is on a displaced sliver; letters there not identified."
+    },
+    {
+     "n": 7,
+     "he": "מתהלך °ב°ב רו°ות קודש קודשים […]",
+     "en": "moving about; around them are spirits of the holy of holies […]",
+     "box": [
+      0.12,
+      0.231,
+      0.356,
+      0.249
+     ],
+     "uncertain": "The word after מתהלך looked to me like ק°ב (three letters); published סביב."
+    },
+    {
+     "n": 8,
+     "he": "קודש °[…]ש°° רוחות אלוהים °[…]",
+     "en": "holy of [ho]lies, spirits of godlike beings […]",
+     "box": [
+      0.12,
+      0.249,
+      0.356,
+      0.267
+     ]
+    },
+    {
+     "n": 9,
+     "he": "ורוחות אלוהים בד°° להבת אש ס°°בה […]",
+     "en": "and spirits of godlike beings […], a flame of fire all around it […]",
+     "box": [
+      0.12,
+      0.266,
+      0.356,
+      0.284
+     ]
+    },
+    {
+     "n": 10,
+     "he": "רוחות פלא ו°שכן רוש רו° °בו° […]",
+     "en": "wonderful spirits. And the tabernacle of the chief of the height, the glory […]",
+     "box": [
+      0.05,
+      0.283,
+      0.356,
+      0.301
+     ],
+     "uncertain": "the left of the line is a row of dotted traces I could not read."
+    },
+    {
+     "n": 11,
+     "he": "וקו°[…] שבעת °°שי רו° וקול ברך °ראש° ד°ירו",
+     "en": "and […] the seven holy ones of the height. And the sound of blessing from the chiefs of his inner shrine",
+     "box": [
+      0.05,
+      0.301,
+      0.356,
+      0.319
+     ]
+    },
+    {
+     "n": 12,
+     "he": "וקול הברך {נשמע} נ°ב° ל°שמע אלוהים ו°וסד°",
+     "en": "and the sound of the blessing {was heard}, honoured to be heard by the godlike beings and the foundations of",
+     "box": [
+      0.05,
+      0.318,
+      0.356,
+      0.336
+     ],
+     "uncertain": "Supralinear dots over the word נשמע (erasure) are visible;"
+    },
+    {
+     "n": 13,
+     "he": "הברך וכול מחשבי הדב°ר °חושו בתהל° פלא בד°°[…]",
+     "en": "the blessing. And all the […] of the inner shrine hasten with wonderful praises in the in[ner shrine …]",
+     "box": [
+      0.05,
+      0.335,
+      0.356,
+      0.353
+     ]
+    },
+    {
+     "n": 14,
+     "he": "פלא ד°°ר לדבי° בקו° °°וני קודש וכול מחשב°הם",
+     "en": "wonder, shrine to shrine, with the sound of holy multitudes. And all their […]",
+     "box": [
+      0.05,
+      0.353,
+      0.356,
+      0.371
+     ],
+     "uncertain": "I read מטהר for דביר here and in line 16 (dalet-bet-yod-resh in this hand)."
+    },
+    {
+     "n": 15,
+     "he": "והללו °°° מרכבות דביר° °ברכו פלא °רו°°הם ואופני°[…]",
+     "en": "and the chariots of his inner shrine praise together, and their cherubim and their wheels bless wondrously […]",
+     "box": [
+      0.05,
+      0.37,
+      0.356,
+      0.388
+     ]
+    },
+    {
+     "n": 16,
+     "he": "°°שי תבנית אלוהים והללוהו בדביר קודש",
+     "en": "the chiefs of the godlike form, and they praise him in the holy inner shrine.",
+     "box": [
+      0.05,
+      0.387,
+      0.356,
+      0.405
+     ]
+    },
+    {
+     "n": 18,
+     "he": "למשכיל שיר עולת ה°בת השמ°נית בשלושה וע°[…]",
+     "en": "For the wise leader. Song of the sacrifice of the eighth Sabbath, on the twenty-[third …]",
+     "box": [
+      0.05,
+      0.422,
+      0.356,
+      0.44
+     ],
+     "uncertain": "adopted השמ°נית (fits the following date בשלושה וע[שרים])."
+    },
+    {
+     "n": 19,
+     "he": "עולמים שניים בכוהני קורב סוד שני במעון ב°[…]",
+     "en": "eternal, second among the priests who draw near, a second council in the dwelling […]",
+     "box": [
+      0.05,
+      0.439,
+      0.356,
+      0.457
+     ]
+    },
+    {
+     "n": 20,
+     "he": "°ולמים ורוממוהו ראשי נש°אים ב°°° פלאיו °הללו",
+     "en": "forever. And let the chief princes exalt him with his wonderful portion(?). Praise",
+     "box": [
+      0.05,
+      0.457,
+      0.356,
+      0.475
+     ]
+    },
+    {
+     "n": 21,
+     "he": "רום שבעת גבולי פ°א בחו°ות °מקדשיו {ראשי נשיאי כו°}[…]",
+     "en": "the height of the seven wonderful boundaries, by the statutes of his sanctuaries {chief princes of the priest[hood]} […]",
+     "box": [
+      0.05,
+      0.474,
+      0.356,
+      0.492
+     ],
+     "uncertain": "Words in braces are marked for erasure by dots; I saw the dots before checking."
+    },
+    {
+     "n": 22,
+     "he": "°°[…] שבע במקדש °לא לשבעת סודי קודש °[…]",
+     "en": "[…] seven in the sanctuary of wonder, for the seven holy councils […]",
+     "box": [
+      0.05,
+      0.491,
+      0.356,
+      0.509
+     ]
+    },
+    {
+     "n": 23,
+     "he": "°°°[…] מלאכי מלך במעוני פלא ודעת בינתם לשב°[…]",
+     "en": "[…] angels of the king in the dwellings of wonder. And the knowledge of their understanding for the seven […]",
+     "box": [
+      0.05,
+      0.508,
+      0.356,
+      0.526
+     ],
+     "uncertain": "Start of the line (I read חנו°°) not identified."
+    }
+   ]
+  },
+  {
+   "label": "4Q405 fragments 20 ii–22, lines 7–14 (the chariot throne; twelfth song) (infrared photograph B-370975)",
+   "image": "B-370975",
+   "lines": [
+    {
+     "n": 7,
+     "he": "…?° כ°°… חו°ן מעש°… …°°רוממם קול דממת אלוהים",
+     "en": "[…] … the work of(?) … […] … when they rise up: a sound of divine stillness",
+     "box": [
+      0.06,
+      0.23,
+      0.93,
+      0.36
+     ],
+     "uncertain": "Letters on this line are damaged; see the marked letters."
+    },
+    {
+     "n": 8,
+     "he": "…והמון רנה ברי°ם כ°נפ°י°הם קו°ל… …°והים תבנית כסא מרכבה °מברכים ממעל לרקיע הכרובים",
+     "en": "[…] and a tumult of jubilation at the lifting of their wings, a sound of […] God. The image of the chariot-throne they bless above the firmament of the cherubim,",
+     "box": [
+      0.06,
+      0.31,
+      0.96,
+      0.42
+     ],
+     "uncertain": "Letters on this line are damaged; see the marked letters."
+    },
+    {
+     "n": 9,
+     "he": "…ד° רקיע האור ירננו {מ}מתחת מושב כבודו ובלכת האופנים ישוב°ו מלאכי קודש יצא ומבין",
+     "en": "[…] the firmament of light they sing for joy beneath his glorious seat. And when the wheels go, holy angels return; they go out from between",
+     "box": [
+      0.06,
+      0.39,
+      0.97,
+      0.5
+     ]
+    },
+    {
+     "n": 10,
+     "he": "…°לגלי כבודו כמ°ראי אש רוחות קודש ק°דשים °°ב מראי שבולי° אש ב°ד°מות ח°שמל ומעשה°",
+     "en": "[…] its glorious wheels, like the appearance of fire, spirits of holy of holies; [round] about, the appearance of streams of fire in the likeness of gleaming metal, and a work of",
+     "box": [
+      0.06,
+      0.47,
+      0.97,
+      0.58
+     ],
+     "uncertain": "Letters on this line are damaged; see the marked letters."
+    },
+    {
+     "n": 11,
+     "he": "…°°גה ב°רוקמת כבוד צבעי פלא ממולח ט°ו°ה° ׃ רוחות אלוהים חיים מתהלכים תמיד עם כבוד מרכבות",
+     "en": "[… ra]diance in glorious embroidery, wondrous colours, purely blended. Spirits of the living God move about continually with the glory of the chariots",
+     "box": [
+      0.07,
+      0.55,
+      0.96,
+      0.66
+     ],
+     "uncertain": "Letters on this line are damaged; see the marked letters."
+    },
+    {
+     "n": 12,
+     "he": "…°לא ׃ וקול דממת ברכ בהמון לכתם והללו קודש בה°שיב דרכיהם ׃ בהרוממם ירוממו פלא ובשוכ°ן°",
+     "en": "[…] of wonder. And a sound of still blessing in the tumult of their going, and they praise holiness as they turn back on their ways. When they rise, they rise wonderfully; and when they settle",
+     "box": [
+      0.08,
+      0.63,
+      0.95,
+      0.74
+     ],
+     "uncertain": "Letters on this line are damaged; see the marked letters."
+    },
+    {
+     "n": 13,
+     "he": "…°דו ׃ קול גי°לות רנה הש°ק°י°ט ו°ד°מ°… אלוהים בכול מחני אלוה°ים… …ול תשב°…",
+     "en": "[… they] stand still. The sound of joyful jubilation falls silent, and [a stillness of blessing …] God in all the camps of God, […] a sound of praise[s …]",
+     "box": [
+      0.09,
+      0.71,
+      0.93,
+      0.82
+     ],
+     "uncertain": "Letters on this line are damaged; see the marked letters."
+    },
+    {
+     "n": 14,
+     "he": "…מבי°ן כ°ל דגל°… בע°ב°ר°… °°נו על פקודיהם אחד … °מעמ°…",
+     "en": "[…] from between all [their] divisions, at [their] sides […] … over their musterings, one […] … station […]",
+     "box": [
+      0.12,
+      0.78,
+      0.88,
+      0.9
+     ],
+     "uncertain": "Letters on this line are damaged; see the marked letters."
+    }
+   ]
+  },
+  {
+   "label": "4Q405 fragment 23, column i, lines 6–14 (thirteenth song: the gates and the angels' going out and coming in) (infrared photograph B-370917)",
+   "image": "B-370917",
+   "lines": [
+    {
+     "n": 6,
+     "he": "[…] °°°° […]°לת עו°מ°ד°ם ו°כ°ו°ל […]",
+     "en": "[…] […] their standing, and all […]",
+     "box": [
+      0.35,
+      0.14,
+      0.75,
+      0.205
+     ],
+     "uncertain": "Only the lower halves of the letters survive along the broken top edge. Right of °לת are traces I cannot read; the dataset reads them as הללוהו אלוה[י]ם, which I cannot confirm."
+    },
+    {
+     "n": 7,
+     "he": "°ה°טוהר י°גי°לו בכבודו ׃ וקול ברך מכול מפלגיו °מספרה רקיעי כבו°דו ומהללים °ש°עריו",
+     "en": "of purity rejoice in his glory. And a sound of blessing from all his divisions tells of the vaults of his glory, and his gates give praise",
+     "box": [
+      0.06,
+      0.21,
+      0.95,
+      0.295
+     ],
+     "uncertain": "The tops of the first words are cut off by the edge (ה, ט, ג). The scribe's space after בכבודו is taken from the dataset."
+    },
+    {
+     "n": 8,
+     "he": "בקול רנה ׃ במבואי אלי דעת בפתחי כבוד °ובכול מוצאי מ°לאכי קודש לממשלתם",
+     "en": "with a sound of joyful song. At the entrances of the divine beings of knowledge, at the doorways of glory, and at all the exits of the holy angels to their dominion,",
+     "box": [
+      0.06,
+      0.3,
+      0.96,
+      0.385
+     ],
+     "uncertain": "בקול רנה, אלי and לממשלתם were read without help. The ל of מלאכי is not visible."
+    },
+    {
+     "n": 9,
+     "he": "פתחי מבואי ושערי מו°צ°א משמיעים כבוד °המלך מברכים ומהללים כול רוחות",
+     "en": "the doorways of entrance and the gates of exit proclaim the glory of the King; all the spirits",
+     "box": [
+      0.06,
+      0.4,
+      0.96,
+      0.48
+     ],
+     "uncertain": "The צ and א of מוצא and the ה of המלך are damaged."
+    },
+    {
+     "n": 10,
+     "he": "אלוהים בצאת ובמבוא בשע[…]°י קודש ׃ ואין במה דול°ג עלי °חוק ולוא על אמרי",
+     "en": "of the godlike beings bless and give praise as they go out and as they come in by the holy gates. None among them skips over a statute, and they do not set themselves against the words of",
+     "box": [
+      0.06,
+      0.48,
+      0.96,
+      0.57
+     ],
+     "uncertain": "The ג of דולג is uncertain. The left end, אמרי, sits slightly higher than the rest of the line."
+    },
+    {
+     "n": 11,
+     "he": "מלך בלי °י°תכ°ו°נו ׃ לוא י°ר°ו°צו מדרך ולוא יתמ°ה°מהו מגבולו ׃ לוא ירומו ממשלוחתו",
+     "en": "the King. They do not run from the way, and they do not linger beyond his boundary. They are not raised above his commissions,",
+     "box": [
+      0.06,
+      0.58,
+      0.96,
+      0.665
+     ],
+     "uncertain": "In יתכונו I see a closed, rounded letter (ס-like) in the middle of the word, which the dataset reads as כו. In מגבולו the first letter is also rounded."
+    },
+    {
+     "n": 12,
+     "he": "לוא ישפל[…] ׃ ל[…]א ירחם במ°משלת עברת °כל[…]°נ°ו לוא ישפוט במושבי אפ °כב°ודו ׃",
+     "en": "nor are they brought low. He shows no mercy in the dominion of the fury of […] his […]; he does not judge in the seats of the wrath of his glory.",
+     "box": [
+      0.06,
+      0.66,
+      0.95,
+      0.75
+     ],
+     "uncertain": "The end of the line, כבודו ׃, stands at the far left (x≈0.07–0.12). The ט of ישפוט is a clear looped ט."
+    },
+    {
+     "n": 13,
+     "he": "מורא מלך אלו°הים נורא על […]ל אלוהים […]°ל °כ°ו°ל משלח°ותו בתכון א[…]°תו והלכו",
+     "en": "The fear of the King of godlike beings is awesome over […] godlike beings […] all his commissions in the firmness of his […], and they go",
+     "box": [
+      0.06,
+      0.73,
+      0.82,
+      0.83
+     ],
+     "uncertain": "A patch of tissue between x≈0.52 and 0.66 has taken the middle of the line. The ו of אלוהים is lost in a hole. The last word, והלכו, is at the far left (y≈0.76)."
+    },
+    {
+     "n": 14,
+     "he": "[…]°ל […] °ל […]",
+     "en": "[…]",
+     "box": [
+      0.2,
+      0.83,
+      0.7,
+      0.9
+     ],
+     "uncertain": "Only the tops of a few tall letters (ל) survive above the bottom break."
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "line": "4Q400 1 i 1",
+   "ours": "[…]ת הראישונה",
+   "dataset": "[לשמשכיל שיר עולת השב]ת הראישונה",
+   "decision": "Ours: the heading before ת is lost; the editors' restoration is not copied."
+  },
+  {
+   "line": "4Q400 1 i 4",
+   "ours": "אלי° (last letter long, could be ו)",
+   "dataset": "אלי",
+   "decision": "Adopted אלי, marked damaged; the stroke is ambiguous between ו and י."
+  },
+  {
+   "line": "4Q400 1 i 5",
+   "ours": "°לוהים",
+   "dataset": "א]לוהים",
+   "decision": "Same reading; first letter at the break is damaged."
+  },
+  {
+   "line": "4Q400 1 i 8",
+   "ours": "°וה[…]",
+   "dataset": "כוה[ני]",
+   "decision": "Ours: only וה and part of the first letter are on the leather."
+  },
+  {
+   "line": "4Q400 1 i 10",
+   "ours": "[…]°דם […]° לקו°[…]",
+   "dataset": "י]סדם [ל]ו לקד[ושי קדושים",
+   "decision": "Ours: the letter after לק looks like ו; the rest is restoration."
+  },
+  {
+   "line": "4Q400 1 i 12",
+   "ours": "קו°ש°ים; °ה שרי",
+   "dataset": "קודשים; ה]מה שרי",
+   "decision": "Same words; letters at the edges damaged."
+  },
+  {
+   "line": "4Q400 1 i 20",
+   "ours": "רו°ם (last letter could be ח)",
+   "dataset": "רום",
+   "decision": "Adopted רום (fits מרומי רום elsewhere) but noted the doubtful final letter."
+  },
+  {
+   "line": "4Q400 1 i 20",
+   "ours": "[…]° אלים",
+   "dataset": "]ל[ אלים",
+   "decision": "Same; only a trace before אלים."
+  },
+  {
+   "line": "4Q400 1 ii 3",
+   "ours": "מלכותכ°ה°",
+   "dataset": "מלכותכה",
+   "decision": "Same reading; the last letters are crowded at the edge."
+  },
+  {
+   "line": "4Q400 1 ii 11",
+   "ours": "°קט °",
+   "dataset": "שקט ב",
+   "decision": "Same; only the lower parts of ש and ב survive."
+  },
+  {
+   "line": "4Q403 1 i 1",
+   "ours": "רו°מ°ם (3rd letter looked like ק)",
+   "dataset": "רומם",
+   "decision": "Adopted dataset letters, marked damaged."
+  },
+  {
+   "line": "4Q403 1 i 1",
+   "ours": "°°°י° רו°ם°",
+   "dataset": "[מ]לא##כ##י#? רום",
+   "decision": "Kept traces only; did not take the restoration."
+  },
+  {
+   "line": "4Q403 1 i 1",
+   "ours": "רו°ז°י",
+   "dataset": "רומי",
+   "decision": "Adopted dataset (ז/מ ambiguous)."
+  },
+  {
+   "line": "4Q403 1 i 1",
+   "ours": "no divider at line end",
+   "dataset": "׃",
+   "decision": "Line end; not recorded."
+  },
+  {
+   "line": "4Q403 1 i 2",
+   "ours": "no ׃ seen before ושבח",
+   "dataset": "׃ ו שבח",
+   "decision": "Kept ours (no divider seen)."
+  },
+  {
+   "line": "4Q403 1 i 3",
+   "ours": "°ירו תשלח",
+   "dataset": "[ ]ד##ברי תשב(^ ו ^)ח",
+   "decision": "Adopted dataset; the ו I saw is the supralinear ו."
+  },
+  {
+   "line": "4Q403 1 i 3",
+   "ours": "מצבוא",
+   "dataset": "ה כבוד",
+   "decision": "Adopted dataset, letters marked damaged."
+  },
+  {
+   "line": "4Q403 1 i 3",
+   "ours": "°°°ת",
+   "dataset": "[ ה ]ו?ד#ו#?ת",
+   "decision": "Kept traces; not legible to me."
+  },
+  {
+   "line": "4Q403 1 i 4",
+   "ours": "°לאו°",
+   "dataset": "פלאי׳ה",
+   "decision": "Adopted dataset (°לאי°ה)."
+  },
+  {
+   "line": "4Q403 1 i 4",
+   "ours": "ו°°ח",
+   "dataset": "י#?ו#?דה",
+   "decision": "Adopted dataset, damaged."
+  },
+  {
+   "line": "4Q403 1 i 4",
+   "ours": "הנפא",
+   "dataset": "ה נ(^ כ## ^)בד",
+   "decision": "Adopted הנ°ב°ד; supralinear כ not confirmed, left out."
+  },
+  {
+   "line": "4Q403 1 i 4",
+   "ours": "• (dot)",
+   "dataset": "ש##[",
+   "decision": "Adopted ש°."
+  },
+  {
+   "line": "4Q403 1 i 4",
+   "ours": "הו°דות",
+   "dataset": "הדות",
+   "decision": "Kept ours: a ו seems present after ה; specialist to check."
+  },
+  {
+   "line": "4Q403 1 i 4",
+   "ours": "פלוא",
+   "dataset": "פל{{ ו }}א",
+   "decision": "Adopted the erasure marks from the dataset; ו is visible, dots not confirmed."
+  },
+  {
+   "line": "4Q403 1 i 5",
+   "ours": "השש°",
+   "dataset": "ה ששי",
+   "decision": "Agree."
+  },
+  {
+   "line": "4Q403 1 i 5",
+   "ours": "°יב בשבעה רזוה",
+   "dataset": "[ ה ]ט##וב ב שבעה רנות",
+   "decision": "Adopted dataset: ז was a misread נ."
+  },
+  {
+   "line": "4Q403 1 i 5",
+   "ours": "°וב שבעה ב°י",
+   "dataset": "ט##וב שבעה ב ש##",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 5",
+   "ours": "רזות",
+   "dataset": "רנות",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 5",
+   "ours": "לאל, ורנן למלך not read",
+   "dataset": "ל# א##ל, ר##נן#? ל מ##",
+   "decision": "Left as […]; I cannot see them."
+  },
+  {
+   "line": "4Q403 1 i 6",
+   "ours": "°לא °צאלה",
+   "dataset": "פלא ׃ תהלת",
+   "decision": "Adopted תהלת after enlargement; divider not seen."
+  },
+  {
+   "line": "4Q403 1 i 6",
+   "ours": "°ון השבעו לנ°",
+   "dataset": "שון ה שביעי ל נש##",
+   "decision": "Adopted dataset (השב°י°ע°י)."
+  },
+  {
+   "line": "4Q403 1 i 6",
+   "ours": "°יר וי°",
+   "dataset": "זמר עוז#?",
+   "decision": "Adopted dataset letters with heavy damage marks."
+  },
+  {
+   "line": "4Q403 1 i 7",
+   "ours": "°ית",
+   "dataset": "נ(# [ פ ]ל #)[ א ]ותי#?׳[ ה",
+   "decision": "Kept traces °ו°ת°י°ו."
+  },
+  {
+   "line": "4Q403 1 i 7",
+   "ours": "°ש שבעה ב°",
+   "dataset": "[ק]ד#וש שבעה ב#",
+   "decision": "Agree (°ו°ש)."
+  },
+  {
+   "line": "4Q403 1 i 7",
+   "ours": "ודר ע°",
+   "dataset": "ב##רי זמ##",
+   "decision": "Kept traces only (°°ר° °°)."
+  },
+  {
+   "line": "4Q403 1 i 8",
+   "ours": "רוזי פלאו",
+   "dataset": "רום מלכו#?",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 8",
+   "ours": "°° תח",
+   "dataset": "תהלי",
+   "decision": "Adopted ת°ה°° traces."
+  },
+  {
+   "line": "4Q403 1 i 9",
+   "ours": "°° שבי°",
+   "dataset": "עוז׳ו שבע##",
+   "decision": "Adopted ש°ב°ע°; עוזו not read."
+  },
+  {
+   "line": "4Q403 1 i 9",
+   "ours": "ת שור",
+   "dataset": "ת ק#ו(# ד##ש #)",
+   "decision": "Adopted קו°ד° (ק tail visible)."
+  },
+  {
+   "line": "4Q403 1 i 10",
+   "ours": "°ר אלוהי° °°ר",
+   "dataset": "[ בו ]ד אלוהים ל#[ כול ] # כ##ל##",
+   "decision": "Adopted °ד אלוהי°ם°; did not read the following traces."
+  },
+  {
+   "line": "4Q403 1 i 11",
+   "ours": "°ע° יב°רכו",
+   "dataset": "]ם## ב# מקדש##",
+   "decision": "Adopted dataset letters with damage marks."
+  },
+  {
+   "line": "4Q403 1 i 11",
+   "ours": "עול°",
+   "dataset": "עולמ##[ י ]ם",
+   "decision": "Agree as far as visible."
+  },
+  {
+   "line": "4Q403 1 i 11",
+   "ours": "שמ (adjacent strip)",
+   "dataset": "[ידו]עי",
+   "decision": "Not used; unclear."
+  },
+  {
+   "line": "4Q403 1 i 12",
+   "ours": "ש ... ל°כ°ול כ°",
+   "dataset": "...ו ל כול מ##ע##",
+   "decision": "Adopted מ° for my כ°."
+  },
+  {
+   "line": "4Q403 1 i 13",
+   "ours": "°ודי°",
+   "dataset": "ט##ה#ו?ר#י",
+   "decision": "Adopted °ו°ר°י."
+  },
+  {
+   "line": "4Q403 1 i 13",
+   "ours": "ה° (p3 piece)",
+   "dataset": "ה# ש##[ לישי ]",
+   "decision": "Agree on ה°."
+  },
+  {
+   "line": "4Q403 1 i 14",
+   "ours": "רו°ח °לבות",
+   "dataset": "רום מ#לכות׳ו#?",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 14",
+   "ours": "°לצ°",
+   "dataset": "ו ל כו#?ל##",
+   "decision": "Adopted ל°כ°."
+  },
+  {
+   "line": "4Q403 1 i 15",
+   "ours": "(no line read)",
+   "dataset": "ε ε (nothing)",
+   "decision": "Line omitted."
+  },
+  {
+   "line": "4Q403 1 i 16",
+   "ours": "°שו ... רבר ... בשו ... א דברו בל°",
+   "dataset": "ד##ע##ת## ... יברכ## ב## שב##[ע]ה דברי פלא#",
+   "decision": "Adopted dataset letters, heavily marked; the right-hand piece (°שו) not used."
+  },
+  {
+   "line": "4Q403 1 i 17",
+   "ours": "חול",
+   "dataset": "הול[כי]",
+   "decision": "Adopted dataset (ה, not ח)."
+  },
+  {
+   "line": "4Q403 1 i 17",
+   "ours": "שר נ",
+   "dataset": "שר ב#",
+   "decision": "Adopted ב°."
+  },
+  {
+   "line": "4Q403 1 i 17",
+   "ours": "נח דברי",
+   "dataset": "[שב]ע#ה דברי",
+   "decision": "Adopted °ע°ה."
+  },
+  {
+   "line": "4Q403 1 i 17",
+   "ours": "°ך ע°מ°ו°",
+   "dataset": "ו ברך ל יוסד##[י]",
+   "decision": "Adopted dataset with damage marks."
+  },
+  {
+   "line": "4Q403 1 i 18",
+   "ours": "°מי דעת",
+   "dataset": "]ב##י{{ ם }} דעת",
+   "decision": "Adopted dataset including the erasure, unconfirmed."
+  },
+  {
+   "line": "4Q403 1 i 18",
+   "ours": "דברו יברך",
+   "dataset": "דברי צדק",
+   "decision": "Adopted dataset after enlargement."
+  },
+  {
+   "line": "4Q403 1 i 18",
+   "ours": "ואמרי",
+   "dataset": "ה# חמיש##[ י ]",
+   "decision": "Kept traces °°מ°י°ש°; specialist to check."
+  },
+  {
+   "line": "4Q403 1 i 18",
+   "ours": ": (two dots) before דברי",
+   "dataset": "ה# דברי",
+   "decision": "Treated the dots as a damaged ה."
+  },
+  {
+   "line": "4Q403 1 i 19",
+   "ours": "וברך",
+   "dataset": "יברך",
+   "decision": "First letter marked uncertain."
+  },
+  {
+   "line": "4Q403 1 i 19",
+   "ours": "נפלאותיו",
+   "dataset": "נפ(^ ל ^)אותי׳ו",
+   "decision": "Adopted the supralinear ל (faint)."
+  },
+  {
+   "line": "4Q403 1 i 19",
+   "ours": "י°מ°",
+   "dataset": "ר##ו#?ם",
+   "decision": "Adopted °ר°ו°ם°."
+  },
+  {
+   "line": "4Q403 1 i 20",
+   "ours": "אבות",
+   "dataset": "אמת׳[ ו",
+   "decision": "Adopted אמת°."
+  },
+  {
+   "line": "4Q403 1 i 20",
+   "ours": "נבחרי",
+   "dataset": "נמהרי",
+   "decision": "Unresolved: written נ°°רי, both readings possible."
+  },
+  {
+   "line": "4Q403 1 i 20",
+   "ours": "• שבעה",
+   "dataset": "ב## שבעה",
+   "decision": "Kept °שבעה; the blot is not clearly a ב."
+  },
+  {
+   "line": "4Q403 1 i 20",
+   "ours": "לכ°ל ... ו בשבעה ... °הוד",
+   "dataset": "ל## כול מודי ל׳ו ב שבעה [ דב ]ר#י הוד",
+   "decision": "Adopted dataset letters with damage marks."
+  },
+  {
+   "line": "4Q403 1 i 21",
+   "ours": "השישי",
+   "dataset": "ה ששי",
+   "decision": "Adopted dataset after enlargement: no yod between the shins."
+  },
+  {
+   "line": "4Q403 1 i 21",
+   "ours": "וברך",
+   "dataset": "יברך",
+   "decision": "First letter marked uncertain."
+  },
+  {
+   "line": "4Q403 1 i 21",
+   "ours": "לכול אורם",
+   "dataset": "אלים ל כול ג?ב##ו?ר#י",
+   "decision": "Adopted dataset letters with damage marks."
+  },
+  {
+   "line": "4Q403 1 i 21",
+   "ours": "ושבעה",
+   "dataset": "ב# ש#בעה",
+   "decision": "Marked first letter uncertain."
+  },
+  {
+   "line": "4Q403 1 i 22",
+   "ours": "דרך •",
+   "dataset": "דרך ב##[ ש ]בעה",
+   "decision": "Adopted ב°; the mark is a damaged letter."
+  },
+  {
+   "line": "4Q403 1 i 22",
+   "ours": "°°ה הוד",
+   "dataset": "כול הויי",
+   "decision": "Adopted כול ה°ו°י°י°, uncertain."
+  },
+  {
+   "line": "4Q403 1 i 23",
+   "ours": "°ש",
+   "dataset": "[ עול ]מ##[ י ]ם",
+   "decision": "Adopted ם°."
+  },
+  {
+   "line": "4Q403 1 i 23",
+   "ours": "חוזקי",
+   "dataset": "חוכי",
+   "decision": "Adopted dataset after enlargement."
+  },
+  {
+   "line": "4Q403 1 i 23",
+   "ours": "זרע ... אמרי° ... °רוש",
+   "dataset": "ש#וב ר##[ חמי ] חסדי׳ו ׃ [ ה שב ]י#?עי ב נשיא#י רוש",
+   "decision": "Adopted ש°וב ר° and נ°ש°י°א°י° רוש; middle left as […]."
+  },
+  {
+   "line": "4Q403 1 i 24",
+   "ours": "וברך",
+   "dataset": "יברך",
+   "decision": "Kept ours: the first stroke is as long as a ו; ו and י are hard to tell apart in this hand."
+  },
+  {
+   "line": "4Q403 1 i 24",
+   "ours": "…ל למרומי",
+   "dataset": "[ל]כול מרימי",
+   "decision": "Adopted dataset (מרימי); the traces at the far left are faint."
+  },
+  {
+   "line": "4Q403 1 i 25",
+   "ours": "בשמ°ת°יו",
+   "dataset": "משפטיו",
+   "decision": "Adopted dataset; the letters are worn but compatible."
+  },
+  {
+   "line": "4Q403 1 i 25",
+   "ours": "לרצ°ו°ן ש°ו",
+   "dataset": "למגני עוז",
+   "decision": "Adopted dataset; my reading made poor sense and the letter shapes fit."
+  },
+  {
+   "line": "4Q403 1 i 25",
+   "ours": "°ו פלאות כבודו",
+   "dataset": "[מה]ללי מלכות כבודו",
+   "decision": "Adopted dataset (לי מלכות); the first letter of מלכות is damaged."
+  },
+  {
+   "line": "4Q403 1 i 25",
+   "ours": "נשאן",
+   "dataset": "נצח",
+   "decision": "Adopted dataset נצח; an extra stroke at the far left is unexplained."
+  },
+  {
+   "line": "4Q403 1 i 26",
+   "ours": "אלוק",
+   "dataset": "שלום",
+   "decision": "Adopted dataset; the ש and ם are damaged."
+  },
+  {
+   "line": "4Q403 1 i 26",
+   "ours": "נשיאיו",
+   "dataset": "נשיאי[",
+   "decision": "Kept a doubtful final ו (נשיאי°ו): a stroke seems to be present before the break."
+  },
+  {
+   "line": "4Q403 1 i 26",
+   "ours": "°הו אלוהי ב",
+   "dataset": "[ו]הי אלים ב",
+   "decision": "Adopted dataset (הי אלים); I misread the letters as one word אלוהי."
+  },
+  {
+   "line": "4Q403 1 i 27",
+   "ours": "שוב ש",
+   "dataset": "שובועי ת",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 27",
+   "ours": "ברנן לנעשיו °ח°",
+   "dataset": "ברכו לנועדי צ(^ד^)ק",
+   "decision": "Adopted dataset; the mark I took as ח° is צ with ד above the line and ק."
+  },
+  {
+   "line": "4Q403 1 i 27",
+   "ours": "ו°כ°ול מרומיו",
+   "dataset": "וכול ברוכיו",
+   "decision": "Adopted dataset (ב and מ, כ and מ are confusable on this worn surface)."
+  },
+  {
+   "line": "4Q403 1 i 28",
+   "ours": "לכו ב°רו°ן",
+   "dataset": "למו ברוך",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 28",
+   "ours": "°ע°ל° כ°ע°לה",
+   "dataset": "[ה]כול מעלה",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 28",
+   "ours": "ברכ°ות",
+   "dataset": "ברכה ות[",
+   "decision": "Adopted dataset; the extra letter I saw is the ה."
+  },
+  {
+   "line": "4Q403 1 i 29",
+   "ours": "ל° ׳ ב°ד°ר°כ°י°ע°ש°",
+   "dataset": "לכו(ל) ברוכי עד",
+   "decision": "Adopted dataset reading; I see a small added mark after לכו."
+  },
+  {
+   "line": "4Q403 1 i 30",
+   "ours": "בששעשר (no space visible)",
+   "dataset": "בשש עשר",
+   "decision": "Word division only; written as two words in our text."
+  },
+  {
+   "line": "4Q403 1 i 30",
+   "ours": "מרומים",
+   "dataset": "מרומימ",
+   "decision": "Adopted dataset's non-final mem; I could not decide the letter form."
+  },
+  {
+   "line": "4Q403 1 i 30",
+   "ours": "כו°°",
+   "dataset": "בכול",
+   "decision": "Adopted dataset; the ב is faint."
+  },
+  {
+   "line": "4Q403 1 i 31",
+   "ours": "אלי°/אלו",
+   "dataset": "אלי",
+   "decision": "Adopted dataset (י and ו very similar here)."
+  },
+  {
+   "line": "4Q403 1 i 31",
+   "ours": "ורו°מ°ו°לו",
+   "dataset": "יקדילו",
+   "decision": "Adopted dataset; ק was misread as ר+ו."
+  },
+  {
+   "line": "4Q403 1 i 31",
+   "ours": "קודשן",
+   "dataset": "קדושי",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 31",
+   "ours": "בקודשו",
+   "dataset": "בקודעו",
+   "decision": "Adopted dataset after enlargement: the letter has two arms and a tail (ע), a scribal slip."
+  },
+  {
+   "line": "4Q403 1 i 32",
+   "ours": "הוא",
+   "dataset": "הוד",
+   "decision": "Adopted dataset; the last letter has a ד-shaped head."
+  },
+  {
+   "line": "4Q403 1 i 32",
+   "ours": "ב°מ°א°ורי",
+   "dataset": "בהדר",
+   "decision": "Adopted dataset; only four letters are present and ה/א and ד/ו are ambiguous."
+  },
+  {
+   "line": "4Q403 1 i 32",
+   "ours": "תשב°א°ות",
+   "dataset": "תשבחות",
+   "decision": "Adopted dataset, with the fourth letter marked uncertain in the line's note."
+  },
+  {
+   "line": "4Q403 1 i 32",
+   "ours": "למלכותו",
+   "dataset": "מלכותו",
+   "decision": "Adopted dataset; the ascender belongs to the ל inside the word."
+  },
+  {
+   "line": "4Q403 1 i 33",
+   "ours": "°י° °מ°לכו ר°ו°מ°ם °°°ו°",
+   "dataset": "מלכ[ות׳ו ו]רוממו רוממו",
+   "decision": "Adopted dataset; I had misordered the fragments around the hole."
+  },
+  {
+   "line": "4Q403 1 i 33",
+   "ours": "באלי",
+   "dataset": "מאלי",
+   "decision": "Adopted dataset with the first letter marked doubtful."
+  },
+  {
+   "line": "4Q403 1 i 33",
+   "ours": "גבורתו",
+   "dataset": "כבודו",
+   "decision": "Adopted dataset after enlargement (five letters, not seven)."
+  },
+  {
+   "line": "4Q403 1 i 34",
+   "ours": "מרו°°° רא°ש°ם",
+   "dataset": "מרומי רום",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 34",
+   "ours": "°ע°א° הו°",
+   "dataset": "כיא הו",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 34",
+   "ours": "כו°[…]",
+   "dataset": "מלכ[ים",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 34",
+   "ours": "°ו°דו עולמים מ°ר°ע°ו°ן",
+   "dataset": "סודי עולמים {{ברצון}}",
+   "decision": "Adopted dataset (I see the cancellation dots)."
+  },
+  {
+   "line": "4Q403 1 i 35",
+   "ours": "לגבורתו",
+   "dataset": "לאמרי פיהו",
+   "decision": "Adopted dataset after enlargement."
+  },
+  {
+   "line": "4Q403 1 i 35",
+   "ours": "שבחו°ו",
+   "dataset": "שפתיו",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 35",
+   "ours": "עולמ°י° ל°כ°נ°",
+   "dataset": "עולמים [בר]צון",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 36",
+   "ours": "במשלחו°ת° ד°ע°ו°",
+   "dataset": "במשלחם רננו",
+   "decision": "Adopted dataset; the line start is worn."
+  },
+  {
+   "line": "4Q403 1 i 36",
+   "ours": "°ירנו",
+   "dataset": "[ב]רונן",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 36",
+   "ours": "כי °ו°ר והגו",
+   "dataset": "פלא והגו",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 36",
+   "ours": "גבוריו",
+   "dataset": "כבודו",
+   "decision": "Adopted dataset after enlargement."
+  },
+  {
+   "line": "4Q403 1 i 36",
+   "ours": "הוגו°",
+   "dataset": "הוגי",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 37",
+   "ours": "כבר כול הוא",
+   "dataset": "בפי כול הוגי",
+   "decision": "Adopted dataset after enlargement."
+  },
+  {
+   "line": "4Q403 1 i 37",
+   "ours": "ברננו",
+   "dataset": "מרנני",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 37",
+   "ours": "°ע°ת שי",
+   "dataset": "{{דעת}} עד",
+   "decision": "Adopted dataset; the cancellation dots above דעת are visible."
+  },
+  {
+   "line": "4Q403 1 i 37",
+   "ours": "באמ°ר°ית°",
+   "dataset": "בגבורתו",
+   "decision": "Adopted dataset after enlargement."
+  },
+  {
+   "line": "4Q403 1 i 37",
+   "ours": "כ°ון",
+   "dataset": "בין",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 38",
+   "ours": "°ח°ו°ד°י° כוא° לנ°ע°שי° ו°ר°ז°י°",
+   "dataset": "ההוד כיא לכבודו יודו",
+   "decision": "Adopted dataset; the area is worn."
+  },
+  {
+   "line": "4Q403 1 i 38",
+   "ours": "והדרו",
+   "dataset": "יודו",
+   "decision": "Adopted dataset after enlargement."
+  },
+  {
+   "line": "4Q403 1 i 39",
+   "ours": "ודרכי° אשתך°",
+   "dataset": "וירצו דעתם",
+   "decision": "Adopted dataset after enlargement."
+  },
+  {
+   "line": "4Q403 1 i 39",
+   "ours": "במ°°°[…]°יו עמו",
+   "dataset": "במשפטי פיהו",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 39",
+   "ours": "ו°ק°ר°",
+   "dataset": "יד",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 39",
+   "ours": "ודברי ׳ °לוהי° עו°",
+   "dataset": "זמרו לאלוהי עז",
+   "decision": "Adopted dataset after enlargement."
+  },
+  {
+   "line": "4Q403 1 i 40",
+   "ours": "בבנת",
+   "dataset": "במנת",
+   "decision": "Adopted dataset; marked the מ as doubtful because it looks like ב."
+  },
+  {
+   "line": "4Q403 1 i 40",
+   "ours": "ו°א°ל°",
+   "dataset": "וגיל",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 40",
+   "ours": "קודשים",
+   "dataset": "קדושים",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 41",
+   "ours": "והללו",
+   "dataset": "יהללו",
+   "decision": "Adopted dataset (י/ו)."
+  },
+  {
+   "line": "4Q403 1 i 41",
+   "ours": "עמוד° […]°א° בשא",
+   "dataset": "עמודי משא",
+   "decision": "Adopted dataset: what I took for a gap is only a small hole."
+  },
+  {
+   "line": "4Q403 1 i 41",
+   "ours": "מבנותיו",
+   "dataset": "מבנית׳ו",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 42",
+   "ours": "°ירא °°ו°",
+   "dataset": "[נ]ורא כוח",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 42",
+   "ours": "ו°זא°ו",
+   "dataset": "יחד",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 42",
+   "ours": "°טוהר°ים°",
+   "dataset": "טהורים",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 43",
+   "ours": "למרומ°",
+   "dataset": "[ע]ולמים",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 43",
+   "ours": "מר°[…]°א כול",
+   "dataset": "מרו[מ]ים כול",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 44",
+   "ours": "°ותר° °עשו° תנ°",
+   "dataset": "[מבנ]יתו מעשי תבנ[",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 44",
+   "ours": "קודשתם",
+   "dataset": "קודשים",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 44",
+   "ours": "אלוהי ראשונים°",
+   "dataset": "אלוהים חיים",
+   "decision": "Adopted dataset after enlargement."
+  },
+  {
+   "line": "4Q403 1 i 44",
+   "ours": "°ו קיר°",
+   "dataset": "[רו]חי קוד",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 44",
+   "ours": "°ים° °בעל",
+   "dataset": "[עו]למים ממעל",
+   "decision": "Adopted dataset."
+  },
+  {
+   "line": "4Q403 1 i 45",
+   "ours": "ב°אור אורתם° א",
+   "dataset": "ב]וד באור אורתם ד[",
+   "decision": "Adopted dataset (ד); the last letter is ambiguous."
+  },
+  {
+   "line": "4Q403 1 i 46",
+   "ours": "(nothing visible)",
+   "dataset": "ε … ]ל[ …",
+   "decision": "The dataset's damaged ל was not seen on B-499636; line left as […]."
+  },
+  {
+   "line": "4Q403 1 ii 1",
+   "ours": "אורת°ך רוקמת … °ובא קודש קדו° ש°",
+   "dataset": "או?רתו?ם רוקמת רוח קודש קודשי[ם",
+   "decision": "Kept the last letter of the first word uncertain (stroke descends); adopted רוח and קודש° where my strokes allow."
+  },
+  {
+   "line": "4Q403 1 ii 2",
+   "ours": "בכ°תו דעת ובמ°ו°°ך ה°לה",
+   "dataset": "במו?תי דעת ובהדום רגליו ג",
+   "decision": "Adopted ובה°ו° רגל°° as compatible with the traces; first word left uncertain."
+  },
+  {
+   "line": "4Q403 1 ii 3",
+   "ours": "בראש° °גבורות נצ°° לראשו בכל צ°ות לו°",
+   "dataset": "מראי? תבנית כבוד לראשי ממלכות רוח[י",
+   "decision": "Adopted the published words except the last letter of לראש° (looks like waw on the leather); all marked uncertain."
+  },
+  {
+   "line": "4Q403 1 ii 4",
+   "ours": "נצחו […] ובכול לחפצות°°",
+   "dataset": "כבודו ׃ ובכול מהפכיהם שערי",
+   "decision": "Agree on ובכול; adopted °הפכ°הם with uncertainty, could not verify the first word."
+  },
+  {
+   "line": "4Q403 1 ii 5",
+   "ours": "ל°ת ק°רקי° […]°ת לקודש",
+   "dataset": "לכת רקי? [ ]ל[ ]לה לדוש אלוהי",
+   "decision": "Adopted לדוש (count of letters uncertain); אלוהי not seen, left as traces."
+  },
+  {
+   "line": "4Q403 1 ii 6",
+   "ours": "לב°נות° ורו°ו […]°°דר° °°א°",
+   "dataset": "מבינותם ירוצו אלוהים (כ) מראי גחלי[ אש",
+   "decision": "Initial letter left uncertain (I saw an ascender); adopted °רוצו; rest of line not verified."
+  },
+  {
+   "line": "4Q403 1 ii 7",
+   "ours": "מתהלך ק°ב רו°ות",
+   "dataset": "מתהלך סביב רוחות",
+   "decision": "Adopted סביב with marks; I saw only three letters."
+  },
+  {
+   "line": "4Q403 1 ii 8",
+   "ours": "קודש י°[…]שו°ך",
+   "dataset": "קודש ק[וד]שים",
+   "decision": "Adopted ש°° over my שו°ך; the hole takes the middle."
+  },
+  {
+   "line": "4Q403 1 ii 9",
+   "ours": "בדעו ס°°בה",
+   "dataset": "בדני סביבה",
+   "decision": "Left the second word as בד°° (ayin/nun unclear); kept סביבה letters uncertain."
+  },
+  {
+   "line": "4Q403 1 ii 10",
+   "ours": "ורקמו רוש רו°מ גבורי",
+   "dataset": "ומשכן רוש רום כבוד מלכותו דביר",
+   "decision": "Adopted ו°שכן and °בו° with marks; left half illegible to me."
+  },
+  {
+   "line": "4Q403 1 ii 11",
+   "ours": "וקו°ל […] צבעות ה°שו רוקמ ו°°ול ברך בראשו °טורי°",
+   "dataset": "וקדש[ ]ל שבעת קודשי רום ׃ וקול ברך מראשי דבירו",
+   "decision": "Adopted the published words with uncertainty marks; my readings were misidentifications of similar letters."
+  },
+  {
+   "line": "4Q403 1 ii 12",
+   "ours": "ויק°י חברך ושלוש נצחו לשבע אלוהים ובוסדו",
+   "dataset": "וקול הברך {נשמע} נכבד למשמע אלוהים ומוסדי",
+   "decision": "Adopted; the erasure dots I saw over ושלוש confirm {נשמע}."
+  },
+  {
+   "line": "4Q403 1 ii 13",
+   "ours": "ח°בור ואושר בתהלו",
+   "dataset": "הדביר יחושו בתהלי",
+   "decision": "Adopted הדב°ר °חושו; last letter of בתהל° left uncertain."
+  },
+  {
+   "line": "4Q403 1 ii 14",
+   "ours": "מטהר … בקור חכוני … מחשבות°°",
+   "dataset": "דביר … בקול המוני … מחשביהם",
+   "decision": "Adopted with marks; my מטהר is the same misreading as in line 16."
+  },
+  {
+   "line": "4Q403 1 ii 15",
+   "ours": "ואו° … דבירי° ד°°דו פלא מרוממי",
+   "dataset": "יחד … דבירו וברכו פלא כרוביהם",
+   "decision": "Adopted with marks."
+  },
+  {
+   "line": "4Q403 1 ii 16",
+   "ours": "°°ישו … מטהרו קודש",
+   "dataset": "ראשי … בדביר קודש",
+   "decision": "Adopted; ink matches דביר on closer look."
+  },
+  {
+   "line": "4Q403 1 ii 18",
+   "ours": "ה°בת השב°עית בש°ושה ו°°",
+   "dataset": "השבת השמינית בשלושה וע[שרים",
+   "decision": "Adopted השמ°נית; בשלושה agrees with my reading."
+  },
+  {
+   "line": "4Q403 1 ii 19",
+   "ours": "ש°בחו שנו°ה במעון קורב סוד שנו ב°°°ן ב°",
+   "dataset": "עולמים שניים בכוהני קורב סוד שני במעון פלא בשבע",
+   "decision": "Adopted; I had transposed במעון into the first half of the line."
+  },
+  {
+   "line": "4Q403 1 ii 20",
+   "ours": "°לבוה … אשר נש°אים בכוח פלאיו והללו",
+   "dataset": "עולמים … ראשי נשיאים במנה פלאיו הללו",
+   "decision": "Adopted ראשי and the first word; kept ב°°° and the initial letter before הללו uncertain."
+  },
+  {
+   "line": "4Q403 1 ii 21",
+   "ours": "נ° °° בהודות למ°°°ו ראשי נשיאי ש°",
+   "dataset": "פלא בחוקות מקדשיו {ראשי נשיאי כוה}[נות",
+   "decision": "Adopted, including the erasure braces (dots visible)."
+  },
+  {
+   "line": "4Q403 1 ii 22",
+   "ours": "ע° […] שבע בקודש °לא",
+   "dataset": "כוה[נות ]שבע במקדש פלא",
+   "decision": "Adopted במקדש; line opening left as traces."
+  },
+  {
+   "line": "4Q403 1 ii 23",
+   "ours": "חנו°° […] פלא°°לך במעו°° פלא ורק°ת ב°נתם",
+   "dataset": "השר מלאכי מלך במעוני פלא ׃ ודעת בינתם",
+   "decision": "Adopted; opening letters left as traces."
+  },
+  {
+   "line": "4Q405 20ii-22 1–6",
+   "ours": "(not on this photograph)",
+   "dataset": "lines 1–6 (frg. 20 ii)",
+   "decision": "Not read: frg. 20 ii is not on B-370975; it needs a separate image."
+  },
+  {
+   "line": "4Q405 20ii-22 7",
+   "ours": "…?° כ°°… חו°ן מעש°…",
+   "dataset": "…ו רוממ[ו]הו כפי הכבוד במשכ[ן אלוהי] דעת יפולו לפניו ה[כרו]בים וב[ר]כו",
+   "decision": "Kept our traces. The editors read much more on the damaged centre piece; I could not make out these words myself. Where I read מעש° they have במשכ[ן]."
+  },
+  {
+   "line": "4Q405 20ii-22 7",
+   "ours": "°°רוממם",
+   "dataset": "בהרומם",
+   "decision": "Kept ours, marked uncertain: I seem to see three mems. A specialist should check."
+  },
+  {
+   "line": "4Q405 20ii-22 8",
+   "ours": "כ°נפ°י°הם קו°ל…",
+   "dataset": "כנפיהם קול[ דממ]ת אלוהים",
+   "decision": "Adopted the letters of כנפיהם, marked damaged; the editors' restoration is not copied."
+  },
+  {
+   "line": "4Q405 20ii-22 9",
+   "ours": "{°}מתחת",
+   "dataset": "{{מ}} מתחת",
+   "decision": "Agree: a letter before מתחת has dots above and below, a scribal deletion. Written {מ}."
+  },
+  {
+   "line": "4Q405 20ii-22 9",
+   "ours": "°צאו ומבין",
+   "dataset": "יצא ומבין",
+   "decision": "Adopted יצא ומבין: the waw belongs to ומבין."
+  },
+  {
+   "line": "4Q405 20ii-22 10",
+   "ours": "קודשים (uncertain)",
+   "dataset": "קדשים",
+   "decision": "Adopted קדשים, marked damaged. I could not confirm a waw after qof."
+  },
+  {
+   "line": "4Q405 20ii-22 10",
+   "ours": "°°ב",
+   "dataset": "ס##ב##יב",
+   "decision": "Kept only the bet I can see."
+  },
+  {
+   "line": "4Q405 20ii-22 10",
+   "ours": "°שמל (first letter looks like aleph)",
+   "dataset": "חשמל",
+   "decision": "Adopted חשמל with the het marked damaged."
+  },
+  {
+   "line": "4Q405 20ii-22 10",
+   "ours": "ומעשה",
+   "dataset": "ומעשי",
+   "decision": "Kept ומעשה: the last letter looks broader than yod. Marked uncertain."
+  },
+  {
+   "line": "4Q405 20ii-22 11",
+   "ours": "??°ד ו-רוחות",
+   "dataset": "טוה ׃ רוחות",
+   "decision": "Adopted טוה ׃ רוחות, marked damaged: what looks like a waw before רוחות is the scribe's dot marking a space."
+  },
+  {
+   "line": "4Q405 20ii-22 12",
+   "ours": "ברך",
+   "dataset": "ברכ",
+   "decision": "Adopted ברכ: the kaf has no final descender."
+  },
+  {
+   "line": "4Q405 20ii-22 12",
+   "ours": "ב°שוב°",
+   "dataset": "בהשיב",
+   "decision": "Adopted בהשיב: the small second letter is he and the trace before the last bet is yod."
+  },
+  {
+   "line": "4Q405 20ii-22 12",
+   "ours": "בהרוממם",
+   "dataset": "בהרומם",
+   "decision": "Kept ours, marked uncertain (the same issue as line 7)."
+  },
+  {
+   "line": "4Q405 20ii-22 12",
+   "ours": "ו?שכנם",
+   "dataset": "ו ב שוכן",
+   "decision": "Adopted ובשוכן, with the last two letters marked damaged: six letters, and the last is probably final nun."
+  },
+  {
+   "line": "4Q405 20ii-22 13",
+   "ours": "°רו",
+   "dataset": "[יעמ]ודו",
+   "decision": "Adopted °דו."
+  },
+  {
+   "line": "4Q405 20ii-22 13",
+   "ours": "°לו°ת / ה°ש°°° / ו°°°",
+   "dataset": "גילות / השקיט / ודממ[ת] ברך",
+   "decision": "Adopted גילות and השקיט, with damaged letters marked; ודממ[ת] is mostly lost; ברך not read."
+  },
+  {
+   "line": "4Q405 20ii-22 13",
+   "ours": "אלוה°…",
+   "dataset": "אלוהים## [ו]קול",
+   "decision": "Kept ours."
+  },
+  {
+   "line": "4Q405 20ii-22 14",
+   "ours": "כ°ל",
+   "dataset": "כול",
+   "decision": "Kept כ°ל: I see only two letters."
+  },
+  {
+   "line": "4Q405 20ii-22 14",
+   "ours": "מעמ° (centre piece)",
+   "dataset": "בעבר",
+   "decision": "Adopted בע°ב°ר°: bet and mem are easily confused here."
+  },
+  {
+   "line": "4Q405 20ii-22 14",
+   "ours": "°°נו על",
+   "dataset": "ר#ננו כול",
+   "decision": "Kept על: I see two letters before פקודיהם, not three. Marked uncertain."
+  },
+  {
+   "line": "4Q405 20ii-22 14",
+   "ours": "אח°",
+   "dataset": "אחד א##[ח]ד##",
+   "decision": "Adopted אחד. The second אחד not read."
+  },
+  {
+   "line": "4Q405 20ii-22 14",
+   "ours": "מעמ°ם",
+   "dataset": "ב מעם[ ד׳ו",
+   "decision": "Kept °מעמ° and dropped my final mem as unsure."
+  },
+  {
+   "line": "4Q405 23 i 6",
+   "ours": "°°°° (traces only)",
+   "dataset": "הללוהו אלוה[י]ם",
+   "decision": "Kept ours. Only the bases of the letters survive along the edge, and I cannot confirm the editors' words."
+  },
+  {
+   "line": "4Q405 23 i 6",
+   "ours": "°לת עו°מ°ד°ם ו°כ°ו°ל […]",
+   "dataset": "]לת עומדם ו? כול ר[וחי] רקי[ע]י?",
+   "decision": "Adopted the letters; they fit the bases I see, so they are marked damaged. I omit the restored ר[וחי] רקי[ע]י because the leather there is lost."
+  },
+  {
+   "line": "4Q405 23 i 8",
+   "ours": "not read",
+   "dataset": "ו? בכול מוצאי מל##אכי",
+   "decision": "Adopted the dataset. The ו is a trace only and the ל of מלאכי is not visible; both are marked °."
+  },
+  {
+   "line": "4Q405 23 i 10",
+   "ours": "not read",
+   "dataset": "ואין במה דולג? עלי חוק ולוא על אמרי",
+   "decision": "Adopted the dataset. The ג of דולג and the ח of חוק are uncertain."
+  },
+  {
+   "line": "4Q405 23 i 11",
+   "ours": "not read",
+   "dataset": "לוא ירוצו מדרך ולוא יתמהמהו מגבולו ׃ לוא ירומו ממשלוחתו",
+   "decision": "Adopted the dataset. מדרך, ולוא, ירומו and the ל of ממשלוחתו are clear. The first letter of מגבולו looks rounded."
+  },
+  {
+   "line": "4Q405 23 i 12",
+   "ours": "not read",
+   "dataset": "ל[ו]א ירחם במ##משלת עברת כ#ל[ת חרו]נ#?׳ו",
+   "decision": "Adopted the preserved letters: ל[…]א ירחם במ°משלת עברת °כל[…]°נ°ו. The editors' restoration חרו is omitted."
+  },
+  {
+   "line": "4Q405 23 i 13",
+   "ours": "not read",
+   "dataset": "אלו?הים נורא על [כו]ל אלוהים",
+   "decision": "Adopted the preserved letters. I write the restored כו as […]."
+  },
+  {
+   "line": "4Q405 23 i 13",
+   "ours": "°כ°ו°ל משלח°ותו בתכון א[…]°תו",
+   "dataset": "]ל# כ##ו#?ל משלח#ות׳ו ב תכון א[ מ ]ת##׳ו",
+   "decision": "Adopted the dataset. The final ן of בתכון descends clearly; the restored מ is written […]."
+  },
+  {
+   "line": "4Q405 23 i 14",
+   "ours": "[…]°ל […] °ל […]",
+   "dataset": "]ל#[ ε ]ל#[ … ׃",
+   "decision": "Agree: only the tops of tall letters survive."
+  }
+ ]
+}

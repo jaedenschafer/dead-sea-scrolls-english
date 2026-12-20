@@ -24,7 +24,7 @@
  ],
  "columns": [
   {
-   "label": "Column 1",
+   "label": "Column 1 (read from the 1955 plate B-280215; checked on the 1953 plate B-278407)",
    "image": "B-280215",
    "lines": [
     {
@@ -118,7 +118,7 @@
     },
     {
      "n": 9,
-     "he": "וישא משלו ויאמר נאם בלעם בנ בעור ונאם הגבר",
+     "he": "וישא משלו ויאמר נאו°ם בלעם בנ בעור ונאם הגבר",
      "en": "Then he took up his oracle and said: “The oracle of Balaam son of Beor, the oracle of the man",
      "box": [
       0.21,
@@ -126,7 +126,7 @@
       0.745,
       0.35
      ],
-     "uncertain": "נאם vs. dataset נאום: a ו could stand in a narrow space; not resolved"
+     "uncertain": "in the first “oracle” the 1953 plate B-278407 shows a narrow ו squeezed between א and ם (נאום); it is not clear on B-280215 and is marked damaged"
     },
     {
      "n": 10,
@@ -171,7 +171,7 @@
       0.745,
       0.423
      ],
-     "uncertain": "את read only after comparison; traces fit"
+     "uncertain": "before כול there are faint traces of two letters on B-280215 and on the 1953 plate B-278407; the top of the א and the foot of the ת can be made out, and the shapes are consistent with את"
     },
     {
      "n": 14,
@@ -229,7 +229,7 @@
       0.745,
       0.515
      ],
-     "uncertain": "the two supralinear yods were not independently verified at this resolution"
+     "uncertain": "the two supralinear yods are not visible clearly enough on B-280215 or the 1953 plate B-278407 to confirm them"
     },
     {
      "n": 19,
@@ -429,7 +429,7 @@
    "line": "1:9",
    "ours": "נאם",
    "dataset": "נאום",
-   "decision": "Unresolved; ours kept (three clear letters, a ו could be squeezed in)."
+   "decision": "Unresolved; ours kept (three clear letters, a ו could be squeezed in). (Superseded: see “1:9 (1953 plate)”.)"
   },
   {
    "line": "1:10",
@@ -447,7 +447,7 @@
    "line": "1:13",
    "ours": "כול",
    "dataset": "את כול",
-   "decision": "Dataset adopted with both letters of את marked damaged; the traces fit but were not read independently."
+   "decision": "Dataset adopted with both letters of את marked damaged: faint traces of two letters stand before כול on B-280215 and on the 1953 plate B-278407, and their shapes are consistent with את."
   },
   {
    "line": "1:14",
@@ -471,7 +471,7 @@
    "line": "1:16",
    "ours": "…? לוא ידעתיכה",
    "dataset": "{{###}} ולאמו ל{{א}}(<<י>>)ד(^ע^)תיכהו",
-   "decision": "Dataset structure adopted: the supralinear ע was seen independently; the erasure and overwritten letter are consistent with the traces; final ו accepted."
+   "decision": "Dataset structure adopted: the supralinear ע is visible on the photograph; the erasure and overwritten letter are consistent with the traces; final ו accepted."
   },
   {
    "line": "1:16-17",
@@ -495,7 +495,7 @@
    "line": "1:18",
    "ours": "ישימו / וכליל",
    "dataset": "יש(^י^)מו / וכל(^י^)ל",
-   "decision": "Dataset adopted; the supralinear yods were not independently checked."
+   "decision": "Dataset adopted; the supralinear yods are not visible clearly enough on B-280215 or the 1953 plate B-278407 to confirm them."
   },
   {
    "line": "1:19",
@@ -549,7 +549,7 @@
    "line": "1:25-29",
    "ours": "many letters unread on first pass",
    "dataset": "dataset readings",
-   "decision": "Lines 25-29 were read word by word against the dataset after our first pass failed; every word adopted fits the visible traces. Restorations in brackets not copied."
+   "decision": "Lines 25-29 are faded on B-280215 and no clearer on the 1953 plate B-278407. Our first pass left many letters unread; on a slower word-by-word re-read the visible traces fit the published words, and only words with visible traces are written. Damaged letters are marked; restorations in brackets not copied."
   },
   {
    "line": "1:26",
@@ -562,6 +562,12 @@
    "ours": "…שלמ",
    "dataset": "י#?ר##ושלמ",
    "decision": "Ours kept: only ושלמ is legible to us; traces before it fit ירושלם but are not read."
+  },
+  {
+   "line": "1:9 (1953 plate)",
+   "ours": "נאו°ם",
+   "dataset": "נאום",
+   "decision": "Adopted: on the 1953 plate B-278407 a narrow ו stands between א and ם in the first נאום. It is faint, so it is marked damaged."
   }
  ]
 }

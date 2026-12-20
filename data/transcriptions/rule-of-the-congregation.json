@@ -1,0 +1,698 @@
+{
+ "slug": "rule-of-the-congregation",
+ "manuscript": "1Q28a (1QSa)",
+ "license": "CC BY 4.0",
+ "status": "AI reading from photographs, checked against the published transcription for disagreements; not yet reviewed by a specialist",
+ "notation": {
+  "°": "damaged but probable letter",
+  "?": "illegible letter",
+  "…": "lost text",
+  "(^ ^)": "written above the line",
+  "{ }": "letters erased by the scribe",
+  "·": "dot on the leather",
+  "׃": "scribe's space / break"
+ },
+ "images": [
+  {
+   "id": "B-278249",
+   "role": "primary"
+  },
+  {
+   "id": "B-284824",
+   "role": "primary"
+  },
+  {
+   "id": "B-278288",
+   "role": "secondary"
+  },
+  {
+   "id": "B-277421",
+   "role": "secondary"
+  },
+  {
+   "id": "B-277418",
+   "role": "secondary"
+  }
+ ],
+ "columns": [
+  {
+   "label": "1Q28a column 1 (read from B-278249; lines 16–29 rechecked on the 1950 photograph B-277418)",
+   "image": "B-278249",
+   "lines": [
+    {
+     "n": 1,
+     "he": "וזה הסרך לכול עדת ישראל באחרית הימים ב·הספם…לך",
+     "en": "This is the rule for all the congregation of Israel in the last days, when they are gathered […]lk",
+     "box": [
+      0.25,
+      0.0765,
+      0.89,
+      0.1025
+     ],
+     "uncertain": "After the beth of ב·הספם there is a small dot (scribal mark or stray ink). No aleph is written: the scroll has בהספם for בהאספם. The left end of the line is lost."
+    },
+    {
+     "n": 2,
+     "he": "על פי משפט בני צדוק הכוהנים ואנושי בריתם אשר סר°…ד°רך",
+     "en": "according to the judgment of the sons of Zadok, the priests, and the men of their covenant, who turn[ed aside …] way",
+     "box": [
+      0.25,
+      0.1048,
+      0.89,
+      0.1308
+     ],
+     "uncertain": "The first words are partly damaged at the right edge of B-278249; the traces there fit על פי."
+    },
+    {
+     "n": 3,
+     "he": "העם ׃ המה אנושי עצתו אשר שמרו בריתו בתוך רשעה לכפ°…ץ° ׃",
+     "en": "of the people. They are the men of his counsel who kept his covenant in the midst of wickedness, to ato[ne for the lan]d.",
+     "box": [
+      0.25,
+      0.1319,
+      0.89,
+      0.1579
+     ]
+    },
+    {
+     "n": 4,
+     "he": "בבוא{י}ם יקהילו את כול הבאים מטף עד נשים וקראו בא…את",
+     "en": "When they come, they shall assemble all who come, from little children to women, and they shall read in [their] e[ars]",
+     "box": [
+      0.25,
+      0.1602,
+      0.89,
+      0.1862
+     ]
+    },
+    {
+     "n": 5,
+     "he": "…ול חוקי הברית ולהבינם בכול משפטיהמה פן ישגו במ…ה° ׃",
+     "en": "[al]l the statutes of the covenant and teach them all their judgments, so that they do not stray in [their e]rrors.",
+     "box": [
+      0.25,
+      0.1882,
+      0.89,
+      0.2142
+     ]
+    },
+    {
+     "n": 6,
+     "he": "וזה (^ה^) סרך לכול צבאות העדה לכול האזרח בישראל ׃ ומן נע…",
+     "en": "And this is the rule for all the hosts of the congregation, for every native-born person in Israel. From [his] yo[uth]",
+     "box": [
+      0.25,
+      0.2147,
+      0.89,
+      0.2407
+     ]
+    },
+    {
+     "n": 7,
+     "he": "…מ°דהו בספר ההגי ׃ וכפי יומיו ישכילוהו בחוקי הברית ול°…",
+     "en": "[they shall te]ach him in the Book of Hagi, and according to his age they shall instruct him in the statutes of the covenant, and […]",
+     "box": [
+      0.25,
+      0.2408,
+      0.89,
+      0.2668
+     ]
+    },
+    {
+     "n": 8,
+     "he": "…סרו במשפטיהמה ׃ עשר שנים…בוא בטב וב°… עשרים שנ…",
+     "en": "his [instr]uction in their judgments. For ten years […] … and at twen[ty] years of age […]",
+     "box": [
+      0.25,
+      0.2671,
+      0.89,
+      0.2931
+     ]
+    },
+    {
+     "n": 9,
+     "he": "… הפקודים לבוא בגורל בתוך משפ…תו ליחד בעד… קודש ׃ ולוא י°…",
+     "en": "[…] those enrolled, to enter the lot in the midst of his fam[i]ly, to join the holy congreg[ation]. He shall not […]",
+     "box": [
+      0.25,
+      0.2927,
+      0.89,
+      0.3187
+     ]
+    },
+    {
+     "n": 10,
+     "he": "אל אשה לדעתה למשכבי זכר כי אם לפי מילואת לו עש…ם° שנה בדעתו°…",
+     "en": "a woman to know her by lying with her until he has completed twe[nt]y years, when he knows […]",
+     "box": [
+      0.25,
+      0.3194,
+      0.89,
+      0.3454
+     ]
+    },
+    {
+     "n": 11,
+     "he": "ורע ׃ ובכן תקבל להעיד עליו מ°שפטות התורא ולהת°…צב במשמע משפטים ׃",
+     "en": "and evil. And then she shall be accepted to bear witness against him concerning the judgments of the law and to take [her] pla[ce] in the hearing of judgments.",
+     "box": [
+      0.25,
+      0.3447,
+      0.89,
+      0.3707
+     ]
+    },
+    {
+     "n": 12,
+     "he": "ובמלוא בו ובן חמש ועשר°ים שנה יבוא להת…ב ביסודות עדת",
+     "en": "When he is full grown, at twenty-five years of age, he shall come to take [his] pl[ace] among the foundations of the",
+     "box": [
+      0.25,
+      0.3724,
+      0.89,
+      0.3984
+     ]
+    },
+    {
+     "n": 13,
+     "he": "הקודש לעבוד את עבודת העדה° ׃ ובן שלושים שנה יגש לריב ריב",
+     "en": "holy congregation, to do the service of the congregation. At thirty years of age he shall come forward to argue cases",
+     "box": [
+      0.25,
+      0.398,
+      0.89,
+      0.424
+     ]
+    },
+    {
+     "n": 14,
+     "he": "ו°מ°…פ°ט ולהתיצב ברואשי אלפי ישראל לשרי מאות שרי ח…שים",
+     "en": "and [give] ju[dg]ment, and to take his place among the heads of the thousands of Israel, as captains of hundreds, captains of f[if]ties,",
+     "box": [
+      0.25,
+      0.4296,
+      0.89,
+      0.4556
+     ]
+    },
+    {
+     "n": 15,
+     "he": "… עשרות שופטים ושוטרים לשבטיהם בכול משפחותם …י בני",
+     "en": "[captains of] tens, judges and officers for their tribes in all their families, [according to the wor]d of the sons",
+     "box": [
+      0.25,
+      0.4572,
+      0.89,
+      0.4832
+     ]
+    },
+    {
+     "n": 16,
+     "he": "…ון הכוהנים וכול {ש}רו(^ש^) אבות העדה אשר יצא הגורל להתי…ב ע°בוד(^ו^)ת",
+     "en": "[of Aar]on, the priests, and all the heads of fathers’ houses of the congregation on whom the lot falls to take [their] pla[ce] in the service,",
+     "box": [
+      0.25,
+      0.4869,
+      0.89,
+      0.5129
+     ]
+    },
+    {
+     "n": 17,
+     "he": "…ת ולבוא לפני העדה ׃ ולפי שכלו עם תום דרכו יחזק מתנו למעמ…ואת",
+     "en": "[to go ou]t and to come in before the congregation. According to his understanding, together with the integrity of his way, he shall gird his loins to [take his] pos[t in]",
+     "box": [
+      0.25,
+      0.5197,
+      0.89,
+      0.5457
+     ]
+    },
+    {
+     "n": 18,
+     "he": "עבודת מעשו בתוך אחיו…ן° ר°וב למועט … זה יכבדו איש מרעהו ׃",
+     "en": "the work of his task among his brothers. […] great or small, […] they shall honor each other.",
+     "box": [
+      0.25,
+      0.5491,
+      0.89,
+      0.5751
+     ]
+    },
+    {
+     "n": 19,
+     "he": "וברובות שני איש לפי כוחו יתנו משאו ב…ד°ת העדה ׃ וכול איש פותי",
+     "en": "And as a man advances in years, they shall assign him his burden in the [ser]vice of the congregation according to his strength. No simple-minded man",
+     "box": [
+      0.25,
+      0.5817,
+      0.89,
+      0.6077
+     ]
+    },
+    {
+     "n": 20,
+     "he": "אל יבוא בגורל להתיצב על עדת ישראל לרי…שפט ולשאת משא עדה",
+     "en": "shall enter the lot to take a place over the congregation of Israel, to ar[gue a case of ju]dgment, to bear the burden of the congregation,",
+     "box": [
+      0.25,
+      0.6161,
+      0.89,
+      0.6421
+     ]
+    },
+    {
+     "n": 21,
+     "he": "ולהתיצב במלחמה להכניע גוים ׃ רק בסרך ה°צ°בא יכתוב משפחתו",
+     "en": "or to take a place in battle to subdue the nations. Only in the army register shall his family be written,",
+     "box": [
+      0.25,
+      0.6428,
+      0.89,
+      0.6688
+     ]
+    },
+    {
+     "n": 22,
+     "he": "ובעבודת המס יעשה עבודתו כפי מעשו ׃ ובני לוי יעמודו איש במעמדו",
+     "en": "and he shall do his service in forced labour according to his ability. The sons of Levi shall stand each in his post,",
+     "box": [
+      0.25,
+      0.6705,
+      0.89,
+      0.6965
+     ]
+    },
+    {
+     "n": 23,
+     "he": "על פי בני אהרון להביא ולהוציא את כול העדה איש בסרכו על יד ראשי",
+     "en": "under the direction of the sons of Aaron, to bring in and to lead out all the congregation, each man in his rank, under the authority of the heads",
+     "box": [
+      0.25,
+      0.6994,
+      0.89,
+      0.7254
+     ]
+    },
+    {
+     "n": 24,
+     "he": "…ב°ו°ת העדה לשרים ולשופטים (^ולשוטרים^) למספר כול צבאותם על פי בני צדוק הכוהנים",
+     "en": "of the [fa]thers’ houses of the congregation, as captains and judges (“and officers” is written above the line), according to the number of all their hosts, under the direction of the sons of Zadok, the priests,",
+     "box": [
+      0.25,
+      0.7325,
+      0.89,
+      0.7585
+     ],
+     "uncertain": "ולשוטרים is written above the line, between ולשופטים and למספר."
+    },
+    {
+     "n": 25,
+     "he": "…אשי אבות העדה ׃ ואם תעודה תהיה לכול הקהל למשפט או",
+     "en": "[and all the h]eads of fathers’ houses of the congregation. If there is a convocation of all the assembly for judgment, or",
+     "box": [
+      0.25,
+      0.7647,
+      0.89,
+      0.7907
+     ]
+    },
+    {
+     "n": 26,
+     "he": "לעצת י°חד או לתעודת מלחמה וקדשום שלושת ימים להיות כול הבא",
+     "en": "for a council of the community, or a convocation for war, they shall sanctify them for three days, so that everyone who comes may be",
+     "box": [
+      0.25,
+      0.7928,
+      0.89,
+      0.8188
+     ]
+    },
+    {
+     "n": 27,
+     "he": "עת…ה°נה ׃ אלה הנשים הנקראים לעצת היחד מבן עש ׃ כול",
+     "en": "pre[pared …]. These are the men who are called to the council of the community, from the age of tw… : all",
+     "box": [
+      0.25,
+      0.8201,
+      0.89,
+      0.8461
+     ],
+     "uncertain": "On the 1950 photograph B-277418, which is clearer here than B-278249, ה is followed directly by נ with no aleph between them: the scroll writes הנשים for האנשים. מבן עש stops in the middle of a word."
+    },
+    {
+     "n": 28,
+     "he": "ח°…ה° עדה והנבונים והידעים תמימי הדרך ואנושי החיל עם",
+     "en": "the w[ise men of] the congregation, the understanding and the knowing, those perfect in the way and the men of valour, together with",
+     "box": [
+      0.25,
+      0.8515,
+      0.89,
+      0.8775
+     ],
+     "uncertain": "ואנושי: on the 1950 photograph B-277418 a narrow stroke stands between nun and shin, probably waw; it is not clear on B-278249."
+    },
+    {
+     "n": 29,
+     "he": "…טים וכול שופטיהם ושוטריהם ושרי האלפים ושרי…",
+     "en": "[the chiefs of the tri]bes and all their judges and their officers, and the captains of thousands and the captains [of …]",
+     "box": [
+      0.25,
+      0.8773,
+      0.89,
+      0.9033
+     ]
+    }
+   ]
+  },
+  {
+   "label": "1Q28a column 2 (read from B-284824; checked on B-277421, B-278288, B-278285, B-278287 and B-280133)",
+   "image": "B-284824",
+   "lines": [
+    {
+     "n": 1,
+     "he": "ולחמשים ולעשרות והלויים בתו…קת עבו°דתו ׃ אלה",
+     "en": "and of fifties and of tens, and the Levites in the mid[st of …] of his service. These are",
+     "box": [
+      0.2,
+      0.133,
+      0.97,
+      0.167
+     ],
+     "uncertain": "Right half read from B-284824 and B-277421 (the 1950 photograph keeps the right margin). The end of the line, after a lacuna, is אלה."
+    },
+    {
+     "n": 2,
+     "he": "אנושי השם קיראי מועד הנועדים לעצת° ה°יח°ד בישראל",
+     "en": "the men of renown, those called to the appointed assembly, who are convened for the council of the community in Israel",
+     "box": [
+      0.2,
+      0.169,
+      0.97,
+      0.203
+     ],
+     "uncertain": "אנושי and קיראי: on enlargement (B-277421, B-284824) the scroll has the full spelling אנושי and yod (not waw) after qof. The ends of the words in the left half are on the edge of the dark stain."
+    },
+    {
+     "n": 3,
+     "he": "לפני בני צדוק הכוהנים ׃ וכול איש מנוגע באחת מ°כ°ו°ל טמאו(^ת^)",
+     "en": "before the sons of Zadok, the priests. And no man smitten with any one of all the uncleannesses",
+     "box": [
+      0.2,
+      0.205,
+      0.97,
+      0.239
+     ],
+     "uncertain": "The left end of the line is in the stain; טמאות has its tav written above the line."
+    },
+    {
+     "n": 4,
+     "he": "האדם אל יבוא בקהל אל{ה} ׃ וכול איש מנוגע בא°לה לב°לתי",
+     "en": "of mankind shall enter the assembly of these. And no man smitten with these, so that he cannot",
+     "box": [
+      0.2,
+      0.241,
+      0.97,
+      0.275
+     ],
+     "uncertain": "The middle of the line runs into the dark stain (B-278288, B-284824); the letters there are read only in outline."
+    },
+    {
+     "n": 5,
+     "he": "החזיק מעמד בתוך העדה וכול מנוגע בבשרו נכאה ר°גל°י°ם או",
+     "en": "hold his place in the midst of the congregation, and no one smitten in his flesh, crippled in the feet or",
+     "box": [
+      0.2,
+      0.277,
+      0.97,
+      0.311
+     ],
+     "uncertain": "The left part is in the stain; ר°גל°י°ם is read from outlines."
+    },
+    {
+     "n": 6,
+     "he": "ידים פסח או עור או חרש או אלם או מום מנוגע בבש°רו",
+     "en": "the hands, lame or blind or deaf or dumb, or smitten in his flesh with a blemish",
+     "box": [
+      0.2,
+      0.313,
+      0.97,
+      0.347
+     ],
+     "uncertain": "Left part in the stain."
+    },
+    {
+     "n": 7,
+     "he": "לראות עינים או איש זקן כושל לבלתי התחזק בתוך העדה ׃",
+     "en": "visible to the eyes, or a tottering old man who cannot hold himself up in the midst of the congregation,",
+     "box": [
+      0.2,
+      0.349,
+      0.97,
+      0.383
+     ],
+     "uncertain": "Left part in the stain."
+    },
+    {
+     "n": 8,
+     "he": "אל יב…אלה להתיצב …ת°ו°ך עדת א°…ושי השם כיא מלאכי",
+     "en": "these shall not en[ter] to take their place [in] the midst of the congregation of the m[e]n of renown, for the holy angels",
+     "box": [
+      0.2,
+      0.385,
+      0.97,
+      0.419
+     ],
+     "uncertain": "Right part damaged at a break; left part in the stain."
+    },
+    {
+     "n": 9,
+     "he": "קודש …תם ׃ ואם יש דב°…אלה לדבר אל עצת הקודש",
+     "en": "are [in] their [congregation]. And if one of these has some[thing] to say to the holy council,",
+     "box": [
+      0.2,
+      0.421,
+      0.97,
+      0.455
+     ],
+     "uncertain": "Upper-left piece and lower-right piece meet here; the start of the line is broken."
+    },
+    {
+     "n": 10,
+     "he": "…דורש…מפיהו ואל תוך…א יבוא האיש כיא מנ°ו°גע",
+     "en": "[they shall] question [him] from his mouth, but into the midst of [the congregation] the man shall [no]t come, for he is smitten.",
+     "box": [
+      0.2,
+      0.457,
+      0.97,
+      0.491
+     ],
+     "uncertain": "Right part largely lost; the end of the line is partly in the stain."
+    },
+    {
+     "n": 11,
+     "he": "…ו°א° ׃ …שב אנשי השם …מועד לעצת היחד אם יול°??",
+     "en": "[…] … This is the [ses]sion of the men of renown, [called to] the appointed assembly for the council of the community, when … (the verb is damaged; see the note)",
+     "box": [
+      0.2,
+      0.493,
+      0.97,
+      0.527
+     ],
+     "uncertain": "The debated word. On every photograph we examined (B-284824, B-278288, the 1950 photograph B-277421, and B-278285, B-278287 and B-280133) I can see אם clearly, then yod and waw, then a tall stroke that is probably lamed; after that the leather is in the dark stain and no further letter can be identified. The published transcription reads יולי?ד (“begets”), with the dalet doubtful. My traces fit יול…, but they cannot decide between יוליד and the other proposals that have been made (for example יוליך, “leads”), and the subject (God) is not on the leather. I also could not see the וא at the start of the line clearly."
+    },
+    {
+     "n": 12,
+     "he": "…א°…המשיח אתם ׃ יבוא…רואש כול עדת ישראל וכול",
+     "en": "[…] the Messiah with them. […] shall come, the head of all the congregation of Israel, and all",
+     "box": [
+      0.2,
+      0.529,
+      0.97,
+      0.563
+     ],
+     "uncertain": "Only the end of את and the article are visible before המשיח; the words before it are lost."
+    },
+    {
+     "n": 13,
+     "he": "א°… אהרון הכוהנים …מועד אנושי השם ׃ וישבו",
+     "en": "[…] Aaron, the priests, [called to] the appointed assembly, men of renown. And they shall sit",
+     "box": [
+      0.2,
+      0.565,
+      0.97,
+      0.599
+     ]
+    },
+    {
+     "n": 14,
+     "he": "ל… לפי כבודו ׃ ואחר י°…י°ח ישראל וישבו לפניו ראש(^י^)",
+     "en": "be[fore him, each] according to his dignity. And afterwards […] the [Mess]iah of Israel, and the heads of",
+     "box": [
+      0.2,
+      0.601,
+      0.97,
+      0.635
+     ],
+     "uncertain": "ראשי has its yod written above the line."
+    },
+    {
+     "n": 15,
+     "he": "א…ש לפי כבודו כמ°… במחניהם וכמסעיהם ׃ וכול",
+     "en": "the th[ousands of Israel] shall sit before him, each according to his dignity, according to [his post] in their camps and according to their marches. And all",
+     "box": [
+      0.2,
+      0.637,
+      0.97,
+      0.671
+     ]
+    },
+    {
+     "n": 16,
+     "he": "ראשי א…ד°ה עם חכמ°…ישבו לפניהם איש לפי",
+     "en": "the heads of fa[thers’ houses of the congre]gation, with the wise [men of …], shall sit before them, each according to",
+     "box": [
+      0.2,
+      0.673,
+      0.97,
+      0.707
+     ]
+    },
+    {
+     "n": 17,
+     "he": "כבודו ׃ ו°…חן יחד יועד…ירוש וערוך השולחן",
+     "en": "his dignity. And [when they meet at the] common [ta]ble, [or to drink the w]ine, and the common table is set",
+     "box": [
+      0.2,
+      0.709,
+      0.97,
+      0.743
+     ]
+    },
+    {
+     "n": 18,
+     "he": "היחד …תירוש לשתות°…איש את ידו ברשת",
+     "en": "[and] the wine [poured] for drinking, [let no] man [stretch out] his hand to the first portion of",
+     "box": [
+      0.2,
+      0.745,
+      0.97,
+      0.779
+     ]
+    },
+    {
+     "n": 19,
+     "he": "הלחם ו… לפני הכוהן ׃ כיא°…ברך את רשית הלחם",
+     "en": "the bread and [the wine] before the priest, for [he] blesses the first portion of the bread",
+     "box": [
+      0.2,
+      0.781,
+      0.97,
+      0.815
+     ]
+    },
+    {
+     "n": 20,
+     "he": "והתירו…ידו בלחם לפנים ׃ ואח…ל°ח משיח ישראל ידיו",
+     "en": "and the win[e …] his hand on the bread first. And after[wards] the Messiah of Israel [shall stretch out] his hands",
+     "box": [
+      0.2,
+      0.817,
+      0.97,
+      0.851
+     ]
+    },
+    {
+     "n": 21,
+     "he": "בלחם ׃ …כו כול עדת היחד א… כבודו ׃ וכחוק הזה יעש…",
+     "en": "on the bread. [And afterwards] all the congregation of the community [shall ble]ss, ea[ch according to] his dignity. And according to this statute they shall do",
+     "box": [
+      0.2,
+      0.853,
+      0.97,
+      0.887
+     ]
+    },
+    {
+     "n": 22,
+     "he": "לכול מע…עדו עד עשרא אנש…",
+     "en": "at every me[al when] as many as ten m[en] are gathered […]",
+     "box": [
+      0.2,
+      0.889,
+      0.97,
+      0.923
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "line": "1QSa 1 1",
+   "ours": "ב·הספם",
+   "dataset": "בה(<א>)ספם",
+   "decision": "Same letters. The dataset supplies the missing aleph as an editorial addition; we show only what is written, and note a dot after the beth that the dataset does not record."
+  },
+  {
+   "line": "1QSa 1 1–2",
+   "ours": "my first reading of the start of line 2 began ל°°°",
+   "dataset": "line 1 ends …לך; line 2 begins על פי משפט",
+   "decision": "Adopted the dataset; on re-inspection the traces fit על פי."
+  },
+  {
+   "line": "1QSa 1 3",
+   "ours": "(first reading) partial",
+   "dataset": "העם ׃ המה אנושי עצתו",
+   "decision": "Adopted; all words checked on B-278249."
+  },
+  {
+   "line": "1QSa 1 27",
+   "ours": "הנשים",
+   "dataset": "ה(<א>)נשים",
+   "decision": "Agree on the letters: on the 1950 photograph B-277418 ה is followed directly by נ, with no aleph written. The dataset’s editorial aleph is not copied."
+  },
+  {
+   "line": "1QSa 2 1",
+   "ours": "(first reading) °° ש°°ם ולוא …",
+   "dataset": "ולחמשים ולעשרות והלויים",
+   "decision": "My first reading was wrong; the traces on B-277421 and B-284824 fit the dataset, adopted."
+  },
+  {
+   "line": "1QSa 2 2",
+   "ours": "(first reading) אנשי השם קוראי",
+   "dataset": "אנושי השם קיראי",
+   "decision": "My first reading normalised the spelling. On enlargement the scroll has אנושי and קיראי; adopted the dataset."
+  },
+  {
+   "line": "1QSa 2 2",
+   "ours": "לעצת° ה°יח°ד",
+   "dataset": "לעצת## ה## י(# ח #)ד",
+   "decision": "Agree; these letters are at the edge of the stain."
+  },
+  {
+   "line": "1QSa 2 11",
+   "ours": "אם יול°??",
+   "dataset": "אם יולי?ד",
+   "decision": "Not adopted in full. I can see yod and waw and probably lamed; the last two letters are in the stain and I cannot read them on any of the three photographs. Left as illegible."
+  },
+  {
+   "line": "1QSa 2 11",
+   "ours": "…ו°א°",
+   "dataset": "[ה]וא",
+   "decision": "Traces of two letters at the start of the line are consistent with the published וא; marked damaged because they are not clear on any of the photographs."
+  },
+  {
+   "line": "1QSa 2 3–10 (left halves)",
+   "ours": "letters in the dark stain read only in outline",
+   "dataset": "full text with some damage marks",
+   "decision": "The stain is equally dark on every photograph (B-284824, B-278288, the 1950 photograph B-277421, B-278285, B-278287, B-280133). The letter outlines visible in it are consistent with the published readings; letters whose outline is incomplete are marked damaged."
+  },
+  {
+   "line": "1QSa 2 13–22",
+   "ours": "read on B-284824 and B-278288",
+   "dataset": "as transcribed",
+   "decision": "Read word by word on B-284824 and B-278288. The lower pieces are clearly written and we found no disagreement; some words (רואש in line 12, ברשת in line 18, עשרא in line 22) were not specially enlarged."
+  }
+ ]
+}

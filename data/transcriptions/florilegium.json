@@ -20,11 +20,31 @@
   {
    "id": "B-499655",
    "role": "secondary"
+  },
+  {
+   "id": "B-360320",
+   "role": "secondary"
+  },
+  {
+   "id": "B-360284",
+   "role": "secondary"
+  },
+  {
+   "id": "B-360288",
+   "role": "secondary"
+  },
+  {
+   "id": "B-360286",
+   "role": "secondary"
+  },
+  {
+   "id": "B-360314",
+   "role": "secondary"
   }
  ],
  "columns": [
   {
-   "label": "Fragments 1–2, column 1",
+   "label": "4Q174 fragments 1–2, column 1 (read from B-499656; rechecked on the 1955 plate B-280225)",
    "image": "B-499656",
    "lines": [
     {
@@ -76,15 +96,15 @@
     },
     {
      "n": 5,
-     "he": "י°?…ה°…ע°ו°ל°ם° ת°מ°יד עליו יראה ולוא י°…עוד זרים כאשר השמו בראישונה",
-     "en": "[…] for ever; continually he will appear over it. And strangers will not […] again, as they laid it waste at the first:",
+     "he": "י°?…ה°…ע°ו°ל°ם° תמיד עליו יראה ולוא ישמוהו עוד זרים כאשר השמו בראישונה",
+     "en": "[…] for ever; continually he will appear over it. And strangers will not again lay it waste, as they laid it waste at the first:",
      "box": [
       0.26,
       0.277,
       0.89,
       0.317
      ],
-     "uncertain": "עולם תמיד was read only after comparison; the ink is faint and abraded. The verb after ולוא falls in a hole on this photograph"
+     "uncertain": "on the modern image עולם תמיד is faint and abraded and the verb after ולוא falls in a hole. On PAM M41.807 (B-280225, 1955 infrared negative of plate 286), taken before that damage, תמיד and the verb ישמוהו are clearly legible; the start of the line (…ה…עולם) is still worn"
     },
     {
      "n": 6,
@@ -130,7 +150,7 @@
       0.89,
       0.475
      ],
-     "uncertain": "the opening words are worn at the right edge; ל of לחשוב and פ of פשו adopted after comparison"
+     "uncertain": "the opening words are worn at the right edge; ל of לחשוב and פ of פשו are faint, but their shapes fit"
     },
     {
      "n": 10,
@@ -166,7 +186,7 @@
       0.89,
       0.6
      ],
-     "uncertain": "in הנופלת the נ and ו are joined and look like a single ט; second letter of היאה could be ו"
+     "uncertain": "in הנופלת the נ and ו are joined and look like a single ט. The second letter of היאה is short; on PAM M41.807 (B-280225, 1955 infrared negative of plate 286) it is clearly י"
     },
     {
      "n": 13,
@@ -225,7 +245,7 @@
       0.89,
       0.795
      ],
-     "uncertain": "the left part (…היחד) is on the lower-left piece, which sits about one line too high on the plate; most of its letters are abraded and we could not read them independently"
+     "uncertain": "the left part (…היחד) is on the lower-left piece, which sits about one line too high on the plate; most of its letters are abraded on both the modern image and PAM M41.807, and only היחד and scattered letters can be made out"
     },
     {
      "n": 18,
@@ -249,6 +269,433 @@
       0.84,
       0.875
      ]
+    }
+   ]
+  },
+  {
+   "label": "4Q174 fragments 1–2, column 2 (read from B-499656; rechecked on the 1955 plate B-280225)",
+   "image": "B-499656",
+   "lines": [
+    {
+     "n": 1,
+     "he": "היאה עת המצרף הב…",
+     "en": "That is the time of the refining that [is com]ing […]",
+     "box": [
+      0.04,
+      0.115,
+      0.195,
+      0.15
+     ],
+     "uncertain": "we first read the second letter of the first word as ו (הואה); on PAM M41.807 (B-280225, 1955 infrared negative of plate 286) it is a short י. The last two letters (ה, ב) are clear on the old plate, at the broken left edge"
+    },
+    {
+     "n": 2,
+     "he": "בליעל ונשאר ש°…",
+     "en": "Belial. And there will be left […]",
+     "box": [
+      0.08,
+      0.153,
+      0.195,
+      0.188
+     ],
+     "uncertain": "on PAM M41.807 (B-280225, 1955 infrared negative of plate 286) בליעל is clear, with a small smudge between ל and ע; the ש at the end stands on the broken edge"
+    },
+    {
+     "n": 3,
+     "he": "מ°ושה הי°אה ה°…",
+     "en": "Moses. That is the […]",
+     "box": [
+      0.083,
+      0.196,
+      0.195,
+      0.229
+     ],
+     "uncertain": "we first read משה without ו; on PAM M41.807 (B-280225, 1955 infrared negative of plate 286) too the first letters are crowded and we cannot see a separate ו between מ and ש, so a specialist should check whether the scroll has משה or מושה. The last letter looks more like ד than ה on the old plate"
+    },
+    {
+     "n": 4,
+     "he": "וצדיק°י°ם ??…",
+     "en": "and righteous ones […]",
+     "box": [
+      0.12,
+      0.222,
+      0.195,
+      0.25
+     ],
+     "uncertain": "the letter before the final mem could be ו or י; the dataset has no ו at the start of this word"
+    },
+    {
+     "n": 5,
+     "he": "…?? ??…",
+     "en": "[…]",
+     "box": [
+      0.14,
+      0.245,
+      0.19,
+      0.262
+     ],
+     "uncertain": "only the tops of letters survive on the bottom edge"
+    }
+   ]
+  },
+  {
+   "label": "4Q174 fragment 3 (column 2, left part)",
+   "image": "B-360320",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…ודה להתם",
+     "en": "[… J]udah, to bring to an end […]",
+     "box": [
+      0.345,
+      0.197,
+      0.591,
+      0.239
+     ]
+    },
+    {
+     "n": 2,
+     "he": "…ם … ?ל ועשו את כול התור°ה",
+     "en": "[…] […]l. And they will carry out all the Law […]",
+     "box": [
+      0.197,
+      0.3,
+      0.889,
+      0.36
+     ],
+     "uncertain": "a separate small piece at the right holds a single final mem"
+    },
+    {
+     "n": 3,
+     "he": "…ר כתוב בספר דניאל הנביא להרשי°…",
+     "en": "[… as] it is written in the book of Daniel the prophet: “to act wicked[ly …]”",
+     "box": [
+      0.074,
+      0.42,
+      0.889,
+      0.46
+     ]
+    },
+    {
+     "n": 4,
+     "he": "…ע ויצטרפו וע°ם° יודעי אלו°ה יחזיקו ה°…",
+     "en": "[…] and they will be refined; and the people who know God will hold firm […]",
+     "box": [
+      0.08,
+      0.465,
+      0.889,
+      0.556
+     ],
+     "uncertain": "we first read יודעי as וורשי (in this hand ע and ש look alike); the left piece with אלוה יחזיקו sits slightly lower than the rest of the line"
+    },
+    {
+     "n": 5,
+     "he": "…ח°רי ה° ?°?°ף … אשר א°?°המה י°ו°…",
+     "en": "[… a]fter the […] which […] them […]",
+     "box": [
+      0.12,
+      0.52,
+      0.8,
+      0.59
+     ],
+     "uncertain": "the piece with ?°?°ף is written in paler ink and may be a separate fragment mounted in the gap (compare fragment 24, מצרף); the dataset places this whole row in line 4"
+    },
+    {
+     "n": 6,
+     "he": "…ט° … ב°ר°ד°תו מ°…",
+     "en": "[…] when he comes down from […]",
+     "box": [
+      0.2,
+      0.63,
+      0.7,
+      0.68
+     ],
+     "uncertain": "the single letter at the right is on a separate small piece; the dataset numbers this row line 5"
+    }
+   ]
+  },
+  {
+   "label": "4Q174 fragment 4",
+   "image": "B-360284",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…?מבלעים את צאצא°…",
+     "en": "[…] swallowing up the offspring […]",
+     "box": [
+      0.34,
+      0.177,
+      0.84,
+      0.222
+     ]
+    },
+    {
+     "n": 2,
+     "he": "…?טרים להמה בקנאתמ°…",
+     "en": "[…] who bear a grudge against them in their zeal […]",
+     "box": [
+      0.3,
+      0.251,
+      0.88,
+      0.319
+     ]
+    },
+    {
+     "n": 3,
+     "he": "…ה°י°אה העת אשר יפתח …ל°על",
+     "en": "[…] that is the time when [Be]lial will open […]",
+     "box": [
+      0.19,
+      0.349,
+      0.9,
+      0.401
+     ],
+     "uncertain": "the end of the line is on a separate piece at the left; we see ל, ע, ל and a mark before them, but no clear ב or י"
+    },
+    {
+     "n": 4,
+     "he": "…ל° ?°ית יהודה קשות לשוטמם",
+     "en": "[…] the [h]ouse of Judah harsh things, to show them hostility",
+     "box": [
+      0.27,
+      0.438,
+      0.93,
+      0.505
+     ]
+    },
+    {
+     "n": 5,
+     "he": "…ק°ש בכול כוחו לבזרמה",
+     "en": "[…] seek with all his strength to scatter them",
+     "box": [
+      0.35,
+      0.528,
+      0.93,
+      0.61
+     ]
+    },
+    {
+     "n": 6,
+     "he": "…? הב?אמ°ה° להיות",
+     "en": "[…] to bring them to be […]",
+     "box": [
+      0.33,
+      0.647,
+      0.77,
+      0.699
+     ],
+     "uncertain": "the letter we see at the right looks like י (the dataset reads ר); the third letter of the second word looks to us like ר (the dataset reads י)"
+    },
+    {
+     "n": 7,
+     "he": "…ו°דה ואל … ל י°…",
+     "en": "[… Ju]dah and to […]l […]",
+     "box": [
+      0.33,
+      0.722,
+      0.76,
+      0.789
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q174 fragment 5",
+   "image": "B-360288",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…ה° כאשר ה°…",
+     "en": "[…] as […]",
+     "box": [
+      0.495,
+      0.331,
+      0.729,
+      0.424
+     ],
+     "uncertain": "the first letter we see looks like ח; read ה"
+    },
+    {
+     "n": 2,
+     "he": "…ר°אל ואהרון",
+     "en": "[… Is]rael and Aaron",
+     "box": [
+      0.424,
+      0.418,
+      0.729,
+      0.517
+     ]
+    },
+    {
+     "n": 3,
+     "he": "…ע כיא הואה מ°…",
+     "en": "[…] for he is […]",
+     "box": [
+      0.318,
+      0.495,
+      0.729,
+      0.614
+     ]
+    },
+    {
+     "n": 4,
+     "he": "…ב°כ°ול החוזים",
+     "en": "[…] all the seers",
+     "box": [
+      0.262,
+      0.589,
+      0.604,
+      0.685
+     ]
+    },
+    {
+     "n": 5,
+     "he": "…ל°…",
+     "en": "[…]",
+     "box": [
+      0.33,
+      0.67,
+      0.6,
+      0.73
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q174 fragments 6–7",
+   "image": "B-360286",
+   "lines": [
+    {
+     "n": 3,
+     "he": "…?תו",
+     "en": "[…] him […]",
+     "box": [
+      0.7,
+      0.2,
+      0.8,
+      0.25
+     ]
+    },
+    {
+     "n": 4,
+     "he": "…ע כיא … ??ה°ו° …",
+     "en": "[…] for […]",
+     "box": [
+      0.24,
+      0.33,
+      0.8,
+      0.42
+     ],
+     "uncertain": "the traces at the far left are faint and we could not read them; the dataset reads ובריתכה here"
+    },
+    {
+     "n": 5,
+     "he": "?°אפכה וכליל על מזבחכה",
+     "en": "[…] before you, and whole burnt offerings on your altar.",
+     "box": [
+      0.25,
+      0.468,
+      0.81,
+      0.534
+     ]
+    },
+    {
+     "n": 6,
+     "he": "…קומון",
+     "en": "[…] rise up […]",
+     "box": [
+      0.66,
+      0.589,
+      0.775,
+      0.62
+     ]
+    },
+    {
+     "n": 7,
+     "he": "…??ם לאיש",
+     "en": "[…] for the man […]",
+     "box": [
+      0.246,
+      0.715,
+      0.473,
+      0.755
+     ],
+     "uncertain": "the dataset reads אורים והתומים; we see only the end of a word in ם"
+    }
+   ]
+  },
+  {
+   "label": "4Q174 fragments 9–10",
+   "image": "B-360314",
+   "lines": [
+    {
+     "n": 1,
+     "he": "והיד?ד°…",
+     "en": "And the belov[ed …]",
+     "box": [
+      0.342,
+      0.397,
+      0.468,
+      0.432
+     ],
+     "uncertain": "we count six letters; the dataset reads והיד[ד] with the rest lost"
+    },
+    {
+     "n": 2,
+     "he": "טוב ה°…",
+     "en": "the good of the […]",
+     "box": [
+      0.32,
+      0.505,
+      0.468,
+      0.537
+     ]
+    },
+    {
+     "n": 3,
+     "he": "ולגד א°…",
+     "en": "And of Gad he [said …]",
+     "box": [
+      0.3,
+      0.584,
+      0.466,
+      0.616
+     ]
+    },
+    {
+     "n": 4,
+     "he": "מ°ח°ק°ק°…",
+     "en": "the commander […]",
+     "box": [
+      0.37,
+      0.67,
+      0.46,
+      0.708
+     ],
+     "uncertain": "faint; all letters damaged"
+    },
+    {
+     "n": 5,
+     "he": "על ש°ב°…",
+     "en": "on […]",
+     "box": [
+      0.325,
+      0.79,
+      0.468,
+      0.815
+     ]
+    },
+    {
+     "n": 6,
+     "he": "ל°ה°…",
+     "en": "to […]",
+     "box": [
+      0.368,
+      0.86,
+      0.474,
+      0.9
+     ],
+     "uncertain": "only the lamed is clear"
     }
    ]
   }
@@ -282,7 +729,7 @@
    "line": "1:3",
    "ours": "…?? ידיכה (first reading of the word before it: ?ער)",
    "dataset": "כ]ו#?נ?נו ידי׳כה",
-   "decision": "Re-segmented after comparison: the end of the word is נו; the other letters left illegible."
+   "decision": "Re-segmented: on a closer look the end of the word is נו; the other letters are left illegible."
   },
   {
    "line": "1:3",
@@ -480,7 +927,7 @@
    "line": "1:17",
    "ours": "…?ר?ה …ל° …ה°יחד (lower-left piece, first read as belonging to line 16)",
    "dataset": "א##ח##רי׳המ##ה## ל## ע##צ##ת## ה## יחד",
-   "decision": "Line assignment adopted from the dataset (the piece sits one line high on the plate); we could read only scattered letters and היחד."
+   "decision": "Line assignment: the lower-left piece sits about one line high on the plate, so its letters belong to line 17; we can read only scattered letters and היחד."
   },
   {
    "line": "1:18",
@@ -499,6 +946,270 @@
    "ours": "…?שר הדבר …?ים וה°",
    "dataset": "[ משיח׳ו ׃ פ ]שר ה דבר[ ε גו ]יים ו ה##",
    "decision": "Agree; not restored."
+  },
+  {
+   "line": "1-2 ii 1",
+   "ours": "הואה (first pass) / ה°ב°…",
+   "dataset": "היאה / הב[אה",
+   "decision": "Dataset adopted for היאה (the second letter is short); marked damaged. Restoration not copied."
+  },
+  {
+   "line": "1-2 ii 2",
+   "ours": "בל°?על",
+   "dataset": "בליעל",
+   "decision": "Dataset adopted; the stroke between ל and ע fits י."
+  },
+  {
+   "line": "1-2 ii 3",
+   "ours": "משה (first pass)",
+   "dataset": "מושה",
+   "decision": "Dataset adopted: the narrow space after מ can hold ו; marked damaged."
+  },
+  {
+   "line": "1-2 ii 3",
+   "ours": "ה°ו°אה ד…",
+   "dataset": "היאה ה[",
+   "decision": "Dataset adopted for היאה (marked damaged); last letter kept as damaged ה (could be ד)."
+  },
+  {
+   "line": "1-2 ii 4",
+   "ours": "וצדיק?ם",
+   "dataset": "צדיקים",
+   "decision": "Ours kept for the initial ו, which we see as a full stroke at the right margin; unresolved. Dataset's י adopted for the letter before ם."
+  },
+  {
+   "line": "1-2 ii 5",
+   "ours": "traces",
+   "dataset": "(not represented)",
+   "decision": "Kept as traces; the dataset does not give this line from fragment 1."
+  },
+  {
+   "line": "3 ii 1",
+   "ours": "…ודה להתם",
+   "dataset": "הב[אה י]הודה להתם",
+   "decision": "Agree on the visible letters; restoration not copied."
+  },
+  {
+   "line": "3 ii 2",
+   "ours": "…ם … ?ל ועשו",
+   "dataset": "]ם # [ ג]ו#?רל ׃ ועשו",
+   "decision": "Agree; we did not see ר of גורל or the scribe's space."
+  },
+  {
+   "line": "3 ii 3",
+   "ours": "להרשי°…",
+   "dataset": "להרשי#?[ע",
+   "decision": "Agree; restoration not copied."
+  },
+  {
+   "line": "3 ii 4",
+   "ours": "וורשי (first pass)",
+   "dataset": "יודעי",
+   "decision": "Dataset adopted: in this hand ע resembles ש, and the first ו is the shorter י."
+  },
+  {
+   "line": "3 ii 4",
+   "ours": "וע°ם°",
+   "dataset": "ועם",
+   "decision": "Agree; letters marked damaged."
+  },
+  {
+   "line": "3 ii 4",
+   "ours": "ה°…",
+   "dataset": "המ##[",
+   "decision": "Ours kept: we see only the ה."
+  },
+  {
+   "line": "3 ii 5",
+   "ours": "row 5 of the fragment",
+   "dataset": "part of line 4 in the dataset",
+   "decision": "Ours kept: the words אחרי ה / אשר א…המה stand a full line below ויצטרפו on the photograph."
+  },
+  {
+   "line": "3 ii 5",
+   "ours": "ח°רי ה°",
+   "dataset": "א##ח##רי ה[",
+   "decision": "Agree on visible letters; the א is not visible to us."
+  },
+  {
+   "line": "3 ii 5",
+   "ours": "?°?°ף (paler piece)",
+   "dataset": "(not in this line)",
+   "decision": "Not in the dataset for this fragment; possibly fragment 24 (dataset ]מצרף[) mounted here. Left unresolved."
+  },
+  {
+   "line": "3 ii 5",
+   "ours": "א°?°המה י°ו°",
+   "dataset": "אליהמה יו#",
+   "decision": "We could not see the ל and י of אליהמה; not copied."
+  },
+  {
+   "line": "3 ii 6",
+   "ours": "…ט° … ב°ר°ד°תו מ°…",
+   "dataset": "]ה# ברדתו מ[ (line 5)",
+   "decision": "Agree on ברדתו; the dataset's ה is not visible to us, and we add the single letter on the small right-hand piece. Dataset line 6 (]ל##) not located."
+  },
+  {
+   "line": "4 1",
+   "ours": "…?מבלעים את צאצא°…",
+   "dataset": "]ה## מבלעים את צאצאי#?",
+   "decision": "Agree; we see a trace before מבלעים but cannot confirm ה, and the final י is not visible to us."
+  },
+  {
+   "line": "4 2",
+   "ours": "…?טרים",
+   "dataset": "נ]ו?טרים",
+   "decision": "Agree; the first letter is only a trace."
+  },
+  {
+   "line": "4 3",
+   "ours": "ה°י°אה",
+   "dataset": "היאה",
+   "decision": "Agree; marked damaged."
+  },
+  {
+   "line": "4 3",
+   "ours": "…ל°על",
+   "dataset": "בליעל",
+   "decision": "Ours kept in the Hebrew: the ב and י are not visible to us. The dataset's word is used in the translation."
+  },
+  {
+   "line": "4 4",
+   "ours": "ל° ?°ית",
+   "dataset": "]ל בית",
+   "decision": "Agree on ל; the first letter of בית is a trace."
+  },
+  {
+   "line": "4 5",
+   "ours": "…ק°ש",
+   "dataset": "]ו#? בקש",
+   "decision": "Ours kept: we do not see the ו or ב."
+  },
+  {
+   "line": "4 6",
+   "ours": "…י הבראמ (first pass)",
+   "dataset": "]ר## הביאמה",
+   "decision": "Partly unresolved: the first visible letter looks to us like י and is left illegible; the third letter of הביאמה looks like ר and is left illegible; ה adopted as damaged."
+  },
+  {
+   "line": "4 7",
+   "ours": "…ו°דה ואל … ל י°…",
+   "dataset": "יה]ו#?דה ואל י#?[שר]א##ל י#[",
+   "decision": "Agree on visible letters; we do not see the א of ישראל."
+  },
+  {
+   "line": "5 1",
+   "ours": "…ח° כאשר",
+   "dataset": "]#ה כאשר",
+   "decision": "Dataset adopted: what looks like ח is ה."
+  },
+  {
+   "line": "5 2",
+   "ours": "…ר°אל",
+   "dataset": "י]ש##ר##אל",
+   "decision": "Agree; we do not see the ש."
+  },
+  {
+   "line": "5 3",
+   "ours": "…ע כיא הואה מ°…",
+   "dataset": "י]ד#ע כיא הואה מ#[",
+   "decision": "Agree; we do not see the ד."
+  },
+  {
+   "line": "5 4",
+   "ours": "…ב°כ°ול החוזים",
+   "dataset": "]ה בכול החוזים",
+   "decision": "Agree; the ה before בכול is not visible to us."
+  },
+  {
+   "line": "6-7 3",
+   "ours": "…?תו",
+   "dataset": "נס]יתו",
+   "decision": "Agree on תו; first letter left illegible."
+  },
+  {
+   "line": "6-7 4",
+   "ours": "…ע כיא … ??ה°ו°",
+   "dataset": "יד]ע כיא [ ] ובר#י#?ת##[כה",
+   "decision": "Ours kept: the traces at the left are too faint for us to read."
+  },
+  {
+   "line": "6-7 5",
+   "ours": "?°אפכה",
+   "dataset": "באפכה",
+   "decision": "Agree; the first letter is on the broken edge."
+  },
+  {
+   "line": "6-7 6",
+   "ours": "…קומון",
+   "dataset": "י]קומון",
+   "decision": "Agree."
+  },
+  {
+   "line": "6-7 7",
+   "ours": "…??ם לאיש",
+   "dataset": "א]ו#?רים והתומים לאיש",
+   "decision": "Ours kept: we see only the end of a word in ם before לאיש."
+  },
+  {
+   "line": "6-7 1",
+   "ours": "not read",
+   "dataset": "]לל האביד את קרן",
+   "decision": "Not represented: we could not locate this line on the photograph."
+  },
+  {
+   "line": "9-10 1",
+   "ours": "והיד?ד°",
+   "dataset": "והיד[ד",
+   "decision": "Ours kept: we see a further letter-trace after היד. Dataset's second piece (]#ה זבח הצדק) is not on this photograph."
+  },
+  {
+   "line": "9-10 2",
+   "ours": "טוב ה°",
+   "dataset": "טוב הא#[",
+   "decision": "Agree; we do not see the א."
+  },
+  {
+   "line": "9-10 4",
+   "ours": "מ°ח°ק°ק°",
+   "dataset": "מחקק##",
+   "decision": "Agree; all letters faint."
+  },
+  {
+   "line": "9-10 5",
+   "ours": "על ש°ב°",
+   "dataset": "על שב#י#?[",
+   "decision": "Agree; י not seen."
+  },
+  {
+   "line": "9-10 6",
+   "ours": "ל°ה°…",
+   "dataset": "להצ##י#?ל[",
+   "decision": "Ours kept: beyond ל and a trace of ה the letters are not visible to us."
+  },
+  {
+   "line": "1-2 i 5",
+   "ours": "י°?…ה°…ע°ו°ל°ם° ת°מ°יד עליו יראה ולוא י°…עוד זרים כאשר השמו בראישונה",
+   "dataset": "[…]עולם תמיד עליו יראה ולוא ישמוהו עוד זרים",
+   "decision": "Revised from PAM M41.807 (B-280225, 1955 infrared negative of plate 286): the 1955 plate shows the leather before the hole opened, and ישמוהו (\"will make it desolate\") is clearly written after ולוא; the letters of תמיד are also clear there. Agree with the dataset."
+  },
+  {
+   "line": "1-2 i 12",
+   "ours": "היאה (second letter ו or י on the modern image)",
+   "dataset": "היאה",
+   "decision": "Checked on PAM M41.807 (B-280225, 1955 infrared negative of plate 286): the second letter is a short י. Agree."
+  },
+  {
+   "line": "1-2 ii 1",
+   "ours": "הי°אה עת המצרף ה°ב°…",
+   "dataset": "היאה עת המצרף הב[",
+   "decision": "Revised from PAM M41.807 (B-280225, 1955 infrared negative of plate 286): the י of היאה and the final הב are clear on the old plate, so the damage marks are removed. Agree with the dataset."
+  },
+  {
+   "line": "1-2 ii 2",
+   "ours": "בל°י°על ונשאר ש°…",
+   "dataset": "בליעל ונשאר ש[",
+   "decision": "Revised from PAM M41.807 (B-280225, 1955 infrared negative of plate 286): ל and י of בליעל are clear on the old plate. Agree."
   }
  ]
 }

@@ -1,0 +1,813 @@
+{
+ "slug": "book-of-giants",
+ "manuscript": "1Q23, 2Q26, 4Q203, 4Q530–4Q532, 6Q8",
+ "license": "CC BY 4.0",
+ "status": "AI reading from photographs, checked against the published transcription for disagreements; not yet reviewed by a specialist",
+ "notation": {
+  "°": "damaged but probable letter",
+  "?": "illegible letter",
+  "…": "lost text",
+  "(^ ^)": "written above the line",
+  "{ }": "letters erased by the scribe",
+  "••••": "the divine name written as four dots",
+  "׃": "scribe's space / break"
+ },
+ "images": [
+  {
+   "id": "B-363389",
+   "role": "primary"
+  },
+  {
+   "id": "B-363387",
+   "role": "primary"
+  },
+  {
+   "id": "B-363381",
+   "role": "primary"
+  },
+  {
+   "id": "B-363379",
+   "role": "primary"
+  },
+  {
+   "id": "B-363388",
+   "role": "secondary"
+  },
+  {
+   "id": "B-283986",
+   "role": "secondary"
+  }
+ ],
+ "columns": [
+  {
+   "label": "4Q530 fragment 1, column 1, lines 2–8 (left part: ends of the lines; read from the 1957 plate B-283986)",
+   "image": "B-283986",
+   "lines": [
+    {
+     "n": 2,
+     "he": "…°וט ולצער אנה די ידי",
+     "en": "[…] a curse(?), and to distress. I, whose hands […]",
+     "box": [
+      0.71,
+      0.442,
+      0.806,
+      0.466
+     ],
+     "uncertain": "The first letter at the right edge is broken; the dataset reads לוט"
+    },
+    {
+     "n": 3,
+     "he": "…ן° ו°כל בית פלטא די אהך לה",
+     "en": "[…] and every house of refuge to which I might go",
+     "box": [
+      0.706,
+      0.469,
+      0.807,
+      0.493
+     ],
+     "uncertain": "The ו of וכל is crowded against the broken edge"
+    },
+    {
+     "n": 4,
+     "he": "…ל°ין קבלן על קטליהון ומ°ז°עקן",
+     "en": "[…] complaining about their killers and crying out",
+     "box": [
+      0.696,
+      0.498,
+      0.807,
+      0.522
+     ],
+     "uncertain": "The מ and ז of ומזעקן are worn"
+    },
+    {
+     "n": 5,
+     "he": "…ת°א ונמות כחדא ונתן שיציא",
+     "en": "[…] and we shall die together, and we will be given over to destruction(?)",
+     "box": [
+      0.696,
+      0.529,
+      0.807,
+      0.553
+     ],
+     "uncertain": "The dataset puts a section break (׃) after כחדא; we see only a short space there, and a small dot after the first word"
+    },
+    {
+     "n": 6,
+     "he": "…ף° שגיא ואהוה דמך ולחם",
+     "en": "[…] much […], and I would be sleeping, and bread […]",
+     "box": [
+      0.698,
+      0.554,
+      0.807,
+      0.578
+     ],
+     "uncertain": "The first word is reduced to its final ף at the edge"
+    },
+    {
+     "n": 7,
+     "he": "…א°ח°רת לשכני חזותא ואף",
+     "en": "[…] another […] to my neighbours, the vision; and also",
+     "box": [
+      0.7,
+      0.58,
+      0.799,
+      0.604
+     ],
+     "uncertain": "The first word is faint at the right edge"
+    },
+    {
+     "n": 8,
+     "he": "…°על ל°כ°נ°ש°ת° ג°ב°ר°י°א°",
+     "en": "[…] to the assembly of the giants",
+     "box": [
+      0.708,
+      0.607,
+      0.775,
+      0.631
+     ],
+     "uncertain": "The bottom line runs along the torn lower edge; the letters fit לכנשת גבריא but are all worn"
+    }
+   ]
+  },
+  {
+   "label": "4Q530 fragment 2, column 2, lines 1–4 (left part: ends of the lines; read from the 1957 plate B-283986)",
+   "image": "B-283986",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…ה° א°ח°ו°י° אנון ז{מ}א ז°י אמר ל°ה°",
+     "en": "[…] told them what he had said to him",
+     "box": [
+      0.642,
+      0.153,
+      0.748,
+      0.177
+     ],
+     "uncertain": "Read from PAM M42.496 (B-283986, 1957 infrared negative of plate 437); this piece is not on the modern images in this file. The letters before אנון are worn. Between ז and א there is a dark blot that fits a letter cancelled by the scribe (the dataset reads ז{מ}א), so we print it as erased. The last word is at the broken left edge"
+    },
+    {
+     "n": 2,
+     "he": "…ש°ה° ׃ ו°ח°י°ב°א לט ל°רוזניא",
+     "en": "[…]. And the guilty one cursed the princes",
+     "box": [
+      0.624,
+      0.184,
+      0.71,
+      0.208
+     ],
+     "uncertain": "On PAM M42.496 (B-283986, 1957 infrared negative of plate 437) לט and רוזניא are clear; the word before them (חיבא, \"the guilty one\") and the letters at the right are worn"
+    },
+    {
+     "n": 3,
+     "he": "…ע°לוהי ׃ באדין חלמו תריהון חלמין",
+     "en": "[…] over him. Then the two of them dreamed dreams",
+     "box": [
+      0.615,
+      0.214,
+      0.746,
+      0.238
+     ],
+     "uncertain": "Clear on PAM M42.496 (B-283986, 1957 infrared negative of plate 437) except the first letter of עלוהי"
+    },
+    {
+     "n": 4,
+     "he": "…°°°°° … ם° … ו°פ°ת°ח°ו° ע°י°נ°י°ה°ו°ן°",
+     "en": "[…] and they opened(?) their eyes",
+     "box": [
+      0.613,
+      0.251,
+      0.73,
+      0.275
+     ],
+     "uncertain": "The bottom line of the piece on PAM M42.496 (B-283986, 1957 infrared negative of plate 437) is worn: scattered letters at the right, a single final mem, and at the left a group whose shapes fit ופתחו עיניהון. Every letter is marked damaged. The dataset reports a repeated, cancelled phrase in this line, which we cannot confirm"
+    }
+   ]
+  },
+  {
+   "label": "4Q530 fragment 2, column 2, lines 5–10 (left part of the column; the first dream)",
+   "image": "B-363381",
+   "lines": [
+    {
+     "n": 5,
+     "he": "…°הון א°שתעי° בכנשת ח…",
+     "en": "[…] they recounted their [dreams] in the assembly of [their com]panions […]",
+     "box": [
+      0.26,
+      0.225,
+      0.79,
+      0.305
+     ],
+     "uncertain": "the beginning of the line (dataset ואתו על …ח°למ°י°הון) is very faint on the right of this piece; we read only the end of הון; the superscript ו after אשתעי is not visible to us"
+    },
+    {
+     "n": 6,
+     "he": "…ה°ו°י°ת° חזא בליליא° ד°ן° …",
+     "en": "[…] I was watching this night […]",
+     "box": [
+      0.3,
+      0.33,
+      0.77,
+      0.41
+     ],
+     "uncertain": "the left end of this line is hard to segment; there may be one or two more letters after דן (the dataset restores [הא] there)"
+    },
+    {
+     "n": 7,
+     "he": "…ה°ו°א° ג°ננין והוא משקי°ן",
+     "en": "[…] gardeners, and they were watering",
+     "box": [
+      0.23,
+      0.435,
+      0.56,
+      0.515
+     ],
+     "uncertain": "the word before גננין is only traces; their shapes fit הווא"
+    },
+    {
+     "n": 8,
+     "he": "…ש°י°ן רברבין נפ°קו מן עקרה°…",
+     "en": "[…] great roots came out from its stock […]",
+     "box": [
+      0.16,
+      0.535,
+      0.7,
+      0.615
+     ]
+    },
+    {
+     "n": 9,
+     "he": "…ה°ו°ית עד די לשנין די נור מן",
+     "en": "[…] I was watching until tongues of fire from",
+     "box": [
+      0.21,
+      0.635,
+      0.73,
+      0.715
+     ]
+    },
+    {
+     "n": 10,
+     "he": "…ר°א° בכ°ל מיא ונורא דלק בכ°ל°",
+     "en": "[…] in all the water, and the fire burned in all",
+     "box": [
+      0.17,
+      0.725,
+      0.74,
+      0.805
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q530 fragment 2, column 2 + fragments 6–12, lines 14–24 (right part: beginnings of the lines; Ohyah's throne vision and the sending of Mahaway)",
+   "image": "B-363389",
+   "lines": [
+    {
+     "n": 14,
+     "he": "°°…",
+     "en": "[…]",
+     "box": [
+      0.55,
+      0.12,
+      0.8,
+      0.17
+     ],
+     "uncertain": "only the tops of two or three letters survive; the dataset reads ל and מ (of חלמא)"
+    },
+    {
+     "n": 15,
+     "he": "חלמא ׃ בא°… °ה הוו°א אחוהי",
+     "en": "the dream. Th[en …] his brother […] answered",
+     "box": [
+      0.2,
+      0.17,
+      0.78,
+      0.225
+     ]
+    },
+    {
+     "n": 16,
+     "he": "אנה חזית בחלמי בליליא דן גברו°א …",
+     "en": "I saw in my dream this night, O giants, […]",
+     "box": [
+      0.18,
+      0.23,
+      0.72,
+      0.29
+     ]
+    },
+    {
+     "n": 17,
+     "he": "וכרסון יחיטו וקדישא רבא ית°…",
+     "en": "and thrones were set in place, and the Great Holy One sa[t …]",
+     "box": [
+      0.2,
+      0.29,
+      0.76,
+      0.35
+     ]
+    },
+    {
+     "n": 18,
+     "he": "…ד°מוהי הוא קאמין וארו°…",
+     "en": "[…] before him they were standing; and behold […]",
+     "box": [
+      0.2,
+      0.37,
+      0.54,
+      0.43
+     ],
+     "uncertain": "the first word is damaged; the remaining strokes fit קדמוהי"
+    },
+    {
+     "n": 19,
+     "he": "…ת°יב וברו°שם רשי°ם ו°…",
+     "en": "[…] was written, and set down in an inscription, and […]",
+     "box": [
+      0.2,
+      0.44,
+      0.53,
+      0.495
+     ],
+     "uncertain": "faint; ...שם and ...ם are clear, the other letters are worn but their shapes fit כתיב וברושם רשים; on PAM M42.496 (B-283986, 1957 infrared negative of plate 437) this part is stained and no clearer"
+    },
+    {
+     "n": 20,
+     "he": "…ט°ין ׃ עד כה סוף חלמא …",
+     "en": "[…]. Here ends the dream. […]",
+     "box": [
+      0.18,
+      0.515,
+      0.56,
+      0.575
+     ]
+    },
+    {
+     "n": 21,
+     "he": "…ק°ר°ו מהוי ואתה לכ°…",
+     "en": "[…] they called Mahaway, and he came to […]",
+     "box": [
+      0.2,
+      0.57,
+      0.6,
+      0.63
+     ]
+    },
+    {
+     "n": 22,
+     "he": "…ב°ו° ואמרו לה אז°ל…",
+     "en": "[…] and they said to him: Go […]",
+     "box": [
+      0.3,
+      0.625,
+      0.66,
+      0.685
+     ]
+    },
+    {
+     "n": 23,
+     "he": "קד°מ°… ש°מעתא קלה ואמר לה די יחוא°…",
+     "en": "be[fore …] you heard his voice; and say to him that he should declare […]",
+     "box": [
+      0.2,
+      0.69,
+      0.7,
+      0.79
+     ],
+     "uncertain": "the lower piece is tilted, so this line slopes down to the left"
+    },
+    {
+     "n": 24,
+     "he": "…ם° כ°פ°נוהי° ב° יצבא הן איתיו בה ארבא°…",
+     "en": "[…] … if there is … in it […]",
+     "box": [
+      0.2,
+      0.78,
+      0.76,
+      0.845
+     ],
+     "uncertain": "badly faded on every photograph, including PAM M42.496 (B-283986, 1957 infrared negative of plate 437); the letters are worn but their shapes fit the words given, all marked damaged; meaning uncertain"
+    }
+   ]
+  },
+  {
+   "label": "4Q530 fragment 2, column 2 + fragments 6–12, lines 11–24 (left part: ends of the lines)",
+   "image": "B-363387",
+   "lines": [
+    {
+     "n": 11,
+     "he": "…°ר°ע°א° כ°ד°…",
+     "en": "[…] the earth, wh[en …]",
+     "box": [
+      0.38,
+      0.07,
+      0.71,
+      0.115
+     ],
+     "uncertain": "tops of letters only"
+    },
+    {
+     "n": 12,
+     "he": "…א ׃ עד כא סוף חלמא ׃",
+     "en": "[…]. Here ends the dream.",
+     "box": [
+      0.33,
+      0.11,
+      0.73,
+      0.16
+     ]
+    },
+    {
+     "n": 13,
+     "he": "…השכחו גבריא לחויא לה",
+     "en": "[…] the giants found […] to tell him",
+     "box": [
+      0.3,
+      0.16,
+      0.75,
+      0.21
+     ]
+    },
+    {
+     "n": 14,
+     "he": "…לספר פרשא ויפשור לנא",
+     "en": "[…] to the expert scribe, and he will interpret it for us",
+     "box": [
+      0.28,
+      0.215,
+      0.76,
+      0.27
+     ]
+    },
+    {
+     "n": 15,
+     "he": "…אוהיה ואמר קדם גבריא אף",
+     "en": "[…] Ohyah, and said before the giants: I too",
+     "box": [
+      0.3,
+      0.28,
+      0.79,
+      0.34
+     ]
+    },
+    {
+     "n": 16,
+     "he": "…ה°א שלטן שמיא לארעא נחת",
+     "en": "[…] the Ruler of heaven came down to the earth",
+     "box": [
+      0.25,
+      0.34,
+      0.84,
+      0.4
+     ]
+    },
+    {
+     "n": 17,
+     "he": "…אין לה משמשין אלף אלפין לה",
+     "en": "[… hundr]eds were serving him, a thousand thousands [were] his",
+     "box": [
+      0.25,
+      0.42,
+      0.8,
+      0.48
+     ]
+    },
+    {
+     "n": 18,
+     "he": "…ר°ין פתיחו ודין אמיר ׃ ודין",
+     "en": "[… book]s were opened, and judgment was pronounced. And the judgment",
+     "box": [
+      0.27,
+      0.485,
+      0.79,
+      0.545
+     ],
+     "uncertain": "dark, stained area; several letters only probable"
+    },
+    {
+     "n": 19,
+     "he": "…ע°ל כל חיא ו°בסרא ועל",
+     "en": "[…] over all the living and the flesh, and over",
+     "box": [
+      0.28,
+      0.56,
+      0.76,
+      0.62
+     ]
+    },
+    {
+     "n": 20,
+     "he": "…ד°חלו כל גבריא",
+     "en": "[…] all the giants were afraid",
+     "box": [
+      0.3,
+      0.635,
+      0.69,
+      0.695
+     ]
+    },
+    {
+     "n": 21,
+     "he": "…ג°בריא ושלחוהי על חנוך",
+     "en": "[…] the giants, and they sent him to Enoch",
+     "box": [
+      0.27,
+      0.695,
+      0.74,
+      0.755
+     ]
+    },
+    {
+     "n": 22,
+     "he": "…א°תרא° דמיתא לכה די",
+     "en": "[…] the place … to you, for",
+     "box": [
+      0.27,
+      0.75,
+      0.74,
+      0.805
+     ],
+     "uncertain": "a dark hole interrupts the right of this line"
+    },
+    {
+     "n": 23,
+     "he": "…ר° חלמיא ודי כלא מנח",
+     "en": "[… the interpreta]tion of the dreams, and that all …",
+     "box": [
+      0.25,
+      0.8,
+      0.66,
+      0.86
+     ]
+    },
+    {
+     "n": 24,
+     "he": "…°…",
+     "en": "[…]",
+     "box": [
+      0.35,
+      0.855,
+      0.56,
+      0.9
+     ],
+     "uncertain": "a single trace"
+    }
+   ]
+  },
+  {
+   "label": "4Q530 fragment 7, column 2, lines 3–11 (Mahaway flies to Enoch; read from B-363379, rechecked on the 1957 plate B-283986)",
+   "image": "B-363379",
+   "lines": [
+    {
+     "n": 3,
+     "he": "ב°עו°ת ארכת גבריא",
+     "en": "the request … of the giants",
+     "box": [
+      0.22,
+      0.27,
+      0.43,
+      0.32
+     ]
+    },
+    {
+     "n": 4,
+     "he": "כעלעולין ופרח בידוהי {כעל} כנש°…",
+     "en": "like whirlwinds, and he flew with his hands like an ea[gle …]",
+     "box": [
+      0.085,
+      0.345,
+      0.42,
+      0.395
+     ],
+     "uncertain": "On PAM M42.496 (B-283986, 1957 infrared negative of plate 437) the three letters between בידוהי and כנש are darker and blotted, unlike the rest of the line, which fits the dataset's report that the scribe erased them; we print them as erased"
+    },
+    {
+     "n": 5,
+     "he": "ח°ל°ד וחלף לשהוין מדברא רבא°…",
+     "en": "[…] dry land, and passed over Shahwin, the great desert […]",
+     "box": [
+      0.055,
+      0.42,
+      0.415,
+      0.47
+     ]
+    },
+    {
+     "n": 6,
+     "he": "ו°ח°זה… חנוך וזעקה ואמר לה מהוי° °°…",
+     "en": "and [he] saw […] Enoch, and he called out to him and said to him: Mahaway, […]",
+     "box": [
+      0.06,
+      0.49,
+      0.415,
+      0.54
+     ],
+     "uncertain": "On PAM M42.496 (B-283986, 1957 infrared negative of plate 437) the first word shows ו, ח (worn), ז and ה; a short gap follows before חנוך"
+    },
+    {
+     "n": 7,
+     "he": "לתנא ולכה תנינות למהו°° פש°…",
+     "en": "here, and to you a second time, to Mahaway, the inter[pretation …]",
+     "box": [
+      0.16,
+      0.55,
+      0.415,
+      0.6
+     ],
+     "uncertain": "the end of the name is unclear to us; the dataset reads a yod erased and a kaf written above the line"
+    },
+    {
+     "n": 8,
+     "he": "…°ל°°° וכל נפילי ארעא הן הובל°…",
+     "en": "[…] and all the nephilim of the earth. If […] has been carried […]",
+     "box": [
+      0.105,
+      0.645,
+      0.415,
+      0.7
+     ]
+    },
+    {
+     "n": 9,
+     "he": "מ°ן י°ם° […]°תהון ׃ ויתוס°…",
+     "en": "from the se[a(?) …] their […]; and there will be added […]",
+     "box": [
+      0.19,
+      0.715,
+      0.33,
+      0.765
+     ],
+     "uncertain": "The small detached piece at the right holds מן and a word beginning ים; it is clearer on PAM M42.496 (B-283986, 1957 infrared negative of plate 437) than on the modern image"
+    },
+    {
+     "n": 10,
+     "he": "…נ°דע מנך פשרה°…",
+     "en": "[…] we may know from you its interpretation […]",
+     "box": [
+      0.19,
+      0.795,
+      0.33,
+      0.845
+     ]
+    },
+    {
+     "n": 11,
+     "he": "…°נין די מן שמין °…",
+     "en": "[…] … who from heaven […]",
+     "box": [
+      0.165,
+      0.865,
+      0.28,
+      0.915
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "line": "4Q530 2 ii 5",
+   "ours": "…°הון א°שתעי° בכנשת ח…",
+   "dataset": "ואתו על…ח°למ°י°הון אשת°ע°י°^ו°^ בכנשת ח…",
+   "decision": "Ours: ואתו על and the start of חלמיהון are not legible to us on this photograph; the superscript ו is not seen. Needs checking."
+  },
+  {
+   "line": "4Q530 2 ii 6",
+   "ours": "…ה°ו°י°ת° חזא בליליא° ד°ן° …",
+   "dataset": "…חלמ°י ה°ו°י°ת° חזא בליליא דן ׃ [הא]",
+   "decision": "Dataset words kept with damage marks; we cannot confirm חלמי. There may be ink after דן (the dataset restores הא) — flagged."
+  },
+  {
+   "line": "4Q530 2 ii 7",
+   "ours": "…ה°ו°א° ג°ננין",
+   "dataset": "…ל°…ה°ו°א° ג°ננין",
+   "decision": "The isolated ל before the gap is not identified by us; omitted."
+  },
+  {
+   "line": "4Q530 2 ii 14 (right part)",
+   "ours": "°°…",
+   "dataset": "ח]ל°מ°[א",
+   "decision": "Only tops of letters; we do not name them."
+  },
+  {
+   "line": "4Q530 2 ii 14 (left part)",
+   "ours": "…לספר פרשא ויפשור לנא",
+   "dataset": "…מא ד°ן° ת°נתן […]ך° לספר פרשא ויפשור לנא",
+   "decision": "We did not find מא דן תנתן …ך on the two photographs read (piece 5 begins with לספר); it may be on a small fragment not examined. Omitted pending checking."
+  },
+  {
+   "line": "4Q530 2 ii 15 (right part)",
+   "ours": "חלמא ׃ בא°… °ה",
+   "dataset": "חלמא ׃ באד°י°ן°[ ע]נ°ה",
+   "decision": "Ours: only בא is clear before the break, and only the final ה of ענה."
+  },
+  {
+   "line": "4Q530 2 ii 15 (left part)",
+   "ours": "…אוהיה ואמר קדם גבריא אף",
+   "dataset": "same",
+   "decision": "First pass misread the opening words (חזיה ומ?כ?ין); on re-reading the traces fit the dataset, adopted."
+  },
+  {
+   "line": "4Q530 2 ii 16 (left part)",
+   "ours": "…ה°א שלטן שמיא לארעא נחת",
+   "dataset": "same",
+   "decision": "First pass read לשון … לא רבא גבה; on a letter-by-letter re-reading the strokes fit שלטן שמיא לארעא נחת, which agrees with the dataset."
+  },
+  {
+   "line": "4Q530 2 ii 17 (left part)",
+   "ours": "…אין לה משמשין אלף אלפין לה",
+   "dataset": "same",
+   "decision": "First pass read לחמס שאין אלן אלבנה; the dataset's division לה משמשין אלף אלפין fits the strokes and is adopted."
+  },
+  {
+   "line": "4Q530 2 ii 21 (left part)",
+   "ours": "…ג°בריא ושלחוהי על חנוך",
+   "dataset": "same",
+   "decision": "First pass read ולאחוהי עד; ושלחוהי על adopted on re-reading."
+  },
+  {
+   "line": "4Q530 2 ii 21 (right part)",
+   "ours": "…ק°ר°ו מהוי ואתה לכ°…",
+   "dataset": "…ק°ר°ו מהוי ואתה לכ°[נ]ש°ת°[…]",
+   "decision": "The letters after לכ were not checked; left as lost."
+  },
+  {
+   "line": "4Q530 7 ii 5",
+   "ours": "ח°ל°ד וחלף לשהוין",
+   "dataset": "חלד וחלף לשהוין",
+   "decision": "On first look the 2nd–3rd letters of לשהוין resembled א and ח (לאחוין); at higher zoom ש and ה are possible and the place-name Shahwin is adopted. A specialist should confirm."
+  },
+  {
+   "line": "4Q530 7 ii 6",
+   "ours": "°°ה…",
+   "dataset": "וח°זה[י]",
+   "decision": "Only the ה is clear to us."
+  },
+  {
+   "line": "4Q530 7 ii 7",
+   "ours": "למהו°°",
+   "dataset": "למהו{י}^ך^",
+   "decision": "We see a correction at the end of the name but cannot make out the erased yod or the kaf above the line."
+  },
+  {
+   "line": "4Q530 7 ii 8",
+   "ours": "…°ל°°° וכל",
+   "dataset": "ל° מ°ליך וכל",
+   "decision": "The first word (מליך) is only traces to us."
+  },
+  {
+   "line": "4Q530 7 ii 9",
+   "ours": "…°תהון ׃ ויתוס°…",
+   "dataset": "מן ימ[…]תהון ׃ ויתוס[…]ל°",
+   "decision": "The small detached piece with מן ימ was not read; omitted."
+  },
+  {
+   "line": "4Q530 2 ii 1 (left part)",
+   "ours": "…ה° אחוי אנון ז{מ}א זי אמר לה (read on B-283986)",
+   "dataset": "[…או]היה אחוי אנון ז{{מ}}א ז?י אמר ל׳ה",
+   "decision": "Newly read from the 1957 plate. Agree with the dataset on the visible words; the dark blot between ז and א fits the erased מ. The name before אחוי is not visible to us."
+  },
+  {
+   "line": "4Q530 2 ii 2 (left part)",
+   "ours": "…שה ׃ וחיבא לט לרוזניא",
+   "dataset": "…על נפש׳ה ׃ ו? חי?ב א לט ל רוזני א",
+   "decision": "Newly read from the 1957 plate. Agree; חיבא is worn and marked damaged."
+  },
+  {
+   "line": "4Q530 2 ii 3 (left part)",
+   "ours": "…עלוהי ׃ באדין חלמו תריהון חלמין",
+   "dataset": "…קב]ל עלו׳הי ׃ ב אדין חלמו תרי׳הון חלמין",
+   "decision": "Newly read from the 1957 plate. Agree."
+  },
+  {
+   "line": "4Q530 2 ii 4 (left part)",
+   "ours": "… ם … ופתחו עיניהון (all damaged)",
+   "dataset": "ו נדת שנת … ו ק[ מו {{ … }} ו פ ]ת##ח##ו עיני׳הו?ן",
+   "decision": "Newly read from the 1957 plate: only traces. We agree that the left group fits ופתחו עיניהון; the cancelled repetition reported in the dataset cannot be checked on this photograph."
+  },
+  {
+   "line": "4Q530 1 i 2-8",
+   "ours": "(not read before)",
+   "dataset": "ε ל ]לוט ו ל צער אנה ד#י י?ד׳י … ]על ל כנשת גברי א",
+   "decision": "Fragment 1 column 1 was located on the 1957 plate B-283986 and read there. We agree with the dataset on all the visible words; our only differences are in certainty (worn letters at the edges marked damaged) and that we do not see a clear section mark after כחדא in line 5. Line 1 (traces only) is not represented."
+  },
+  {
+   "line": "4Q530 7 ii 6",
+   "ours": "°°ה… חנוך וזעקה ואמר לה מהוי° °°…",
+   "dataset": "וח°זה[י] חנוך",
+   "decision": "Revised from PAM M42.496 (B-283986, 1957 infrared negative of plate 437): the first word is legible as וחזה, with the first two letters worn. Agree with the dataset."
+  },
+  {
+   "line": "4Q530 7 ii 9",
+   "ours": "…°תהון ׃ ויתוס°…",
+   "dataset": "מן ימ[…]תהון ׃ ויתוס[…]ל°",
+   "decision": "The small piece is now read on PAM M42.496 (B-283986, 1957 infrared negative of plate 437): מן and a word beginning ים (worn). Agree with the dataset."
+  },
+  {
+   "line": "4Q530 7 ii 5 (recheck)",
+   "ours": "לשהוין",
+   "dataset": "לשהוין",
+   "decision": "Checked on PAM M42.496 (B-283986, 1957 infrared negative of plate 437): the second and third letters still look rather like א and ח, as on the modern image; we keep the place-name Shahwin but a specialist should confirm."
+  }
+ ]
+}

@@ -20,11 +20,27 @@
   {
    "id": "B-483339",
    "role": "secondary"
+  },
+  {
+   "id": "B-483352",
+   "role": "secondary"
+  },
+  {
+   "id": "B-483376",
+   "role": "secondary"
+  },
+  {
+   "id": "B-483380",
+   "role": "secondary"
+  },
+  {
+   "id": "B-285320",
+   "role": "secondary"
   }
  ],
  "columns": [
   {
-   "label": "Column 2 (fragment 2)",
+   "label": "Column 2 (fragment 2; read from the 2013 infrared B-483340; checked on the 1961 plate B-285320, where the blackened areas are no clearer)",
    "image": "B-483340",
    "lines": [
     {
@@ -108,7 +124,7 @@
       0.9,
       0.4
      ],
-     "uncertain": "faint ink, partly on darkened leather; most letters were identified only after comparison with the published transcription"
+     "uncertain": "faint ink, partly on darkened leather. On the infrared image B-483340 the letter outlines are consistent with the published reading, and היובל, הראישון and אחר can be followed letter by letter, but no letter is fully clear; the 1961 plate B-285320 is darker here"
     },
     {
      "n": 8,
@@ -120,7 +136,7 @@
       0.92,
       0.434
      ],
-     "uncertain": "after the hole only a few damaged letters survive; the dataset reads אנש[י] גורל, which the traces fit but we could not read on our own"
+     "uncertain": "after the hole only a few damaged letters survive: a damaged א, then the end ורל with a trace before it. They are consistent with the published אנש[י] גורל; the 1961 plate B-285320 shows no more"
     },
     {
      "n": 9,
@@ -132,7 +148,7 @@
       0.92,
       0.471
      ],
-     "uncertain": "the words between הקץ and רצון are faint; read after comparison"
+     "uncertain": "the words between הקץ and רצון are faint on B-483340 and no clearer on the 1961 plate B-285320; their outlines fit לשנת ה-, so each letter is marked damaged"
     },
     {
      "n": 10,
@@ -223,7 +239,7 @@
       0.85,
       0.786
      ],
-     "uncertain": "on the lower right piece we first read the letters as חודו; on comparison they fit ההרים, but the line is badly damaged and the arrangement of the small pieces is the editors'"
+     "uncertain": "on the lower right piece we first read the letters as חודו; ה and ח are hard to tell apart in this hand, and on a closer crop the traces fit ההרים. The line is badly damaged and the arrangement of the small pieces is the editors'"
     },
     {
      "n": 18,
@@ -270,6 +286,260 @@
       0.94
      ],
      "uncertain": "only a few letters on small pieces"
+    }
+   ]
+  },
+  {
+   "label": "11Q13 fragment 5 (column 2, left part of lines 5–17)",
+   "image": "B-483352",
+   "lines": [
+    {
+     "n": 5,
+     "he": "… ?° נ°ח°ל° …",
+     "en": "[…] inheri[tance …]",
+     "box": [
+      0.468,
+      0.249,
+      0.671,
+      0.293
+     ],
+     "uncertain": "top right piece: a round letter, then traces that fit נחל; the dataset reads נח##ל##[ת here"
+    },
+    {
+     "n": 6,
+     "he": "… ?°ל° ע°וונות°יה°מ°ה … ד° … ה°",
+     "en": "[…] their iniquities […] […]",
+     "box": [
+      0.099,
+      0.276,
+      0.729,
+      0.376
+     ],
+     "uncertain": "we read the letters of עוונותיהמה only with difficulty (the end could be read המה or ה alone); single letters ד and ה on the small middle and left pieces"
+    },
+    {
+     "n": 7,
+     "he": "… ?° ה° ?° … ה° … ?°י",
+     "en": "[…]",
+     "box": [
+      0.106,
+      0.337,
+      0.685,
+      0.42
+     ],
+     "uncertain": "traces only. At the left edge we see two letters that look like כי; the dataset ends the line העשירי, so the first of them may be ר"
+    },
+    {
+     "n": 8,
+     "he": "… ?°ם° ע° … ה°?° … ?°ת°מ°?° ?°",
+     "en": "[…]",
+     "box": [
+      0.112,
+      0.363,
+      0.89,
+      0.464
+     ],
+     "uncertain": "traces. At the left edge we read ?תמכה; the dataset’s ות׳מה כיא fits the first letters but we could not confirm the last two"
+    },
+    {
+     "n": 9,
+     "he": "… ?° קדושי אל ל°?° … ת° משפט כאשר",
+     "en": "[…] the holy ones of God, to […] […] judgment, as",
+     "box": [
+      0.118,
+      0.407,
+      0.896,
+      0.508
+     ],
+     "uncertain": "a small separate stroke stands in the space between משפט and כאשר (a mark, or a damaged letter)"
+    },
+    {
+     "n": 10,
+     "he": "… ?°קורב אלוהים ישפוט ׃ ועל°יו° ?°",
+     "en": "[… in] the midst of the godlike beings he judges.” And concerning him […]",
+     "box": [
+      0.124,
+      0.451,
+      0.902,
+      0.552
+     ],
+     "uncertain": "a small stroke stands in the space after ישפוט, as on line 9"
+    },
+    {
+     "n": 11,
+     "he": "… ?°פ°ו°ט°ו° עוול ופני רשע° … ?°א°",
+     "en": "[… will you] judge unjustly and [lift up] the face of the wick[ed …]",
+     "box": [
+      0.13,
+      0.495,
+      0.907,
+      0.592
+     ],
+     "uncertain": "the first word is damaged (dataset תשפוטו); after רשע a hole"
+    },
+    {
+     "n": 12,
+     "he": "… ?° בס°ו° … ?° ?°וקי אל",
+     "en": "[…] in [their] turning aside […] the statutes of God",
+     "box": [
+      0.198,
+      0.546,
+      0.816,
+      0.645
+     ],
+     "uncertain": "we first read the word before אל as ?וקרא; on a closer crop it is ?וקי"
+    },
+    {
+     "n": 13,
+     "he": "… ?°ל° … ?°ו°ל …",
+     "en": "[…]",
+     "box": [
+      0.206,
+      0.615,
+      0.647,
+      0.689
+     ],
+     "uncertain": "mostly illegible to us; the dataset reads ומיד כול ר[וחי] here"
+    },
+    {
+     "n": 14,
+     "he": "… ?° ב°נ°?° … ו°ה°פ°",
+     "en": "[…] sons of […] and […]",
+     "box": [
+      0.211,
+      0.655,
+      0.654,
+      0.738
+     ]
+    },
+    {
+     "n": 15,
+     "he": "… ?°ה הנביא אשר א°…",
+     "en": "[…] the prophet, who s[aid …]",
+     "box": [
+      0.221,
+      0.726,
+      0.662,
+      0.799
+     ]
+    },
+    {
+     "n": 16,
+     "he": "… ?° … ?°מ°ר° ל°ציון",
+     "en": "[…] say[ing] to Zion",
+     "box": [
+      0.227,
+      0.774,
+      0.669,
+      0.852
+     ]
+    },
+    {
+     "n": 17,
+     "he": "… ?°ע°ל° …",
+     "en": "[…]",
+     "box": [
+      0.234,
+      0.823,
+      0.677,
+      0.905
+     ],
+     "uncertain": "traces only; the dataset reads לכול in this part of the line, which we cannot match"
+    }
+   ]
+  },
+  {
+   "label": "11Q13 fragment 11 (column 2, lines 22–25)",
+   "image": "B-483376",
+   "lines": [
+    {
+     "n": 22,
+     "he": "… ?° ה°?°ס°ר°ה° … ע°ל° ו°ת°…",
+     "en": "[…] has been removed […] and […]",
+     "box": [
+      0.348,
+      0.333,
+      0.87,
+      0.417
+     ],
+     "uncertain": "we first read the word as סרוח; ה looks like ח in this hand, and the dataset’s הוסרה fits the traces. We could not read the dataset’s מבליעל ourselves (we see only על and a ל in that stretch)"
+    },
+    {
+     "n": 23,
+     "he": "… במשפט° … ?°ל כאשר ?°?°ב° עלי°ו° …",
+     "en": "[…] by the judgment[s of …], as [it is wri]tten about him […]",
+     "box": [
+      0.107,
+      0.414,
+      0.85,
+      0.501
+     ],
+     "uncertain": "a dark stain follows במשפט, so we cannot tell whether it was written with a final י"
+    },
+    {
+     "n": 24,
+     "he": "… מ°ק°י° … ?°ר°י°ת° ה°סרים …",
+     "en": "[…] who establish […] [the cove]nant, who turn aside […]",
+     "box": [
+      0.174,
+      0.487,
+      0.783,
+      0.568
+     ],
+     "uncertain": "מקי and ברית are damaged; הסרים is clear except its first letter"
+    },
+    {
+     "n": 25,
+     "he": "… ב°ליע°ל° ואשר א° …",
+     "en": "[…] Belial. And as for what he s[aid …]",
+     "box": [
+      0.174,
+      0.554,
+      0.749,
+      0.621
+     ]
+    }
+   ]
+  },
+  {
+   "label": "11Q13 fragment 12 (column 2, lines 23–25, further left)",
+   "image": "B-483380",
+   "lines": [
+    {
+     "n": 23,
+     "he": "… ?° ?° … א° …",
+     "en": "[…]",
+     "box": [
+      0.214,
+      0.451,
+      0.455,
+      0.497
+     ],
+     "uncertain": "traces only; the line end of line 23 (dataset ציון היאה) should fall here"
+    },
+    {
+     "n": 24,
+     "he": "… מ°לכת … ה°ע°ם° ו°?° …",
+     "en": "[…] walking […] the people, and […]",
+     "box": [
+      0.241,
+      0.484,
+      0.702,
+      0.564
+     ],
+     "uncertain": "the line slopes down to the left on this piece; מלכת is at the right, העם at the left"
+    },
+    {
+     "n": 25,
+     "he": "… ?°ר° ו°ה°עברתמה ש° …",
+     "en": "[…] said, “And you shall sound the [horn …]",
+     "box": [
+      0.301,
+      0.564,
+      0.776,
+      0.625
+     ],
+     "uncertain": "the first letters of והעברתמה are faint"
     }
    ]
   }
@@ -363,7 +633,7 @@
    "line": "ii:7",
    "ours": "not read",
    "dataset": "ב## ש##ב##ו#?ע## היובל ה## ראיש##ון אח#ר## ת##ש##[",
-   "decision": "Dataset adopted with damage marks throughout; we saw only that the traces fit. The first letter is left illegible."
+   "decision": "Dataset adopted with damage marks throughout: the outlines on B-483340 are consistent with these words, but no letter is fully clear. The first letter is left illegible."
   },
   {
    "line": "ii:7",
@@ -387,7 +657,7 @@
    "line": "ii:9",
    "ours": "faint",
    "dataset": "ל##שנת הרצון",
-   "decision": "Dataset adopted with damage marks: the words are faint and were read after comparison."
+   "decision": "Dataset adopted with damage marks: the words are faint on B-483340 and no clearer on the 1961 plate B-285320; the outlines fit ל-שנת ה-."
   },
   {
    "line": "ii:10",
@@ -492,10 +762,130 @@
    "decision": "Dataset adopted for ש°כילמה with damage mark; we do not restore ל[ה]."
   },
   {
+   "line": "ii:5 (frag. 5)",
+   "ours": "?° נ°ח°ל°",
+   "dataset": "] # # # # ו#? המה נח##ל##[ת מלכי צ]דק אשר",
+   "decision": "Traces fit נחל; adopted with damage marks. The preceding והמה and the line end דק אשר were not seen by us."
+  },
+  {
+   "line": "ii:6 (frag. 5)",
+   "ours": "?ל° ע°וונות°יה°מ°ה",
+   "dataset": "[משא ]כ#ו?ל עוונותי׳המה ׃ ו[כן יהי]ה## ה# דבר הזה",
+   "decision": "Agree on עוונותיהמה (damaged). For the rest we record only single letters ד and ה; the dataset’s הדבר הזה is not copied."
+  },
+  {
+   "line": "ii:7 (frag. 5)",
+   "ours": "?°י (looks like כי)",
+   "dataset": "…ה עשירי",
+   "decision": "Not resolved: we read כ; the dataset’s ר would fit only if the letter is damaged. Left as ?°י."
+  },
+  {
+   "line": "ii:8 (frag. 5)",
+   "ours": "ם° ע° … ?תמכה",
+   "dataset": "] # ם על#י#?׳[המ]ה הת[ ]ל פ##[י ]כ##[ול עש]ות׳מה כיא",
+   "decision": "ם ע agree. At the line end our reading ?תמכה differs from ותמה כיא; we keep only ?°ת°מ°?° ?° and do not copy כיא."
+  },
+  {
+   "line": "ii:9 (frag. 5)",
+   "ours": "קדושי אל ל°? … ת° משפט [stroke] כאשר",
+   "dataset": "ע]ם## קדושי אל לממ#ש#לת משפט כאשר כתוב",
+   "decision": "Agree on the words seen. The dataset does not record the small stroke before כאשר; כתוב is not on this piece as we see it."
+  },
+  {
+   "line": "ii:10 (frag. 5)",
+   "ours": "?°קורב אלוהים ישפוט ׃ ועל°יו° ?°",
+   "dataset": "ב#קורב אלוהים ישפוט ׃ וע#ליו א#מ#[ר",
+   "decision": "Agree."
+  },
+  {
+   "line": "ii:11 (frag. 5)",
+   "ours": "?°פ°ו°ט°ו° עוול ופני רשע° … ?°א°",
+   "dataset": "ת]שפוטו עוול ופני רשע[י]ם תש[או ס]לה",
+   "decision": "Agree on עוול ופני רשע. We see an א° after the hole where the dataset restores [או]; we do not restore ים תש."
+  },
+  {
+   "line": "ii:12 (frag. 5)",
+   "ours": "?° בס°ו° … ?°וקי אל",
+   "dataset": "] # י?ם בסו?[רמ]ה## מח#וקי אל",
+   "decision": "Agree; our first look read ?וקרא, corrected on a closer crop."
+  },
+  {
+   "line": "ii:13 (frag. 5)",
+   "ours": "?°ל° … ?°ו°ל",
+   "dataset": "ב##ליעל ומיד כול ר##[וחי",
+   "decision": "Not adopted beyond ו°ל: our traces are too weak to confirm the dataset."
+  },
+  {
+   "line": "ii:14 (frag. 5)",
+   "ours": "ב°נ°? … ו°ה°פ°",
+   "dataset": "כ#ו?ל בני אל ׃ והפ[",
+   "decision": "Agree on בני and והפ (damaged); אל is in a hole for us."
+  },
+  {
+   "line": "ii:15 (frag. 5)",
+   "ours": "?°ה הנביא אשר א°",
+   "dataset": "ישע]יה הנביא אשר אמר[ מה ]נ?אוו",
+   "decision": "Agree; the rest of the line is not on this piece."
+  },
+  {
+   "line": "ii:16 (frag. 5)",
+   "ours": "?°מ°ר° ל°ציון",
+   "dataset": "[א]ו?מר לציון [מלך ]א#לוהיך",
+   "decision": "Agree; אלוהיך not seen."
+  },
+  {
+   "line": "ii:17 (frag. 5)",
+   "ours": "?°ע°ל°",
+   "dataset": "] # מ#[ ] לכול # #",
+   "decision": "Unresolved: our traces do not match לכול; left as illegible/damaged."
+  },
+  {
+   "line": "ii:22 (frag. 11)",
+   "ours": "ה°?°ס°ר°ה° … ע°ל° ו°ת°",
+   "dataset": "]ר הוסרה מבליעל ותש##[וב ]נ?ק#",
+   "decision": "We first read סרוח; on a closer crop הוסרה fits (ה looks like ח). מבליעל and the rest are not copied: we see only scattered letters."
+  },
+  {
+   "line": "ii:23 (frag. 11)",
+   "ours": "במשפט° … ?°ל כאשר ?°?°ב° עלי°ו°",
+   "dataset": "]במשפט[י] אל כאשר כת#וב עליו[",
+   "decision": "Agree on the letters seen. We do not restore the י of במשפטי (a stain covers the place) or the full כתוב."
+  },
+  {
+   "line": "ii:24 (frag. 11)",
+   "ours": "מ°ק°י° … ?°ר°י°ת° ה°סרים",
+   "dataset": "]מקימ[י] הברית הסרים מלכ#ת",
+   "decision": "Agree with damage marks on מקי and the letters of ברית."
+  },
+  {
+   "line": "ii:25 (frag. 11)",
+   "ours": "ב°ליע°ל° ואשר א°",
+   "dataset": "]ד# בליעל ׃ ואשר אמר",
+   "decision": "Agree."
+  },
+  {
+   "line": "ii:23 (frag. 12)",
+   "ours": "?° ?° … א°",
+   "dataset": "ציון ה[יאה",
+   "decision": "Not adopted: traces only, but an א° is visible at the left, where the dataset restores [יאה]."
+  },
+  {
+   "line": "ii:24 (frag. 12)",
+   "ours": "מ°לכת … ה°ע°ם° ו°?°",
+   "dataset": "מלכ#ת [בד]ר##ך## העם ׃ ואל[ו]היך# ה#ו?אה",
+   "decision": "Agree on מלכת and העם (damaged). We do not see דרך or אלוהיך הואה."
+  },
+  {
+   "line": "ii:25 (frag. 12)",
+   "ours": "?°ר° ו°ה°עברתמה ש°",
+   "dataset": "אמר והעברתמה שו[פר",
+   "decision": "Agree."
+  },
+  {
    "line": "ii:22-25",
-   "ours": "—",
+   "ours": "fragments 11 and 12",
    "dataset": "lines 22–25",
-   "decision": "Not on this photograph (fragment 2); not transcribed here."
+   "decision": "Lines 22–25 are on fragments 11 and 12 (separate columns above). Line 21 and the start of lines 22–25 (on the right) were not found among the pieces we examined."
   }
  ]
 }

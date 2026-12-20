@@ -1,0 +1,1464 @@
+{
+ "slug": "halakhic-letter",
+ "manuscript": "4Q394–4Q399",
+ "license": "CC BY 4.0",
+ "status": "AI reading from photographs, checked against the published transcription for disagreements; not yet reviewed by a specialist",
+ "notation": {
+  "°": "damaged but probable letter",
+  "?": "illegible letter",
+  "…": "lost text",
+  "(^ ^)": "written above the line",
+  "{ }": "letters erased by the scribe",
+  "••••": "the divine name written as four dots",
+  "׃": "scribe's space / break"
+ },
+ "images": [
+  {
+   "id": "B-281221",
+   "role": "primary"
+  },
+  {
+   "id": "B-284805",
+   "role": "secondary"
+  },
+  {
+   "id": "B-370807",
+   "role": "primary"
+  },
+  {
+   "id": "B-370831",
+   "role": "primary"
+  },
+  {
+   "id": "B-370829",
+   "role": "secondary"
+  },
+  {
+   "id": "B-364959",
+   "role": "secondary"
+  },
+  {
+   "id": "B-370925",
+   "role": "secondary"
+  },
+  {
+   "id": "B-284518",
+   "role": "secondary"
+  }
+ ],
+ "columns": [
+  {
+   "label": "4Q398 fragments 14–17, column 1, left ends of lines 5 and 7 only (our edition: chapter '4Q398, fragments 14–17, column 1')",
+   "image": "B-281221",
+   "lines": [
+    {
+     "n": 5,
+     "he": "[…]°°[…] ׃ °תוב וה°א כ°°",
+     "en": "[…] And it is written, and it is that […]",
+     "box": [
+      0.515,
+      0.665,
+      0.69,
+      0.7
+     ],
+     "uncertain": "Only the line-end survives on the detached pieces; I first read °תיב (ו taken for י). Lines 1–4, 6 and 8 of this column show only scattered letters on the 1950s photograph that I could not read; they are left out rather than copied."
+    },
+    {
+     "n": 7,
+     "he": "[…]°קללא […]ה °°[…]",
+     "en": "[…] the curse […] […]",
+     "box": [
+      0.515,
+      0.735,
+      0.69,
+      0.77
+     ],
+     "uncertain": "קללא is clear; the rest of the line is worn."
+    }
+   ]
+  },
+  {
+   "label": "4Q398 fragments 14–17, column 2 (our edition: chapter '4Q398, fragments 14–17, column 2')",
+   "image": "B-281221",
+   "lines": [
+    {
+     "n": 1,
+     "he": "[…]°°י עונות ׃ זכור […] דוי(^ד^) שהיא איש חסדים […]°°",
+     "en": "[…] of iniquities. Remember David, who was a man of loving deeds; [and] also",
+     "box": [
+      0.184,
+      0.53,
+      0.537,
+      0.563
+     ],
+     "uncertain": "Top edge of the piece is worn: the first word and the letters before דוי and at the line end are traces only. The ד of דויד is written above the line."
+    },
+    {
+     "n": 2,
+     "he": "ה°°א […]צל מצרות רבות ונסלוח לו ׃ ואף אנחנו כתבנו א°ליך",
+     "en": "he [was de]livered from many troubles and was forgiven. And we also have written to you",
+     "box": [
+      0.184,
+      0.565,
+      0.537,
+      0.598
+     ],
+     "uncertain": "צרות and the words after ונסלוח לו are faint; read with help of the parallel copy 4Q399."
+    },
+    {
+     "n": 3,
+     "he": "°קצת מעשי התורה שחשבנו לטוב לך ולעמך שר°°°°",
+     "en": "some of the works of the Law which we considered good for you and for your people, for we [s]aw",
+     "box": [
+      0.184,
+      0.6,
+      0.537,
+      0.633
+     ],
+     "uncertain": "The first letter could be מ or ב; the last word is worn at the left break."
+    },
+    {
+     "n": 4,
+     "he": "עמך ערמה ומדע תורה ׃ הבן בכל אלה ובקש מלפנו ש°°°°",
+     "en": "in you shrewdness and knowledge of the Law. Consider all these things, and seek from before him that he may set right",
+     "box": [
+      0.184,
+      0.635,
+      0.537,
+      0.668
+     ],
+     "uncertain": "The last word, שיתקן, is traces only. Note the spelling מלפנו (not מלפניו)."
+    },
+    {
+     "n": 5,
+     "he": "את עצתך והרחיק ממך מחשב{ו}ת רעה ועצת ב°ליעל",
+     "en": "your counsel, and remove from you evil thoughts and the counsel of Belial,",
+     "box": [
+      0.184,
+      0.67,
+      0.537,
+      0.703
+     ],
+     "uncertain": "An erased ו inside מחשבת is reported in the published transcription; it is not clear on this old photograph."
+    },
+    {
+     "n": 6,
+     "he": "בשל שתשמח באחרית העת במצאך מקצ°ת ד°ברינו כ°ן ׃",
+     "en": "so that you may rejoice at the end of time, when you find some of our words to be so.",
+     "box": [
+      0.184,
+      0.705,
+      0.537,
+      0.738
+     ]
+    },
+    {
+     "n": 7,
+     "he": "ונחשבה לך לצדקה בעשותך הישר והטוב לפנו לטוב לך",
+     "en": "And it will be reckoned to you as righteousness, when you do what is upright and good before him, for your own good",
+     "box": [
+      0.184,
+      0.74,
+      0.537,
+      0.773
+     ],
+     "uncertain": "לצדקה and the last words (לפנו לטוב לך) are worn but legible."
+    },
+    {
+     "n": 8,
+     "he": "ולישראל ׃",
+     "en": "and for Israel.",
+     "box": [
+      0.49,
+      0.775,
+      0.537,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q399 fragment 1, column 1 (our edition: chapter '4Q399, fragment 1, column 1')",
+   "image": "B-370807",
+   "lines": [
+    {
+     "n": 1,
+     "he": "[…]°צל",
+     "en": "[…] delivered",
+     "box": [
+      0.67,
+      0.57,
+      0.8,
+      0.63
+     ],
+     "uncertain": "The first letter is damaged; a mem before it, if any, is lost at the break."
+    },
+    {
+     "n": 2,
+     "he": "[…]° אנחנו אליך",
+     "en": "[…] we have [writ]ten to you",
+     "box": [
+      0.67,
+      0.63,
+      0.8,
+      0.69
+     ],
+     "uncertain": "Note the word order: here אנחנו follows the verb, which is lost at the break."
+    },
+    {
+     "n": 3,
+     "he": "[…]°לך שראינו",
+     "en": "[…] for you, for we saw",
+     "box": [
+      0.67,
+      0.69,
+      0.8,
+      0.75
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q399 fragment 1, column 2 (our edition: chapter '4Q399, fragment 1, column 2')",
+   "image": "B-370807",
+   "lines": [
+    {
+     "n": 1,
+     "he": "[…]מלפניו",
+     "en": "[…] from before him",
+     "box": [
+      0.28,
+      0.17500000000000002,
+      0.46,
+      0.23
+     ],
+     "uncertain": "The first letter, ם, is joined to the ל; full spelling לפניו here, against לפנו in 4Q398."
+    },
+    {
+     "n": 2,
+     "he": "[…]°°שבת רע",
+     "en": "[…] evil thought",
+     "box": [
+      0.28,
+      0.24500000000000002,
+      0.46,
+      0.30000000000000004
+     ]
+    },
+    {
+     "n": 3,
+     "he": "[…]במצאך מדברינו",
+     "en": "[…] when you find our words",
+     "box": [
+      0.28,
+      0.295,
+      0.46,
+      0.35
+     ]
+    },
+    {
+     "n": 4,
+     "he": "[…]°ותך הישר לפניו",
+     "en": "[…] when you do what is upright before him",
+     "box": [
+      0.28,
+      0.355,
+      0.46,
+      0.41000000000000003
+     ]
+    },
+    {
+     "n": 5,
+     "he": "[…]°שראל ׃",
+     "en": "[…] Israel.",
+     "box": [
+      0.48,
+      0.4,
+      0.54,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q394 fragments 3–7, column 1 (our edition: chapter '4Q394, fragments 3–7, column 1')",
+   "image": "B-370831",
+   "lines": [
+    {
+     "n": 1,
+     "he": "[…]שבת ע°[…] אחר°[…]",
+     "en": "[…] sabbath. U[…] after […]",
+     "box": [
+      0.665,
+      0.026,
+      0.925,
+      0.066
+     ]
+    },
+    {
+     "n": 2,
+     "he": "[…]ף ושלםה השנה ש°[…]",
+     "en": "[…] and the year is complete: th[…]",
+     "box": [
+      0.676,
+      0.057,
+      0.925,
+      0.097
+     ],
+     "uncertain": "Mem of שלםה is written in its final (closed) form, as the scribe often does."
+    },
+    {
+     "n": 3,
+     "he": "°°°",
+     "en": "[…]",
+     "box": [
+      0.865,
+      0.1,
+      0.925,
+      0.141
+     ],
+     "uncertain": "Only faint marks at the right margin; we could not confirm a word here."
+    },
+    {
+     "n": 4,
+     "he": "אלה םקצת ד°רינ[…]",
+     "en": "These are some of our wo[rds …]",
+     "box": [
+      0.736,
+      0.136,
+      0.925,
+      0.176
+     ],
+     "uncertain": "Mem of םקצת in closed (final) form; bet of דברינו damaged."
+    },
+    {
+     "n": 5,
+     "he": "[…]°עשים שא[…]",
+     "en": "[… w]orks that […]",
+     "box": [
+      0.703,
+      0.176,
+      0.925,
+      0.216
+     ]
+    },
+    {
+     "n": 6,
+     "he": "וטהרת °°[…] […]°ח ו°[…]",
+     "en": "and the purity of […] […]",
+     "box": [
+      0.606,
+      0.214,
+      0.925,
+      0.255
+     ],
+     "uncertain": "Last group is on a small detached piece placed to the left; its line alignment is an estimate."
+    },
+    {
+     "n": 7,
+     "he": "ו°גיע[…]° בה א°[…] […]°°ם ום°[…]",
+     "en": "and […] reach […] into it […] […] and […]",
+     "box": [
+      0.606,
+      0.253,
+      0.925,
+      0.293
+     ],
+     "uncertain": "Mem/yod in the holes not visible; the detached piece's letters are uncertain."
+    },
+    {
+     "n": 8,
+     "he": "ם°°°[…] […]°° א°ר°ב[…]",
+     "en": "[…]",
+     "box": [
+      0.606,
+      0.297,
+      0.925,
+      0.337
+     ],
+     "uncertain": "Mostly illegible to us at this resolution."
+    },
+    {
+     "n": 9,
+     "he": "ש°ם °°ש°°[…] […]°ל°ג°[…]",
+     "en": "[…]",
+     "box": [
+      0.606,
+      0.335,
+      0.925,
+      0.376
+     ],
+     "uncertain": "Letter shapes clear but identity uncertain (closed-mem vs samekh)."
+    },
+    {
+     "n": 10,
+     "he": "בשר זבח°הם[…] […]°ע°[…]",
+     "en": "the flesh of their sacrifices […] […]",
+     "box": [
+      0.606,
+      0.382,
+      0.925,
+      0.422
+     ],
+     "uncertain": "First letter of זבחיהם looks like waw; zayin is possible and fits."
+    },
+    {
+     "n": 11,
+     "he": "במרק זבח° ועל °°[…] °°°°°[…]",
+     "en": "in the broth of their sacrifice. And concerning […]",
+     "box": [
+      0.638,
+      0.421,
+      0.925,
+      0.461
+     ],
+     "uncertain": "Zayin of זבח looks like waw."
+    },
+    {
+     "n": 12,
+     "he": "°°[…]°ו °°°°[…]°°°ת[…]",
+     "en": "[…]",
+     "box": [
+      0.638,
+      0.457,
+      0.925,
+      0.497
+     ],
+     "uncertain": "Illegible to us."
+    },
+    {
+     "n": 13,
+     "he": "°ש[…]°במעשה° °°°°° נ°°ם מלפנים[…]",
+     "en": "[…]",
+     "box": [
+      0.465,
+      0.499,
+      0.925,
+      0.54
+     ],
+     "uncertain": "Weak reading; the dataset reads different words here (see differences)."
+    },
+    {
+     "n": 14,
+     "he": "שהם[…]°ה°[…]°ח °°°ם והבשר °°°[…]",
+     "en": "that […] […] and the flesh […]",
+     "box": [
+      0.465,
+      0.539,
+      0.925,
+      0.579
+     ]
+    },
+    {
+     "n": 15,
+     "he": "חטא°[…]° °פלוא° °°° בדבר ה°° בשל ש°וא",
+     "en": "[…] in this matter, so that […]",
+     "box": [
+      0.476,
+      0.58,
+      0.925,
+      0.62
+     ],
+     "uncertain": "Opening word unclear (we saw חטא°); lamed of the last word not visible."
+    },
+    {
+     "n": 16,
+     "he": "מסיא[…]°ם את העם עוון ואף על טה°°[…]פרת החטאת",
+     "en": "[causing] the people [to bear] iniquity. And also concerning the puri[ty …] of the heifer of the sin offering:",
+     "box": [
+      0.368,
+      0.624,
+      0.925,
+      0.664
+     ],
+     "uncertain": "Final letter of ואף: descender not certain."
+    },
+    {
+     "n": 17,
+     "he": "השו°[…] אותה ו°°°°°° °°°°° ו°°°°°°[…]אותה ו°°°°°°",
+     "en": "the one who sl[aughters …] it, and […] and […] it, and […]",
+     "box": [
+      0.368,
+      0.66,
+      0.925,
+      0.7
+     ],
+     "uncertain": "Middle and end of the line very faint to us."
+    },
+    {
+     "n": 18,
+     "he": "הח°°ת ל°° ל°ה להער°°[…] °°[…] השמש °° ל°°°°° °°°°°°",
+     "en": "the sin offering […] for all these, to wait […] the sun, to […]",
+     "box": [
+      0.368,
+      0.704,
+      0.925,
+      0.744
+     ]
+    },
+    {
+     "n": 19,
+     "he": "בשל שא°ה°ה הטהר מזה על[…] הטמ°ה °° °ב°°",
+     "en": "so that the clean one may sprinkle on the unclean. […]",
+     "box": [
+      0.368,
+      0.743,
+      0.925,
+      0.783
+     ],
+     "uncertain": "Waw/yod in שא°ה°ה hard to tell apart."
+    }
+   ]
+  },
+  {
+   "label": "4Q394 fragments 3–7, column 2, lines 13–19 (our edition: chapter '4Q394, fragments 3–7, column 2')",
+   "image": "B-370831",
+   "lines": [
+    {
+     "n": 13,
+     "he": "[…]°ב[…]° ראו°° °°°[…]",
+     "en": "[…] ought […]",
+     "box": [
+      0.043,
+      0.549,
+      0.277,
+      0.589
+     ]
+    },
+    {
+     "n": 14,
+     "he": "םשיאים את העם עוון[…]",
+     "en": "causing the people to bear iniquity […]",
+     "box": [
+      0.043,
+      0.581,
+      0.277,
+      0.622
+     ],
+     "uncertain": "Initial mem written in closed (final) form."
+    },
+    {
+     "n": 15,
+     "he": "[…]°חו°° ל°°°[…]",
+     "en": "[…] outside […]",
+     "box": [
+      0.043,
+      0.622,
+      0.277,
+      0.662
+     ],
+     "uncertain": "Very weak."
+    },
+    {
+     "n": 16,
+     "he": "ו°°°°° °ושב° °המק°ש[…]",
+     "en": "and […] consider that the sanctuary […]",
+     "box": [
+      0.043,
+      0.656,
+      0.277,
+      0.696
+     ],
+     "uncertain": "Partly read with the help of letter shapes only; see differences."
+    },
+    {
+     "n": 17,
+     "he": "מחנה הוא °°°[…]",
+     "en": "[…] the camp is […]",
+     "box": [
+      0.043,
+      0.689,
+      0.277,
+      0.729
+     ],
+     "uncertain": "הוא/היא: the second letter could be waw or yod."
+    },
+    {
+     "n": 18,
+     "he": "ש°[…]°ם הוא °°°°[…]",
+     "en": "[…]",
+     "box": [
+      0.043,
+      0.725,
+      0.277,
+      0.765
+     ],
+     "uncertain": "Weak."
+    },
+    {
+     "n": 19,
+     "he": "[…]°ו°°ו[…]",
+     "en": "[…]",
+     "box": [
+      0.043,
+      0.762,
+      0.277,
+      0.802
+     ],
+     "uncertain": "Weak."
+    }
+   ]
+  },
+  {
+   "label": "4Q396 fragments 1–2, column 2 (our edition: chapter '4Q396, fragments 1–2, column 2'; re-read from the 1960 plate B-284518, first read from B-364959)",
+   "image": "B-284518",
+   "lines": [
+    {
+     "n": 1,
+     "he": "ולהיות יראים מה°מ°°°[…]",
+     "en": "and to be fearful of […]",
+     "box": [
+      0.541,
+      0.099,
+      0.702,
+      0.125
+     ],
+     "uncertain": "On PAM M43.490 (B-284518, 1960 infrared negative) ולהיות and יראים are clear; the following word begins מה and its remaining letters are faint at the break."
+    },
+    {
+     "n": 2,
+     "he": "רואים להזהר מכל תעו°[…]",
+     "en": "see, to beware of all mix[ing …]",
+     "box": [
+      0.541,
+      0.129,
+      0.702,
+      0.155
+     ],
+     "uncertain": "Clear on PAM M43.490 (B-284518, 1960 infrared negative): רואים, להזהר and מכל; the last word breaks off after תעו."
+    },
+    {
+     "n": 3,
+     "he": "[…]°°°°° […] °°על החר[…]",
+     "en": "[…] […] concerning the dea[f …].",
+     "box": [
+      0.541,
+      0.155,
+      0.702,
+      0.181
+     ],
+     "uncertain": "On PAM M43.490 (B-284518, 1960 infrared negative) the opening word at the right margin is faint (it fits ראוים) and a hole follows; על החר is clear."
+    },
+    {
+     "n": 4,
+     "he": "ו°מ°ש°°° […] וטהרה ולא ש°°° °°ל",
+     "en": "[…] and purity, and they have not h[eard …] [Isra]el.",
+     "box": [
+      0.541,
+      0.182,
+      0.702,
+      0.208
+     ],
+     "uncertain": "On PAM M43.490 (B-284518, 1960 infrared negative) the right end of the line shows faint letters that fit ומשפט before a hole; וטהרה ולא are clear and a ש follows."
+    },
+    {
+     "n": 5,
+     "he": "°ש שלוא ראה ולוא שמע לוא °°°",
+     "en": "[for one] who has not seen and has not heard does not […]",
+     "box": [
+      0.541,
+      0.206,
+      0.702,
+      0.232
+     ],
+     "uncertain": "On PAM M43.490 (B-284518, 1960 infrared negative) the line is clear from שלוא to the second לוא, which stands on a small piece at the left."
+    },
+    {
+     "n": 6,
+     "he": "ב°אים לטהרת המקדש ו°א°פ°[…]",
+     "en": "[and they] come to the purity of the sanctuary. And as for […]",
+     "box": [
+      0.541,
+      0.229,
+      0.702,
+      0.255
+     ],
+     "uncertain": "On PAM M43.490 (B-284518, 1960 infrared negative) לטהרת המקדש is clear; the first letter of באים and the following ואפ are worn."
+    },
+    {
+     "n": 7,
+     "he": "אומרים שהם שאין בהם […]",
+     "en": "[we] say that they are such that there is no […] in them.",
+     "box": [
+      0.541,
+      0.259,
+      0.702,
+      0.285
+     ],
+     "uncertain": "Clear on PAM M43.490 (B-284518, 1960 infrared negative): אומרים שהם שאין בהם. The letter we earlier put after בהם is on a small flap that belongs to line 8 (see there)."
+    },
+    {
+     "n": 8,
+     "he": "אינם מבדילות בין הטמא לט°[…]",
+     "en": "do not separate between the impure and the [pure …]",
+     "box": [
+      0.541,
+      0.288,
+      0.702,
+      0.314
+     ],
+     "uncertain": "On PAM M43.490 (B-284518, 1960 infrared negative) the whole line is legible: אינם מבדילות בין הטמא; the ל and a ט of the next word are on a small raised flap at the left edge."
+    },
+    {
+     "n": 9,
+     "he": "[…]°מקבל מהמה כהם […]",
+     "en": "[…] the one receiving from them is like them […]",
+     "box": [
+      0.541,
+      0.309,
+      0.702,
+      0.335
+     ],
+     "uncertain": "On PAM M43.490 (B-284518, 1960 infrared negative) מקבל מהמה כהם is legible; the first letter (ה in the dataset) is worn."
+    },
+    {
+     "n": 10,
+     "he": "כ°ל°ב°ים שהם אוכ°[…]",
+     "en": "dogs, which ea[t …]",
+     "box": [
+      0.541,
+      0.33,
+      0.702,
+      0.356
+     ],
+     "uncertain": "On PAM M43.490 (B-284518, 1960 infrared negative) שהם and אוכ are clear; the first word is worn but its shapes fit כלבים."
+    },
+    {
+     "n": 11,
+     "he": "[…]°ם כי ירו[…]",
+     "en": "[…] for Jeru[salem …].",
+     "box": [
+      0.541,
+      0.351,
+      0.702,
+      0.377
+     ],
+     "uncertain": "On PAM M43.490 (B-284518, 1960 infrared negative), הם כי ירו is legible at the broken bottom edge, the first letter worn."
+    }
+   ]
+  },
+  {
+   "label": "4Q396 fragments 1–2, column 3 (our edition: chapter '4Q396, fragments 1–2, column 3')",
+   "image": "B-370925",
+   "lines": [
+    {
+     "n": 1,
+     "he": "[…]°שלים ה°א ראש",
+     "en": "[… Jeru]salem is the head",
+     "box": [
+      0.56,
+      0.136,
+      0.99,
+      0.195
+     ],
+     "uncertain": "The middle letter of ה°א (ו or י) cannot be decided at this resolution."
+    },
+    {
+     "n": 2,
+     "he": "[…]°°°° °°° ע°°[…]°מאכל הנטע",
+     "en": "[…] […] […] food, planted",
+     "box": [
+      0.56,
+      0.206,
+      0.99,
+      0.265
+     ],
+     "uncertain": "Right half of the line only scattered traces."
+    },
+    {
+     "n": 3,
+     "he": "[…]°ית הוא לכוהנים ומעשר הבקר",
+     "en": "[… firstfru]its; it is for the priests; and the tithe of the cattle",
+     "box": [
+      0.56,
+      0.275,
+      0.99,
+      0.334
+     ]
+    },
+    {
+     "n": 4,
+     "he": "[…]הוא ואפ על הצרועים °°נ°",
+     "en": "[…] it is. And also concerning the lepers, w[e …]",
+     "box": [
+      0.56,
+      0.345,
+      0.99,
+      0.404
+     ],
+     "uncertain": "The last word is partly lost; a letter may be written above it."
+    },
+    {
+     "n": 5,
+     "he": "[…]°בואו {ל°ט} עם טהרת הקודש כי בדד",
+     "en": "[…] come […] with the purity of holiness, for alone",
+     "box": [
+      0.56,
+      0.415,
+      0.99,
+      0.474
+     ],
+     "uncertain": "The scribe wrote two letters and cancelled them with dots before עם."
+    },
+    {
+     "n": 6,
+     "he": "[…]°°° °ט°ב ש{ב}(^מ^)עת °יגלח °°°° °שב °°°°",
+     "en": "[…] […] from the time he shaves […] [he shall dw]ell […]",
+     "box": [
+      0.56,
+      0.484,
+      0.99,
+      0.544
+     ],
+     "uncertain": "Line is badly worn; the traces fit ש{ב}(^מ^)עת, with a ב cancelled and מ written above the line."
+    },
+    {
+     "n": 7,
+     "he": "[…]°י ועתה בהיות טמאתם °°°°",
+     "en": "[…]. And now, while their impurity is […]",
+     "box": [
+      0.56,
+      0.554,
+      0.99,
+      0.613
+     ],
+     "uncertain": "Last word illegible to me."
+    },
+    {
+     "n": 8,
+     "he": "[…]°°ר° °קודש לב°ת° ואתם יודעים",
+     "en": "[…] the holy thing to the house. And you know",
+     "box": [
+      0.56,
+      0.624,
+      0.99,
+      0.683
+     ],
+     "uncertain": "The words before קודש are worn; see differences."
+    },
+    {
+     "n": 9,
+     "he": "[…]ונעלה ממנו להביא {ח}",
+     "en": "[…] and it is hidden from him, to bring",
+     "box": [
+      0.56,
+      0.693,
+      0.99,
+      0.753
+     ],
+     "uncertain": "Final ח cancelled by the scribe with dots."
+    },
+    {
+     "n": 10,
+     "he": "[…]°ב שה°אה בו°ה ו°°",
+     "en": "[…] that he is despising and […].",
+     "box": [
+      0.56,
+      0.763,
+      0.99,
+      0.822
+     ],
+     "uncertain": "ו/י and ו/ז indistinguishable here."
+    },
+    {
+     "n": 11,
+     "he": "[…]°ין להאכילם מהקו°° °°°° °°°",
+     "en": "[…] they are not to be fed from the holy [things] […].",
+     "box": [
+      0.56,
+      0.833,
+      0.99,
+      0.892
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4Q396 fragments 1–2, column 4 (our edition: chapter '4Q396, fragments 1–2, column 4')",
+   "image": "B-370925",
+   "lines": [
+    {
+     "n": 1,
+     "he": "עד בוא °[…]°ש ביום השמיני ו°°",
+     "en": "until [sun]set on the eighth day. And […]",
+     "box": [
+      0.02,
+      0.145,
+      0.48,
+      0.204
+     ]
+    },
+    {
+     "n": 2,
+     "he": "°האדם אנחנו אומרים שכול עצם °°",
+     "en": "of the person, we say that every bone […]",
+     "box": [
+      0.02,
+      0.214,
+      0.48,
+      0.274
+     ]
+    },
+    {
+     "n": 3,
+     "he": "[…] ושלמה כמשפט המת או החלל הו°",
+     "en": "[…] or whole, is under the judgment of the dead or the slain.",
+     "box": [
+      0.02,
+      0.284,
+      0.48,
+      0.343
+     ]
+    },
+    {
+     "n": 4,
+     "he": "ועל הזונות הנעסה בתוך העם והמה ב°[…]",
+     "en": "And concerning the fornication that is done among the people, though they are s[ons …]",
+     "box": [
+      0.02,
+      0.35,
+      0.48,
+      0.409
+     ],
+     "uncertain": "הנעסה is written with samekh."
+    },
+    {
+     "n": 5,
+     "he": "קדש משכתוב קודש ישראל ועל בהמ°[…]",
+     "en": "holy, since it is written, “Israel is holy.” And concerning [his] anim[al …]",
+     "box": [
+      0.02,
+      0.416,
+      0.48,
+      0.476
+     ]
+    },
+    {
+     "n": 6,
+     "he": "כתוב שלוא לרבעה כלאים ועל לבו°[…]",
+     "en": "it is written that one is not to let it breed with another kind; and concerning [his] cloth[ing …]",
+     "box": [
+      0.02,
+      0.483,
+      0.48,
+      0.542
+     ]
+    },
+    {
+     "n": 7,
+     "he": "יה°ה שעטנז ושלוא לזרוע שדו וכ°[…]",
+     "en": "[…] be of mixed stuff, and not to sow his field and [his vine]yard […]",
+     "box": [
+      0.02,
+      0.549,
+      0.48,
+      0.608
+     ]
+    },
+    {
+     "n": 8,
+     "he": "°גלל שהמה קדושים ובני אהרון ק°[…]",
+     "en": "because they are holy, and the sons of Aaron are [most] h[oly …].",
+     "box": [
+      0.02,
+      0.618,
+      0.48,
+      0.678
+     ]
+    },
+    {
+     "n": 9,
+     "he": "[…]°ם יודעים שמקצת °°°°ם °[…]",
+     "en": "[…] know that some of the […] […]",
+     "box": [
+      0.02,
+      0.685,
+      0.48,
+      0.744
+     ]
+    },
+    {
+     "n": 10,
+     "he": "°°°ם ומטמא°[…]",
+     "en": "[…] and defile […]",
+     "box": [
+      0.02,
+      0.754,
+      0.48,
+      0.814
+     ]
+    },
+    {
+     "n": 11,
+     "he": "את […]°ם ע°ם הזו°°ת °[…]",
+     "en": "[…] with the fornica[tions] […]",
+     "box": [
+      0.02,
+      0.821,
+      0.48,
+      0.88
+     ],
+     "uncertain": "Bottom edge; letters partly torn."
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "line": "4Q398 14-17 ii 1",
+   "ours": "[…]°°י עוונות",
+   "dataset": "[נשו]א°י° עונ°ות",
+   "decision": "Adopted the dataset's עונות: my double-vav spelling was a normalisation; the traces fit a single ו."
+  },
+  {
+   "line": "4Q398 14-17 ii 1",
+   "ours": "דוי°ד",
+   "dataset": "דוי(ד)",
+   "decision": "Adopted: the ד is above the line."
+  },
+  {
+   "line": "4Q398 14-17 ii 1",
+   "ours": "ש°°א איש ח°°ים ו°ף °°",
+   "dataset": "שהיא איש חסדים [ו]אף",
+   "decision": "Adopted the dataset where traces fit; the line ends with ואף, the next word begins line 2."
+  },
+  {
+   "line": "4Q398 14-17 ii 2",
+   "ours": "[…]°צל מ°°ר°ות רבות",
+   "dataset": "הי°א [נ]צל מצרות רבות",
+   "decision": "Adopted: היא stands at the start of line 2; kept the first word damaged."
+  },
+  {
+   "line": "4Q398 14-17 ii 2",
+   "ours": "ו°°° °°°°°° °°ת°°°",
+   "dataset": "ואף אנחנו כתבנו אליך",
+   "decision": "Adopted after comparing with the clearer copy 4Q399 1 i 2; traces fit."
+  },
+  {
+   "line": "4Q398 14-17 ii 3",
+   "ours": "°קצת … ולעמ°[…]",
+   "dataset": "מקצת … ולעמך שר[א]ינו",
+   "decision": "Adopted ולעמך; I had missed the worn last word שר°°°° at the left break, now added as traces."
+  },
+  {
+   "line": "4Q398 14-17 ii 4",
+   "ours": "ה°ב°ן … מלפ°ני°ו",
+   "dataset": "הבן … מלפנו שיתקן",
+   "decision": "Adopted the spelling מלפנו (I had normalised it to מלפניו) and added the trace-only last word."
+  },
+  {
+   "line": "4Q398 14-17 ii 5",
+   "ours": "מחשבת",
+   "dataset": "מחשב{ו}ת",
+   "decision": "Recorded the erased ו from the dataset; not visible to me on this photograph."
+  },
+  {
+   "line": "4Q398 14-17 ii 6",
+   "ours": "ב°מצאך מ°ק°ת דב°רינו °°",
+   "dataset": "במצאך מקצ°ת ד°ברינו כ°ן",
+   "decision": "Adopted: the last word is כן."
+  },
+  {
+   "line": "4Q398 14-17 ii 7",
+   "ours": "ל°פ°ניו",
+   "dataset": "לפנו",
+   "decision": "Adopted the defective spelling לפנו; I had normalised."
+  },
+  {
+   "line": "4Q398 14-17 i 1–4, 6, 8",
+   "ours": "not read",
+   "dataset": "[…]נים את / ]נום … ספר מו(ש)ה / דור ׃ … ספר כתוב / ]ך וקדמניות …",
+   "decision": "Not adopted: I could not read these line-ends on the photograph; omitted rather than copied."
+  },
+  {
+   "line": "4Q398 14-17 i 5",
+   "ours": "°תיב והאנ°",
+   "dataset": "…תך [הרע]ה ׃ וכתוב והיא כי",
+   "decision": "Corrected my י to ו (°תוב) and adopted היא; כי kept as traces."
+  },
+  {
+   "line": "4Q398 14-17 i 7",
+   "ours": "°קל°א … °ה",
+   "dataset": "[וה]קללא [והשיבות]ה אל ל[בב]ך ושבתה אלו בכל לבבך",
+   "decision": "Adopted קללא; the words after it are not legible to me and are left as lost."
+  },
+  {
+   "line": "4Q399 1 i 1",
+   "ours": "נצל",
+   "dataset": "מ°צו°ל",
+   "decision": "Dataset reads מצול; I see only °צל with no ו. Kept ours."
+  },
+  {
+   "line": "4Q399 1 i 2",
+   "ours": "°אנחנו אליך",
+   "dataset": "[כתב]נ°ו° אנחנו אליך",
+   "decision": "Agrees; the trace before אנחנו is the end of the lost verb."
+  },
+  {
+   "line": "4Q399 1 i 3",
+   "ours": "°לך שראינו",
+   "dataset": "[טו]ב לך שראינו",
+   "decision": "Agrees; the damaged letter is the ב of לטוב. Note this copy has no ולעמך."
+  },
+  {
+   "line": "4Q399 1 ii 1",
+   "ours": "°לפניו",
+   "dataset": "מלפניו",
+   "decision": "Adopted the mem, which is joined to the lamed."
+  },
+  {
+   "line": "4Q399 1 ii 2",
+   "ours": "°°שבת רע",
+   "dataset": "מ°ח°שבת רע",
+   "decision": "Agrees; first two letters damaged."
+  },
+  {
+   "line": "4Q399 1 ii 3",
+   "ours": "במצאך °°ברינו",
+   "dataset": "במצאך מדברינו",
+   "decision": "Adopted מדברינו: the traces fit מד."
+  },
+  {
+   "line": "4Q399 1 ii 4",
+   "ours": "°תך הישר  לפניו",
+   "dataset": "[בע]ש°ו°תך הישר לפניו",
+   "decision": "Added the damaged ו; the space I saw before לפניו is simply a wider gap."
+  },
+  {
+   "line": "4Q399 1 ii 5",
+   "ours": "°ישראל",
+   "dataset": "[ול]י°שראל ׃",
+   "decision": "Agrees."
+  },
+  {
+   "line": "4Q394 3-7 i 1",
+   "ours": "[…]שבת ע°[…] אחר°[…]",
+   "dataset": "שבת ׃ ע[…]ו אחר […]ש[…]",
+   "decision": "Kept ours: we see no space-mark after שבת and no shin after אחר on the leather; the rest is restoration."
+  },
+  {
+   "line": "4Q394 3-7 i 2",
+   "ours": "[…]ף ושלםה השנה ש°[…]",
+   "dataset": "[…]סף ׃ ושלםה השנה שלוש םאת ו ש[…]",
+   "decision": "Kept ours: on this photograph the leather breaks after the shin; the further words are not on this fragment."
+  },
+  {
+   "line": "4Q394 3-7 i 3",
+   "ours": "°°°",
+   "dataset": "יום ׃",
+   "decision": "Kept ours as illegible traces; dataset reads יום at the margin, which we could not confirm (the marks may be tops of line 4)."
+  },
+  {
+   "line": "4Q394 3-7 i 4",
+   "ours": "אלה םקצת ד°רינ[…]",
+   "dataset": "אלה םקצת דברינו […]ל שהם מ[…]",
+   "decision": "Adopted the closed mem (we saw a box). Bet damaged; the further words are not on the leather we see."
+  },
+  {
+   "line": "4Q394 3-7 i 5",
+   "ours": "[…]°עשים שא[…]",
+   "dataset": "[…]םעשים שא א[…]ח[…]לם על[…]",
+   "decision": "Kept ours; the following words are beyond the break in this image."
+  },
+  {
+   "line": "4Q394 3-7 i 6",
+   "ours": "וטהרת °°[…] […]°ח ו°[…]",
+   "dataset": "וטהרת […]הר[…]גן ה[…]",
+   "decision": "Kept ours; traces too damaged for us to confirm הר / גן."
+  },
+  {
+   "line": "4Q394 3-7 i 7",
+   "ours": "ו°גיע[…]° בה א°[…] […]°°ם ום°[…]",
+   "dataset": "ומגיע[…]ם בה א[…]יהם ומט[…]",
+   "decision": "Agree in substance; dataset's mem and tet not visible to us, kept degree signs."
+  },
+  {
+   "line": "4Q394 3-7 i 8",
+   "ours": "ם°°°[…] […]°° א°ר°ב[…]",
+   "dataset": "םדגן […]וים […]ל בוא למק(^ד^)ש",
+   "decision": "Kept ours as illegible; dataset reading not checked letter by letter. Specialist should verify."
+  },
+  {
+   "line": "4Q394 3-7 i 9",
+   "ours": "ש°ם °°ש°°[…] […]°ל°ג°[…]",
+   "dataset": "שהם מבשלים […]ה בכלי […]",
+   "decision": "Kept ours; dataset reading plausible but our letter identifications differ."
+  },
+  {
+   "line": "4Q394 3-7 i 10",
+   "ours": "בשר זבח°הם[…] […]°ע°[…]",
+   "dataset": "בשר זבחיהם ומ[…]ים בעזר[…]",
+   "decision": "Adopted zayin and het: our first reading ובה°°° mistook look-alike letters (zayin/waw, het/he)."
+  },
+  {
+   "line": "4Q394 3-7 i 11",
+   "ours": "במרק זבח° ועל °°[…]",
+   "dataset": "במרק זבחם ׃ ועל זבח הגוים",
+   "decision": "Adopted זבח (our ובט°° misread zayin/het); end of line kept as traces."
+  },
+  {
+   "line": "4Q394 3-7 i 12",
+   "ours": "°°[…]°ו °°°°[…]°°°ת[…]",
+   "dataset": "אל הי[…]שא היא[…]מי שזנת אליו",
+   "decision": "Kept ours: illegible to us."
+  },
+  {
+   "line": "4Q394 3-7 i 13",
+   "ours": "°ש[…]°במעשה° °°°°° נ°°ם מלפנים[…]",
+   "dataset": "השל[…] שמניחים אותה מיום ליום ׃ ואפ",
+   "decision": "Disagree; our reading is weak and the shapes we took as מלפנים may be מיום ליום. Kept ours with uncertainty; specialist check needed."
+  },
+  {
+   "line": "4Q394 3-7 i 14",
+   "ours": "שהם[…]°ה°[…]°ח °°°ם והבשר °°°[…]",
+   "dataset": "שהמנ[…] על החלבים והבשר ביומ ז(^ו^)ב[…]",
+   "decision": "Agree on שהם/שהמנ and והבשר; middle kept as traces."
+  },
+  {
+   "line": "4Q394 3-7 i 15",
+   "ours": "חטא°[…]° °פלוא° °°° בדבר ה°° בשל ש°וא",
+   "dataset": "הכוהנ[…] ראו להזה(^י^)ר בדבר הזה בשל שלוא י[…]",
+   "decision": "Opening word disagrees (we saw חטא°, dataset הכוהנ); kept ours with uncertainty. We did not see the lamed of שלוא."
+  },
+  {
+   "line": "4Q394 3-7 i 16",
+   "ours": "…ואף על טה°°[…]פרת החטאת",
+   "dataset": "…ואפ על טהרת פרת החטאת",
+   "decision": "Kept final pe in ואף as we saw a descender, uncertain; dataset has non-final pe. Rest agrees."
+  },
+  {
+   "line": "4Q394 3-7 i 17",
+   "ours": "השו°[…] אותה ו°°°°°° …",
+   "dataset": "השוחט אותה והסורף אותה והאוסף [א]ת אפרה והמזה את",
+   "decision": "Agree in outline; dataset's סורף (with samekh) and the remaining words were too faint for us to confirm."
+  },
+  {
+   "line": "4Q394 3-7 i 18",
+   "ours": "הח°°ת ל°° ל°ה להער°°[…] … השמש",
+   "dataset": "החטאת לכול אלה להערי[בו]ת השמש להיות טהורימ",
+   "decision": "Our first reading of the first word was המזה את; corrected to החטאת after comparing, as the traces fit better."
+  },
+  {
+   "line": "4Q394 3-7 i 19",
+   "ours": "בשל שא°ה°ה הטהר מזה על[…] הטמ°ה °° °ב°°",
+   "dataset": "בשל שא יהיה הטהר מזה על הטמה ׃ כי לבני",
+   "decision": "Agree; we keep degree signs where waw/yod are ambiguous."
+  },
+  {
+   "line": "4Q394 3-7 ii 1–12",
+   "ours": "(not transcribed)",
+   "dataset": "lines 1–4 on small pieces; 5–12 lost",
+   "decision": "Small pieces for lines 1–4 not located on this photograph."
+  },
+  {
+   "line": "4Q394 3-7 ii 13",
+   "ours": "[…]°ב[…]° ראו°° °°°[…]",
+   "dataset": "הכו[הנ]ים ראואי[…]ב[…]ים[…]",
+   "decision": "Kept ours; dataset's kaf matches the damaged letter we saw as bet."
+  },
+  {
+   "line": "4Q394 3-7 ii 14",
+   "ours": "םשיאים את העם עוון[…]",
+   "dataset": "םשיאים את העם עוון ׃ […]ל שא כתוב",
+   "decision": "Agree on the opening; we could not read the words after the break."
+  },
+  {
+   "line": "4Q394 3-7 ii 15",
+   "ours": "[…]°חו°° ל°°°[…]",
+   "dataset": "[…]מ חוצ לםחנה שור וכשב ועז כי",
+   "decision": "Kept ours; very weak."
+  },
+  {
+   "line": "4Q394 3-7 ii 16",
+   "ours": "ו°°°°° °ושב° °המק°ש[…]",
+   "dataset": "ואנחנו חושבים שהמקדש[…]",
+   "decision": "Kept ours with degree signs; traces consistent with the dataset."
+  },
+  {
+   "line": "4Q394 3-7 ii 17",
+   "ours": "מחנה הוא °°°[…]",
+   "dataset": "מחנה היא וחו[…] לםחנה […]הוא מחנה",
+   "decision": "Ours הוא vs dataset היא; waw/yod ambiguous, kept ours flagged uncertain."
+  },
+  {
+   "line": "4Q394 3-7 ii 18",
+   "ours": "ש°[…]°ם הוא °°°°[…]",
+   "dataset": "ער[…]ם חוצ מם[…](^א^)ר(^ו^)[…]מוציאים את דשא",
+   "decision": "Ours הוא vs dataset חוצ; kept ours, uncertain."
+  },
+  {
+   "line": "4Q394 3-7 ii 19",
+   "ours": "[…]°ו°°ו[…]",
+   "dataset": "[…]מזבח ושור[…]היא המקום אשר",
+   "decision": "Kept ours as traces."
+  },
+  {
+   "line": "4Q396 1-2 ii 1",
+   "ours": "ולטהרות ו°ראו°",
+   "dataset": "ולהיות יראים",
+   "decision": "Adopted the dataset: on second look the traces fit ולהיות (ה, י, not ט+ה, ר); second word kept damaged."
+  },
+  {
+   "line": "4Q396 1-2 ii 2",
+   "ours": "ל°°ו°ר",
+   "dataset": "להזהר",
+   "decision": "Kept damaged letters with °; the traces allow להזהר but I cannot confirm each letter."
+  },
+  {
+   "line": "4Q396 1-2 ii 3",
+   "ours": "°°על °°°ר",
+   "dataset": "אפ על החר",
+   "decision": "Adopted על החר (the letters are visible once the word is known); the rest kept as illegible."
+  },
+  {
+   "line": "4Q396 1-2 ii 7",
+   "ours": "°°מו°°ות °ומרים",
+   "dataset": "אומרים שהם",
+   "decision": "Adopted אומרים as the first word: I misread it; the second word remains illegible to me (dataset שהם)."
+  },
+  {
+   "line": "4Q396 1-2 ii 11",
+   "ours": "°ע° °° ו°°",
+   "dataset": "הם כי ירו",
+   "decision": "Adopted °ם כי ירו: on the modern image the letters are too broken to identify; the 1960 plate B-284518 confirms them."
+  },
+  {
+   "line": "4Q396 1-2 iii 1",
+   "ours": "שלים הוא",
+   "dataset": "שלים היא",
+   "decision": "Left as ה°א: the middle letter is a short stroke that could be ו or י."
+  },
+  {
+   "line": "4Q396 1-2 iii 4",
+   "ours": "°°נ°",
+   "dataset": "אנ(^ח^)נו",
+   "decision": "Kept my damaged reading; a supralinear letter is possible but not clear to me."
+  },
+  {
+   "line": "4Q396 1-2 iii 6",
+   "ours": "שב(^°^)עות °יגלח",
+   "dataset": "ש{ב}(^מ^)עת שיגלח",
+   "decision": "Adopted the dataset: the supralinear letter fits מ, and what I took as ו is better taken as the following ש; the cancellation is consistent with the traces."
+  },
+  {
+   "line": "4Q396 1-2 iii 7",
+   "ours": "°°°°",
+   "dataset": "עמהם",
+   "decision": "Kept illegible."
+  },
+  {
+   "line": "4Q396 1-2 iii 8",
+   "ours": "°ומרם °°קודש",
+   "dataset": "ם טהרת הקודש",
+   "decision": "Not adopted in full: the worn letters could be ם טהרת, but I read different shapes; given as damaged."
+  },
+  {
+   "line": "4Q396 1-2 iii 9",
+   "ours": "°נע לוח בנש לחבואה",
+   "dataset": "ונעלה ממנו להביא {ח}",
+   "decision": "Adopted the dataset: my reading split the words wrongly; the dots over the final ח (cancellation) are visible."
+  },
+  {
+   "line": "4Q396 1-2 iii 10",
+   "ours": "שהיאה בווה",
+   "dataset": "שהואה בוזה",
+   "decision": "Given as שה°אה בו°ה: ו/י and ו/ז cannot be separated on this image."
+  },
+  {
+   "line": "4Q396 1-2 iv 1",
+   "ours": "°[…]°ש",
+   "dataset": "השמש",
+   "decision": "Kept: the middle of the word is in a damaged patch on this image."
+  },
+  {
+   "line": "4Q396 1-2 iv 4",
+   "ours": "הנע°ה",
+   "dataset": "הנעסה",
+   "decision": "Adopted הנעסה: the closed letter is samekh, as I first saw it (the scroll's spelling, not normalized)."
+  },
+  {
+   "line": "4Q396 1-2 iv 5",
+   "ours": "קדוש",
+   "dataset": "קדש",
+   "decision": "Adopted קדש after enlarging: only three letters."
+  },
+  {
+   "line": "4Q396 1-2 iv 7",
+   "ours": "°°ות",
+   "dataset": "יהיה",
+   "decision": "Given as יה°ה: the traces fit יהיה; one letter uncertain."
+  },
+  {
+   "line": "4Q396 1-2 iv 9",
+   "ours": "°ח",
+   "dataset": "תם",
+   "decision": "Given as °ם: the final letter is better final mem."
+  },
+  {
+   "line": "4Q396 1-2 iv 9",
+   "ours": "°°°°ם",
+   "dataset": "הכהנים",
+   "decision": "Kept illegible apart from the final mem."
+  },
+  {
+   "line": "4Q396 1-2 iv 10",
+   "ours": "°°עם",
+   "dataset": "מתוככים",
+   "decision": "Given as °°°ם; I cannot confirm מתוככים."
+  },
+  {
+   "line": "4Q396 1-2 iv 11",
+   "ours": "°°°ע° °חוו°°°",
+   "dataset": "ם עם הזונות",
+   "decision": "Adopted ע°ם הזו°°ת: the letters fit once the line is aligned; I had misread ז as ו."
+  },
+  {
+   "line": "4Q396 1-2 ii 1",
+   "ours": "[…]ולהיות °ראו° °°°°[…] (on B-364959)",
+   "dataset": "ו ל היות יראים מ ה מק#דש#[",
+   "decision": "Re-read on the 1960 plate, where the second word is clearly יראים (\"fearful\"), not a form of ראה; the next word begins מה. Agree with the dataset; the rest of מקדש is too faint to confirm."
+  },
+  {
+   "line": "4Q396 1-2 ii 2",
+   "ours": "[…]°רואים ל°°°ר °°ל °°°[…] (on B-364959)",
+   "dataset": "רואים ל הזהר מ כל תערו#?[",
+   "decision": "Re-read on the 1960 plate: להזהר and מכל are clear (on the modern infrared image they were faint). We see תעו before the break; the dataset reads תערו with a damaged ו. We record what we see."
+  },
+  {
+   "line": "4Q396 1-2 ii 4",
+   "ours": "°°° […] וטהרה ולא ש°°° °°ל (on B-364959)",
+   "dataset": "ו משפ##ט# ו טהרה ו לא שמ#ע#ו",
+   "decision": "Partly re-read on the 1960 plate: the faint opening fits ומשפט; marked damaged. The rest agrees."
+  },
+  {
+   "line": "4Q396 1-2 ii 6",
+   "ours": "°אים לטהרת המקדש ו°° °° (on B-364959)",
+   "dataset": "באים ל טהרת ה מקדש ׃ ו אפ##[",
+   "decision": "Re-read on the 1960 plate; agree with the dataset, with the worn letters marked."
+  },
+  {
+   "line": "4Q396 1-2 ii 7",
+   "ours": "אומרים °°° שאין בהם ט°[…] (on B-364959)",
+   "dataset": "אומרים ש הם ש אין ב׳הם [",
+   "decision": "Re-read on the 1960 plate: the second word, which was illegible on the modern image, is clearly שהם. Agree with the dataset; nothing is visible after בהם on this line."
+  },
+  {
+   "line": "4Q396 1-2 ii 8",
+   "ours": "°°°° °°°°°°ו לות בין °°°א ל°[…] (on B-364959)",
+   "dataset": "אינ׳ם מבדילות בין ה טמא ל ט[",
+   "decision": "Re-read on the 1960 plate: the line, mostly illegible on the modern image, is clear on the old one. Agree with the dataset."
+  },
+  {
+   "line": "4Q396 1-2 ii 9",
+   "ours": "[…]°קבל מ°° °°°° °°[…] (on B-364959)",
+   "dataset": "ו? ה## מ#קבל מ׳המה כ׳הם ל[",
+   "decision": "Re-read on the 1960 plate: מהמה and כהם, illegible on the modern image, are clear. Agree with the dataset."
+  },
+  {
+   "line": "4Q396 1-2 ii 10",
+   "ours": "[…]°°°°° °ם ש°°ם א°°[…] (on B-364959)",
+   "dataset": "כלב#ים ש הם אוכ#ל#[",
+   "decision": "Re-read on the 1960 plate: agree with the dataset; the first word is marked damaged."
+  }
+ ]
+}

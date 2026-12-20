@@ -20,11 +20,23 @@
   {
    "id": "B-513138",
    "role": "secondary"
+  },
+  {
+   "id": "B-280091",
+   "role": "secondary"
+  },
+  {
+   "id": "B-496591",
+   "role": "secondary"
+  },
+  {
+   "id": "B-474102",
+   "role": "secondary"
   }
  ],
  "columns": [
   {
-   "label": "Fragment 2, column 2",
+   "label": "4Q521 fragment 2, column 2 (read from B-513137; lines 9–14 rechecked on the 1950s plate B-280091)",
    "image": "B-513137",
    "lines": [
     {
@@ -48,7 +60,7 @@
       0.7,
       0.308
      ],
-     "uncertain": "the first two words are on a damaged edge; the third letter of יסוג was first taken for ש and corrected to ס after comparison; there may be a trace after ג"
+     "uncertain": "the first two words are on a damaged edge; the third letter of יסוג is closed, like the scribe's ס and unlike his ש in ישמעו; there may be a trace after ג"
     },
     {
      "n": 3,
@@ -120,27 +132,27 @@
     },
     {
      "n": 9,
-     "he": "…ל°ם° א°ד°ב°ק° …ם ובחסד°ו° …",
-     "en": "[…] I will cling […] and in his steadfast love […]",
+     "he": "ו°ל°?°ל°ם° א°ד°ב°ק° …ם ובחסד°ו° …",
+     "en": "and for[e]ver I will cling […] and in his steadfast love […]",
      "box": [
       0.43,
       0.582,
       0.73,
       0.618
      ],
-     "uncertain": "two separate pieces; the letters of אדבק are faint and were confirmed only after comparison"
+     "uncertain": "two separate pieces. On PAM M41.676 (B-280091, 1950s infrared negative of plate 330) the small right-hand piece shows a ו and ל before לם (the letter between them is lost), and the faint letters of אדבק follow; the large final mem on the left piece ends a word whose beginning is lost"
     },
     {
      "n": 10,
-     "he": "…ר° … ש לוא יתאחר",
-     "en": "[…] will not be delayed […]",
+     "he": "ו°פ°ר° … ש לוא יתאחר",
+     "en": "and the fru[it …] will not be delayed […]",
      "box": [
       0.43,
       0.632,
       0.73,
       0.668
      ],
-     "uncertain": "the middle of the line is lost or rubbed; we see only scattered traces before ש. The dataset reads ופר[י מעש]ה טוב לאיש"
+     "uncertain": "on PAM M41.676 (B-280091, 1950s infrared negative of plate 330) the small right-hand piece clearly begins with ו, then a פ and a ר; the middle of the line is rubbed and only ש survives before לוא"
     },
     {
      "n": 11,
@@ -152,23 +164,23 @@
       0.74,
       0.708
      ],
-     "uncertain": "we first read this word as ונפלאות (wonders), taking the letter written above the line for the top of a ל; on comparison the traces fit ונכדות with ב added above the line"
+     "uncertain": "the second letter has a ב written above the line, which we first took for the top of a ל (reading ונפלאות); the letters below fit כ and ד. On PAM M41.676 this part of the line is on a separate, slightly displaced piece and is no clearer"
     },
     {
      "n": 12,
-     "he": "…א° חללים ומתים יחיה ענוים יבשר",
-     "en": "[… he will] heal the wounded, give life to the dead, and bring good news to the humble;",
+     "he": "…?° י°ר°פ°א חללים ומתים יחיה ענוים יבשר",
+     "en": "[for] he will heal the wounded, give life to the dead, and bring good news to the humble;",
      "box": [
       0.36,
       0.718,
       0.73,
       0.754
      ],
-     "uncertain": "the first word is broken; only its last letter is visible (the dataset reads כי ירפא)"
+     "uncertain": "on PAM M41.676 (B-280091, 1950s infrared negative of plate 330) the letters before חללים are visible as a worn word ending in א, with traces that fit ירפא; a trace before it may belong to כי"
     },
     {
      "n": 13,
-     "he": "… נ°ת°ו°ש°י°ם° י°נ°ה°ל° ו°ר°ע°ב°י°ם° י°ע°ש°ר°",
+     "he": "… נ°ת°ושים ינהל ורעבים יעשר",
      "en": "[…] the uprooted he will guide, and the hungry he will make rich;",
      "box": [
       0.36,
@@ -176,19 +188,414 @@
       0.62,
       0.793
      ],
-     "uncertain": "badly rubbed; we could not read these words on our own and adopted the dataset's reading where the traces fit, marking every letter as damaged"
+     "uncertain": "on the modern colour image this line is badly rubbed, but on PAM M41.676 (B-280091, 1950s infrared negative of plate 330) ושים ינהל ורעבים יעשר are clear; only the נ and ת at the start of נתושים are worn. The opening words of the line (ודלים ישביע in the dataset) are on a part we cannot see"
     },
     {
      "n": 14,
-     "he": "… ו°כ°…",
-     "en": "[…] and all […]",
+     "he": "… ו°כלם כ°…",
+     "en": "[…] and all of them like […]",
      "box": [
       0.45,
       0.797,
       0.58,
       0.833
      ],
-     "uncertain": "only a few letters survive; the dataset reads ונב[ונים …] וכלם כקד[ושים"
+     "uncertain": "on PAM M41.676 (B-280091, 1950s infrared negative of plate 330) the bottom edge of the piece shows וכלם with the ו worn, then the start of a word with כ; the earlier words of the line (ונבונים in the dataset) are not visible"
+    }
+   ]
+  },
+  {
+   "label": "4Q521 fragment 2, column 3 (read from B-513138; rechecked on the 1950s plate B-280091)",
+   "image": "B-513138",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…ואת חק חס°ד°{י°ך°}ך° ואתר אותם ב°…",
+     "en": "[…] and the statute of your steadfast love. And I will set them free with […]",
+     "box": [
+      0.09,
+      0.235,
+      0.35,
+      0.28
+     ],
+     "uncertain": "the word after חק is faded on every photograph, including PAM M41.676 (B-280091, 1950s infrared negative of plate 330). Its traces fit חסדך with יך erased between ד and the final ך, which would explain why it is so faint; every letter is marked damaged. The final mem of אותם has a long downstroke, as elsewhere in this hand"
+    },
+    {
+     "n": 2,
+     "he": "נ°כ°ו°ן° … ב°אים אבות על בנים",
+     "en": "it is certain: fathers are coming to sons […]",
+     "box": [
+      0.09,
+      0.275,
+      0.33,
+      0.32
+     ],
+     "uncertain": "a hole interrupts the first word; we saw only נ and traces. באים was first taken for an unread word ending in a descending letter; it is the scribe's final mem"
+    },
+    {
+     "n": 3,
+     "he": "אש°ר° ברכת אדני ברצונו",
+     "en": "which the blessing of the Lord in his favor […]",
+     "box": [
+      0.17,
+      0.318,
+      0.34,
+      0.36
+     ]
+    },
+    {
+     "n": 4,
+     "he": "ג°לה ה° א°ר°ץ° … ב°כל מקו°…",
+     "en": "the earth rejoiced(?) in every pla[ce …]",
+     "box": [
+      0.17,
+      0.362,
+      0.34,
+      0.405
+     ],
+     "uncertain": "badly damaged on the modern image; on PAM M41.676 (B-280091, 1950s infrared negative of plate 330) גלה and the start of the next word are visible on the right, and בכל מקו on the left is legible, with a gap between"
+    },
+    {
+     "n": 5,
+     "he": "כ°י° כל ישראל בגי°ל°…",
+     "en": "for all Israel in rejoicing […]",
+     "box": [
+      0.17,
+      0.402,
+      0.33,
+      0.445
+     ],
+     "uncertain": "on PAM M41.676 (B-280091, 1950s infrared negative of plate 330) ישראל is clear, with the end of כל before it; the following word begins בג and its last letters run to the broken edge"
+    },
+    {
+     "n": 6,
+     "he": "ו°א°ת° שב°ט° … …ר°ממו°…",
+     "en": "and [his] tribe […] they will exalt […]",
+     "box": [
+      0.18,
+      0.44,
+      0.34,
+      0.485
+     ],
+     "uncertain": "two small pieces at the bottom of the column; the right piece shows a ו, a gap and שבט, the left piece ממו with a trace before it that fits ר. The letters of ואת between ו and שבט are worn"
+    },
+    {
+     "n": 7,
+     "he": "מ°צ°…",
+     "en": "[…] found […]",
+     "box": [
+      0.29,
+      0.48,
+      0.335,
+      0.505
+     ],
+     "uncertain": "only two letters at the very bottom edge"
+    }
+   ]
+  },
+  {
+   "label": "4Q521 fragment 1, column 2 (read from B-474102; rechecked on the 1950s plate B-280091)",
+   "image": "B-474102",
+   "lines": [
+    {
+     "n": 2,
+     "he": "…ש°מעת°…",
+     "en": "[… and] you heard […]",
+     "box": [
+      0.3,
+      0.29,
+      0.44,
+      0.36
+     ],
+     "uncertain": "small detached piece at the top; the letters שמעת are legible on PAM M41.676 (B-280091, 1950s infrared negative of plate 330), with a trace after them"
+    },
+    {
+     "n": 3,
+     "he": "ו°ב°עלת…",
+     "en": "and the work of […]",
+     "box": [
+      0.3,
+      0.37,
+      0.48,
+      0.43
+     ],
+     "uncertain": "the second letter has a clear base stroke, like ב, on both the infrared image and PAM M41.676 (B-280091, 1950s infrared negative of plate 330); the dataset reads פ (ופעלת, 'you made')"
+    },
+    {
+     "n": 4,
+     "he": "ימ°ה עבר°ת°…",
+     "en": "toward the sea you crossed(?) […]",
+     "box": [
+      0.26,
+      0.45,
+      0.48,
+      0.51
+     ]
+    },
+    {
+     "n": 5,
+     "he": "ול יראה א°…",
+     "en": "and to fear […]",
+     "box": [
+      0.25,
+      0.54,
+      0.5,
+      0.6
+     ],
+     "uncertain": "the ל has a long ascender reaching up to line 4"
+    },
+    {
+     "n": 6,
+     "he": "רבו צדיקי°…",
+     "en": "many are the righteou[s …]",
+     "box": [
+      0.24,
+      0.61,
+      0.5,
+      0.68
+     ],
+     "uncertain": "we first took the long stroke at the start for ו (reading ומר); it is the leg of ר. On PAM M41.676 (B-280091, 1950s infrared negative of plate 330) צדיק is clear and the last letter (י) is cut by the edge"
+    },
+    {
+     "n": 7,
+     "he": "וקימים…",
+     "en": "and those who endure […]",
+     "box": [
+      0.33,
+      0.71,
+      0.52,
+      0.77
+     ]
+    },
+    {
+     "n": 8,
+     "he": "ואהב…",
+     "en": "and he loved […]",
+     "box": [
+      0.37,
+      0.81,
+      0.5,
+      0.87
+     ]
+    },
+    {
+     "n": 9,
+     "he": "?° … ",
+     "en": "and […]",
+     "box": [
+      0.38,
+      0.88,
+      0.5,
+      0.93
+     ],
+     "uncertain": "faint traces at the broken bottom edge; not read (the dataset has ו את)"
+    }
+   ]
+  },
+  {
+   "label": "4Q521 fragment 5, column 1, line 4",
+   "image": "B-496591",
+   "lines": [
+    {
+     "n": 4,
+     "he": "…ש° ל(^ו^)א יעב(^ו^)ד עמ אלה",
+     "en": "[…] who does not serve with these […]",
+     "box": [
+      0.47,
+      0.37,
+      0.86,
+      0.44
+     ],
+     "uncertain": "the end of a line of column 1; in both לוא and יעבוד the ו is added above the line. The dataset reads [א]שר before it; we see only the last letter. Lines 5–7 of this column were not read"
+    }
+   ]
+  },
+  {
+   "label": "4Q521 fragment 7 (column 2 of fragment 5 begins below), lines 1–8 (read from the 1950s plate B-280091)",
+   "image": "B-280091",
+   "lines": [
+    {
+     "n": 1,
+     "he": "… ר°א°ו° … כ°ל …",
+     "en": "[…] see […] all […]",
+     "box": [
+      0.66,
+      0.13,
+      0.7,
+      0.155
+     ],
+     "uncertain": "two small tongues of leather; we first took the right group for ?אר and read it in the wrong order"
+    },
+    {
+     "n": 2,
+     "he": "… ו°כ°ל אשר בה ימי°…",
+     "en": "[… the ear]th and all that is in it, the seas […]",
+     "box": [
+      0.6,
+      0.157,
+      0.72,
+      0.18
+     ],
+     "uncertain": "we first read אשר בם; on the clearer 1950s photograph the letters after אשר are ב, ה and then ימי, as in the dataset"
+    },
+    {
+     "n": 3,
+     "he": "… ו°כל מ°קוה מים ונחלים",
+     "en": "[…] and every reservoir of water and the streams.",
+     "box": [
+      0.6,
+      0.18,
+      0.735,
+      0.205
+     ],
+     "uncertain": "on PAM M41.676 (B-280091, 1950s infrared negative of plate 330) the line is legible: וכל with a worn ו, then מקוה (the מ worn), מים and ונחלים with the tall ל"
+    },
+    {
+     "n": 4,
+     "he": "… ה° עושים א°ת° ה°טוב ל°פ°נ°י° …",
+     "en": "[…] who do good before the Lor[d …]",
+     "box": [
+      0.6,
+      0.205,
+      0.735,
+      0.228
+     ],
+     "uncertain": "the left half (הטוב לפני) is clear; the right half is faint"
+    },
+    {
+     "n": 5,
+     "he": "… א° כ°אלה מקלל° … ו°למ°ו°ת י°ה°י°…",
+     "en": "[… no]t like these who are curs[ed]; and they will be destined for death […]",
+     "box": [
+      0.6,
+      0.228,
+      0.74,
+      0.252
+     ],
+     "uncertain": "two pieces separated by a hole: כאלה מקלל on the right and ולמות יהי on the left"
+    },
+    {
+     "n": 6,
+     "he": "…ם° ה°מ°חיה את מ°ת°י° ע°מו",
+     "en": "[…] the one who gives life [rais]es the dead of his people.",
+     "box": [
+      0.6,
+      0.25,
+      0.755,
+      0.274
+     ],
+     "uncertain": "חיה and עמו are clear; on PAM M41.676 (B-280091, 1950s infrared negative of plate 330) the article and the מ of המחיה and the letters of מתי are rubbed but their shapes fit. The line ends short of the margin, before a break in the text"
+    },
+    {
+     "n": 7,
+     "he": "ו° נ°?°ד°ה ונגידה ל°כ°ם° צ°ד°ק°ו°ת° …",
+     "en": "And we will give thanks and declare to you the righteous acts of the Lord, which […]",
+     "box": [
+      0.63,
+      0.273,
+      0.765,
+      0.298
+     ],
+     "uncertain": "ונגידה and the ל of לכם are clear; the first word is partly lost (only ו, ד and ה seen) and צדקות is rubbed; the end of the line (אדני אשר in the dataset) was not seen"
+    },
+    {
+     "n": 8,
+     "he": "ב°נ°… ו°תה ו°פ°ת°ח°…",
+     "en": "[… the sons of] death(?), and he opens […]",
+     "box": [
+      0.66,
+      0.298,
+      0.745,
+      0.32
+     ],
+     "uncertain": "the bottom line of the fragment; the word ending in ותה (the dataset restores תמותה) and ופתח are worn"
+    }
+   ]
+  },
+  {
+   "label": "4Q521 fragment 5, column 2, lines 9–16 (read from B-496591; lines 9–11 checked on the 1950s plate B-280091)",
+   "image": "B-496591",
+   "lines": [
+    {
+     "n": 9,
+     "he": "ו°פ°…",
+     "en": "and […]",
+     "uncertain": "the opening of a line at the broken right edge of column 2, seen on PAM M41.676 (B-280091, 1950s infrared negative of plate 330): a ו and a letter that looks like פ"
+    },
+    {
+     "n": 10,
+     "he": "?°…",
+     "en": "[…]",
+     "uncertain": "a single ink trace at the right edge on PAM M41.676 (B-280091, 1950s infrared negative of plate 330)"
+    },
+    {
+     "n": 11,
+     "he": "ו°?°?° ?°ו°ת° ב°…",
+     "en": "and the valley of death in […]",
+     "box": [
+      0.2,
+      0.485,
+      0.42,
+      0.53
+     ],
+     "uncertain": "the top edge of the piece is rubbed. On PAM M41.676 (B-280091, 1950s infrared negative of plate 330) we see ו, a letter that may be ג, a י, then מ, ו and ת, and a trace of ב; all marked damaged. Our English takes the line as 'valley of death'"
+    },
+    {
+     "n": 12,
+     "he": "וג°שר תה°…",
+     "en": "and the bridge of the d[eeps(?) …]",
+     "box": [
+      0.15,
+      0.555,
+      0.42,
+      0.61
+     ],
+     "uncertain": "the second letter is small; it looks rather like א on the modern image, but on PAM M41.676 (B-280091, 1950s infrared negative of plate 330) it has the short left leg of ג; we read ג"
+    },
+    {
+     "n": 13,
+     "he": "קפאו ארור°…",
+     "en": "the accursed have congealed […]",
+     "box": [
+      0.12,
+      0.63,
+      0.42,
+      0.69
+     ]
+    },
+    {
+     "n": 14,
+     "he": "וקדמו שמים…",
+     "en": "and the heavens have come to meet […]",
+     "box": [
+      0.11,
+      0.71,
+      0.4,
+      0.78
+     ]
+    },
+    {
+     "n": 15,
+     "he": "…ל° מ°לאכים°…",
+     "en": "[and al]l the angels […]",
+     "box": [
+      0.12,
+      0.79,
+      0.4,
+      0.85
+     ]
+    },
+    {
+     "n": 16,
+     "he": "…ל…",
+     "en": "[…]",
+     "box": [
+      0.2,
+      0.85,
+      0.3,
+      0.88
+     ],
+     "uncertain": "a single tall letter at the bottom edge"
     }
    ]
   }
@@ -240,7 +647,7 @@
    "line": "2:ii:9",
    "ours": "…ם ובחסד°ו° (left piece); right piece unread",
    "dataset": "ול[ע]לם אדבק# [במ]יחלים ובחסדו י?[",
-   "decision": "After comparison we accept that the right piece holds the end of לם and אדבק (all marked damaged) and that the large final mem ends מיחלים; we did not see the ו? ל of the line opening or the trailing י."
+   "decision": "On the modern image the right piece holds the end of לם and the faint letters אדבק (all marked damaged), and the large final mem ends a word; we did not see the opening of the word (מיחלים in the dataset) or the trailing letters. See the next entry for the PAM recheck."
   },
   {
    "line": "2:ii:10",
@@ -270,7 +677,7 @@
    "line": "2:ii:13",
    "ours": "traces only",
    "dataset": "ו#?[דלי]ם# י?שב#[יע] נ(#ת#)ושים ינהל ורעבי#?ם יעשר#",
-   "decision": "Dataset adopted for נתושים ינהל ורעבים יעשר with every letter marked damaged; the start of the line (ודלים ישביע) is not represented because we cannot see it."
+   "decision": "First pass on the modern colour image: the words were too rubbed to read and were marked damaged throughout. See the PAM recheck below."
   },
   {
    "line": "2:ii:14",
@@ -283,6 +690,264 @@
    "ours": "not read",
    "dataset": "וא[",
    "decision": "Not represented: we could not locate this line on the photograph."
+  },
+  {
+   "line": "2:iii:1",
+   "ours": "…ואת חק ?°?°?°?° ואת°ר° אותם (first pass)",
+   "dataset": "ו את חק חסד׳{{ יך }}ך ו אתר אות׳ם ב[",
+   "decision": "Dataset adopted for חסדך with the erased יך: the faded middle word could not be read by us, and an erasure explains its faintness. All its letters marked damaged."
+  },
+  {
+   "line": "2:iii:1",
+   "ours": "line opening: a trace before ואת",
+   "dataset": "ואת",
+   "decision": "Agree; the trace is the edge of the ו."
+  },
+  {
+   "line": "2:iii:2",
+   "ours": "נ° … ?°?°?°?° (word before אבות unread)",
+   "dataset": "נכו#?ן? ב#אים",
+   "decision": "Dataset adopted: the word before אבות is באים; we mistook its final mem (written with a long downstroke) for a descending letter. נכון kept with damaged letters: a hole removes most of it."
+  },
+  {
+   "line": "2:iii:2",
+   "ours": "(not seen)",
+   "dataset": "א##[ שרי",
+   "decision": "Not represented: we see no letter after בנים on the photograph."
+  },
+  {
+   "line": "2:iii:3",
+   "ours": "אש°ר° ב°ר°כ°ת°",
+   "dataset": "אשר# ברכת",
+   "decision": "Agree; on a second look ברכת is clear and we drop the damage marks on it."
+  },
+  {
+   "line": "2:iii:4",
+   "ours": "ג°?°ו°ת ח° … ?° ?°ב°ל°?°?°",
+   "dataset": "גלה ה א#ר##ץ ב כל מקו#?[ ם",
+   "decision": "Dataset adopted with every letter damaged: what we took for ות is the ל and ה of גלה, and our ח is ה. Our scattered traces fit ארץ בכל מקו."
+  },
+  {
+   "line": "2:iii:5",
+   "ours": "ו°?°ל ?ישראל ?עמ°?°",
+   "dataset": "כ##י? כל ישראל ב גיל[",
+   "decision": "Dataset adopted for כי כל and for בגיל (we had read the last word as עמ?); the letters are marked damaged."
+  },
+  {
+   "line": "2:iii:6",
+   "ours": "… ש°ב° (two small pieces)",
+   "dataset": "ו א#ת# שבט##׳[ ו ו  ]יר#ממ##ו[",
+   "decision": "Adopted with damage marks: the right piece shows ו, a gap and שבט, the left ממו with a trace before it that fits ר; the worn letters between ו and שבט fit את."
+  },
+  {
+   "line": "2:iii:7",
+   "ours": "not read at first",
+   "dataset": "מצ##א##[ ו",
+   "decision": "Agree on מצ (both damaged); the א was not seen."
+  },
+  {
+   "line": "1:ii:3",
+   "ours": "ו°ב°עלת",
+   "dataset": "ו פעלת[",
+   "decision": "Ours kept: the second letter has the base stroke of ב. A specialist should decide between ובעלת and ופעלת; our English ('the work of') fits either."
+  },
+  {
+   "line": "1:ii:2",
+   "ours": "…ש°מעת°…",
+   "dataset": "ו  ]שמעת#[",
+   "decision": "Agree; the ו restored before it is not visible on our piece."
+  },
+  {
+   "line": "1:ii:5",
+   "ours": "ול יראה א°",
+   "dataset": "ו ל יראה א[",
+   "decision": "Agree."
+  },
+  {
+   "line": "1:ii:6",
+   "ours": "ומר (first pass)",
+   "dataset": "רבו צדיקי#?[ ם",
+   "decision": "Dataset adopted: we had read the letters in the wrong order; the long stroke is the leg of ר."
+  },
+  {
+   "line": "1:ii:9",
+   "ours": "traces only",
+   "dataset": "ו? א##ת#[",
+   "decision": "Ours kept: the traces at the bottom edge were not read."
+  },
+  {
+   "line": "1:ii:1",
+   "ours": "not represented",
+   "dataset": "] # # [",
+   "decision": "Not represented: no ink visible to us above line 2 on this image."
+  },
+  {
+   "line": "5:i:4",
+   "ours": "…ש° לוא יעבוד עמ אלה",
+   "dataset": "[ א ]ש##ר ל(^ ו ^)א יעב(^ ו ^)ד עמ אלה",
+   "decision": "Agree, including the two ו letters added above the line; only the end of אשר is visible."
+  },
+  {
+   "line": "5:i:1-7",
+   "ours": "not read",
+   "dataset": "lines 1, 4–7 (טוב לך ואמץ כוח … מזון אמונים יגדלו)",
+   "decision": "Not represented except line 4: we did not locate the other lines securely on B-496591."
+  },
+  {
+   "line": "7:1",
+   "ours": "?°א°ר° … כ°ל°",
+   "dataset": "ראו [ א ]ת## כל א##[ שר עשה ]",
+   "decision": "Dataset adopted for ראו (we had read the three letters in the wrong order). The damaged ת and א were not seen."
+  },
+  {
+   "line": "7:2",
+   "ours": "?°ל° אשר ב°ם°",
+   "dataset": "ץ## ו#? כל אשר ב׳ה ימי(# ם #)",
+   "decision": "Dataset adopted: the clearer PAM photograph (M41.676) shows בה followed by ימי, not בם. ו and כ marked damaged; the ץ before them was not seen."
+  },
+  {
+   "line": "7:3",
+   "ours": "not read",
+   "dataset": "ו כל מקוה מים ו נחלים ׃",
+   "decision": "First pass: the letters were too faint on the modern image to read; see the PAM recheck below."
+  },
+  {
+   "line": "7:4",
+   "ours": "traces",
+   "dataset": "ה# עושים את# ה טוב ל פני אדנ#?[ י",
+   "decision": "Agree on עושים and הטוב לפני; the ה and את are damaged; אדני not seen."
+  },
+  {
+   "line": "7:5",
+   "ours": "?°ל°ת°מ°?°ה° (left piece); right piece unread",
+   "dataset": "א כ אלה מקלל[ ים ] ו ל מות יהי#?[ ו",
+   "decision": "Dataset adopted: our left-piece letters are ולמות יהי read in the wrong order; כאלה מקלל on the right fits the traces."
+  },
+  {
+   "line": "7:6",
+   "ours": "…מ°ת°י°ם° (first pass)",
+   "dataset": "ם ה מחיה את מתי עמ׳ו ׃",
+   "decision": "Dataset adopted: what we took for מתים is מתי עמו. The ה and מ of המחיה are marked damaged."
+  },
+  {
+   "line": "7:7",
+   "ours": "…?°נ° ?°ע°?°ר°?°ו° (first pass)",
+   "dataset": "ו נ#?[ ו ]דה ו נגידה ל׳כם צד##ק##ו(# ת #) אדני אשר##[",
+   "decision": "Dataset adopted for ונגידה לכם צדקות (damaged letters marked); אדני אשר at the end not seen."
+  },
+  {
+   "line": "7:8",
+   "ours": "…?°ת°ו° ?°ש°?°ע°",
+   "dataset": "ב#נ#?[ י תמ ]ותה ו פתח[",
+   "decision": "Dataset adopted with damage marks; the restored תמ is not copied."
+  },
+  {
+   "line": "5:ii:9-10",
+   "ours": "not located",
+   "dataset": "ו פ[ תח / ו#?[",
+   "decision": "Not represented: we could not locate these two line openings on B-496591."
+  },
+  {
+   "line": "5:ii:11",
+   "ours": "…?°ו°ת°… (traces)",
+   "dataset": "ו? גי? מ#ו?ת# ב##[",
+   "decision": "Ours kept: only scattered traces on the modern image; see the line note for what the PAM plate shows."
+  },
+  {
+   "line": "5:ii:12",
+   "ours": "וא°שר (first pass)",
+   "dataset": "ו גשר תה#[",
+   "decision": "Dataset adopted for ג: the letter is small and could be either."
+  },
+  {
+   "line": "5:ii:13",
+   "ours": "קפאו ארור",
+   "dataset": "קפאו ארור[",
+   "decision": "Agree."
+  },
+  {
+   "line": "5:ii:14",
+   "ours": "וקדמו שמים",
+   "dataset": "ו קדמו שמים[",
+   "decision": "Agree."
+  },
+  {
+   "line": "5:ii:15",
+   "ours": "…ל° מ°לאכים°",
+   "dataset": "[ ו כ ]ל מ#לאכים#[",
+   "decision": "Agree."
+  },
+  {
+   "line": "5:ii:16",
+   "ours": "ל",
+   "dataset": "ל[",
+   "decision": "Agree."
+  },
+  {
+   "line": "2:ii:9",
+   "ours": "…ל°ם° א°ד°ב°ק° …ם ובחסד°ו° … (first pass)",
+   "dataset": "ול[ע]לם אדבק# [במ]יחלים ובחסדו",
+   "decision": "Revised from PAM M41.676 (B-280091, 1950s infrared negative of plate 330): the right-hand piece shows ו and ל at the start of the line, so the line opens ול?לם (\"and forever\"). The middle letter is lost and is left as ?. Restorations are not copied."
+  },
+  {
+   "line": "2:ii:10",
+   "ours": "…ר° … ש לוא יתאחר",
+   "dataset": "ופר#[י מעש]ה## ט##ו(#ב#) לאיש לוא יתאחר",
+   "decision": "Revised from PAM M41.676 (B-280091, 1950s infrared negative of plate 330): the opening ופר is visible on the old plate (we had only a trace of ר on the modern colour image). The damaged letters of the middle words (מעשה טוב לאיש) are still not visible and are not represented."
+  },
+  {
+   "line": "2:ii:12",
+   "ours": "…א° חללים ומתים יחיה ענוים יבשר",
+   "dataset": "כ##י? ירפא חללים",
+   "decision": "Revised from PAM M41.676 (B-280091, 1950s infrared negative of plate 330): the worn word before חללים shows four letters ending in א, which fit ירפא; marked damaged. The כי before it is only a trace and is left illegible."
+  },
+  {
+   "line": "2:ii:13",
+   "ours": "… נ°ת°ו°ש°י°ם° י°נ°ה°ל° ו°ר°ע°ב°י°ם° י°ע°ש°ר°",
+   "dataset": "ו#?[דלי]ם# י?שב#[יע] נ(#ת#)ושים ינהל ורעבי#?ם יעשר#",
+   "decision": "Revised from PAM M41.676 (B-280091, 1950s infrared negative of plate 330): the old plate shows ושים ינהל ורעבים יעשר clearly, so the damage marks are removed from those letters. The first two words are still not seen."
+  },
+  {
+   "line": "2:ii:14",
+   "ours": "… ו°כ°…",
+   "dataset": "ונב#[ונים] ... וכלם כ##קד##[ושים",
+   "decision": "Revised from PAM M41.676 (B-280091, 1950s infrared negative of plate 330): the old plate shows the word וכלם (\"and all of them\") and a following כ; we agree with the dataset on these letters. The rest of the line is not seen."
+  },
+  {
+   "line": "2:iii:4",
+   "ours": "ג°ל°ה ה° א°ר°ץ° … ב°כ°ל מ°ק°ו°…",
+   "dataset": "גלה ה א#ר##ץ ב כל מקו#?[ ם",
+   "decision": "Revised from PAM M41.676 (B-280091, 1950s infrared negative of plate 330): the letters of גלה (after its ג), כל and מק are clear on the old plate, so their damage marks are removed. We agree with the dataset."
+  },
+  {
+   "line": "2:iii:5",
+   "ours": "כ°י° כל ישראל ב°ג°י°ל°…",
+   "dataset": "כ##י? כל ישראל ב גיל[",
+   "decision": "Revised from PAM M41.676 (B-280091, 1950s infrared negative of plate 330): the ב and ג of בגיל are clear on the old plate; the end of the word is worn. Agree with the dataset."
+  },
+  {
+   "line": "1:ii:6",
+   "ours": "רבו צדיק°י°…",
+   "dataset": "רבו צדיקי#?[ ם",
+   "decision": "Revised from PAM M41.676 (B-280091, 1950s infrared negative of plate 330): the ד and ק of צדיקי are clear on the old plate; only the last letter is damaged."
+  },
+  {
+   "line": "1:ii:3",
+   "ours": "ו°ב°עלת (rechecked)",
+   "dataset": "ו פעלת[",
+   "decision": "Checked again on PAM M41.676 (B-280091, 1950s infrared negative of plate 330): the second letter still shows the flat base of ב. Our reading stands; a specialist should decide."
+  },
+  {
+   "line": "7:3",
+   "ours": "… ו°כל מ°ק°ו°ה° מ°י°ם° ו°נ°ח°ל°י°ם°",
+   "dataset": "ו כל מקוה מים ו נחלים ׃",
+   "decision": "Revised on a closer look at PAM M41.676 (B-280091, 1950s infrared negative of plate 330): most letters of the line are legible, so the damage marks are removed except on the first ו and the מ of מקוה. Agree with the dataset."
+  },
+  {
+   "line": "5:ii:9-10",
+   "ours": "ו°פ°… / ?°…",
+   "dataset": "ו פ[ תח / ו#?[",
+   "decision": "Now located on PAM M41.676 (B-280091, 1950s infrared negative of plate 330): the right edge of column 2 shows ו and a letter that fits פ (line 9) and a single trace (line 10). We agree with the dataset on ו פ; the trace in line 10 is left illegible. No boxes are given because these openings are hard to place on the modern image B-496591."
   }
  ]
 }

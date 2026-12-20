@@ -20,159 +20,171 @@
   {
    "id": "B-499045",
    "role": "secondary"
+  },
+  {
+   "id": "B-280385",
+   "role": "primary"
+  },
+  {
+   "id": "B-284036",
+   "role": "primary"
+  },
+  {
+   "id": "B-280219",
+   "role": "secondary"
   }
  ],
  "columns": [
   {
-   "label": "Fragments 3–4, column 1",
-   "image": "B-499044",
+   "label": "Fragments 3–4, column 1 (read from the 1956 plate B-280385; first read from B-499044)",
+   "image": "B-280385",
    "lines": [
     {
      "n": 1,
      "he": "…?דור לרשעי גוים ׃ אשר הלך ארי לביא שם גור ארי",
      "en": "[…] a dwelling for the wicked of the nations. “Where the lion went, the lioness, there the lion’s cub”",
      "box": [
-      0.818,
-      0.117,
-      0.98,
-      0.169
+      0.24,
+      0.141,
+      0.73,
+      0.201
      ],
-     "uncertain": "the first letter of מדור is only a trace; the dataset reads מ"
+     "uncertain": "the first letter of מדור is only a trace, on the 1956 plate B-280385 as on B-499044; the published transcription reads מ"
     },
     {
      "n": 2,
-     "he": "…ס מלך יון אשר בקש לבו°א ירושלים בעצת דורשי החלקות",
-     "en": "[…]s, king of Greece, who sought to enter Jerusalem on the advice of the Seekers of Smooth Things",
+     "he": "…ט°רוס מלך יון אשר בקש לבוא ירושלים בעצת דורשי החלקות",
+     "en": "[…]trus, king of Greece, who sought to enter Jerusalem on the advice of the Seekers of Smooth Things",
      "box": [
-      0.818,
-      0.178,
-      0.975,
-      0.23
+      0.24,
+      0.167,
+      0.76,
+      0.231
      ],
-     "uncertain": "only the final ס of the king’s name is on this photograph (the dataset reads טרוס, i.e. Demetrius); the third letter of לבוא is short and could be read י"
+     "uncertain": "on the 1956 plate B-280385 the edge of the leather still keeps רוס with the top of a ט before it (the king’s name, Demetrius); on B-499044 only the ס is left. The ו of לבוא is clear on the 1956 plate"
     },
     {
      "n": 3,
-     "he": "…י°ון מאנתיכוס עד עמ°ו°ד° מושלי כתיים ואחר ת°ר°מ°ס°",
-     "en": "[…] Greece, from Antiochus until the rise of the rulers of the Kittim; and afterward she will be trampled",
+     "he": "…?°יד מלכי י°ון מאנתיכוס עד עמוד מושלי כתיים ואחר תר°מס",
+     "en": "[…] the kings of Greece, from Antiochus until the rise of the rulers of the Kittim; and afterward she will be trampled",
      "box": [
-      0.818,
-      0.239,
-      0.96,
-      0.291
+      0.24,
+      0.194,
+      0.76,
+      0.262
      ],
-     "uncertain": "the dataset reads traces of יד מלכי before יון, which we cannot see in the stained area; עמוד and תרמס are faded"
+     "uncertain": "the beginning of the line is on a small piece at the right that is clear on the 1956 plate B-280385 (a trace, then יד מלכי) but stained on B-499044; of יון only a dot of the י survives. עמוד and תרמס are clear on the 1956 plate; the ר of תרמס is small"
     },
     {
      "n": 4,
      "he": "…ארי טורף בדי גוריו ומחנק ללבי°ותיו טרף ׃",
      "en": "[…] “The lion tears enough for his cubs and strangles prey for his lionesses.”",
      "box": [
-      0.818,
-      0.297,
-      0.955,
-      0.349
+      0.24,
+      0.243,
+      0.67,
+      0.29
      ],
-     "uncertain": "the yod of ללביותיו is crowded between ב and ו; adopted after comparison"
+     "uncertain": "the yod of ללביותיו is crowded between ב and ו and falls on a crease on the 1956 plate B-280385 as well; the published reading fits the space"
     },
     {
      "n": 5,
      "he": "…על כפיר החרון אשר יכה בגדוליו ואנשי עצתו",
      "en": "[…] concerns the Lion of Wrath, who strikes with his great ones and the men of his counsel",
      "box": [
-      0.818,
-      0.365,
-      0.955,
-      0.417
+      0.24,
+      0.273,
+      0.67,
+      0.323
      ]
     },
     {
      "n": 6,
-     "he": "…ח°?רה ומעונתו טרפה ׃ פ°ש°רו על כפיר החרון",
+     "he": "…ח°ירה ומעונתו טרפה ׃ פשרו על כפיר החרון",
      "en": "[…] cave, and his den with torn flesh.” Its interpretation concerns the Lion of Wrath",
      "box": [
-      0.818,
-      0.424,
-      0.96,
-      0.476
+      0.24,
+      0.303,
+      0.72,
+      0.356
      ],
-     "uncertain": "second letter of the first word: we see a stroke that could be ו; the dataset reads י (חירה)"
+     "uncertain": "on the 1956 plate B-280385 the second letter of the first word is a short י (חירה); the first letter is damaged at the edge"
     },
     {
      "n": 7,
      "he": "…מ°ות בדורשי החלקות אשר יתלה אנשים חיים …",
      "en": "[…] on the Seekers of Smooth Things, who hangs men alive […]",
      "box": [
-      0.83,
-      0.487,
-      0.96,
-      0.539
+      0.26,
+      0.336,
+      0.72,
+      0.385
      ]
     },
     {
      "n": 8,
-     "he": "…?ש°ראל מלפנים כי לתלוי חי … ר°א הנני אל…",
-     "en": "[…] Israel formerly, for of one hanged alive […] it is read: “Behold, I am against […]",
+     "he": "…בישראל מלפנים כי לתלוי חי ע°ל° ?°?°?° … ר°א הנני אל…",
+     "en": "[…] Israel formerly, for of one hanged alive o[n …] […] it is read: “Behold, I am against […]",
      "box": [
-      0.845,
-      0.547,
-      0.975,
-      0.599
+      0.26,
+      0.368,
+      0.77,
+      0.418
      ],
-     "uncertain": "the dataset reads על העץ (“on the tree”), damaged, in the gap after חי; on this colour photograph we see no ink there (check the infrared image B-499045)"
+     "uncertain": "בישראל is complete at the right edge on the 1956 plate B-280385. After חי, on the infrared image B-499045, there is a damaged ע at the edge of a hole, the ascender of a ל standing above the hole, and the tops of two or three further letters along the upper lip of the hole. These fit the published על העץ (“on the tree”), but only ע and the ל-ascender can be identified; the letters that would make העץ are reduced to their tops. The 1956 plate shows the hole already there and nothing more of these letters"
     },
     {
      "n": 9,
-     "he": "…?° וכפיריכה תאכל חרב והכ… ט°ר°פ°ה°",
+     "he": "…?° וכפיריכה תאכל חרב והכ… ט°ר°פה",
      "en": "[…] and the sword will devour your young lions, and I will cu[t off …] prey",
      "box": [
-      0.845,
-      0.607,
-      0.98,
-      0.659
+      0.26,
+      0.398,
+      0.77,
+      0.445
      ],
-     "uncertain": "the last word is faded; read with the dataset’s help"
+     "uncertain": "the last word is on a separate piece at the left; on the 1956 plate B-280385 its פ and ה are clear, the ט and ר damaged. Before וכפיריכה there is the foot of one letter"
     },
     {
      "n": 10,
      "he": "…ו° רובכה הם גדודי חילו … ו°כ°פיריו הם",
      "en": "[…] “your multitude” is the bands of his army […] and “his young lions” are",
      "box": [
-      0.845,
-      0.664,
-      0.98,
-      0.716
+      0.26,
+      0.422,
+      0.77,
+      0.478
      ],
-     "uncertain": "the first letters of וכפיריו are at the edge of a hole"
+     "uncertain": "the first letters of וכפיריו are at the edge of a hole (on the 1956 plate B-280385 as well); before רובכה we see only a short stroke (the ו of פשרו)"
     },
     {
      "n": 11,
-     "he": "…?° הוא ה°ה°ו°ן° אשר ק°ב°… ירו°ש°לים אשר",
-     "en": "[…] is the wealth that […] amas[sed …] Jerusalem, which",
+     "he": "…ו° ט°רפו הוא ה°ה°ו°ן° אשר קב… …?°י° ירושלים אשר",
+     "en": "[…] his prey is the wealth which […] amas[sed …] Jerusalem, which",
      "box": [
-      0.83,
-      0.723,
-      0.96,
-      0.775
+      0.26,
+      0.454,
+      0.76,
+      0.505
      ],
-     "uncertain": "badly faded and split by a repaired tear; every letter of ההון and קב is a trace, and our letter identifications here follow the dataset"
+     "uncertain": "this line is faded and split by a tear on B-499044 but much clearer on the 1956 plate B-280385: טרפו (ט and ר damaged), הוא, אשר קב and ירושלים are legible there (only the ט of טרפו is damaged). ההון is still only traces (ה at the edge of a hole, then the foot of a final ן); before ירושלים there are two damaged letters, the second probably י"
     },
     {
      "n": 12,
-     "he": "…ים י°נ°ת°ן ישרא…",
-     "en": "[…] Israel will be given […]",
+     "he": "…?°רים ינתן ישראל …",
+     "en": "[… Eph]raim; Israel will be given […]",
      "box": [
-      0.9,
-      0.785,
-      0.955,
-      0.837
+      0.45,
+      0.482,
+      0.72,
+      0.53
      ],
-     "uncertain": "faded; on our first pass we could not identify ינתן ישראל, and adopted it after comparison when the traces (final nun, shin, aleph) were seen to fit"
+     "uncertain": "faded on B-499044; on the 1956 plate B-280385 ינתן ישראל is clear, with a trace (probably פ) before רים"
     }
    ]
   },
   {
-   "label": "Fragments 3–4, column 2 (lines 1–6)",
+   "label": "Fragments 3–4, column 2 (read from B-499044; rechecked on the 1955 plate B-280219)",
    "image": "B-499044",
    "lines": [
     {
@@ -185,7 +197,7 @@
       0.787,
       0.191
      ],
-     "uncertain": "we see כלה without a vav (the dataset reads כולה); the end of the line, after a hole, is traces only"
+     "uncertain": "we see כלה without a vav (the dataset reads כולה); the 1955 plate B-280219 confirms that ל follows כ directly. The end of the line, after a hole, is traces only"
     },
     {
      "n": 2,
@@ -197,11 +209,11 @@
       0.787,
       0.248
      ],
-     "uncertain": "the letter after ה in היא is a long stroke (י or ו); the last word, after a hole, was read only with the dataset’s help"
+     "uncertain": "the letter after ה in היא is a long stroke (י or ו). The last word, after a hole, survives only as faint traces consistent with the published תהלכו; on the 1955 plate B-280219 the piece ends at ושק and the last word is not shown"
     },
     {
      "n": 3,
-     "he": "לא ימ°ו°ש טרף וקול שוט וקול רעש אופן וסוס דהר ומרכבה מרקדה פ°ר°ש° מ°עלה להוב",
+     "he": "לא ימוש טרף וקול שוט וקול רעש אופן וסוס דהר ומרכבה מרקדה פ°ר°ש° מ°עלה להוב",
      "en": "“Prey never departs; the sound of the whip and the sound of the rattling wheel, galloping horse and bounding chariot, charging horseman, flame",
      "box": [
       0.505,
@@ -209,11 +221,11 @@
       0.787,
       0.313
      ],
-     "uncertain": "a short stroke before להוב could be a vav (ולהוב) or belong to the ה of מעלה; dataset להוב adopted"
+     "uncertain": "ימוש is clear on the 1955 plate B-280219. A short stroke before להוב could be a vav (ולהוב) or belong to the ה of מעלה; dataset להוב adopted"
     },
     {
      "n": 4,
-     "he": "וב°רק חנית ורוב חלל וכבוד פגר ואין קץ לגויה וכשלו וגויתם ׃ פשרו על ממשלת דורשי החלקות",
+     "he": "וברק חנית ורוב חלל וכבוד פגר ואין קץ לגויה וכשלו וגויתם ׃ פשרו על ממשלת דורשי החלקות",
      "en": "and flashing spear, a multitude of slain and a heap of corpses; there is no end to the bodies, and they stumble, and their bodies.” Its interpretation concerns the dominion of the Seekers of Smooth Things,",
      "box": [
       0.505,
@@ -236,7 +248,7 @@
     },
     {
      "n": 6,
-     "he": "פגרי אשמה יפולו בימיהם ו°אין קץ לכלל חלליהם ואף בגוית בשרם יכשולו בעצת אשמתם ׃",
+     "he": "פגרי אשמה יפולו בימיהם ואין קץ לכלל חלליהם ואף בגוית בשרם יכשולו בעצת אשמתם ׃",
      "en": "of guilty corpses will fall in their days, and there will be no end to the total of their slain; and they will even stumble over the bodies of their flesh because of their guilty counsel.",
      "box": [
       0.505,
@@ -244,7 +256,341 @@
       0.787,
       0.492
      ],
-     "uncertain": "the vav of ואין is at the edge of a hole; the vav of יכשולו was not independently confirmed"
+     "uncertain": "ואין is clear on the 1955 plate B-280219 (on B-499044 its vav is at the edge of a hole); in יכשולו the narrow ו between ש and ל is faint and not certain"
+    },
+    {
+     "n": 7,
+     "he": "מרוב זנוני זונה טובת חן בעלת כשפים הממכרת גוים בזנותה ומשפחות ב… פ°יה",
+     "en": "“Because of the many harlotries of the harlot, graceful and charming, mistress of sorceries, who sells nations by her harlotry and clans by her [sorc]eries.”",
+     "box": [
+      0.505,
+      0.497,
+      0.79,
+      0.549
+     ],
+     "uncertain": "זנוני is clear on the 1955 plate B-280219 (crowded on B-499044); a hole breaks the last word, of which we see ב and the end פיה"
+    },
+    {
+     "n": 8,
+     "he": "פשר°ו° … ל מתעי אפרים אשר בתלמוד שקרם ולשון כזביהם ושפת מרמה יתעו רבים",
+     "en": "Its interpretation [concerns] those who lead Ephraim astray, who by their false teaching, their lying tongue and deceitful lip lead many astray,",
+     "box": [
+      0.505,
+      0.555,
+      0.79,
+      0.6070000000000001
+     ],
+     "uncertain": "פשרו is on a separate small piece at the right; the hole after it takes the first letters of על. In שקרם the 1955 plate B-280219 shows a short extra stroke between ק and ם, which could be a yod (שקרים) or part of the ר; we keep the published spelling"
+    },
+    {
+     "n": 9,
+     "he": "מל°כ°?° … שרים כ°ו°ה°נ°ים ועם עם גר נלו°?° ערים ומשפחות יובדו בעצתם נ°… ?°ים ומוש…",
+     "en": "kings, princes, priests and people, together with the attached proselyte; cities and clans will perish through their counsel, nobles and rul[ers]",
+     "box": [
+      0.505,
+      0.612,
+      0.79,
+      0.664
+     ],
+     "uncertain": "the first word is on a small piece at the right; on the 1955 plate B-280219 its מ is clear, ל damaged and כ probable; the end of the word is lost (dataset מלכים). In כוהנים the letters ה and נ are hard to separate. After נלו the leather is holed, so we cannot confirm the final ה"
+    },
+    {
+     "n": 10,
+     "he": "י°פ°ו°לו … ?°עם לשונם ׃ הנני אליך נאם יהוה צ° … ?°ת וגלית°",
+     "en": "will fall [because of the in]solence of their tongue. “Behold, I am against you, says the LORD of h[os]ts, and I will lift up",
+     "box": [
+      0.505,
+      0.669,
+      0.79,
+      0.7210000000000001
+     ],
+     "uncertain": "the divine name is written in ordinary square letters, not in palaeo-Hebrew or dots"
+    },
+    {
+     "n": 11,
+     "he": "שול°?° … ?°ל פני° … ?°ת°?° ?°וים מ°ע°?° … וממלכות … קלונ°ך° ׃ פשרו …",
+     "en": "your skirts over your face, and I will show nations your nakedness and kingdoms your shame.” Its interpretation […]",
+     "box": [
+      0.505,
+      0.726,
+      0.79,
+      0.778
+     ],
+     "uncertain": "the right part of the line is on a separate piece; after וממלכות there is a space before קלונך. The dataset marks erased letters there; on the 1955 plate B-280219 we see only a faint smudge, not letters"
+    },
+    {
+     "n": 12,
+     "he": "… ערי המזרח כי השול° …",
+     "en": "[…] the cities of the east, for the skirts […]",
+     "box": [
+      0.505,
+      0.783,
+      0.745,
+      0.8350000000000001
+     ],
+     "uncertain": "this small piece is clean on the 1955 plate B-280219: ערי המזרח כי השו is clear (we first took ה for ח and כי for ט on B-499044); the ל of השול is cut by the broken edge"
+    }
+   ]
+  },
+  {
+   "label": "Fragments 3–4, column 3 (read from the 1958 plate B-284036; first read from B-499044)",
+   "image": "B-284036",
+   "lines": [
+    {
+     "n": 1,
+     "he": "הגוים ב°נ°ות°ם° … ?°י° תועבותיהם ו°השלכתי עליך שקוצים …ל°תיך ושמתיך",
+     "en": "[…] the nations […] their abominations. “And I will throw filth upon you, [and] make you [vile], and I will set you",
+     "box": [
+      0.48,
+      0.175,
+      0.84,
+      0.215
+     ],
+     "uncertain": "on the 1958 plate B-284036 the line is in two pieces: הגוים and a damaged בנותם at the right, and a piece (now set higher) with the end of a word, תועבותיהם, then והשלכתי עליך שקוצים and, after a gap, …לתיך ושמתיך. The letters before ל of ונבלתיך are lost"
+    },
+    {
+     "n": 2,
+     "he": "כאורה והיה כ°ו°ל ר°ואיך ידודו מ°?°ך",
+     "en": "like a spectacle; and all who see you will flee from you.”",
+     "box": [
+      0.66,
+      0.208,
+      0.84,
+      0.244
+     ],
+     "uncertain": "כאורה, והיה and ידודו are clear on the 1958 plate B-284036 (on B-499044 we first read כאורח וחוח טל; ה looks like ח in this hand). The last word could be ממך (dataset) or מלך; the middle letter is joined to the first"
+    },
+    {
+     "n": 3,
+     "he": "פשרו על דורשי החלקות אשר באחרית הקץ יגלו מעשיהם הרעים לכול ישראל",
+     "en": "Its interpretation concerns the Seekers of Smooth Things, whose evil deeds will be revealed to all Israel at the end of time.",
+     "box": [
+      0.48,
+      0.237,
+      0.84,
+      0.273
+     ],
+     "uncertain": "the end of the line, לכול ישראל, is not on B-499044 but is clear on the 1958 plate B-284036"
+    },
+    {
+     "n": 4,
+     "he": "ורבים יבינ°ו בעוונם ושנאום וכ°ארום על זדון אשמתם ובה°?°לות כבוד יהודה",
+     "en": "And many will discern their iniquity and hate them and loathe them for their guilty insolence; and when the glory of Judah is revealed,",
+     "box": [
+      0.48,
+      0.268,
+      0.84,
+      0.304
+     ],
+     "uncertain": "on the 1958 plate B-284036 the verb is יבינו (נ slightly damaged), not יביטו as we first read on B-499044; וכארום is clear except its כ; ובהגלות sits on a join, with its ג lost; כבוד יהודה is clear"
+    },
+    {
+     "n": 5,
+     "he": "י°דודו פתאי אפרים מתוך קהלם ועזבו את מתעיהם ונלוו על י°ש°ראל ואמרו",
+     "en": "the simple of Ephraim will flee from the midst of their assembly, and abandon those who mislead them, and join themselves to Israel. And they will say:",
+     "box": [
+      0.48,
+      0.295,
+      0.84,
+      0.331
+     ],
+     "uncertain": "the first letter of ידודו is damaged; on the 1958 plate B-284036 the end of the line (ישראל ואמרו) is preserved, with the first letters of ישראל on a crack"
+    },
+    {
+     "n": 6,
+     "he": "שודדה נינוה מי ינוד לה מאין אבקשה מנחמים לך … פ°?°?°ו° …",
+     "en": "“Nineveh is laid waste; who will grieve for her? Where shall I seek comforters for you?” Its interpre[tation …]",
+     "box": [
+      0.48,
+      0.322,
+      0.84,
+      0.358
+     ],
+     "uncertain": "on the 1958 plate B-284036 the line is clear up to לך; after a space, a small separate piece at the left keeps only traces of a word that fits פשרו"
+    },
+    {
+     "n": 7,
+     "he": "ו°החלקות אשר תובד עצתם ונפרדה כנס°תם ולא יו°ס°יפו עוד לתעות …",
+     "en": "[… Smooth] Things, whose counsel will perish and whose assembly will be scattered, and they will no longer lead […] astray",
+     "box": [
+      0.48,
+      0.354,
+      0.84,
+      0.39
+     ],
+     "uncertain": "read on the 1958 plate B-284036: כנסתם (its ס is damaged), ולא, then a verb whose ו and ס are damaged but which fits the published יוסיפו (our earlier יחזקו came from the line below), and עוד לתעות on the small piece at the left"
+    },
+    {
+     "n": 8,
+     "he": "לא יחזקו עוד את עצתם … התיט°ב°י מ°ני א° …",
+     "en": "will no longer support their counsel. “Are you better than A[mon …]",
+     "box": [
+      0.56,
+      0.387,
+      0.84,
+      0.423
+     ],
+     "uncertain": "יחזקו is clear on the 1958 plate B-284036. On the piece at the left we read התיטבי מני א; the published reading has a second yod (התיטיבי), which we do not see"
+    },
+    {
+     "n": 9,
+     "he": "פשרו אמון הם מנשה והיארים הם ג°ד°?°ל°י° … ?°נ°שה נכבדי ה°…",
+     "en": "Its interpretation: Amon is Manasseh, and the rivers are the gr[eat] ones of […] Manasseh, the nobles of […]",
+     "box": [
+      0.56,
+      0.418,
+      0.84,
+      0.454
+     ],
+     "uncertain": "clear on the 1958 plate B-284036 up to הם; גדולי is damaged; the second מנשה is on the piece at the left, where we see only the end of the word (we first read ?עשה)"
+    },
+    {
+     "n": 10,
+     "he": "?°ים סביב לה אשר חילה ים ומים ח°?°מ°ות°?°",
+     "en": "“[Wa]ter around her, whose rampart is the sea and water her walls.”",
+     "box": [
+      0.6,
+      0.444,
+      0.84,
+      0.48
+     ],
+     "uncertain": "clear on the 1958 plate B-284036 except the first letter and the end of the last word, which fits the published חומותיה"
+    },
+    {
+     "n": 11,
+     "he": "?°?°ו הם אנשי … ?°לה גבור°?° … ?°ל°ח°מ°ת°ה° ?° ?°",
+     "en": "[Its interpretation:] they are the men of […] her […], the warrio[rs of] her war […]",
+     "box": [
+      0.63,
+      0.472,
+      0.84,
+      0.508
+     ],
+     "uncertain": "on the 1958 plate B-284036 this line is on three displaced pieces: …ו הם אנשי (right), …לה גבו… (middle) and a damaged …לחמתה with two traces after it (left). The dataset reads an erased ע and then כוש עוצמה after מלחמתה; we see only traces there"
+    },
+    {
+     "n": 12,
+     "he": "… ?°ע°ש° … ש° ע°?° …",
+     "en": "[…]",
+     "box": [
+      0.63,
+      0.5,
+      0.84,
+      0.53
+     ],
+     "uncertain": "traces on two small pieces at the bottom"
+    }
+   ]
+  },
+  {
+   "label": "Fragments 3–4, column 4 (read from the 1958 plate B-284036; first read from B-499044)",
+   "image": "B-284036",
+   "lines": [
+    {
+     "n": 1,
+     "he": "פשרו הם רשע°י° … ?°ה° ?°ית פלג הנלוים על מנשה ׃ גם היא בגולה ה° …",
+     "en": "Its interpretation: they are the wicked of […], the house of Peleg, who are joined to Manasseh. “She too [went] into exile […]",
+     "box": [
+      0.13,
+      0.173,
+      0.395,
+      0.199
+     ],
+     "uncertain": "read on the 1958 plate B-284036, where this column is complete and clear. Only רשעי and the letters after it, at a hole, are damaged"
+    },
+    {
+     "n": 2,
+     "he": "עילולי°ה ירוטשו בראש כל חוצות ׃ ועל נכבדיה יורו גורל וכ°ל ג° …",
+     "en": "her infants were dashed to pieces at the head of every street; and for her nobles they cast lots, and all [her] gr[eat ones …]",
+     "box": [
+      0.13,
+      0.199,
+      0.395,
+      0.225
+     ],
+     "uncertain": "on the 1958 plate B-284036 the first word is עילוליה, with only the yod before ה uncertain. The scroll writes כל without a vav in בראש כל חוצות; in the last word we see וכל, the dataset reads וכול"
+    },
+    {
+     "n": 3,
+     "he": "בזקים ׃ פשר(^ו^) על מנשה לקץ האחרון אשר תשפל מלכותו ב°י° …",
+     "en": "in fetters.” Its interpretation concerns Manasseh at the last time, whose kingdom will be brought low in […]",
+     "box": [
+      0.15,
+      0.227,
+      0.395,
+      0.253
+     ],
+     "uncertain": "the ו of פשרו is written above the line"
+    },
+    {
+     "n": 4,
+     "he": "נשיו עילוליו וטפו ילכו בשבי גבוריו ונכבדיו בחר° …",
+     "en": "his women, his infants and his little ones will go into captivity; his warriors and his nobles [will fall] by the swo[rd …]",
+     "box": [
+      0.18,
+      0.256,
+      0.395,
+      0.282
+     ],
+     "uncertain": "checked on the 1958 plate B-284036, where every word is clear; the last word breaks off after בחר"
+    },
+    {
+     "n": 5,
+     "he": "ותהי נעלמה ׃ פשרו על רשעי ?° …",
+     "en": "“and you shall be hidden.” Its interpretation concerns the wicked of […]",
+     "box": [
+      0.21,
+      0.287,
+      0.395,
+      0.313
+     ],
+     "uncertain": "a wide blank space follows נעלמה"
+    },
+    {
+     "n": 6,
+     "he": "אשר תבוא כוסם אחר מנשה …",
+     "en": "whose cup will come after Manasseh […]",
+     "box": [
+      0.27,
+      0.318,
+      0.395,
+      0.344
+     ],
+     "uncertain": "on the 1958 plate B-284036 אחר is clear and no yod follows it; the hole that touches the word on B-499044 is later damage"
+    },
+    {
+     "n": 7,
+     "he": "מעוז בעיר מאויב ׃ פ°ש° …",
+     "en": "a refuge in the city from the enemy.” Its interpre[tation …]",
+     "box": [
+      0.3,
+      0.349,
+      0.395,
+      0.375
+     ]
+    },
+    {
+     "n": 8,
+     "he": "אויביהם בעי°ר° …",
+     "en": "their enemies in the city […]",
+     "box": [
+      0.33,
+      0.377,
+      0.395,
+      0.403
+     ]
+    },
+    {
+     "n": 9,
+     "he": "תא°נ°י°ם …",
+     "en": "fig trees […]",
+     "box": [
+      0.36,
+      0.407,
+      0.395,
+      0.433
+     ],
+     "uncertain": "only the first word, damaged, survives"
     }
    ]
   }
@@ -260,25 +606,25 @@
    "line": "i:2",
    "ours": "…ס",
    "dataset": "]טרוס",
-   "decision": "Only ס is on this photograph at the fragment edge; the dataset’s טרו not copied."
+   "decision": "Only ס is on this photograph at the fragment edge; the dataset’s טרו not copied. (Superseded: see “i:2 (1956 plate)”.)"
   },
   {
    "line": "i:2",
    "ours": "לבו°א",
    "dataset": "לבוא",
-   "decision": "Agree; third letter kept with damage mark (short stroke, ו or י)."
+   "decision": "Agree; third letter kept with damage mark (short stroke, ו or י). (Superseded: see “i:2 (1956 plate)”.)"
   },
   {
    "line": "i:3",
    "ours": "…ון",
    "dataset": "] # יד מלכי יון",
-   "decision": "We see only ון with a damaged letter before it; the dataset’s יד מלכי not copied."
+   "decision": "We see only ון with a damaged letter before it; the dataset’s יד מלכי not copied. (Superseded: see “i:3 (1956 plate)”.)"
   },
   {
    "line": "i:3",
    "ours": "עמ°ו°ד° / ת°ר°מ°ס°",
    "dataset": "עמוד / תרמס",
-   "decision": "Agree on the words; our damage marks kept because the ink is faded."
+   "decision": "Agree on the words; our damage marks kept because the ink is faded. (Superseded: see “i:3 (1956 plate)”.)"
   },
   {
    "line": "i:4",
@@ -296,13 +642,13 @@
    "line": "i:6",
    "ours": "…?ורה",
    "dataset": "]ח##יר׳ה",
-   "decision": "Unresolved: we see ח-like trace and a stroke we took for ו; written ח°?רה."
+   "decision": "Unresolved: we see ח-like trace and a stroke we took for ו; written ח°?רה. (Superseded: see “i:6 (1956 plate)”.)"
   },
   {
    "line": "i:6",
    "ours": "ט°רפה / פ°ש°ר°ו",
    "dataset": "טרפה / פשרו",
-   "decision": "Agree; damage marks kept on פשר only."
+   "decision": "Agree; damage marks kept on פשר only. (Superseded: see “i:6 (1956 plate)”.)"
   },
   {
    "line": "i:7",
@@ -314,13 +660,13 @@
    "line": "i:8",
    "ours": "…?ש°ראל",
    "dataset": "]בישראל",
-   "decision": "ב not visible to us; left illegible."
+   "decision": "ב not visible to us; left illegible. (Superseded: see “i:8 (1956 plate)”.)"
   },
   {
    "line": "i:8",
    "ours": "(gap)",
    "dataset": "ע#ל ה## ע##ץ##",
-   "decision": "Not copied: no ink visible to us in the gap after חי on the colour image. A specialist should check the infrared image."
+   "decision": "Not copied: no ink visible to us in the gap after חי on the colour image. A specialist should check the infrared image. (Superseded: see “i:8 (infrared re-check)”.)"
   },
   {
    "line": "i:8",
@@ -344,7 +690,7 @@
    "line": "i:9",
    "ours": "ט°ר°?°",
    "dataset": "ט]רפה",
-   "decision": "Agree on ר and ה after comparison; our ט kept as damaged (the dataset restores it)."
+   "decision": "Agree on ר and ה, which are traces on B-499044; our ט kept as damaged (the dataset restores it). See also “i:9 (1956 plate)”."
   },
   {
    "line": "i:10",
@@ -362,19 +708,19 @@
    "line": "i:11",
    "ours": "…ה°ו°א ה°?°?°ן° א°ש°ר° ק°ב°…",
    "dataset": "]ו? ט#ר#פ׳ו הוא ה# ה##ו#?ן אשר קב##[",
-   "decision": "Agree on הוא ההון אשר קב with all letters damaged; טרפו not seen by us."
+   "decision": "Agree on הוא ההון אשר קב; on B-499044 every letter is damaged. Superseded in part by “i:11 (1956 plate)”."
   },
   {
    "line": "i:11",
    "ours": "ירושלים",
    "dataset": "נ#?י ירושלים",
-   "decision": "Agree; letters before ירושלים not seen."
+   "decision": "Agree; letters before ירושלים not seen. (Superseded: see “i:11 (1956 plate)”.)"
   },
   {
    "line": "i:12",
    "ours": "…?ים ר°?°ע°?° ש°ו°א°…",
    "dataset": "]פרים ינתן ישראל ל##[",
-   "decision": "Dataset adopted with damage marks: our letter identifications were wrong (we read ר and ע for נ and ן); אפרים’s start and the final ל not seen."
+   "decision": "Our first letter identifications on B-499044 were wrong (we read ר and ע for נ and ן); the line has now been read on the 1956 plate B-280385 (see “i:12 (1956 plate)”)."
   },
   {
    "line": "ii:1",
@@ -392,7 +738,7 @@
    "line": "ii:1",
    "ours": "כלה",
    "dataset": "כולה",
-   "decision": "Ours kept: we see כ, then ל directly, then ה; no vav."
+   "decision": "Ours kept: we see כ, then ל directly, then ה; no vav. Confirmed on the 1955 plate B-280219."
   },
   {
    "line": "ii:1",
@@ -410,13 +756,13 @@
    "line": "ii:2",
    "ours": "…ל°ש°",
    "dataset": "ושקר#[ים י]תהלכו",
-   "decision": "Read with the dataset’s help as ת°ה°ל°כ°ו°; ים י not copied."
+   "decision": "Traces consistent with the published תהלכו; all five letters marked damaged. ים י not copied."
   },
   {
    "line": "ii:3",
    "ours": "י??ש",
    "dataset": "ימוש",
-   "decision": "Dataset adopted with damage marks on מ and ו."
+   "decision": "Dataset adopted with damage marks on מ and ו. (Superseded: see “ii:3 (1955 plate)”.)"
   },
   {
    "line": "ii:3",
@@ -458,13 +804,361 @@
    "line": "ii:6",
    "ours": "יכשלו",
    "dataset": "יכשולו",
-   "decision": "Dataset adopted; the extra vav was not independently confirmed."
+   "decision": "Dataset adopted; the extra vav is faint on the photographs and marked as not certain in the line note."
   },
   {
    "line": "all",
    "ours": "(breaks)",
    "dataset": "׃",
    "decision": "Scribe’s spaces marked ׃ where the dataset has them and a space is visible on the photograph."
+  },
+  {
+   "line": "i:8 (infrared re-check)",
+   "ours": "ע°ל° ?°?°?° (ע and a ל-ascender, tops of further letters)",
+   "dataset": "ע#ל ה## ע##ץ##",
+   "decision": "Partly adopted: on the infrared image the ink is there. We read ע° and ל° and mark the rest as damaged letters; we do not write העץ because only the letter-tops survive. This replaces the earlier note that no ink is visible."
+  },
+  {
+   "line": "ii:7",
+   "ours": "זנו? / ב…פיה",
+   "dataset": "זנוני / ב[כש]פיה",
+   "decision": "Agree; we mark the end of זנוני damaged and do not restore כש. (Superseded: see “ii:7 (1955 plate)”.)"
+  },
+  {
+   "line": "ii:8",
+   "ours": "פשרו … ל מתעי",
+   "dataset": "פשר[ו ע]ל מתעי",
+   "decision": "Agree; ע not restored."
+  },
+  {
+   "line": "ii:9",
+   "ours": "?לכ? (first word)",
+   "dataset": "מלכים#",
+   "decision": "Not adopted: we cannot confirm מ and the end of the word; left damaged. (Superseded: see “ii:9 (1955 plate)”.)"
+  },
+  {
+   "line": "ii:9",
+   "ours": "?ודעם (first pass)",
+   "dataset": "כוהנים",
+   "decision": "Dataset adopted with damage marks: ה and נ are hard to separate."
+  },
+  {
+   "line": "ii:9",
+   "ours": "נלוי + hole",
+   "dataset": "נלוה ׃",
+   "decision": "Not resolved: a hole follows נלו; the last letter left illegible."
+  },
+  {
+   "line": "ii:10",
+   "ours": "?פ?לו",
+   "dataset": "יפולו",
+   "decision": "Adopted with damage marks."
+  },
+  {
+   "line": "ii:11",
+   "ours": "?תי (first pass)",
+   "dataset": "והראת##",
+   "decision": "Not resolved: the letters before גוים are damaged; we keep ?°ת°?°."
+  },
+  {
+   "line": "ii:11",
+   "ours": "space before קלונך",
+   "dataset": "{{ # # # }} (erased letters)",
+   "decision": "Not confirmed: we see a space but cannot tell whether letters were erased in it."
+  },
+  {
+   "line": "ii:12",
+   "ours": "?רו חמזרה ט? ?דשו (first pass)",
+   "dataset": "ערי המזרח כי השול##[י]ם##",
+   "decision": "Dataset adopted with damage marks: ה and ח, and כ and ט, look alike; we read the traces wrongly at first. ם not seen. (Superseded: see “ii:12 (1955 plate)”.)"
+  },
+  {
+   "line": "iii:1",
+   "ours": "?ר°ים כ°ה ת°?°ש° (first pass)",
+   "dataset": "הגוים בנותם[ ש]קוצי",
+   "decision": "Partly adopted as damaged traces (ו°ים ב°נ°ות°ם°); the letters are on darkened leather. (Superseded: see “iii:1 (1958 plate)”.)"
+  },
+  {
+   "line": "iii:1",
+   "ours": "line ends at שקוצים",
+   "dataset": "[ונ]בלתיך ושמתיך",
+   "decision": "Not seen by us on this photograph; not copied. (Superseded: see “iii:1 (1958 plate)”.)"
+  },
+  {
+   "line": "iii:2",
+   "ours": "כאורח וחוח טל … מלך (first pass)",
+   "dataset": "כאורה ׃ והיה כול רואיך ידודו ממך ׃",
+   "decision": "Dataset adopted with damage marks for כאורה והיה כול רואיך ידודו (ה/ח confusion on our part). The last word we read מלך; the dataset ממך; left as מ°?°ך. (Superseded: see “iii:2 (1958 plate)”.)"
+  },
+  {
+   "line": "iii:3",
+   "ours": "line ends at הרעים",
+   "dataset": "הרעים לכול ישראל",
+   "decision": "לכול ישראל not seen; not copied. (Superseded: see “iii:3 (1958 plate)”.)"
+  },
+  {
+   "line": "iii:4",
+   "ours": "יביטו",
+   "dataset": "יבינו",
+   "decision": "Not resolved: the fourth letter left illegible (י°ב°י°?°ו). (Superseded: see “iii:4 (1958 plate)”.)"
+  },
+  {
+   "line": "iii:4",
+   "ours": "וזרום / וה?רום",
+   "dataset": "וכארום",
+   "decision": "Not resolved; written ו?°?°רום. (Superseded: see “iii:4 (1958 plate)”.)"
+  },
+  {
+   "line": "iii:4",
+   "ours": "ו?ה?לו",
+   "dataset": "ובה[ג]לות# כבוד יהודה",
+   "decision": "Agree on the traces of ובהגלות; כבוד יהודה not seen. (Superseded: see “iii:4 (1958 plate)”.)"
+  },
+  {
+   "line": "iii:5",
+   "ours": "?ו?רו",
+   "dataset": "ידודו",
+   "decision": "Adopted as damaged traces (?°?°ו°ד°ו). (Superseded: see “iii:5 (1958 plate)”.)"
+  },
+  {
+   "line": "iii:5",
+   "ours": "line ends at על",
+   "dataset": "על ישראל ׃ ואמרו",
+   "decision": "ישראל ואמרו not seen. (Superseded: see “iii:5 (1958 plate)”.)"
+  },
+  {
+   "line": "iii:6",
+   "ours": "line ends after לך",
+   "dataset": "׃ פש##ר##׳ו#? [על] ד##ו(#ר#)שי",
+   "decision": "Only a trace seen after לך; not copied. (Superseded: see “iii:6 (1958 plate)”.)"
+  },
+  {
+   "line": "iii:7",
+   "ours": "?ה חלקות",
+   "dataset": "החלקות",
+   "decision": "Agree; we mark ו°ה° at the edge. (Superseded: see “iii:7 (1958 plate)”.)"
+  },
+  {
+   "line": "iii:7",
+   "ours": "?מ?ותם",
+   "dataset": "כנסתם",
+   "decision": "Not adopted: our traces do not clearly give כנסתם. (Superseded: see “iii:7 (1958 plate)”.)"
+  },
+  {
+   "line": "iii:7",
+   "ours": "יחזקו (first pass)",
+   "dataset": "יוסיפ##ו",
+   "decision": "Neither adopted: our first reading probably repeats the verb of line 8. (Superseded: see “iii:7 (1958 plate)”.)"
+  },
+  {
+   "line": "iii:7",
+   "ours": "לת?? …",
+   "dataset": "לתעות [ה]קהל ופת[אים]",
+   "decision": "Only לת° seen. (Superseded: see “iii:7 (1958 plate)”.)"
+  },
+  {
+   "line": "iii:8",
+   "ours": "?תו?בו",
+   "dataset": "התיטיבי מני א#מ##[ון",
+   "decision": "Adopted only as damaged traces (ה°?°ת°?°ב°י° מ°נ°י°). (Superseded: see “iii:8 (1958 plate)”.)"
+  },
+  {
+   "line": "iii:9",
+   "ours": "והא?רי? … ?ר ?ח? ?ל … ?עשה",
+   "dataset": "והיארים הם גד[ו]לי מנשה",
+   "decision": "Partly adopted with damage marks (והי°א°ר°י°ם° ה°ם° … ל°י°); we keep ?°נשה where we saw ?עשה. (Superseded: see “iii:9 (1958 plate)”.)"
+  },
+  {
+   "line": "iii:10",
+   "ours": "… ?מ?ר?ה מתו? (left piece)",
+   "dataset": "ומים ח[ו]מותיה",
+   "decision": "Partly adopted: the traces fit חומותיה; written ח°?°מ°ות°?°. (Superseded: see “iii:10 (1958 plate)”.)"
+  },
+  {
+   "line": "iii:11",
+   "ours": "?יו הם אנשי … ?לה גבור? … ?פתח ? נ",
+   "dataset": "[פ]שרו הם אנשי [ח]ילה גבור[י מ]לחמתה ׃ {{ע}} כוש עוצמה",
+   "decision": "Partly adopted: הם אנשי … לה גבור agree. We do not confirm פשרו, the erased ע, or כוש עוצמה. (Superseded: see “iii:11 (1958 plate)”.)"
+  },
+  {
+   "line": "iv:all",
+   "ours": "—",
+   "dataset": "column 4",
+   "decision": "Column 4 was first read on B-499044 with the published transcription to hand; it has now been read line by line on the 1958 plate B-284036, where every word listed here is visible."
+  },
+  {
+   "line": "iv:2",
+   "ours": "כל / וכל",
+   "dataset": "כל / וכול",
+   "decision": "The scroll writes כל in בראש כל חוצות (agree). In the last word we see וכל without a vav; the dataset reads וכול. Ours kept."
+  },
+  {
+   "line": "iv:3",
+   "ours": "פשר with ו above",
+   "dataset": "פשר׳(^ו^)",
+   "decision": "Agree: the ו is written above the line."
+  },
+  {
+   "line": "iv:6",
+   "ours": "אח°ר° (hole)",
+   "dataset": "אחר",
+   "decision": "Agree; on the 1958 plate B-284036 the word is complete and no yod follows, so the damage marks are removed."
+  },
+  {
+   "line": "i:2 (1956 plate)",
+   "ours": "ט°רוס",
+   "dataset": "טרוס",
+   "decision": "Adopted from the 1956 plate B-280385 (PAM 41.943): ר, ו, ס and the top of ט survive at the edge of the leather there; the 2013 image keeps only ס. This replaces our earlier …ס."
+  },
+  {
+   "line": "i:3 (1956 plate)",
+   "ours": "?°יד מלכי י°ון / עמוד / תר°מס",
+   "dataset": "# יד מלכי יון / עמוד / תרמס",
+   "decision": "Adopted: the small right-hand piece with יד מלכי is clear on the 1956 plate B-280385 (stained on B-499044, where we saw only ון). Damage marks on עמוד and תרמס removed except the small ר."
+  },
+  {
+   "line": "i:6 (1956 plate)",
+   "ours": "ח°ירה",
+   "dataset": "ח##ירה",
+   "decision": "The published reading is confirmed on the 1956 plate B-280385: the second letter is a short י, not the ו we considered on B-499044."
+  },
+  {
+   "line": "i:8 (1956 plate)",
+   "ours": "בישראל",
+   "dataset": "ב ישראל",
+   "decision": "Adopted: ב and ש are clear at the edge on the 1956 plate B-280385 (we had …?ש°ראל from B-499044). The 1956 plate adds nothing to the damaged letters after חי."
+  },
+  {
+   "line": "i:9 (1956 plate)",
+   "ours": "ט°ר°פה",
+   "dataset": "ט]רפה",
+   "decision": "On B-280385 פ and ה are clear; ט and ר remain damaged. We do not restore מארץ."
+  },
+  {
+   "line": "i:11 (1956 plate)",
+   "ours": "ו° ט°רפו הוא ה°ה°ו°ן° אשר קב… …?°י° ירושלים",
+   "dataset": "ו? ט#ר#פו הוא ה# ה##ו#?ן אשר קב##[ … ]נ#?י ירושלים",
+   "decision": "Adopted from B-280385: טרפו, which we could not see on B-499044, is legible there, and אשר קב and ירושלים are clear. ההון stays as traces; of the word before ירושלים we see only a damaged י at its end."
+  },
+  {
+   "line": "i:12 (1956 plate)",
+   "ours": "?°רים ינתן ישראל",
+   "dataset": "]פרים ינתן ישראל ל##[",
+   "decision": "Agree on ינתן ישראל, which is clear on B-280385. We see only a trace before רים and do not see the ל that the dataset reads after ישראל."
+  },
+  {
+   "line": "ii:3 (1955 plate)",
+   "ours": "ימוש",
+   "dataset": "ימוש",
+   "decision": "Agree; the damage marks on מ and ו are removed because the letters are clear on the 1955 plate B-280219."
+  },
+  {
+   "line": "ii:7 (1955 plate)",
+   "ours": "זנוני",
+   "dataset": "זנוני",
+   "decision": "Agree; damage marks removed (clear on B-280219)."
+  },
+  {
+   "line": "ii:8 (1955 plate)",
+   "ours": "שקרם (a stroke after ק)",
+   "dataset": "שקרם",
+   "decision": "Kept the published spelling; on B-280219 an extra short stroke stands between ק and ם that could be a yod. Left for a specialist."
+  },
+  {
+   "line": "ii:9 (1955 plate)",
+   "ours": "מל°כ°?°",
+   "dataset": "מלכים#",
+   "decision": "On the 1955 plate B-280219 the small right-hand piece shows מ clearly, a damaged ל and a probable כ; we now write מל°כ°?° instead of ?ל°?°?°. The end of the word is still not legible to us."
+  },
+  {
+   "line": "ii:12 (1955 plate)",
+   "ours": "ערי המזרח כי השול°",
+   "dataset": "ערי המזרח כי השול##[י]ם##",
+   "decision": "Agree; damage marks removed from ערי המזרח כי השו, which is clean on B-280219. ם not seen."
+  },
+  {
+   "line": "ii:4 (1955 plate)",
+   "ours": "וברק",
+   "dataset": "וברק",
+   "decision": "Agree; the damage mark on ב is removed (clear on B-280219)."
+  },
+  {
+   "line": "ii:6 (1955 plate)",
+   "ours": "ואין",
+   "dataset": "ואין",
+   "decision": "Agree; the damage mark on ו is removed (clear on B-280219)."
+  },
+  {
+   "line": "iii:1 (1958 plate)",
+   "ours": "הגוים ב°נ°ות°ם° … ?°י° תועבותיהם … …ל°תיך ושמתיך",
+   "dataset": "ה גוים בנותם[ ש]ק##וצי תועבותיהם … [ו נ]בלתיך ו שמתיך",
+   "decision": "Read on the 1958 plate B-284036 (PAM 42.625), where the column is much better preserved than on B-499044. We now see the end of the line, …לתיך ושמתיך, which we had marked as not seen; ונב is lost and not restored."
+  },
+  {
+   "line": "iii:2 (1958 plate)",
+   "ours": "כאורה והיה כ°ו°ל ר°ואיך ידודו מ°?°ך",
+   "dataset": "כאורה ׃ והיה כול רואיך ידודו ממך ׃",
+   "decision": "Agree; damage marks removed from כאורה, והיה and ידודו, which are clear on B-284036. The last word is still not certain (ממך or מלך)."
+  },
+  {
+   "line": "iii:3 (1958 plate)",
+   "ours": "…הרעים לכול ישראל",
+   "dataset": "הרעים לכול ישראל",
+   "decision": "Agree: לכול ישראל is clear on B-284036 (it is lost on B-499044)."
+  },
+  {
+   "line": "iii:4 (1958 plate)",
+   "ours": "יבינ°ו / וכ°ארום / ובה°?°לות כבוד יהודה",
+   "dataset": "יבינו / וכארום / ובה[ג]לות# כבוד יהודה",
+   "decision": "Dataset readings adopted after checking B-284036: the verb is יבינו (our יביטו was wrong), וכארום is legible, and כבוד יהודה is preserved. The ג of ובהגלות is lost at a join."
+  },
+  {
+   "line": "iii:5 (1958 plate)",
+   "ours": "י°דודו … ונלוו על י°ש°ראל ואמרו",
+   "dataset": "ידודו … ונלוו על ישראל ׃ ואמרו",
+   "decision": "Agree; the end of the line, ישראל ואמרו, is preserved on B-284036."
+  },
+  {
+   "line": "iii:6 (1958 plate)",
+   "ours": "לך … פ°?°?°ו°",
+   "dataset": "לך ׃ פש##ר##ו#? [על] ד##ו(#ר#)שי",
+   "decision": "Traces on a small piece at the left fit פשרו; we do not read דורשי."
+  },
+  {
+   "line": "iii:7 (1958 plate)",
+   "ours": "כנס°תם ולא יו°ס°יפו עוד לתעות",
+   "dataset": "כנסתם ולא יוסיפ##ו עוד לתעות [ה]קהל",
+   "decision": "Adopted from B-284036: כנסתם (ס damaged) and יוסיפו (ו and ס damaged) fit the traces there; our earlier יחזקו was the verb of line 8. עוד לתעות is on the small left piece; הקהל is not seen."
+  },
+  {
+   "line": "iii:8 (1958 plate)",
+   "ours": "יחזקו / התיט°ב°י מ°ני א°",
+   "dataset": "יחזקו / התיטיבי מני א#מ##[ון",
+   "decision": "יחזקו agrees and is clear on B-284036. In the next word we see ה ת י ט ב י and no second yod; we write התיט°ב°י and leave the difference for a specialist."
+  },
+  {
+   "line": "iii:9 (1958 plate)",
+   "ours": "ג°ד°?°ל°י° … ?°נ°שה",
+   "dataset": "גד[ו]לי מנשה",
+   "decision": "Agree with damage marks; on B-284036 the second מנשה shows ש and ה clearly and the earlier ?עשה was a misreading."
+  },
+  {
+   "line": "iii:10 (1958 plate)",
+   "ours": "ים ומים",
+   "dataset": "ים ו מים",
+   "decision": "Agree; ים ומים is clear on B-284036 (we had ים ומ°?° from B-499044)."
+  },
+  {
+   "line": "iii:11 (1958 plate)",
+   "ours": "?°?°ו הם אנשי … ?°לה גבור°?° … ?°ל°ח°מ°ת°ה° ?° ?°",
+   "dataset": "[פ]שרו הם אנשי [ח]ילה גבור[י מ]לחמתה ׃ {{ע}} כוש עוצמה",
+   "decision": "Partly adopted: on B-284036 we read the traces of …לחמתה, which we could not see on B-499044. We still do not confirm the erased ע or כוש עוצמה."
+  },
+  {
+   "line": "iv:2 (1958 plate)",
+   "ours": "עילולי°ה",
+   "dataset": "עילוליה",
+   "decision": "Agree; on B-284036 ע, י, ל, ו, ל are clear (we had ע°?°לול°?°ה from B-499044)."
   }
  ]
 }

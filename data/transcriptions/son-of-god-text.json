@@ -20,23 +20,32 @@
   {
    "id": "B-314650",
    "role": "secondary"
+  },
+  {
+   "id": "B-284012",
+   "role": "secondary"
+  },
+  {
+   "id": "B-284683",
+   "role": "secondary"
   }
  ],
  "columns": [
   {
-   "label": "Column 1",
+   "label": "Column 1 (read from B-314651; right edge rechecked on the 1958 plate B-284012 and the 1960 plate B-284683)",
    "image": "B-314651",
    "lines": [
     {
      "n": 1,
-     "he": "…לוה°י° שרת נפל קדם כרסיא ׃",
+     "he": "…לוהי שרת נפל קדם כרסיא ׃",
      "en": "[…] rested upon him; he fell down before the throne.",
      "box": [
       0.62,
       0.107,
       0.99,
       0.162
-     ]
+     ],
+     "uncertain": "ה and י of the first word are damaged on B-314651 but clear at the edge on the 1958 plate B-284012 and the 1960 plate B-284683"
     },
     {
      "n": 2,
@@ -70,11 +79,12 @@
       0.326,
       0.99,
       0.381
-     ]
+     ],
+     "uncertain": "תתא: after the first ת there are three downstrokes, which could be read ת+ת or ה+ו; on a close crop the second letter has the foot of a ת"
     },
     {
      "n": 5,
-     "he": "…ש°י°רין רב ? מ°ד°י°נתא",
+     "he": "…?ח°שירין רב ? מ°ד°י°נתא",
      "en": "[…] and great slaughter in the provinces",
      "box": [
       0.62,
@@ -82,18 +92,19 @@
       0.99,
       0.462
      ],
-     "uncertain": "first visible letters were misread on our first pass (ש before ח); dataset adopted with damage marks"
+     "uncertain": "on the 1958 plate B-284012 and the 1960 plate B-284683 the edge keeps a damaged ח before שירין (ונחשירין, “slaughter”), with ש and י clear; on B-314651 we had first misread these letters. The letter before מדינתא is illegible on all photographs"
     },
     {
      "n": 6,
-     "he": "…ל°ך אתור …צרין",
+     "he": "…לך אתור …צרין",
      "en": "[…] king of Assyria […] Egypt",
      "box": [
       0.62,
       0.485,
       0.99,
       0.54
-     ]
+     ],
+     "uncertain": "ל and ך are clear on the 1958 plate B-284012"
     },
     {
      "n": 7,
@@ -108,7 +119,7 @@
     },
     {
      "n": 8,
-     "he": "…ע°ב°ד°ון וכלא י°ש°מ°?ש°ו°ן",
+     "he": "…ע°ב°ד°ון וכלא ישמ°?ון",
      "en": "[…] they will make, and all will serve",
      "box": [
       0.62,
@@ -116,7 +127,7 @@
       0.99,
       0.699
      ],
-     "uncertain": "most letters of both words damaged; readings adopted after comparison"
+     "uncertain": "עבדון is damaged on every photograph. In the last word the 1958 plate B-284012 shows י and ש clearly, then a small damaged stroke (מ), one letter lost in a hole, and ון; ישמשון (“will serve”) fits the space"
     },
     {
      "n": 9,
@@ -132,7 +143,7 @@
    ]
   },
   {
-   "label": "Column 2",
+   "label": "Column 2 (read from B-314651; checked on the 1958 plate B-284012 and the 1960 plate B-284683)",
    "image": "B-314651",
    "lines": [
     {
@@ -159,14 +170,15 @@
     },
     {
      "n": 3,
-     "he": "ארעא וכלא ידשון עם לעם ידוש ומדינה למד°??ה° ׃",
+     "he": "ארעא וכלא ידשון עם לעם ידוש ומדינה למדי°?ה° ׃",
      "en": "the earth and trample everything: people will trample people, and province province,",
      "box": [
       0.05,
       0.255,
       0.59,
       0.31
-     ]
+     ],
+     "uncertain": "the ד of למדינה is clear on the 1958 plate B-284012; one letter is lost in a hole before the damaged final ה"
     },
     {
      "n": 4,
@@ -244,13 +256,13 @@
    "line": "i:1",
    "ours": "…לוה° / קד°ם",
    "dataset": "ע]לוהי / קדם",
-   "decision": "Dataset adopted for the final י (traces fit); restored ע not copied."
+   "decision": "Dataset adopted for the final י (traces fit); restored ע not copied. (Superseded: see “i:1 (old plates)”.)"
   },
   {
    "line": "i:2",
    "ours": "…י°ט° ?לכא",
    "dataset": "מ]לכא {{ל}}(<<ב>>) עלמא",
-   "decision": "Re-segmented after comparison: עלמא clearly visible; corrected letter left unnamed; first word end read כ°א°."
+   "decision": "Re-segmented: עלמא is clearly visible; the corrected letter is left unnamed; the end of the first word read כ°א°."
   },
   {
    "line": "i:4",
@@ -262,7 +274,7 @@
    "line": "i:5",
    "ours": "…?שח°רין / ו° ??נ°תא",
    "dataset": "ונחשירי?ן / ב##מ##דינתא",
-   "decision": "Dataset adopted with damage marks for שירין and מדינתא; the letter before מדינתא is left illegible."
+   "decision": "Dataset adopted with damage marks for שירין and מדינתא; the letter before מדינתא is left illegible. (Superseded: see “i:5 (old plates)”.)"
   },
   {
    "line": "i:7",
@@ -280,7 +292,7 @@
    "line": "i:8",
    "ours": "…ב°מ°ר°ן / ושי° ?ין",
    "dataset": "י]ע##בדון / ישמ##שון",
-   "decision": "Dataset adopted with every letter marked damaged; our letter identifications were wrong."
+   "decision": "Dataset adopted with every letter marked damaged; our letter identifications were wrong. (Superseded: see “i:8 (1958 plate)”.)"
   },
   {
    "line": "ii:2",
@@ -292,7 +304,7 @@
    "line": "ii:3",
    "ours": "למד°?…",
    "dataset": "למדי#?[נ]ה",
-   "decision": "Agree; not restored."
+   "decision": "Agree; not restored. (Superseded: see “ii:3 (1958 plate)”.)"
   },
   {
    "line": "ii:6",
@@ -317,6 +329,36 @@
    "ours": "תהומי°א°",
    "dataset": "תהומי",
    "decision": "Unresolved: an extra trace after י; ours written תהומ°י°."
+  },
+  {
+   "line": "i:1 (old plates)",
+   "ours": "…לוהי",
+   "dataset": "ע]לוהי",
+   "decision": "Agree: ה and י are clear on the 1958 plate B-284012 and the 1960 plate B-284683, so the damage marks are removed. ע not restored."
+  },
+  {
+   "line": "i:5 (old plates)",
+   "ours": "?ח°שירין",
+   "dataset": "ונחשירי?ן",
+   "decision": "Adopted from the 1958 plate B-284012 and the 1960 plate B-284683: a damaged ח stands before שירין, and ש and י are clear there. The first letters of the word are lost."
+  },
+  {
+   "line": "i:6 (old plates)",
+   "ours": "…לך",
+   "dataset": "מ]לך",
+   "decision": "Agree; ל and ך are clear on the 1958 plate B-284012, so the damage mark is removed."
+  },
+  {
+   "line": "i:8 (1958 plate)",
+   "ours": "ישמ°?ון",
+   "dataset": "ישמ##שון",
+   "decision": "On the 1958 plate B-284012 י, ש and ון are clear and a damaged מ follows ש; one letter is lost in a hole. We do not write the lost ש."
+  },
+  {
+   "line": "ii:3 (1958 plate)",
+   "ours": "למדי°?ה°",
+   "dataset": "למדי#?[נ]ה",
+   "decision": "Agree; ד is clear on the 1958 plate B-284012. The lost נ is not restored."
   }
  ]
 }
