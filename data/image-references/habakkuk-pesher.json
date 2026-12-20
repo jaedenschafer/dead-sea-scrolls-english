@@ -3,7 +3,260 @@
  "manuscripts": [
   {
    "siglum": "1QpHab",
-   "images": []
+   "images": [
+    {
+     "id": "imj-habakkuk-1",
+     "width": 1499,
+     "height": 3954,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QpHab"
+     ],
+     "source": "imj",
+     "label": "Column 1",
+     "page": "http://dss.collections.imj.org.il/habakkuk"
+    },
+    {
+     "id": "imj-habakkuk-2",
+     "width": 2400,
+     "height": 3954,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QpHab"
+     ],
+     "source": "imj",
+     "label": "Column 2",
+     "page": "http://dss.collections.imj.org.il/habakkuk"
+    },
+    {
+     "id": "imj-habakkuk-3",
+     "width": 2716,
+     "height": 3954,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QpHab"
+     ],
+     "source": "imj",
+     "label": "Column 3",
+     "page": "http://dss.collections.imj.org.il/habakkuk"
+    },
+    {
+     "id": "imj-habakkuk-4",
+     "width": 2538,
+     "height": 3954,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QpHab"
+     ],
+     "source": "imj",
+     "label": "Column 4",
+     "page": "http://dss.collections.imj.org.il/habakkuk"
+    },
+    {
+     "id": "imj-habakkuk-5",
+     "width": 3104,
+     "height": 3954,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QpHab"
+     ],
+     "source": "imj",
+     "label": "Column 5",
+     "page": "http://dss.collections.imj.org.il/habakkuk"
+    },
+    {
+     "id": "imj-habakkuk-6",
+     "width": 2900,
+     "height": 3954,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QpHab"
+     ],
+     "source": "imj",
+     "label": "Column 6",
+     "page": "http://dss.collections.imj.org.il/habakkuk"
+    },
+    {
+     "id": "imj-habakkuk-7",
+     "width": 3064,
+     "height": 3954,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QpHab"
+     ],
+     "source": "imj",
+     "label": "Column 7",
+     "page": "http://dss.collections.imj.org.il/habakkuk"
+    },
+    {
+     "id": "imj-habakkuk-8",
+     "width": 3452,
+     "height": 3954,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QpHab"
+     ],
+     "source": "imj",
+     "label": "Column 8",
+     "page": "http://dss.collections.imj.org.il/habakkuk"
+    },
+    {
+     "id": "imj-habakkuk-9",
+     "width": 2768,
+     "height": 3954,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QpHab"
+     ],
+     "source": "imj",
+     "label": "Column 9",
+     "page": "http://dss.collections.imj.org.il/habakkuk"
+    },
+    {
+     "id": "imj-habakkuk-10",
+     "width": 2926,
+     "height": 3954,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QpHab"
+     ],
+     "source": "imj",
+     "label": "Column 10",
+     "page": "http://dss.collections.imj.org.il/habakkuk"
+    },
+    {
+     "id": "imj-habakkuk-11",
+     "width": 2334,
+     "height": 3954,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QpHab"
+     ],
+     "source": "imj",
+     "label": "Column 11",
+     "page": "http://dss.collections.imj.org.il/habakkuk"
+    },
+    {
+     "id": "imj-habakkuk-12",
+     "width": 2913,
+     "height": 3954,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QpHab"
+     ],
+     "source": "imj",
+     "label": "Column 12",
+     "page": "http://dss.collections.imj.org.il/habakkuk"
+    },
+    {
+     "id": "imj-habakkuk-13",
+     "width": 2795,
+     "height": 3954,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QpHab"
+     ],
+     "source": "imj",
+     "label": "Column 13",
+     "page": "http://dss.collections.imj.org.il/habakkuk"
+    },
+    {
+     "id": "imj-habakkuk-14",
+     "width": 1743,
+     "height": 3954,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QpHab"
+     ],
+     "source": "imj",
+     "label": "Column 14",
+     "page": "http://dss.collections.imj.org.il/habakkuk"
+    }
+   ]
   }
  ]
 }

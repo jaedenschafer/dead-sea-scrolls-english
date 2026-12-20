@@ -1,0 +1,60 @@
+{
+ "slug": "testimonia",
+ "chapters": {
+  "1": {
+   "title": "Prophet, star, priest and a cursed builder",
+   "overview": "This single sheet is the whole Testimonia: four passages of Scripture copied one after another with no headings and almost no comment. Three of them look ahead to figures God would raise up, a prophet like Moses, a royal star and scepter, and a faithful priest of Levi, and the fourth turns Joshua's curse on Jericho against a wicked builder of the writer's own day. Read together, they show what one scribe expected God to do and how he let Scripture speak to his own times.",
+   "sections": [
+    {
+     "verses": "1-4",
+     "title": "A prophet like Moses",
+     "paragraphs": [
+      "The page opens at Sinai. God tells Moses He has heard what the people said and that they spoke well, and then voices a longing: “Oh that they had such a heart as this, to fear me and to keep all my commandments always” (1:2). These words come from Deuteronomy 5:28-29.",
+      "Without a break, the text moves to Deuteronomy 18:18-19, the promise of “a prophet like you from among their brothers” into whose mouth God will put His words (1:3). The joining of the two passages makes the promise of the prophet part of God's answer to the people's request at the mountain. The same combination appears in the Samaritan form of Exodus 20, so the scribe may have known a text that already read them together. The warning in verse 4 gives the promise weight: whoever will not listen to the prophet will answer to God Himself."
+     ]
+    },
+    {
+     "verses": "5-6",
+     "title": "A star out of Jacob",
+     "paragraphs": [
+      "The second passage is Balaam's fourth oracle from Numbers 24:15-17. Balaam was a foreign seer hired to curse Israel, yet here he describes himself as one who “hears the words of God” and sees “the vision of the Almighty” (1:5).",
+      "What he sees is distant: “I see him, but not now; I behold him, but not near” (1:6). A star from Jacob and a scepter from Israel point to a ruler, and the crushing of Moab and the sons of Sheth pictures victory over Israel's enemies. In this period the star and scepter were widely read as a promise of a royal deliverer, and its place in the middle of the page suggests the scribe read it as the king among his three figures."
+     ]
+    },
+    {
+     "verses": "7-10",
+     "title": "The blessing of Levi",
+     "paragraphs": [
+      "The third passage is Moses's blessing of the tribe of Levi from Deuteronomy 33:8-11. Levi receives the Thummim and Urim, the sacred lots used to seek God's answer, because the tribe proved faithful at Massah and Meribah. Verse 8 recalls Levi's loyalty to God above family ties, a memory of the Levites who stood with Moses after the golden calf (Exodus 32:26-29).",
+      "The blessing then names the priest's duties: to make God's judgments shine for Jacob, to teach His law to Israel, and to offer incense and whole burnt offerings on His altar (1:9). Teaching and sacrifice belong together here as one God-given calling. Placed after the prophet and the king, the blessing points to a faithful priest, completing the threefold hope the Qumran community expressed elsewhere as “the prophet and the anointed ones of Aaron and Israel” (Community Rule 9:7)."
+     ]
+    },
+    {
+     "verses": "11-14",
+     "title": "Joshua's curse and the man of Belial",
+     "paragraphs": [
+      "The last passage changes tone. After Jericho falls, Joshua curses whoever rebuilds the city: he will lay its foundation at the cost of his firstborn and set up its gates at the cost of his youngest (1:11; Joshua 6:26). Only here does the scribe add words of his own.",
+      "A “man of Belial” is about to arise, a snare and a terror to his people (1:12). With a second figure, whose name or title is lost in the gap of verse 13, he will rebuild a city with wall and towers and make it “a stronghold of wickedness,” shedding blood “like water” in Jerusalem (1:13-14). The closing lines are damaged, but their direction is clear. Many scholars connect this with the building works of the Hasmonean priest-kings, though which ruler is meant is debated. The same comment appears in another Qumran work, the Apocryphon of Joshua, so the scribe may be quoting an interpretation already in circulation."
+     ]
+    }
+   ],
+   "terms": [
+    {"term": "Testimonia", "meaning": "A modern name, from the Latin for “testimonies,” for a collection of Scripture passages gathered around one theme. Early Christian writers made similar lists of passages about the Messiah."},
+    {"term": "Thummim and Urim", "meaning": "Sacred objects kept by the high priest and used to seek God's decision (Exodus 28:30). Our text gives them in the order of Deuteronomy 33:8, Thummim first."},
+    {"term": "Belial", "meaning": "A Hebrew word meaning worthlessness, used in the scrolls as the name of the leader of evil. A “man of Belial” is a man who belongs to that side."},
+    {"term": "Massah and Meribah", "meaning": "Places in the wilderness where Israel tested God and quarreled over water (Exodus 17:7). The blessing remembers Levi as tested and found faithful there."}
+   ],
+   "bibleLinks": [
+    {"ref": "Deuteronomy 18:15-19", "note": "The source of verses 3-4. Moses promises a prophet like himself and warns that God will require it of anyone who will not listen."},
+    {"ref": "Acts 3:22-23", "note": "Peter quotes the same promise of a prophet like Moses and applies it to Jesus. The Testimonia shows the promise was already being read as pointing to someone still to come."},
+    {"ref": "Numbers 24:17", "note": "The source of verse 6: “there shall come a Star out of Jacob, and a Sceptre shall rise out of Israel.” The scroll's wording differs from the standard Hebrew text in a few small details."},
+    {"ref": "Joshua 6:26; 1 Kings 16:34", "note": "Joshua's curse on the rebuilder of Jericho, and its fulfillment on Hiel of Bethel in Ahab's day. The Testimonia applies the same curse to a builder of its own era."}
+   ],
+   "questions": [
+    "Why might the scribe have joined God's longing for a faithful heart (verse 2) to the promise of a prophet (verse 3)?",
+    "The page sets a prophet, a king and a priest side by side. What does that suggest about what this community hoped God would restore?",
+    "The only words the scribe adds are a warning about a false builder. Why might it matter to read promises and warnings together?"
+   ]
+  }
+ }
+}

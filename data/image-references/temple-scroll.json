@@ -3,7 +3,1196 @@
  "manuscripts": [
   {
    "siglum": "11Q19",
-   "images": []
+   "images": [
+    {
+     "id": "imj-temple-2",
+     "width": 1678,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 2",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-3",
+     "width": 3207,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 3",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-4",
+     "width": 2241,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 4",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-5",
+     "width": 2004,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 5",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-6",
+     "width": 1828,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 6",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-7",
+     "width": 2540,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 7",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-8",
+     "width": 3049,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 8",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-9",
+     "width": 2065,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 9",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-10",
+     "width": 3032,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 10",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-11",
+     "width": 3181,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 11",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-12",
+     "width": 2909,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 12",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-13",
+     "width": 3041,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 13",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-14",
+     "width": 3410,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 14",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-15",
+     "width": 2847,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 15",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-16",
+     "width": 2285,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 16",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-17",
+     "width": 3005,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 17",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-18",
+     "width": 2786,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 18",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-19",
+     "width": 3120,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 19",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-20",
+     "width": 2988,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 20",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-21",
+     "width": 3058,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 21",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-22",
+     "width": 3418,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 22",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-23",
+     "width": 2926,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 23",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-24",
+     "width": 2733,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 24",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-25",
+     "width": 3199,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 25",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-26",
+     "width": 3146,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 26",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-27",
+     "width": 2979,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 27",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-28",
+     "width": 2724,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 28",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-29",
+     "width": 3357,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 29",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-30",
+     "width": 1230,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 30",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-31",
+     "width": 2724,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 31",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-32",
+     "width": 3304,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 32",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-33",
+     "width": 3032,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 33",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-34",
+     "width": 2961,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 34",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-35",
+     "width": 2926,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 35",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-36",
+     "width": 3120,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 36",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-37",
+     "width": 3331,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 37",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-38",
+     "width": 2882,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 38",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-39",
+     "width": 3111,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 39",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-40",
+     "width": 3243,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 40",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-41",
+     "width": 2926,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 41",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-42",
+     "width": 2645,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 42",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-43",
+     "width": 2557,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 43",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-44",
+     "width": 2874,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 44",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-45",
+     "width": 3735,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 45",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-46",
+     "width": 3348,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 46",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-47",
+     "width": 3366,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 47",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-48",
+     "width": 3682,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 48",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-49",
+     "width": 3102,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 49",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-50",
+     "width": 2944,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 50",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-51",
+     "width": 2856,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 51",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-52",
+     "width": 2733,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 52",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-53",
+     "width": 3032,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 53",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-54",
+     "width": 2997,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 54",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-55",
+     "width": 2891,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 55",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-56",
+     "width": 2680,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 56",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-57",
+     "width": 2891,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 57",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-58",
+     "width": 2856,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 58",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-59",
+     "width": 2874,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 59",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-60",
+     "width": 2926,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 60",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-61",
+     "width": 3594,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 61",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-62",
+     "width": 2891,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 62",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-63",
+     "width": 3489,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 63",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-64",
+     "width": 3366,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 64",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-65",
+     "width": 2751,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 65",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-66",
+     "width": 2874,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 66",
+     "page": "http://dss.collections.imj.org.il/temple"
+    },
+    {
+     "id": "imj-temple-67",
+     "width": 5255,
+     "height": 5285,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "11Q19"
+     ],
+     "source": "imj",
+     "label": "Column 67",
+     "page": "http://dss.collections.imj.org.il/temple"
+    }
+   ]
   },
   {
    "siglum": "11Q20",

@@ -1,0 +1,2978 @@
+{
+ "slug": "temple-scroll",
+ "chapters": {
+  "1": {
+   "title": "The lost opening column",
+   "overview": "The first column of the Temple Scroll has not survived, so nothing of the scroll's beginning can be read. We do not know how it introduced itself, whether it named Moses or Sinai, or what came just before the covenant warning in column 2.",
+   "sections": [],
+   "terms": [],
+   "bibleLinks": [],
+   "questions": []
+  },
+  "2": {
+   "title": "No covenant with the peoples of the land",
+   "overview": "The earliest words that survive are a warning against making a covenant with the nations of Canaan and against their altars, pillars and images. Much of the column is restored from Exodus 34:10-16, which the scroll follows closely, so it seems the work opened at the renewal of the covenant on Sinai, just before the instructions for the sanctuary.",
+   "sections": [
+    {
+     "verses": "1-2",
+     "title": "An awesome thing I am doing",
+     "paragraphs": [
+      "The column opens mid-sentence with God speaking: what He is about to do with Israel is awesome, and He is driving out the peoples of the land before them. The list of six or seven nations is mostly restored, following Exodus 34:11 and similar lists in Deuteronomy.",
+      "From the first surviving line the scroll's distinctive voice is clear. God speaks as \"I\", not through Moses' report, and this continues throughout the work."
+     ]
+    },
+    {
+     "verses": "3-7",
+     "title": "Tear down their altars",
+     "paragraphs": [
+      "Israel must not make a covenant with the inhabitants of the land, because such ties would become a snare. Their altars, pillars and Asherah poles are to be destroyed and their images burned. Verse 5 adds the warning of Deuteronomy 7:25-26 not to covet the silver and gold on idols, which are \"devoted to destruction\", and verse 6 gives the reason from Exodus 34:14: the LORD, whose name is Jealous, is a jealous God.",
+      "Verse 7 returns to Exodus 34:15-16: covenants lead to shared sacrificial meals and to marriages that draw Israel's sons after other gods. Joining Exodus 34 with Deuteronomy 7 in one speech is typical of how the scroll gathers related laws together."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Devoted to destruction",
+     "meaning": "Things set apart wholly to God by being destroyed, the Hebrew herem. Keeping any of it brings the same status on the one who takes it."
+    },
+    {
+     "term": "Asherah poles",
+     "meaning": "Wooden cult objects associated with the goddess Asherah, which the Torah orders Israel to cut down."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Exodus 34:10-16",
+     "note": "The source of most of this column: God's awesome deeds, the driving out of the nations, no covenant, destroying altars, and the danger of intermarriage. The scroll keeps God's first-person voice."
+    },
+    {
+     "ref": "Deuteronomy 7:25-26",
+     "note": "The warning not to covet the silver and gold on idols or bring them home, lest one become accursed like them, woven into verse 5."
+    },
+    {
+     "ref": "Exodus 23:32-33",
+     "note": "A parallel warning that covenants with the peoples of the land would become a snare."
+    }
+   ],
+   "questions": [
+    "Why might a book about the temple begin with a warning against covenants with other peoples and their altars?",
+    "What changes when the law is spoken by God as \"I\" rather than reported by Moses?"
+   ]
+  },
+  "3": {
+   "title": "A house for God's name",
+   "overview": "This badly broken column begins the instructions for the temple. God speaks of a house on which He will set His name, built of silver, gold, bronze, iron and hewn stone, with furnishings of pure gold. Only scattered phrases remain, but they show the plan moving from the building to the holy vessels inside it.",
+   "sections": [
+    {
+     "verses": "1-8",
+     "title": "Materials for the house",
+     "paragraphs": [
+      "Blue, purple and scarlet yarn recall the materials gathered for the tabernacle in Exodus 25:3-7 and 35:4-9. Verse 4 speaks of \"a house on which to set my name\", the language of Deuteronomy 12:5, now applied to a building God commands Israel to make. Bronze, iron and hewn stone (verse 7) sound more like David's preparations for the temple in 1 Chronicles 22:2-3 than like the tabernacle.",
+      "Verse 6, \"you shall not defile it\", sounds early the theme of purity that will dominate later columns."
+     ]
+    },
+    {
+     "verses": "9-17",
+     "title": "The golden furnishings",
+     "paragraphs": [
+      "The mercy seat, the incense altar, the table, the lampstand and their utensils are all to be pure gold, while the altar of burnt offering is bronze. The fire pans are for bringing fire inside, and a bronze grating is described, broken, as polished \"for seeing faces\", perhaps a mirror-like surface. Verse 17 closes with the phrase that recurs throughout the scroll: \"the house where I will make my name dwell.\""
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Mercy seat",
+     "meaning": "The gold cover on the ark of the covenant, over which the cherubim spread their wings (Exodus 25:17-22)."
+    },
+    {
+     "term": "To set my name",
+     "meaning": "Deuteronomy's way of describing the place God chooses for worship: His name dwells there."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Exodus 25:1-9",
+     "note": "The offering of gold, silver, bronze and colored yarn for the sanctuary, and the command to make it according to the pattern shown."
+    },
+    {
+     "ref": "Deuteronomy 12:5",
+     "note": "The place the LORD will choose to put His name there, the phrase the scroll uses for its house."
+    },
+    {
+     "ref": "1 Chronicles 22:2-3",
+     "note": "David prepares hewn stones, iron and bronze for the house of the LORD, materials that also appear here."
+    }
+   ],
+   "questions": [
+    "The scroll combines tabernacle furnishings with the materials of a stone temple. What does that suggest about how its author read Exodus and the books of Kings and Chronicles together?",
+    "What does it mean for a house to be the place where God makes His name dwell?"
+   ]
+  },
+  "4": {
+   "title": "Measuring the temple building",
+   "overview": "Here the scroll gives the dimensions of the temple building itself: its walls, courses of masonry, the porch and the holy place. Almost every number is broken, so the column is best read as evidence that the author planned the house in exact detail, not as a usable floor plan.",
+   "sections": [
+    {
+     "verses": "1-11",
+     "title": "Walls, porch and holy place",
+     "paragraphs": [
+      "The surviving words mention walls all around the house, a course of masonry, the width and height of the holy place, entry into the porch, and measurements of ten, twelve, twenty, twenty-one and sixty cubits. A height of sixty cubits matches the height given for the Second Temple in Ezra 6:3, and a space twenty cubits square recalls the most holy place of Solomon's temple in 1 Kings 6:20.",
+      "Gold overlay appears in the last line, as in Solomon's temple. Because the numbers are so damaged, scholars reconstruct the building differently, and our text leaves the editors' conjectures out."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Cubit",
+     "meaning": "A measure of length from elbow to fingertip, roughly half a meter."
+    },
+    {
+     "term": "Porch",
+     "meaning": "The entrance hall in front of the holy place, called the ulam in Solomon's temple (1 Kings 6:3)."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "1 Kings 6:2-3, 20",
+     "note": "Measurements of Solomon's temple: the house, its porch, and a most holy place twenty cubits in length, width and height."
+    },
+    {
+     "ref": "Ezra 6:3",
+     "note": "Cyrus's decree gives the rebuilt temple a height of sixty cubits, the same figure that appears in verse 8."
+    }
+   ],
+   "questions": [
+    "Why would a writer care so much about exact measurements for a house of God?",
+    "How do you read a text when most of its numbers are missing?"
+   ]
+  },
+  "5": {
+   "title": "An upper storey with golden doors",
+   "overview": "Another very damaged column of building measurements. It mentions roof beams, an upper storey with four gates, a gate twelve cubits wide, doors overlaid with pure gold and a colonnade, but the structure being described is uncertain.",
+   "sections": [
+    {
+     "verses": "1-10",
+     "title": "Gates and doors",
+     "paragraphs": [
+      "The scraps speak of thickness, a length of twenty-eight cubits, roof beams, and four gates for an upper storey, apparently one on each side. Everything is overlaid with pure gold. The word rendered \"colonnade\" in verse 10 is rare and its meaning is uncertain; it may be related to the parbar of 1 Chronicles 26:18, a structure on the west side of the temple.",
+      "Many scholars think this column and the next describe a building near the temple proper, perhaps an upper chamber or a structure on the roof, but the text is too broken to be sure."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Roof beams",
+     "meaning": "Our rendering of a rare architectural word; it may mean a ceiling or the joists that carry it."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "1 Chronicles 26:18",
+     "note": "The parbar on the west side of the temple, a term related to the rare word in verse 10."
+    },
+    {
+     "ref": "1 Kings 6:32-35",
+     "note": "The doors of Solomon's temple were carved and overlaid with gold, as the doors here are."
+    }
+   ],
+   "questions": [
+    "Gold overlay recurs in nearly every description of the house. What does it communicate about the place where God dwells?",
+    "What can be learned from a column even when its subject is uncertain?"
+   ]
+  },
+  "6": {
+   "title": "A repeated set of measurements",
+   "overview": "Only five broken lines survive, and they largely repeat the measurements of column 5: twenty-eight cubits, roof beams, four gates for an upper storey twelve cubits wide and twenty-one high, and golden doors. It may describe a second structure built to the same pattern.",
+   "sections": [
+    {
+     "verses": "1-5",
+     "title": "The same plan again",
+     "paragraphs": [
+      "The repetition is so close that the two columns can be used to restore each other. Whether the scroll describes two similar buildings, or two levels of one building, is not clear. As in column 5, the doors are overlaid with pure gold."
+     ]
+    }
+   ],
+   "terms": [],
+   "bibleLinks": [
+    {
+     "ref": "Ezekiel 40:21-22",
+     "note": "Ezekiel's temple vision also measures several gates built to the same pattern, one after another."
+    }
+   ],
+   "questions": [
+    "Why might a building plan repeat the same measurements for more than one structure?",
+    "How does the repetition between columns 5 and 6 help readers restore damaged text?"
+   ]
+  },
+  "7": {
+   "title": "The mercy seat and the cherubim",
+   "overview": "After scraps mentioning tablets and measurements, the column turns to the mercy seat above the ark and the two cherubim at its ends, following Exodus 25:17-20. It ends with a veil of gold, the work of a skilled designer.",
+   "sections": [
+    {
+     "verses": "1-7",
+     "title": "Tablets and measurements",
+     "paragraphs": [
+      "The first lines mention \"the tablets\", probably the tablets of the covenant kept in the ark, together with broken numbers. The ark itself is not described in what survives."
+     ]
+    },
+    {
+     "verses": "8-10",
+     "title": "Mercy seat, cherubim and veil",
+     "paragraphs": [
+      "The mercy seat is two and a half cubits long and a cubit and a half wide, as in Exodus 25:17. Two cherubim stand at its ends, spreading their wings over it and facing one another. Most of these words are restored from Exodus, because the scroll follows it so closely.",
+      "Verse 10 speaks of \"a veil of gold\", which is not in Exodus, where the veil is woven of blue, purple and scarlet (Exodus 26:31). Solomon's temple drew chains of gold across the front of the inner sanctuary (1 Kings 6:21), which may lie behind the scroll's wording."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Cherubim",
+     "meaning": "Winged heavenly beings whose figures overshadowed the mercy seat; God spoke to Moses from between them (Exodus 25:22)."
+    },
+    {
+     "term": "Veil",
+     "meaning": "The curtain that separated the most holy place from the holy place."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Exodus 25:17-20",
+     "note": "The mercy seat's dimensions and the two cherubim facing each other with outspread wings, the source of verses 8-9."
+    },
+    {
+     "ref": "Exodus 26:31-33",
+     "note": "The woven veil that divides the holy place from the most holy; the scroll's veil is of gold."
+    },
+    {
+     "ref": "Hebrews 9:3-5",
+     "note": "Describes the same furnishings, the tablets, the ark and the cherubim of glory overshadowing the mercy seat."
+    }
+   ],
+   "questions": [
+    "Why did the cherubim face one another and the mercy seat?",
+    "The scroll follows Exodus closely here but adds a veil of gold. What might such small changes tell us about the author's picture of the temple?"
+   ]
+  },
+  "8": {
+   "title": "The table and the bread of the presence",
+   "overview": "This column covers the table of acacia wood and the twelve loaves set in two rows with frankincense. Only a few words are on the scroll itself; most is restored from Exodus 25:23-25 and Leviticus 24:5-9, which it closely follows.",
+   "sections": [
+    {
+     "verses": "1-8",
+     "title": "Twelve loaves before God continually",
+     "paragraphs": [
+      "The table is two cubits long, a cubit wide and a cubit and a half high, overlaid with gold. Twelve loaves of fine flour are baked and set in two rows, with pure frankincense placed on them as a memorial portion burned to the LORD. The bread is to remain before God continually from the people of Israel as an everlasting covenant, and afterward it belongs to the priests, who eat it in a holy place.",
+      "Salt in verse 4 is part of the restoration, not on the scroll; it follows the Greek translation of Leviticus 24:7. Verse 5 links the frankincense to the altar of incense, a detail Leviticus does not state."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Bread of the presence",
+     "meaning": "Twelve loaves, one for each tribe, set before God on the golden table each Sabbath; also called showbread."
+    },
+    {
+     "term": "Memorial portion",
+     "meaning": "The part of an offering burned on the altar as a token of the whole."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Exodus 25:23-30",
+     "note": "The table of acacia wood overlaid with gold and the bread of the presence set before God always."
+    },
+    {
+     "ref": "Leviticus 24:5-9",
+     "note": "Twelve loaves in two rows, frankincense as a memorial, an everlasting covenant, eaten by Aaron and his sons in a holy place."
+    },
+    {
+     "ref": "Matthew 12:3-4",
+     "note": "Jesus recalls David eating the bread of the presence, which was lawful only for the priests."
+    }
+   ],
+   "questions": [
+    "What does it mean that the bread was set before God \"from the people of Israel\" as an everlasting covenant?",
+    "Why do you think the twelve loaves were eaten by the priests in a holy place?"
+   ]
+  },
+  "9": {
+   "title": "The golden lampstand",
+   "overview": "The lampstand of pure gold, with six branches and its cups, knobs and flowers, follows Exodus 25:31-40. The scroll adds that the priests, the sons of Aaron, shall arrange its lamps before God continually as an everlasting statute.",
+   "sections": [
+    {
+     "verses": "1-10",
+     "title": "Branches, cups and lamps",
+     "paragraphs": [
+      "The lampstand is hammered from pure gold, with three branches on each side. Broken lines repeat \"three\" as the cups and flowers are counted. Verse 7 says \"all of it of talents of pure gold\", a plural where Exodus 25:39 has \"a talent\". The lamps give light, the lampstand is placed in relation to the table, and the priests tend the lamps before God continually.",
+      "The last verse joins the lampstand instructions of Exodus 25 to the command of Exodus 27:21 and Leviticus 24:3-4, where Aaron and his sons keep the lamps burning as a statute for ever. Gathering laws on one object into one place is the scroll's usual method."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Talent",
+     "meaning": "A large weight of metal, roughly thirty kilograms."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Exodus 25:31-40",
+     "note": "The lampstand of hammered gold with six branches, cups like almond blossoms, and a talent of pure gold."
+    },
+    {
+     "ref": "Leviticus 24:2-4",
+     "note": "Aaron arranges the lamps on the pure lampstand before the LORD continually, a statute for ever."
+    },
+    {
+     "ref": "Revelation 1:12-13",
+     "note": "John sees seven golden lampstands, an image drawn from the temple lampstand."
+    }
+   ],
+   "questions": [
+    "Why might the scroll attach the priests' daily care for the lamps directly to the description of the lampstand?",
+    "What does light \"before God continually\" picture for you?"
+   ]
+  },
+  "10": {
+   "title": "A gate with woven colors",
+   "overview": "A fragmentary column about a gate, pillars and woven work in blue, purple and scarlet. It may describe the screen at the entrance of the house or a veil, but the sense of several phrases is unclear.",
+   "sections": [
+    {
+     "verses": "1-11",
+     "title": "Pillars and colored work",
+     "paragraphs": [
+      "The scraps mention a pillar, a memorial, a gate, work placed above the gate, pillars on this side, and purple and scarlet thread. The phrase \"crimson running\" may describe a band of scarlet worked through the fabric. Exodus 26:36-37 describes a similar screen for the tent door, woven of blue, purple and scarlet and hung on pillars."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Scarlet",
+     "meaning": "Thread dyed a deep red, one of the three colors used with fine linen in the tabernacle hangings."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Exodus 26:36-37",
+     "note": "The screen for the door of the tent, of blue, purple and scarlet, hung on five pillars."
+    },
+    {
+     "ref": "2 Chronicles 3:14",
+     "note": "Solomon's veil of blue, purple, crimson and fine linen, with cherubim worked on it."
+    }
+   ],
+   "questions": [
+    "The colors of the tabernacle return again and again in the scroll. Why might the author keep the temple tied to the tabernacle Moses built?",
+    "How should a reader handle a column where the main subject is uncertain?"
+   ]
+  },
+  "11": {
+   "title": "A preview of the sacred calendar",
+   "overview": "This broken column lists the occasions on which offerings are made: Sabbaths, the first days of the months, Unleavened Bread, the waving of the sheaf, the firstfruits of wheat, a festival of fresh oil, and Booths with its solemn assembly. It looks ahead to the festival calendar of columns 13 to 29.",
+   "sections": [
+    {
+     "verses": "1-7",
+     "title": "Sabbaths, new moons and festivals",
+     "paragraphs": [
+      "The list moves through the year in order. Most of its items are in Leviticus 23 and Numbers 28-29, but the festival of fresh oil is not in the Torah; it is one of the extra harvest festivals that the scroll describes later. The last line mentions the inner court, where the offerings will be made.",
+      "The reading \"festival of fresh oil\" is heavily damaged, but it fits the full description in columns 21-22."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Waving of the sheaf",
+     "meaning": "The offering of the first sheaf of barley, lifted before God at the start of harvest (Leviticus 23:9-14)."
+    },
+    {
+     "term": "Solemn assembly",
+     "meaning": "The closing gathering on the eighth day of Booths (Numbers 29:35)."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Leviticus 23:1-44",
+     "note": "The Torah's calendar of the LORD's appointed times, the backbone of the scroll's list."
+    },
+    {
+     "ref": "Numbers 28:1-29:39",
+     "note": "The offerings for each day, Sabbath, new moon and festival, which the scroll follows in its sacrificial details."
+    }
+   ],
+   "questions": [
+    "Why do you think the scroll gives a list of festivals before describing each one?",
+    "What does a calendar of worship say about how a community understood time?"
+   ]
+  },
+  "12": {
+   "title": "The altar of whole stones",
+   "overview": "Only the bottom of this column survives, since its first seven lines are lost. What remains describes the altar of burnt offering: twenty cubits from corner to corner, built entirely of whole stones, with corners and libation bowls.",
+   "sections": [
+    {
+     "verses": "1-6",
+     "title": "Built of whole stones",
+     "paragraphs": [
+      "Twenty cubits square matches the size of Solomon's bronze altar in 2 Chronicles 4:1. Building it of whole, uncut stones follows the law of Exodus 20:25 and Deuteronomy 27:5-6, where no iron tool may be lifted on the altar. The scroll thus combines the size of Solomon's altar with the Torah's rule for stone altars."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Whole stones",
+     "meaning": "Uncut stones, untouched by an iron tool, as the Torah requires for an altar."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Exodus 20:24-26",
+     "note": "An altar of earth or of uncut stone, for a tool would profane it."
+    },
+    {
+     "ref": "Deuteronomy 27:5-6",
+     "note": "An altar of whole stones, with no iron tool lifted on them."
+    },
+    {
+     "ref": "2 Chronicles 4:1",
+     "note": "Solomon's bronze altar, twenty cubits long and twenty wide."
+    }
+   ],
+   "questions": [
+    "Why might uncut stones be thought fitting for an altar?",
+    "What does joining the size of Solomon's altar to the law of Moses show about how the scroll reads Scripture?"
+   ]
+  },
+  "13": {
+   "title": "The daily offering begins the calendar",
+   "overview": "After a few broken words about the altar's gate and doors, the scroll begins its long calendar of offerings with the regular burnt offering of two yearling lambs each day, following Numbers 28:3-8. The column ends as the Sabbath offerings begin.",
+   "sections": [
+    {
+     "verses": "1-8",
+     "title": "Gates and doors",
+     "paragraphs": [
+      "The first lines describe doors on the right and left, an overlay and a second gate like the first, perhaps at the altar area. Verse 8, \"the blood for the people\", hints at the sacrificial use of this space."
+     ]
+    },
+    {
+     "verses": "9-13",
+     "title": "Two lambs daily",
+     "paragraphs": [
+      "One lamb is offered in the morning and one at twilight, each with a tenth of an ephah of fine flour mixed with beaten oil and a quarter of a hin of wine, as in Numbers 28:3-8. Verse 10 adds that the priest who offers the burnt offering keeps its skin, drawn from Leviticus 7:8. Verse 13 begins the Sabbath offering of two more lambs (Numbers 28:9).",
+      "The daily offering anchors every other festival offering in the scroll, which are always made in addition to it."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Regular burnt offering",
+     "meaning": "The tamid, the continual offering of a lamb every morning and evening."
+    },
+    {
+     "term": "Hin",
+     "meaning": "A liquid measure, perhaps about four liters; a quarter hin of wine went with each lamb."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Numbers 28:3-8",
+     "note": "Two unblemished yearling lambs daily, morning and twilight, with grain and drink offerings."
+    },
+    {
+     "ref": "Exodus 29:38-42",
+     "note": "The same daily offering commanded at the consecration of the altar."
+    },
+    {
+     "ref": "Leviticus 7:8",
+     "note": "The priest who offers a burnt offering receives its skin."
+    }
+   ],
+   "questions": [
+    "Why do you think the calendar starts with the daily offering rather than the great festivals?",
+    "What does a morning and evening offering every day teach about worship?"
+   ]
+  },
+  "14": {
+   "title": "New moons and the new year",
+   "overview": "The column gives the offerings for the beginnings of the months, from Numbers 28:11-15, and then the offering for the first day of the first month, which the scroll treats as a special new year day of rest and atonement.",
+   "sections": [
+    {
+     "verses": "1-3",
+     "title": "The beginnings of the months",
+     "paragraphs": [
+      "Two bulls, a ram and seven lambs with their grain and drink offerings are offered at each new moon, \"a pleasing aroma to the LORD at the beginnings of your months\". The amounts of flour, oil and wine follow Numbers 28:12-14."
+     ]
+    },
+    {
+     "verses": "4-9",
+     "title": "The first of the first month",
+     "paragraphs": [
+      "Exodus 12:2 calls this month the first of the year. The scroll makes its first day a day with no laborious work and an offering that \"alone shall make atonement\". This festival is not in the Torah's lists, and it opens a sequence of first-month observances that continues with the ordination days of column 15."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Beginnings of the months",
+     "meaning": "The new moon days, marked by additional offerings."
+    },
+    {
+     "term": "First month",
+     "meaning": "The spring month of Passover, called Abib or Nisan, counted as the start of the year (Exodus 12:2)."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Numbers 28:11-15",
+     "note": "The burnt offerings at the beginnings of the months, and a goat as a sin offering."
+    },
+    {
+     "ref": "Exodus 12:2",
+     "note": "This month shall be the beginning of months, the first month of the year."
+    }
+   ],
+   "questions": [
+    "Why might the scroll add a special observance on the first day of the year?",
+    "What does marking each new month with offerings suggest about how time was treated?"
+   ]
+  },
+  "15": {
+   "title": "Seven days of priestly ordination",
+   "overview": "The column begins a seven-day ordination of the priests, with a ram and a basket of bread for each day. Leviticus 8 tells of a single ordination of Aaron and his sons, but the scroll seems to treat these days as a festival kept every year in the first month.",
+   "sections": [
+    {
+     "verses": "1-8",
+     "title": "A ram and a basket each day",
+     "paragraphs": [
+      "Each day has a ram of ordination and a basket of bread, divided among the priests by their divisions. The fat portions, the kidneys and the fat tail are burned, and a loaf, a wafer and the right thigh are waved before God, as in Exodus 29:22-25 and Leviticus 8:25-28. The priests \"fill\" themselves for the seven days, the Hebrew idiom for ordination."
+     ]
+    },
+    {
+     "verses": "9-11",
+     "title": "When a new high priest serves",
+     "paragraphs": [
+      "If a high priest is to be installed to wear the garments in place of his father, a bull is offered for all the people and another for the priests, and the elders of the priests lay their hands on it. Exodus 29:29-30 says the holy garments pass to Aaron's sons after him, who wear them seven days. The scroll builds that into the yearly rite."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Ordination",
+     "meaning": "Literally \"filling the hand\", the installation of priests into their office."
+    },
+    {
+     "term": "Wave offering",
+     "meaning": "A portion lifted and moved before God, then given to the priests."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Leviticus 8:22-36",
+     "note": "The ram of ordination, the basket of unleavened bread and seven days at the tent of meeting."
+    },
+    {
+     "ref": "Exodus 29:19-35",
+     "note": "The ordination of Aaron and his sons: the ram, the fat portions, the right thigh, and seven days of filling their hands."
+    },
+    {
+     "ref": "Exodus 29:29-30",
+     "note": "The holy garments pass to Aaron's son, who wears them for seven days."
+    }
+   ],
+   "questions": [
+    "Leviticus describes a one-time ordination; the scroll appears to make it yearly. What might repeating it each year have meant to the priests?",
+    "Why would the elders of the priests lay their hands on the offering?"
+   ]
+  },
+  "16": {
+   "title": "Blood, fat and the sin offering",
+   "overview": "The ordination continues. Blood is placed on the right ear, thumb and toe, as in Leviticus 8:23-24, and the high priest is to be holy all his days. Then two bulls are offered as sin offerings, one for the priests and one for the assembly, following Leviticus 4.",
+   "sections": [
+    {
+     "verses": "1-6",
+     "title": "Holy all his days",
+     "paragraphs": [
+      "Blood touches the ear, hand and foot of the one being installed, and some is sprinkled. He must not defile himself, for he is holy to God, echoing Leviticus 21:10-12. The fat portions are burned on the altar as a burnt offering and pleasing aroma."
+     ]
+    },
+    {
+     "verses": "7-13",
+     "title": "Two sin offerings",
+     "paragraphs": [
+      "The skin, dung and entrails of the first bull are burned outside in a place set apart for sin offerings, as Leviticus 4:11-12 requires them to be burned outside the camp; the scroll's \"outside\" seems to mean outside the city of the sanctuary. The second bull is for the people, and its blood is put on the horns of the altar and tossed on its four corners, \"the sin offering of the assembly\" (Leviticus 4:13-21)."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Sin offering",
+     "meaning": "An offering that purifies and makes atonement for unintentional sin or impurity."
+    },
+    {
+     "term": "Horns of the altar",
+     "meaning": "Projections at the altar's four corners, where blood was applied."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Leviticus 8:23-24",
+     "note": "Moses puts the blood of the ram of ordination on the right ear, thumb and great toe of Aaron and his sons."
+    },
+    {
+     "ref": "Leviticus 4:3-21",
+     "note": "The sin offering of a bull for the anointed priest and another for the whole congregation."
+    },
+    {
+     "ref": "Hebrews 13:11-12",
+     "note": "Recalls that the bodies of sin offering animals were burned outside the camp."
+    }
+   ],
+   "questions": [
+    "What might it mean that blood was put on the ear, the hand and the foot?",
+    "Why are the priests and the people each given their own sin offering?"
+   ]
+  },
+  "17": {
+   "title": "Atonement, Passover and Unleavened Bread",
+   "overview": "The ordination days end in rejoicing because atonement has been made. Then the scroll turns to Passover on the fourteenth of the first month, eaten in the temple courts by men twenty years and older, and the seven days of Unleavened Bread.",
+   "sections": [
+    {
+     "verses": "1-4",
+     "title": "Rejoicing after the ordination",
+     "paragraphs": [
+      "The priests give crowns, rejoice that atonement has been made for them, and keep a holy convocation in all their dwelling places."
+     ]
+    },
+    {
+     "verses": "5-8",
+     "title": "Passover in the temple courts",
+     "paragraphs": [
+      "The Passover is sacrificed at twilight on the fourteenth day, \"before the evening grain offering\". Only those twenty years and older keep it, and they eat it at night in the courts of the sanctuary, then rise early and go to their tents. Deuteronomy 16:5-7 requires the Passover at the place God chooses and a return to tents in the morning; the age limit of twenty, the age of the census in Numbers 1:3, is the scroll's addition."
+     ]
+    },
+    {
+     "verses": "9-11",
+     "title": "Seven days of Unleavened Bread",
+     "paragraphs": [
+      "The fifteenth is a holy convocation with no laborious work. Each day two bulls, a ram, seven lambs and a goat for a sin offering are offered, and the seventh day is a solemn assembly, following Numbers 28:17-25 and Leviticus 23:6-8."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Passover",
+     "meaning": "The sacrifice and meal on the fourteenth of the first month recalling Israel's deliverance from Egypt."
+    },
+    {
+     "term": "Holy convocation",
+     "meaning": "A sacred assembly on which ordinary work is forbidden."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Deuteronomy 16:1-8",
+     "note": "The Passover sacrificed at the place God chooses, eaten at night, a return to tents in the morning, and seven days of unleavened bread."
+    },
+    {
+     "ref": "Numbers 28:16-25",
+     "note": "The Passover on the fourteenth and the offerings for each day of Unleavened Bread."
+    },
+    {
+     "ref": "Exodus 12:1-11",
+     "note": "The first Passover, the lamb killed at twilight and eaten at night."
+    },
+    {
+     "ref": "Luke 22:7-15",
+     "note": "Jesus keeps the Passover with his disciples in Jerusalem."
+    }
+   ],
+   "questions": [
+    "Why might the scroll limit the Passover meal to men twenty years and older?",
+    "What is the significance of eating the Passover in the sanctuary courts rather than in homes?",
+    "Why does rejoicing follow atonement in verse 2?"
+   ]
+  },
+  "18": {
+   "title": "The sheaf and the count to Weeks",
+   "overview": "The column completes the offerings of the first-month festivals and turns to the waving of the sheaf. From that day Israel counts seven full sabbaths, fifty days, and then brings new bread of wheat as firstfruits for the Feast of Weeks.",
+   "sections": [
+    {
+     "verses": "1-5",
+     "title": "A goat that makes atonement",
+     "paragraphs": [
+      "A holy convocation is kept with a goat for a sin offering and its grain and drink offerings. The goat makes atonement for the people of the assembly \"for all their guilt\", and they are forgiven, an eternal statute in all their dwellings. A single ram is offered on the day of the sheaf."
+     ]
+    },
+    {
+     "verses": "6-8",
+     "title": "Seven sabbaths, fifty days",
+     "paragraphs": [
+      "The count follows Leviticus 23:15-17: seven full sabbaths from the day of the sheaf, until the day after the seventh sabbath, fifty days. The new grain offering is two loaves in Leviticus, but here it is twelve loaves, apparently one for each tribe, an expansion that fits the scroll's interest in the twelve tribes.",
+      "Because the count runs from \"the day after the sabbath\" (Leviticus 23:11), Jewish groups disagreed about when to start it. On the 364-day calendar the count always begins on a Sunday, and the scroll's festivals seem to assume that calendar."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Omer",
+     "meaning": "The sheaf of the first barley, waved before God to begin the harvest season."
+    },
+    {
+     "term": "Feast of Weeks",
+     "meaning": "The harvest festival fifty days after the sheaf, also called Shavuot or, in Greek, Pentecost."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Leviticus 23:9-17",
+     "note": "The sheaf waved the day after the sabbath, the count of seven full sabbaths, and the new grain offering of leavened loaves."
+    },
+    {
+     "ref": "Numbers 28:26-31",
+     "note": "The offerings on the day of firstfruits at the Feast of Weeks."
+    },
+    {
+     "ref": "Acts 2:1",
+     "note": "The Christian Pentecost fell on this same Feast of Weeks."
+    }
+   ],
+   "questions": [
+    "Why do you think the scroll counts so carefully, day by day, between festivals?",
+    "What might twelve loaves, instead of two, express about Israel?"
+   ]
+  },
+  "19": {
+   "title": "Weeks, and the count to new wine",
+   "overview": "The Feast of Weeks is kept with new bread of firstfruits waved by the priests. Then a new count of fifty days begins, leading to a festival of new wine, one of the harvest festivals the scroll adds to the Torah's calendar.",
+   "sections": [
+    {
+     "verses": "1-5",
+     "title": "The Festival of Firstfruits",
+     "paragraphs": [
+      "The priests wave the bread of the firstfruits, which belongs to them. The day is a holy convocation with no work, \"the Festival of Weeks and the Festival of Firstfruits, as a memorial forever\", combining the two names the Torah gives it (Exodus 34:22; Numbers 28:26). Fresh ears and roasted grain recall Leviticus 2:14 and 23:14."
+     ]
+    },
+    {
+     "verses": "6-8",
+     "title": "Fifty days to new wine",
+     "paragraphs": [
+      "Using the same wording as the count to Weeks, the scroll counts another seven sabbaths to a festival of new wine. Four hins of wine are brought, a third of a hin from each tribe, with twelve rams offered by the heads of the thousands of Israel.",
+      "The Torah has no such festival. The scroll models it on Weeks, so that the firstfruits of grain, wine and oil (Deuteronomy 18:4) each receive their own day."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Firstfruits",
+     "meaning": "The first portion of a harvest, given to God before the rest is used."
+    },
+    {
+     "term": "Heads of the thousands",
+     "meaning": "Leaders of Israel's military and tribal divisions."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Leviticus 23:15-21",
+     "note": "The count to Weeks and the holy convocation on that day, which the scroll copies for its new count."
+    },
+    {
+     "ref": "Deuteronomy 18:4",
+     "note": "The firstfruits of grain, new wine and oil given to the priests, the triad behind the scroll's three festivals."
+    }
+   ],
+   "questions": [
+    "The scroll adds a festival by imitating one already in the Torah. What does that suggest about how it treated the Torah's patterns?",
+    "What would it mean to dedicate the first wine of the year to God before drinking any?"
+   ]
+  },
+  "20": {
+   "title": "Offerings for the festival of new wine",
+   "overview": "This column gives the sacrifices of the new-wine festival and some general rules for all offerings: the fat portions are burned, every grain offering has a drink offering, the priests eat the remainder unleavened in the inner court, and salt goes on every offering.",
+   "sections": [
+    {
+     "verses": "1-5",
+     "title": "Fat portions on the altar",
+     "paragraphs": [
+      "After broken references to peace offerings and fourteen lambs, the fat of the entrails, the liver lobe, the kidneys and the fat tail are burned with the grain and drink offerings, as Leviticus 3:9-11 prescribes."
+     ]
+    },
+    {
+     "verses": "6-10",
+     "title": "Rules for every offering",
+     "paragraphs": [
+      "Each grain offering is paired with a drink offering. A handful is burned as the memorial portion and the rest is eaten unleavened by the priests in the inner court on the same day, drawing on Leviticus 2:2-3 and 6:16-17. Salt is put on every offering, \"the covenant of salt\" of Leviticus 2:13.",
+      "Verse 10 lists the priests' portions: the right thigh and the breast, the cheeks and the stomach, and the foreleg. This combines Leviticus 7:31-34 (thigh and breast) with Deuteronomy 18:3 (shoulder, cheeks and stomach), a harmonizing move typical of the scroll."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Covenant of salt",
+     "meaning": "A phrase for an enduring covenant; salt was added to every offering (Leviticus 2:13; Numbers 18:19)."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Leviticus 2:2-3, 13",
+     "note": "The memorial handful, the remainder for the priests, and salt on every offering."
+    },
+    {
+     "ref": "Leviticus 7:31-34",
+     "note": "The breast and the right thigh given to the priests."
+    },
+    {
+     "ref": "Deuteronomy 18:3",
+     "note": "The shoulder, the two cheeks and the stomach as the priests' due."
+    }
+   ],
+   "questions": [
+    "Why might salt have been a fitting sign of an everlasting covenant?",
+    "The scroll joins priestly portions listed in Leviticus and Deuteronomy. How does that reflect its way of reading the books of Moses as one law?"
+   ]
+  },
+  "21": {
+   "title": "Drinking new wine before the LORD",
+   "overview": "The festival of new wine ends with portions for the priests and Levites and the people drinking the new wine before God in order of rank, from the leaders to all the people. Then the count of fifty days to the festival of new oil begins.",
+   "sections": [
+    {
+     "verses": "1-6",
+     "title": "Rejoicing in order of rank",
+     "paragraphs": [
+      "The priests drink first, the Levites second, then the chiefs of the standards and the men of renown, and after them all the people, from the great to the small. The children of Israel rejoice before the LORD and pour new wine on the altar year by year.",
+      "Deuteronomy 14:23-26 speaks of eating the tithe of new wine and rejoicing before God at the chosen place. The scroll gives that rejoicing a fixed day and an order. An ordered sequence of priests, Levites and people is also found in the Community Rule."
+     ]
+    },
+    {
+     "verses": "7-9",
+     "title": "Fifty days to new oil",
+     "paragraphs": [
+      "Again seven sabbaths are counted, and new beaten oil is brought, half a hin from each tribe, as firstfruits on the altar of burnt offering."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Standards",
+     "meaning": "Banners of the tribal divisions; their chiefs are leaders of the people's ranks."
+    },
+    {
+     "term": "Beaten oil",
+     "meaning": "The finest olive oil, pressed by pounding rather than by milling."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Deuteronomy 14:22-26",
+     "note": "Eating the tithe of grain, new wine and oil and rejoicing before the LORD at the place He chooses."
+    },
+    {
+     "ref": "Numbers 15:5-10",
+     "note": "Wine poured as a drink offering with burnt offerings."
+    }
+   ],
+   "questions": [
+    "What does rejoicing \"before the LORD\" with the harvest suggest about worship?",
+    "Why might the order of who drinks first matter to the scroll?"
+   ]
+  },
+  "22": {
+   "title": "The festival of new oil",
+   "overview": "The oil festival is kept with offerings for the whole congregation. The Levites slaughter, the priests dash the blood, portions are divided among priests, Levites and each tribe, and everyone eats in the outer court and anoints themselves with the new oil.",
+   "sections": [
+    {
+     "verses": "1-7",
+     "title": "Offerings and portions",
+     "paragraphs": [
+      "The offerings make atonement for the whole congregation. The sons of Levi slaughter the animals and the priests dash the blood on the altar. The priests receive the thigh, breast, cheeks and stomach, and the Levites receive the shoulder, a share Deuteronomy assigns to the priests.",
+      "Giving slaughter and a portion to the Levites raises their role compared with Leviticus, where priests handle much of this; Ezekiel 44:11 also has Levites slaughter the burnt offerings."
+     ]
+    },
+    {
+     "verses": "8-11",
+     "title": "Anointing with the new oil",
+     "paragraphs": [
+      "Each group and each tribe receives a ram and a lamb, eaten in the outer court before the LORD. The people then anoint themselves with the new oil and olives, for this day makes atonement for all the fresh oil of the land, once a year.",
+      "The idea of atonement for the harvest itself is striking: the new produce is released for ordinary use only after the firstfruits have been given."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Outer court",
+     "meaning": "The largest court of the scroll's temple, open to the people of Israel."
+    },
+    {
+     "term": "Levites",
+     "meaning": "Members of the tribe of Levi who assist the priests, the sons of Aaron."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Deuteronomy 18:3-4",
+     "note": "The priests' portions and the firstfruits of oil."
+    },
+    {
+     "ref": "Ezekiel 44:11",
+     "note": "Levites slaughtering the burnt offerings and sacrifices for the people."
+    },
+    {
+     "ref": "Psalm 104:15",
+     "note": "Oil that makes the face shine, among God's gifts of harvest."
+    }
+   ],
+   "questions": [
+    "What might it mean to make atonement for the oil of the land before using it?",
+    "How does the scroll make the whole people, not only the priests, part of the festival?"
+   ]
+  },
+  "23": {
+   "title": "The wood offering festival begins",
+   "overview": "This column probably opens the festival of wood offering, when the tribes bring wood for the altar fire. It describes the high priest offering the Levites' burnt offering first and then Judah's, with a goat as a sin offering whose blood is put on the horns of the altar.",
+   "sections": [
+    {
+     "verses": "1-8",
+     "title": "Offerings from the twelve tribes",
+     "paragraphs": [
+      "The broken lines mention two goats, a bull, a ram and a lamb, and the twelve sons of Jacob. Everything is offered after the continual burnt offering. Nehemiah 10:34 records lots cast for bringing wood to the altar at appointed times, which may lie behind this festival."
+     ]
+    },
+    {
+     "verses": "9-13",
+     "title": "The high priest's procedure",
+     "paragraphs": [
+      "The high priest offers the Levites' burnt offering first, then Judah's. A goat is slaughtered, and its blood is put on the four horns and corners of the altar and dashed on its base. The fat parts are burned as in Leviticus 4 and 3. Placing Levi ahead of all the tribes is a distinctive touch."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Wood offering",
+     "meaning": "Wood brought by the people for the altar fire; the scroll makes it a festival of several days."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Nehemiah 10:34",
+     "note": "Lots cast among priests, Levites and people to bring the wood offering to the house of God."
+    },
+    {
+     "ref": "Leviticus 6:12-13",
+     "note": "The fire on the altar must be kept burning continually, which required a steady supply of wood."
+    },
+    {
+     "ref": "Leviticus 4:22-26",
+     "note": "The goat as a sin offering with its blood on the horns of the altar."
+    }
+   ],
+   "questions": [
+    "Why might bringing wood for the altar be celebrated as a festival?",
+    "What does putting Levi first among the tribes tell us about the scroll's priorities?"
+   ]
+  },
+  "24": {
+   "title": "Tribe by tribe at the altar",
+   "overview": "The wood festival continues for six days, two tribes a day after Levi and Judah, each tribe's burnt offering made by itself. The column gives careful directions for cutting and burning the animals.",
+   "sections": [
+    {
+     "verses": "1-7",
+     "title": "Each offering by itself",
+     "paragraphs": [
+      "Broken lines describe the head, breast and legs, and each bull, ram and lamb has its own grain and drink offering. The pieces are kept by themselves, following the order of Leviticus 1:6-9."
+     ]
+    },
+    {
+     "verses": "8-13",
+     "title": "The order of the tribes",
+     "paragraphs": [
+      "Levi and Judah come first; then Benjamin, and Joseph as Ephraim and Manasseh together; then Reuben and Simeon; Issachar and Zebulun; Gad and Asher; and the column breaks off on the sixth day. Numbers 7 shows the leaders of the twelve tribes bringing gifts for the altar on twelve successive days, a similar picture of every tribe sharing in the altar."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Burnt offering",
+     "meaning": "An offering burned whole on the altar, apart from the skin, as a pleasing aroma to God."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Numbers 7:10-83",
+     "note": "Each tribal leader brings an offering for the dedication of the altar, one tribe per day."
+    },
+    {
+     "ref": "Leviticus 1:6-9",
+     "note": "The burnt offering cut into pieces, the entrails and legs washed, all burned on the altar."
+    }
+   ],
+   "questions": [
+    "What does it mean that every tribe has a day and a place at the altar?",
+    "Why do you think Joseph's two tribes are offered together here?"
+   ]
+  },
+  "25": {
+   "title": "Trumpets and the Day of Atonement",
+   "overview": "The first day of the seventh month is a day of trumpet blasts, rest and rejoicing. Then the tenth day is the Day of Atonement, a day of affliction, with the high priest's offering for himself and his father's house.",
+   "sections": [
+    {
+     "verses": "1-6",
+     "title": "The first day of the seventh month",
+     "paragraphs": [
+      "The day is a memorial with a trumpet blast and a holy convocation, as in Leviticus 23:24-25. Its offerings are added to the continual offering and the new moon offering, following Numbers 29:1-6. It is a day of rejoicing and sabbath rest."
+     ]
+    },
+    {
+     "verses": "7-10",
+     "title": "The tenth day",
+     "paragraphs": [
+      "On the Day of Atonement the people afflict themselves; anyone who does not is cut off, from Leviticus 23:27-29. The offerings follow Numbers 29:7-11. The scroll then begins the special rite of Leviticus 16, with the high priest's offering for himself and his father's house; where Leviticus 16:3 has a bull and a ram, the scroll here mentions two rams."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Afflict yourselves",
+     "meaning": "Humble oneself by fasting and self-denial, the Torah's command for the Day of Atonement."
+    },
+    {
+     "term": "Cut off",
+     "meaning": "Removed from the people, the Torah's penalty for certain grave offenses."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Leviticus 23:23-32",
+     "note": "The day of trumpet blasts on the first of the seventh month and the Day of Atonement on the tenth."
+    },
+    {
+     "ref": "Numbers 29:1-11",
+     "note": "The offerings for both days."
+    },
+    {
+     "ref": "Leviticus 16:3-6",
+     "note": "The high priest's offering for himself and his house."
+    }
+   ],
+   "questions": [
+    "Why might a day of rejoicing come shortly before a day of affliction?",
+    "Why must the high priest make atonement for himself before the people?"
+   ]
+  },
+  "26": {
+   "title": "The goat for Azazel",
+   "overview": "The heart of the Day of Atonement, following Leviticus 16. The high priest casts lots over two goats, offers the LORD's goat as the sin offering of the assembly, then confesses Israel's sins over the living goat and sends it into the wilderness to Azazel.",
+   "sections": [
+    {
+     "verses": "1-5",
+     "title": "The LORD's goat",
+     "paragraphs": [
+      "The high priest places lots on two goats, one for the LORD and one for Azazel. He slaughters the LORD's goat, carries its blood in a golden basin and does with it as with his own bull, making atonement for all the people. Its fat is burned, and its flesh, skin and dung are burned beside the bull (Leviticus 16:15-16, 25-27)."
+     ]
+    },
+    {
+     "verses": "6-8",
+     "title": "Confession over the living goat",
+     "paragraphs": [
+      "He washes his hands and feet from the blood, a detail not in Leviticus 16 but in keeping with Exodus 30:19-21. He confesses over the goat's head all the iniquities, guilt and sins of Israel and sends it into the wilderness by the hand of a man made ready, and the goat carries the iniquities away (Leviticus 16:21-22)."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Azazel",
+     "meaning": "The name in Leviticus 16 for the destination of the second goat; its meaning is debated, and in 1 Enoch it is the name of a fallen angel."
+    },
+    {
+     "term": "Lots",
+     "meaning": "Objects drawn or cast to let God decide which goat is for which purpose."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Leviticus 16:7-10",
+     "note": "The two goats, the lots for the LORD and for Azazel."
+    },
+    {
+     "ref": "Leviticus 16:15-22",
+     "note": "The goat's blood brought in for atonement and the sins confessed over the living goat sent to the wilderness."
+    },
+    {
+     "ref": "Hebrews 9:7, 11-12",
+     "note": "Hebrews describes the high priest entering once a year with blood, and speaks of Christ entering the holy place with His own blood."
+    }
+   ],
+   "questions": [
+    "What does the picture of a goat carrying iniquities into the wilderness communicate?",
+    "Why might the scroll add that the high priest washes before touching the living goat?"
+   ]
+  },
+  "27": {
+   "title": "A sabbath of complete rest",
+   "overview": "The Day of Atonement concludes with burnt offerings accepted for Israel and the promise that they will be forgiven. It is kept once a year as a memorial, a sabbath of complete rest. At the end of the column the Feast of Booths begins on the fifteenth day.",
+   "sections": [
+    {
+     "verses": "1-6",
+     "title": "Once a year",
+     "paragraphs": [
+      "After the atonement the high priest offers the bull, ram and lambs, which are accepted for the children of Israel. Once a year the day is a memorial and a sabbath of complete rest; anyone who works or does not afflict himself is cut off. The repeated emphasis echoes Leviticus 16:29-34 and 23:28-32."
+     ]
+    },
+    {
+     "verses": "7",
+     "title": "The fifteenth day",
+     "paragraphs": [
+      "The column ends with the opening words of Booths, which begins on the fifteenth of the seventh month (Leviticus 23:34)."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Sabbath of complete rest",
+     "meaning": "The strongest form of rest day in the Torah, used of the weekly Sabbath and the Day of Atonement."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Leviticus 16:29-34",
+     "note": "An everlasting statute: once a year atonement for all their sins, a sabbath of solemn rest."
+    },
+    {
+     "ref": "Leviticus 23:34",
+     "note": "The Feast of Booths begins on the fifteenth day of the seventh month."
+    }
+   ],
+   "questions": [
+    "Why do you think the Torah and the scroll stress that this happens \"once a year\"?",
+    "How does forgiveness relate to rest in this column?"
+   ]
+  },
+  "28": {
+   "title": "The days of Booths",
+   "overview": "The offerings for the first days of the Feast of Booths, with the numbers of bulls, rams and lambs drawn from Numbers 29: thirteen bulls on the first day, then one fewer each day.",
+   "sections": [
+    {
+     "verses": "1-5",
+     "title": "One bull fewer each day",
+     "paragraphs": [
+      "The first day's offering is broken. On the second day there are twelve bulls, two rams and fourteen lambs; on the third, eleven bulls; on the fourth, ten. Each day has a goat as a sin offering and the grain and drink offerings \"according to their ordinance\". The scroll follows Numbers 29:17-25 almost word for word."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Booths",
+     "meaning": "The autumn festival, also called Tabernacles or Sukkot, when Israel dwelt in booths for seven days."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Numbers 29:12-38",
+     "note": "The offerings for the seven days of Booths and the eighth day, with the bulls decreasing by one each day."
+    },
+    {
+     "ref": "Leviticus 23:39-43",
+     "note": "Israel dwells in booths for seven days, remembering the wilderness."
+    },
+    {
+     "ref": "John 7:2, 37",
+     "note": "Jesus at the Feast of Booths in Jerusalem."
+    }
+   ],
+   "questions": [
+    "Why might the number of bulls decrease through the week?",
+    "What does the scroll's close copying of Numbers here show about how it treats the Torah?"
+   ]
+  },
+  "29": {
+   "title": "I will dwell with them forever",
+   "overview": "The festival calendar closes with one of the most important passages in the scroll. God promises to accept Israel's offerings, to be their God, and to dwell with them forever, making His glory dwell upon His sanctuary until the day of creation, when He Himself will create His sanctuary, as He covenanted with Jacob at Bethel.",
+   "sections": [
+    {
+     "verses": "1-4",
+     "title": "The offerings summed up",
+     "paragraphs": [
+      "These are the offerings for the house on which God causes His name to dwell, each day's portion on its day, besides freewill offerings and gifts, \"to be accepted for them\". The summary resembles the close of Numbers 29:39."
+     ]
+    },
+    {
+     "verses": "5-6",
+     "title": "The day of creation",
+     "paragraphs": [
+      "God promises: \"they shall be my people, and I will be theirs forever; and I will dwell with them forever and ever.\" This is the covenant formula of Leviticus 26:11-12 and Ezekiel 37:27. He will sanctify His sanctuary with His glory, as at Exodus 29:43-45.",
+      "Then comes \"the day of creation\", when God will create His sanctuary Himself and establish it for all time, according to the covenant with Jacob at Bethel. Scholars read this in more than one way. Many take it as a future age when God's own sanctuary will be set up; others read \"day of creation\" differently. Either way, the house Israel builds is where God promises to dwell now, and the scroll looks forward to God establishing His sanctuary for all time.",
+      "Jubilees 1:17 and 1:27-29 speak in similar terms of a sanctuary God will build in the new creation, and Jubilees 32 links Bethel with Jacob's wish to build a house there."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Glory",
+     "meaning": "God's visible, holy presence, which filled the tabernacle and Solomon's temple."
+    },
+    {
+     "term": "Bethel",
+     "meaning": "\"House of God\", where Jacob dreamed of the ladder and vowed that the place would be God's house (Genesis 28:16-22)."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Leviticus 26:11-12",
+     "note": "I will set my tabernacle among you, walk among you, and be your God, and you shall be my people."
+    },
+    {
+     "ref": "Exodus 29:43-46",
+     "note": "God will sanctify the tent by His glory and dwell among Israel."
+    },
+    {
+     "ref": "Genesis 28:16-22",
+     "note": "At Bethel Jacob calls the place the house of God."
+    },
+    {
+     "ref": "Revelation 21:3",
+     "note": "A voice declares that the tabernacle of God is with men and He will dwell with them."
+    }
+   ],
+   "questions": [
+    "What does it mean for God to say \"I will dwell with them forever and ever\"?",
+    "How might the promise of the day of creation have shaped the way the community thought about the temple it described?",
+    "Why might the scroll connect its temple with Jacob at Bethel?"
+   ]
+  },
+  "30": {
+   "title": "The stairway house",
+   "overview": "The temple plan resumes after the festival calendar. God gives directions for a square building north of the temple, twenty cubits on each side, with a central pillar around which a winding stair rises toward the roof.",
+   "sections": [
+    {
+     "verses": "1-6",
+     "title": "A square tower with a winding stair",
+     "paragraphs": [
+      "The column opens by recalling God's glory on the sanctuary. The stairway house stands seven cubits from the temple wall on the northwest, with walls four cubits thick, a twelve-cubit interior and a square central pillar four cubits wide. 1 Kings 6:8 mentions winding stairs in Solomon's temple leading to the upper chambers, and the scroll gives them a building of their own."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Winding stairway",
+     "meaning": "A spiral staircase around a central pillar."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "1 Kings 6:8",
+     "note": "Winding stairs went up to the middle chamber and on to the third in Solomon's temple."
+    },
+    {
+     "ref": "Ezekiel 41:7",
+     "note": "Ezekiel's temple has side chambers that widen as they rise, with a way up from floor to floor."
+    }
+   ],
+   "questions": [
+    "Why might the scroll plan even a staircase in such detail?",
+    "What does placing the stair in its own building suggest about guarding the holiness of the temple?"
+   ]
+  },
+  "31": {
+   "title": "Gold stairs and the house of the laver",
+   "overview": "The stairway house gives access to the temple's upper storey and roof, and the whole of it, walls, gates, roof, pillar and steps, is overlaid with gold. Then God describes a square house for the laver to the southeast, fifty cubits from the altar.",
+   "sections": [
+    {
+     "verses": "1-8",
+     "title": "The way to the roof",
+     "paragraphs": [
+      "The broken first lines mention a gate, the second priest and the high priest. In the upper story an opening leads through a gate to the roof of the temple. The whole building is overlaid with gold inside and outside, and God adds, \"let it be made according to all that I am speaking to you\", echoing Exodus 25:9."
+     ]
+    },
+    {
+     "verses": "9-10",
+     "title": "The laver house",
+     "paragraphs": [
+      "The laver stands in its own square house, twenty-one cubits on each side, with walls three cubits thick and twenty high, and gates on the east, north and west. In Exodus 30:18 the laver stands between the tent and the altar; the scroll encloses it in a building."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Laver",
+     "meaning": "The basin of water in which the priests washed their hands and feet before serving."
+    },
+    {
+     "term": "Second priest",
+     "meaning": "The priest next in rank after the high priest (2 Kings 25:18)."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Exodus 25:9",
+     "note": "Make it according to all that I show you, the pattern of the tabernacle."
+    },
+    {
+     "ref": "Exodus 30:17-21",
+     "note": "The bronze laver for washing, so that the priests may not die."
+    },
+    {
+     "ref": "2 Kings 25:18",
+     "note": "The chief priest and the second priest of the temple."
+    }
+   ],
+   "questions": [
+    "Why might God's words \"according to all that I am speaking to you\" be stressed at this point?",
+    "What does enclosing the laver in a building add to the picture of priestly washing?"
+   ]
+  },
+  "32": {
+   "title": "Garments and the water channel",
+   "overview": "Inside the laver house are gold-lined recesses where the priests lay their garments when they come to minister. A channel carries the used water down a shaft into the ground, and no one may touch it, because it is mixed with blood from the offerings.",
+   "sections": [
+    {
+     "verses": "1-4",
+     "title": "Atonement for the people",
+     "paragraphs": [
+      "The first lines speak of guilt and making atonement for the people, and of burning offerings on the altar, the service for which the priests prepare in this house."
+     ]
+    },
+    {
+     "verses": "5-7",
+     "title": "Recesses and a channel",
+     "paragraphs": [
+      "Recesses a cubit wide and four cubits above the ground hold the priests' garments, perhaps their holy garments when they change. A channel runs from the laver to a shaft so that the water is lost in the ground, and no one may touch it because it is mixed with the blood of the burnt offering.",
+      "The Torah does not say what happened to the laver water. The scroll's concern that holy, blood-touched water not be handled fits its wider care to keep holy things apart from ordinary use (compare Leviticus 6:27-28)."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Holy garments",
+     "meaning": "The priests' special clothing for ministry, which conveyed holiness (Exodus 28)."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Exodus 30:18-21",
+     "note": "Aaron and his sons wash hands and feet at the laver before entering or approaching the altar."
+    },
+    {
+     "ref": "Leviticus 6:27-28",
+     "note": "Whatever touches the flesh or blood of the sin offering becomes holy, and garments spattered with its blood must be washed."
+    },
+    {
+     "ref": "Ezekiel 44:19",
+     "note": "The priests take off their ministry garments in the holy chambers before going to the people."
+    }
+   ],
+   "questions": [
+    "Why might the scroll take such care over what happens to used water?",
+    "What does this column show about the line between holy and ordinary?"
+   ]
+  },
+  "33": {
+   "title": "Changing garments and the house of vessels",
+   "overview": "The priests change their garments so that they do not make the people holy with the holy garments. East of the laver house stands a matching house with closed niches for the altar vessels: basins, flagons, firepans and silver stands.",
+   "sections": [
+    {
+     "verses": "1-6",
+     "title": "Not making the people holy",
+     "paragraphs": [
+      "The broken lines speak of the laver, of priests coming and going, and of not \"making my people holy with the holy garments\". This draws on Ezekiel 44:19, where the priests leave their ministry garments in the holy chambers so as not to transmit holiness to the people."
+     ]
+    },
+    {
+     "verses": "7-11",
+     "title": "A house for the altar vessels",
+     "paragraphs": [
+      "Seven cubits east of the laver house stands a building of the same size, with gates north and south facing each other. Its inner walls have closed niches two cubits by two, four high, with doors, for the basins, flagons, firepans and the silver stands used to carry entrails and legs up to the altar. Exodus 27:3 lists the altar's pots, shovels, basins, forks and firepans."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Firepans",
+     "meaning": "Pans for carrying coals or ashes from the altar."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Ezekiel 44:19",
+     "note": "Priests put off their garments in the holy chambers so they do not sanctify the people with them."
+    },
+    {
+     "ref": "Exodus 27:3",
+     "note": "The vessels of the altar of burnt offering, all made of bronze."
+    },
+    {
+     "ref": "Exodus 38:3",
+     "note": "Bezalel makes the altar's pots, shovels, basins, forks and firepans."
+    }
+   ],
+   "questions": [
+    "Why would holiness need to be kept from spreading to the people through garments?",
+    "What does giving the altar vessels their own house suggest about the care for holy things?"
+   ]
+  },
+  "34": {
+   "title": "The slaughtering place",
+   "overview": "North of the altar the scroll places a slaughtering area with pillars, rings and wheels to hold the animals. It sets out the order: tie the bulls to rings, slaughter them, gather the blood in basins, flay, cut, salt, wash, and burn each bull with its grain and drink offering.",
+   "sections": [
+    {
+     "verses": "1-5",
+     "title": "Pillars, rings and wheels",
+     "paragraphs": [
+      "The scraps mention a bronze plate, the space between the pillars and the wheels, and closing and opening them. These seem to be devices for securing the animals. Leviticus 1:11 places the slaughter of burnt offerings on the north side of the altar."
+     ]
+    },
+    {
+     "verses": "6-11",
+     "title": "Bull by bull",
+     "paragraphs": [
+      "The bulls' heads are tied to rings, they are slaughtered, their blood is gathered in basins and dashed on the base of the altar. Hides are stripped, the carcass cut and salted, the entrails and legs washed and salted, and each bull is burned \"bull by bull\" with its pieces, flour and wine. The steps follow Leviticus 1:5-9 with the scroll's added salt (Leviticus 2:13) and its concern for order. The last line begins chains hanging from the ceiling of twelve pillars."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Dash the blood",
+     "meaning": "To throw the blood against the altar, a central act of sacrifice."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Leviticus 1:5-13",
+     "note": "The burnt offering slaughtered, its blood dashed around the altar, the animal flayed, cut, washed and burned; north of the altar for flock animals."
+    },
+    {
+     "ref": "Ezekiel 40:39-43",
+     "note": "Tables in the gate chambers for slaughtering burnt offerings, with hooks fastened all around."
+    }
+   ],
+   "questions": [
+    "What does the careful order of the sacrifice suggest about reverence in worship?",
+    "Why might each bull be burned separately with its own offerings?"
+   ]
+  },
+  "35": {
+   "title": "Guarding the most holy places",
+   "overview": "Only priests, and only priests properly dressed, may enter the holiest areas, on pain of death. The column then consecrates the area around the altar, temple, laver and colonnade as most holy, and places a colonnade to the west for sin and guilt offerings, each kind kept apart.",
+   "sections": [
+    {
+     "verses": "1-7",
+     "title": "Who may enter",
+     "paragraphs": [
+      "Anyone who is not a priest who enters the holy area is to be put to death, and so is a priest who comes in without the garments of his ordination. This builds on Numbers 18:7 and Exodus 28:43, where the priests guard the sanctuary and must wear their garments \"that they bear not iniquity, and die\". The whole area of altar, temple, laver and colonnade is consecrated as most holy forever, as Exodus 29:37 and 30:29 make the altar and its vessels most holy."
+     ]
+    },
+    {
+     "verses": "8-10",
+     "title": "Keeping the offerings apart",
+     "paragraphs": [
+      "West of the temple a colonnade of standing pillars holds the sin and guilt offerings, with separate places for the priests' sin offerings, the people's sin offerings and the rams of the guilt offerings. They must not be mixed, so that the priests do not err and bear guilt. The last line turns to birds: turtledoves are offered on the altar (Leviticus 1:14-17)."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Guilt offering",
+     "meaning": "An offering, usually a ram, that makes amends for specific wrongs against holy things or against a neighbor (Leviticus 5:14-6:7)."
+    },
+    {
+     "term": "Most holy",
+     "meaning": "The highest level of holiness, belonging to the altar and the inner sanctuary."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Numbers 18:7",
+     "note": "The priests guard the altar and what is within the veil; the outsider who comes near shall be put to death."
+    },
+    {
+     "ref": "Exodus 28:43",
+     "note": "The priests must wear their garments when they approach the altar, lest they bear iniquity and die."
+    },
+    {
+     "ref": "Leviticus 6:25",
+     "note": "The sin offering is slaughtered where the burnt offering is slaughtered; it is most holy."
+    }
+   ],
+   "questions": [
+    "Why does the scroll stress separating the different offerings so carefully?",
+    "What does it suggest that even a priest could not enter in the wrong garments?"
+   ]
+  },
+  "36": {
+   "title": "The gates of the inner court",
+   "overview": "The scroll now describes the first of its three square courts. This column gives the inner court's gates: fourteen cubits wide, twenty-eight high, roofed with cedar overlaid with gold and with golden doors, each a hundred and twenty cubits from the corner.",
+   "sections": [
+    {
+     "verses": "1-9",
+     "title": "Gates of gold and cedar",
+     "paragraphs": [
+      "The broken opening mentions gates, a hundred cubits and a gate forty cubits wide. The walls are seven cubits thick, the chambers in the gates twenty-six cubits across, and each gate fourteen by twenty-eight cubits with fourteen more above the lintel. Cedar paneling overlaid with pure gold recalls Solomon's temple (1 Kings 6:15-22). All the gates of the inner court share the same measure and extend inward into the court.",
+      "Ezekiel 40-42 also measures the gates of the temple courts in detail, and the scroll's plan is often compared with his, though the numbers and layout differ."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Inner court",
+     "meaning": "The court closest to the temple and altar, reserved for the priests."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "1 Kings 6:15-22",
+     "note": "Solomon lines the house with cedar and overlays it with pure gold."
+    },
+    {
+     "ref": "Ezekiel 40:6-16",
+     "note": "Ezekiel's measurements of a gate of the temple court, with its chambers and thresholds."
+    }
+   ],
+   "questions": [
+    "Why might the gates of the courts be described as carefully as the temple itself?",
+    "What do gold and cedar say about the dignity of approaching God's house?"
+   ]
+  },
+  "37": {
+   "title": "Tables for the priests' meals",
+   "overview": "Inside the inner court there are seats and tables where the priests eat their sacrifices, firstfruits and tithes, kept separate from the peace offerings of the people. Kitchens stand in the four corners of the court.",
+   "sections": [
+    {
+     "verses": "1-4",
+     "title": "Near the altar",
+     "paragraphs": [
+      "The broken lines mention the altar's ledge and the peace offerings of the children of Israel and of the priests, and the lower colonnade by the gates."
+     ]
+    },
+    {
+     "verses": "5-8",
+     "title": "Seats, tables and kitchens",
+     "paragraphs": [
+      "A house of seats with tables in front stands in the inner colonnade. Here the priests eat their sacrifices, firstfruits, tithes and peace offerings. The people's peace offerings must not be mixed with the priests'. In the four corners of the court are places to cook the sacrifices and sin offerings, much like the corner kitchens of Ezekiel 46:19-24."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Peace offering",
+     "meaning": "A sacrifice shared between God, the priests and the worshipper, eaten in a holy meal (Leviticus 3; 7:11-21)."
+    },
+    {
+     "term": "Tithes",
+     "meaning": "A tenth of produce or flocks given for the service of God."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Ezekiel 46:19-24",
+     "note": "Kitchens in the corners of the courts where the priests boil the guilt and sin offerings."
+    },
+    {
+     "ref": "Leviticus 7:11-21",
+     "note": "The law of the peace offering and the eating of its flesh."
+    }
+   ],
+   "questions": [
+    "Why might the priests' meals and the people's meals be kept separate?",
+    "What does eating sacred meals in God's house suggest about fellowship with God?"
+   ]
+  },
+  "38": {
+   "title": "Eating places and the middle court",
+   "overview": "More places for eating in the inner court, including beside the west gate, then the beginning of the middle court, a vast square four hundred and eighty cubits on each side.",
+   "sections": [
+    {
+     "verses": "1-7",
+     "title": "Eating before God",
+     "paragraphs": [
+      "The scraps mention eating and drinking, grain and new wine, wood brought for the altar, frankincense and \"the grain offering of jealousy\", the offering of Numbers 5:15 brought in the case of a suspected wife."
+     ]
+    },
+    {
+     "verses": "8-11",
+     "title": "A second court",
+     "paragraphs": [
+      "The middle court surrounds the inner court, a hundred cubits wide and four hundred and eighty long on each side, with walls four cubits thick and twenty-eight high, and chambers built into the outer face of the wall."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Grain offering of jealousy",
+     "meaning": "The barley offering brought with a wife suspected of unfaithfulness (Numbers 5:15)."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Numbers 5:15",
+     "note": "The grain offering of jealousy, a memorial offering."
+    },
+    {
+     "ref": "Ezekiel 42:15-20",
+     "note": "Ezekiel measures the outer wall of the temple area, five hundred reeds on each side, separating holy from common."
+    }
+   ],
+   "questions": [
+    "Why does the scroll build such large spaces around the temple?",
+    "What does a series of courts, one inside another, say about drawing near to God?"
+   ]
+  },
+  "39": {
+   "title": "The middle court and its twelve gates",
+   "overview": "The middle court is for men of Israel twenty years and older who have paid the half-shekel. Women and boys do not enter it. It has twelve gates named after the sons of Israel, three on each side, and the column begins to give the distances between them.",
+   "sections": [
+    {
+     "verses": "1-7",
+     "title": "Who may enter",
+     "paragraphs": [
+      "The broken lines speak of a fourth generation and of the congregation coming to bow before God. No woman and no boy may enter until he fulfills the statute of the half-shekel, \"a memorial in their dwellings\", the shekel being twenty gerahs. Exodus 30:11-16 commands the half-shekel ransom from everyone twenty years and older in the census; the scroll makes it the condition for entering the middle court.",
+      "Deuteronomy 23:8 allows Edomites and Egyptians to enter the assembly in the third generation; the mention of a fourth generation may relate to such rules, but the line is too broken to be sure."
+     ]
+    },
+    {
+     "verses": "8-9",
+     "title": "Gates named for the tribes",
+     "paragraphs": [
+      "Simeon, Levi and Judah are on the east; Reuben, Joseph and Benjamin on the south; Issachar, Zebulun and Gad on the west; Dan, Naphtali and Asher on the north. Levi is counted among the twelve and Joseph is a single tribe. Ezekiel 48:31-34 names the twelve gates of the city in a similar way, and Revelation 21:12-13 sees the names of the twelve tribes on the gates of the holy city."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Half-shekel",
+     "meaning": "The payment of Exodus 30 given by every man twenty and older for the service of the sanctuary."
+    },
+    {
+     "term": "Gerah",
+     "meaning": "The smallest unit of weight; twenty gerahs make a shekel."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Exodus 30:11-16",
+     "note": "The half-shekel atonement money from all twenty years and older, for the service of the tent of meeting."
+    },
+    {
+     "ref": "Ezekiel 48:31-34",
+     "note": "The twelve gates of the city named after the tribes of Israel, three on each side."
+    },
+    {
+     "ref": "Revelation 21:12-13",
+     "note": "Twelve gates with the names of the twelve tribes, three on each side."
+    },
+    {
+     "ref": "Matthew 17:24-27",
+     "note": "The temple tax collectors ask whether Jesus pays the half-shekel."
+    }
+   ],
+   "questions": [
+    "Why might gates named for the tribes matter to the scroll's picture of Israel?",
+    "How does the half-shekel connect each person to the sanctuary?"
+   ]
+  },
+  "40": {
+   "title": "The outer court",
+   "overview": "A third court surrounds the middle one, open to the daughters of Israel and to sojourners born in the land. It is immense, about sixteen hundred cubits on each side, with walls forty-nine cubits high and twelve great gates, three on each side, three hundred and sixty cubits apart.",
+   "sections": [
+    {
+     "verses": "1-4",
+     "title": "Ministers who shall not die",
+     "paragraphs": [
+      "The broken opening speaks of wearing garments, ministering, and the children of Israel not dying, a statute forever, perhaps summing up the rules of the middle court."
+     ]
+    },
+    {
+     "verses": "5-13",
+     "title": "A third court",
+     "paragraphs": [
+      "The outer court is for the daughters of Israel and for sojourners who were born in the land. Its side is about a thousand six hundred cubits (the hundreds are partly broken), its wall seven cubits thick and forty-nine high, with chambers between the gates. Each of the twelve gates is fifty cubits wide and seventy high, and the gates stand three hundred and sixty cubits apart, starting with Simeon, Levi and Judah on the east.",
+      "A court of this size would have covered more ground than the whole city of Jerusalem in that period. It shows how the author pictured a sanctuary large enough for all Israel to gather around God's house."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Sojourner",
+     "meaning": "A non-Israelite resident living among Israel, given certain rights and duties in the Torah."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Ezekiel 40:17-19",
+     "note": "The outer court of Ezekiel's temple with its chambers and pavement."
+    },
+    {
+     "ref": "Numbers 2:1-34",
+     "note": "The twelve tribes encamped around the tabernacle, three on each side, the pattern behind the gates around the courts."
+    }
+   ],
+   "questions": [
+    "What does a court for daughters of Israel and sojourners suggest about who was included in worship?",
+    "Why might the courts be arranged like Israel's camp around the tabernacle in the wilderness?"
+   ]
+  },
+  "41": {
+   "title": "Measuring around the outer court",
+   "overview": "The scroll walks around the outer court giving the distances between its gates, three hundred and sixty cubits each, and then describes the gates themselves: projecting from the wall, fourteen cubits wide and twenty-eight high, roofed with cedar and gold.",
+   "sections": [
+    {
+     "verses": "1-6",
+     "title": "Gate by gate",
+     "paragraphs": [
+      "The circuit continues past Issachar and Zebulun on the west and Dan, Naphtali and Asher on the north, with the same three hundred and sixty cubits between each gate and corner. The gates project seven cubits outward and thirty-six inward. Their openings are fourteen by twenty-eight cubits, roofed with cedar overlaid with gold, with doors of pure gold. Between the gates, on the inside, the column begins to describe storerooms.",
+      "The repeated measure creates a perfectly regular square, ordered like the tribes in the camp of Numbers 2."
+     ]
+    }
+   ],
+   "terms": [],
+   "bibleLinks": [
+    {
+     "ref": "Ezekiel 40:20-27",
+     "note": "Ezekiel measures the outer court's north and south gates with the same dimensions as the east gate."
+    },
+    {
+     "ref": "Numbers 2:1-2",
+     "note": "Every tribe camps by its own standard around the tent of meeting."
+    }
+   ],
+   "questions": [
+    "What might perfectly equal distances between the tribes' gates express?",
+    "Why do you think the scroll records every measurement rather than giving one and saying the rest are the same?"
+   ]
+  },
+  "42": {
+   "title": "Storerooms and booths on the roof",
+   "overview": "Between the gates of the outer court are storerooms and chambers in three storeys, reached by winding stairs. On the roof of the third storey are pillars and beams where booths are built every year at the Feast of Booths for the elders and leaders of Israel.",
+   "sections": [
+    {
+     "verses": "1-5",
+     "title": "Three storeys of chambers",
+     "paragraphs": [
+      "Storerooms with their chambers and a colonnade ten cubits wide run between the gates, with a stairwell beside each gate leading to the second and third colonnades and the roof. The upper storeys match the lower ones."
+     ]
+    },
+    {
+     "verses": "6-8",
+     "title": "Booths for the leaders",
+     "paragraphs": [
+      "On the roof stand pillars with beams, a place for booths eight cubits high. Every year at Booths the elders, chiefs, heads of fathers' houses and commanders of thousands and hundreds go up and stay there until the festival's burnt offering is made. Nehemiah 8:16 describes people making booths on their roofs and in the courts of the house of God."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Heads of the fathers' houses",
+     "meaning": "Leaders of the extended family clans within each tribe."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Leviticus 23:42-43",
+     "note": "All Israel shall dwell in booths seven days, to remember the wilderness."
+    },
+    {
+     "ref": "Nehemiah 8:16",
+     "note": "The people make booths on their roofs and in the courts of the house of God."
+    }
+   ],
+   "questions": [
+    "Why might the scroll give the leaders booths within the temple courts?",
+    "What does dwelling in booths at God's house add to the meaning of the festival?"
+   ]
+  },
+  "43": {
+   "title": "Eating the tithe at the festivals",
+   "overview": "The tithe of grain, wine and oil is to be eaten at the temple on the Sabbaths and festival days, each from one firstfruits festival to the next, and whatever is left over is burned because it is holy. Those who live more than three days away may sell their produce and buy food at the temple, as in Deuteronomy 14.",
+   "sections": [
+    {
+     "verses": "1-6",
+     "title": "From festival to festival",
+     "paragraphs": [
+      "The tithe is eaten on the Sabbaths and on the days of the firstfruits of grain, new wine, oil and wood. Grain is eaten from one Feast of Firstfruits to the next, wine from one new-wine festival to the next, and oil likewise. Nothing may be kept past the year; leftovers are burned, \"for it is holy\".",
+      "Here the scroll ties Deuteronomy 14:22-23, which commands eating the tithe of grain, wine and oil before God, to its own festivals of new wine and oil."
+     ]
+    },
+    {
+     "verses": "7-10",
+     "title": "Three days' journey",
+     "paragraphs": [
+      "Deuteronomy 14:24-26 allows those who live too far away to turn the tithe into money and buy food at the chosen place. The scroll sets the distance at three days' journey and adds that the tithe may be eaten only on holy days, never on working days for ordinary needs."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Second tithe",
+     "meaning": "Later Jewish name for the tithe eaten by the owner at the sanctuary, as Deuteronomy 14 describes."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Deuteronomy 14:22-27",
+     "note": "Eat the tithe of grain, wine and oil before the LORD; if the way is too long, turn it into money and buy food there."
+    },
+    {
+     "ref": "Leviticus 27:30",
+     "note": "All the tithe of the land is holy to the LORD."
+    }
+   ],
+   "questions": [
+    "Why might the scroll forbid eating the tithe on ordinary working days?",
+    "What does it suggest that the tithe is eaten by the worshippers themselves, with rejoicing, at God's house?"
+   ]
+  },
+  "44": {
+   "title": "Chambers assigned to the tribes",
+   "overview": "The chambers around the outer court are divided up. Those on both sides of the gate of Levi belong to the sons of Aaron, and the rest are assigned to each tribe, and to the Levite clan of Kohath, in turn around the court.",
+   "sections": [
+    {
+     "verses": "1-11",
+     "title": "Rooms for every tribe",
+     "paragraphs": [
+      "The sons of Aaron receive a hundred and eight storerooms and two roof booths on either side of Levi's gate. Judah, Simeon, Reuben, Joseph (for Ephraim and Manasseh), Benjamin and Issachar follow in order around the square. Between Joseph and Benjamin the chambers go to the sons of Kohath, the Levite family that carried the holy things (Numbers 4:1-15).",
+      "The arrangement resembles the camp of Numbers 2-3, where the Levite clans camp nearest the tabernacle and the tribes around them. Every tribe has its own place at God's house."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Kohath",
+     "meaning": "One of the three Levite clans; Aaron and Moses belonged to it (Exodus 6:18-20)."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Numbers 3:23-38",
+     "note": "The Levite clans encamp on each side of the tabernacle, Moses and Aaron on the east."
+    },
+    {
+     "ref": "Ezekiel 48:1-29",
+     "note": "Ezekiel assigns portions of the land to each tribe in order around the holy district."
+    }
+   ],
+   "questions": [
+    "What does it mean that every tribe has its own rooms at the sanctuary?",
+    "Why do you think the priests' chambers are placed around the gate of Levi?"
+   ]
+  },
+  "45": {
+   "title": "Purity for the city of the sanctuary",
+   "overview": "The column describes how the priestly divisions change over each week, then sets strict rules for entering the sanctuary and its city. A man who has had an emission waits three days; the blind, the corpse-impure and those with skin afflictions stay out until they are cleansed.",
+   "sections": [
+    {
+     "verses": "1-4",
+     "title": "The changing of the divisions",
+     "paragraphs": [
+      "One division of priests comes in on the left while the outgoing one leaves on the right, on the eighth day, without mixing their people or vessels, and the storerooms are purified in turn. 1 Chronicles 24 describes the priestly divisions serving in rotation."
+     ]
+    },
+    {
+     "verses": "5-12",
+     "title": "Who may enter the city",
+     "paragraphs": [
+      "A man with a night emission may not enter any part of the sanctuary for three days, washing and bathing on the first and third days. Leviticus 15:16 requires only one day, so the scroll is stricter, perhaps following Exodus 19:15, where Israel prepares three days to meet God at Sinai. A man who lies with his wife may not enter the city of the sanctuary for three days.",
+      "The blind may not enter the city, so as not to defile the place where God dwells; Leviticus 21:17-23 limits priests with blemishes from serving at the altar, and the scroll applies a related idea to the city. The Halakhic Letter also discusses the blind. Those healed of discharges count seven days and bathe in running water (Leviticus 15:13), and those defiled by a corpse or a skin disease wait until they are cleansed."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "City of the sanctuary",
+     "meaning": "The scroll's term for the holy city around the temple, which must be kept as pure as a camp where God dwells."
+    },
+    {
+     "term": "Running water",
+     "meaning": "Literally \"living water\", fresh flowing water required for certain purifications."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Leviticus 15:13-18",
+     "note": "Cleansing from a discharge with seven days and running water; one day of impurity after an emission."
+    },
+    {
+     "ref": "Exodus 19:10-15",
+     "note": "Israel prepares for three days to meet God at Sinai."
+    },
+    {
+     "ref": "Numbers 5:1-4",
+     "note": "Those with skin disease, discharges and corpse impurity are put outside the camp where God dwells."
+    },
+    {
+     "ref": "Deuteronomy 23:10-14",
+     "note": "Purity in the war camp, because the LORD walks in the midst of it."
+    }
+   ],
+   "questions": [
+    "The scroll's rules are stricter than the Torah's. What concern seems to drive them?",
+    "How does the repeated phrase \"in whose midst I dwell\" shape the purpose of these laws?"
+   ]
+  },
+  "46": {
+   "title": "A barrier around the sanctuary",
+   "overview": "No unclean bird may fly over the sanctuary. A terrace with twelve steps rings the outer court, and a barrier a hundred cubits wide separates the sanctuary from the city. Latrines are placed three thousand cubits outside the city, and places to the east are set apart for those who are unclean.",
+   "sections": [
+    {
+     "verses": "1-6",
+     "title": "Steps and a hundred-cubit barrier",
+     "paragraphs": [
+      "Unclean birds must not fly over the roofs of the gates. A terrace fourteen cubits wide with twelve steps runs around the outer court, and a hundred-cubit barrier separates the holy sanctuary from the city \"so that they do not come into my sanctuary without warning and profane it\". Ezekiel 42:20 also gives the temple a wall \"to make a separation between the sanctuary and the profane place\"."
+     ]
+    },
+    {
+     "verses": "7-8",
+     "title": "Outside the city",
+     "paragraphs": [
+      "Roofed latrines with pits, out of sight, stand three thousand cubits northwest of the city, building on Deuteronomy 23:12-14, which requires a place outside the camp because God walks in its midst. Three separate places east of the city receive those with skin disease, those with discharges and men who have had an emission. The Jewish historian Josephus mentions a gate in Jerusalem called the Gate of the Essenes, near a place called Bethso, which some scholars connect with this law, though the link is debated."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Barrier",
+     "meaning": "A wide open space around the sanctuary that kept the city's ordinary life at a distance."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Deuteronomy 23:12-14",
+     "note": "A place outside the camp for relieving oneself, for the LORD walks in the midst of the camp."
+    },
+    {
+     "ref": "Ezekiel 42:20",
+     "note": "A wall around the temple area to separate the holy from the common."
+    },
+    {
+     "ref": "Numbers 5:2-3",
+     "note": "Those who are unclean are put outside the camp, that they not defile it where God dwells."
+    }
+   ],
+   "questions": [
+    "Why might the scroll want people to approach the sanctuary only with warning and preparation?",
+    "What does treating the whole city like Israel's camp in the wilderness say about holiness?"
+   ]
+  },
+  "47": {
+   "title": "A city pure in everything",
+   "overview": "The city God sanctifies must be pure in everything that enters it: wine, oil, food and drink. Even the skins used to carry food must come from animals slaughtered at the sanctuary, not from animals slaughtered in other towns.",
+   "sections": [
+    {
+     "verses": "1-4",
+     "title": "Holy and pure",
+     "paragraphs": [
+      "The city where God makes His name and sanctuary dwell is to be holy and pure from every kind of impurity, and all that comes into it must be pure."
+     ]
+    },
+    {
+     "verses": "5-10",
+     "title": "Skins from the sanctuary",
+     "paragraphs": [
+      "Skins of clean animals slaughtered in other towns may be used there, but not brought into the city of the sanctuary, \"for their purity is according to that of their flesh\". Only skins from animals slaughtered at the sanctuary may carry wine, oil and food into the city. The Torah allows ordinary slaughter away from the sanctuary (Deuteronomy 12:15, 20-21), and the scroll keeps that permission for the towns while drawing a sharp line around the holy city.",
+      "The Halakhic Letter raises a similar concern about skins and bones brought into the temple, which suggests this was a live dispute among priests of the period."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Unfit sacrifices",
+     "meaning": "Animals slaughtered outside the sanctuary, which the scroll does not regard as pure enough for the holy city."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Deuteronomy 12:15, 20-21",
+     "note": "Animals may be slaughtered and eaten in all your towns when the place God chooses is far away."
+    },
+    {
+     "ref": "Leviticus 11:32",
+     "note": "Skins and other materials touched by unclean things become unclean."
+    },
+    {
+     "ref": "Psalm 48:1-2",
+     "note": "The city of God, beautiful for situation, the joy of the whole earth."
+    }
+   ],
+   "questions": [
+    "Why might the scroll draw a line between what is clean for the towns and what is clean for the holy city?",
+    "How does the purity of everyday things like food containers express reverence for God's presence?"
+   ]
+  },
+  "48": {
+   "title": "Clean food and mourning customs",
+   "overview": "The column lists which winged creatures may be eaten, following Leviticus 11 and Deuteronomy 14, then forbids cutting the body for the dead and burial in houses. Burial grounds are set apart between towns, and every city sets aside places for those with skin disease, discharges and childbirth impurity.",
+   "sections": [
+    {
+     "verses": "1-5",
+     "title": "Winged things that may be eaten",
+     "paragraphs": [
+      "Locusts, bald locusts, crickets and grasshoppers, which have jointed legs for leaping, may be eaten, as in Leviticus 11:20-23. No carcass may be eaten, though it may be sold to a foreigner, and no abomination, \"for you are a people holy to the LORD your God\" (Deuteronomy 14:21)."
+     ]
+    },
+    {
+     "verses": "6-10",
+     "title": "For the dead",
+     "paragraphs": [
+      "\"You are sons of the LORD your God\": no cutting or shaving the forehead for the dead, and no gashes or tattoo marks (Deuteronomy 14:1; Leviticus 19:28). The scroll adds that Israel must not bury the dead everywhere or inside houses, as the nations do, but in places set apart, one for every four cities."
+     ]
+    },
+    {
+     "verses": "11-12",
+     "title": "Places for the unclean",
+     "paragraphs": [
+      "Each city has places for those with skin disease, those with discharges, and women during menstruation and after childbirth, so that they do not defile the cities. The Torah's camp laws (Numbers 5:2-3) are thus extended to every town in the land, not only to the holy city."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Abomination",
+     "meaning": "Something detestable to God, here food the Torah forbids."
+    },
+    {
+     "term": "Skin affliction",
+     "meaning": "The Hebrew tsara'at, translated \"leprosy\" in older Bibles, a range of skin diseases that made a person unclean."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Leviticus 11:20-23",
+     "note": "Winged insects that may be eaten: locusts, bald locusts, crickets and grasshoppers."
+    },
+    {
+     "ref": "Deuteronomy 14:1-2, 21",
+     "note": "You are children of the LORD; do not cut yourselves for the dead; do not eat what dies of itself, but give or sell it to a foreigner."
+    },
+    {
+     "ref": "Leviticus 19:28",
+     "note": "No cuttings in the flesh for the dead and no tattoo marks."
+    },
+    {
+     "ref": "Numbers 5:2-3",
+     "note": "Put out of the camp those with skin disease, discharges or corpse impurity."
+    }
+   ],
+   "questions": [
+    "What does the phrase \"you are sons of the LORD your God\" suggest about how Israel should mourn?",
+    "Why might the scroll extend camp purity laws to every city in the land?"
+   ]
+  },
+  "49": {
+   "title": "When someone dies in a house",
+   "overview": "When a person dies in a house, the house and everything and everyone in it are unclean for seven days. The column spells out how to clean the house, its vessels and its people, with sprinkling on the third and seventh days, as in Numbers 19.",
+   "sections": [
+    {
+     "verses": "1-3",
+     "title": "Cleansing from skin disease",
+     "paragraphs": [
+      "The broken opening mentions cedar wood, hyssop and scarlet thread, used in cleansing from skin disease (Leviticus 14:4-7) and in preparing the water of purification (Numbers 19:6)."
+     ]
+    },
+    {
+     "verses": "4-10",
+     "title": "The house and its contents",
+     "paragraphs": [
+      "Everything in the house is unclean seven days, as Numbers 19:14-15 says. The scroll adds detail: food and drink with water on them are unclean, earthenware vessels are unclean, and the house must be swept of every stain of oil, wine and water, its floor, walls and doors scraped, its bolts and doorposts washed. Mills, mortars and tools of wood, iron and bronze are purified, and clothing, sacks and skins washed."
+     ]
+    },
+    {
+     "verses": "11-14",
+     "title": "The people",
+     "paragraphs": [
+      "Everyone who was in the house bathes and washes on the first day, is sprinkled with the water of purification on the third and seventh days, and is clean by evening. Washing on the first day is not in Numbers 19; the scroll adds it, a stricter practice also found in other Qumran texts."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Water of purification",
+     "meaning": "Water mixed with the ashes of the red heifer, sprinkled to cleanse from contact with the dead (Numbers 19)."
+    },
+    {
+     "term": "Hyssop",
+     "meaning": "A small plant used as a sprinkler in purification rites."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Numbers 19:11-19",
+     "note": "Whoever touches a dead person is unclean seven days, sprinkled on the third and seventh days."
+    },
+    {
+     "ref": "Numbers 19:14-15",
+     "note": "When a man dies in a tent, all who enter and all open vessels are unclean seven days."
+    },
+    {
+     "ref": "Leviticus 14:4-7",
+     "note": "Cedar wood, scarlet and hyssop in the cleansing of one healed of skin disease."
+    }
+   ],
+   "questions": [
+    "Why might contact with death be treated so seriously in the purity laws?",
+    "What does the added washing on the first day suggest about the scroll's approach to the Torah?"
+   ]
+  },
+  "50": {
+   "title": "Graves, the stillborn and creeping things",
+   "overview": "Corpse impurity extends to the open field: anyone who touches a bone, a slain body, blood or a grave must purify himself. A woman carrying a dead child is unclean like a grave. The column ends with creeping animals that make people unclean, following Leviticus 11.",
+   "sections": [
+    {
+     "verses": "1-4",
+     "title": "In the open field",
+     "paragraphs": [
+      "Touching a bone, one slain by the sword, a corpse, the blood of a dead person or a grave in the open field requires the purification of Numbers 19:16. Anyone who fails to purify himself stays unclean, and those who touch him must wash and are unclean until evening (Numbers 19:20-22)."
+     ]
+    },
+    {
+     "verses": "5-9",
+     "title": "A dead child in the womb",
+     "paragraphs": [
+      "A woman whose child dies within her is unclean \"like a grave\" while it remains, and any house she enters is unclean seven days. The scroll applies Numbers 19 to a case the Torah does not mention. Earthenware vessels must be broken, as in Leviticus 11:33."
+     ]
+    },
+    {
+     "verses": "10-11",
+     "title": "Creeping things",
+     "paragraphs": [
+      "The mole rat, the mouse and several kinds of lizard are unclean, as in Leviticus 11:29-31, and whoever touches them dead becomes unclean."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Like a grave",
+     "meaning": "A comparison treating the woman as a source of corpse impurity, as a tomb is."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Numbers 19:16-22",
+     "note": "Whoever touches a slain body, a bone or a grave in the open field is unclean seven days; one who does not purify himself defiles the sanctuary."
+    },
+    {
+     "ref": "Leviticus 11:29-33",
+     "note": "The swarming creatures that are unclean, and earthen vessels that must be broken."
+    },
+    {
+     "ref": "Matthew 23:27",
+     "note": "Jesus speaks of whitewashed tombs, recalling the impurity attached to graves."
+    }
+   ],
+   "questions": [
+    "How does the scroll reason from existing laws to cases the Torah does not mention?",
+    "Why might death and the grave be so closely linked with impurity?"
+   ]
+  },
+  "51": {
+   "title": "Holy people and honest judges",
+   "overview": "The laws on unclean creatures end with a summary: God dwells among Israel, so they must keep themselves holy. Then the scroll begins following Deuteronomy in order, starting with judges who must not take bribes and a warning not to worship at many places as the nations do.",
+   "sections": [
+    {
+     "verses": "1-6",
+     "title": "For I dwell among them",
+     "paragraphs": [
+      "Touching or carrying the dead creatures makes a person unclean until evening, as Leviticus 11:24-28 says. Moses is to warn Israel about everything that defiles, the things God declares \"on this mountain\", a rare reminder of the Sinai setting. The reason is given in God's voice: \"I, the LORD, dwell among the children of Israel\", echoing Leviticus 11:44 and Numbers 35:34."
+     ]
+    },
+    {
+     "verses": "7-12",
+     "title": "Righteousness you shall pursue",
+     "paragraphs": [
+      "Judges and officers in every town must judge righteously, showing no partiality and taking no bribes (Deuteronomy 16:18-20). The scroll expands the reason: a bribe twists the words of the righteous, blinds the wise, brings great guilt and defiles the house. It adds a penalty the Torah does not state, death for a judge who takes a bribe and perverts judgment.",
+      "Verse 12 begins Deuteronomy 12 and 16:21-22: Israel must not sacrifice in every place or set up Asherah poles and pillars as the nations do."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Officers",
+     "meaning": "Officials who assisted judges and carried out their decisions (Deuteronomy 16:18)."
+    },
+    {
+     "term": "Pursue righteousness",
+     "meaning": "Deuteronomy's call, \"that which is altogether just shalt thou follow\", which the scroll renders as a doubled command."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Leviticus 11:24-28, 44",
+     "note": "Uncleanness from carcasses until evening, and the call to be holy, for God is holy."
+    },
+    {
+     "ref": "Deuteronomy 16:18-20",
+     "note": "Judges in all your gates; no partiality or bribes, for a gift blinds the eyes of the wise; justice, justice you shall follow."
+    },
+    {
+     "ref": "Exodus 23:8",
+     "note": "A gift blinds the wise and perverts the words of the righteous."
+    }
+   ],
+   "questions": [
+    "Why might the scroll treat a corrupt judge so severely?",
+    "How does the reason \"I dwell among the children of Israel\" connect purity with justice?"
+   ]
+  },
+  "52": {
+   "title": "Sacrifice at the chosen place",
+   "overview": "Following Deuteronomy 16-17 and other laws, this column forbids Asherah poles and pillars beside God's altar, defective or pregnant animals as sacrifices, and killing a mother with her young. It requires the firstborn to be eaten before God, and it rules that clean animals within three days' journey of the sanctuary must be slaughtered there.",
+   "sections": [
+    {
+     "verses": "1-10",
+     "title": "Offerings fit for God",
+     "paragraphs": [
+      "No Asherah or pillar beside the altar (Deuteronomy 16:21-22). No defective animal (Deuteronomy 17:1), and, adding to the Torah, no pregnant animal. A mother and her young must not be killed on one day (Leviticus 22:28). Firstborn males are consecrated, not worked or shorn, and eaten before God yearly; a blemished firstborn is eaten in the towns like the gazelle and the deer, with its blood poured out (Deuteronomy 15:19-23). Verse 10 adds the ox not muzzled and the ox and donkey not yoked together (Deuteronomy 25:4; 22:10)."
+     ]
+    },
+    {
+     "verses": "11-14",
+     "title": "Within three days' journey",
+     "paragraphs": [
+      "Deuteronomy 12:20-21 permits ordinary slaughter when the chosen place is far away. The scroll defines \"far\": within three days' journey of the sanctuary, clean oxen, sheep and goats must be slaughtered at the sanctuary as offerings. Blemished animals are eaten far away, thirty ris all around. No meat may be eaten in the holy city unless the animal has come into the sanctuary.",
+      "This continues the concern of column 47 for the purity of the city, and it would have tied the meat of everyday meals near Jerusalem to the altar."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Ris",
+     "meaning": "A unit of distance, perhaps around 200 meters; its exact length is uncertain."
+    },
+    {
+     "term": "Firstborn",
+     "meaning": "The first male offspring of an animal, which belonged to God."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Deuteronomy 15:19-23",
+     "note": "Firstborn males are sanctified to the LORD, eaten before Him yearly; blemished ones eaten in the towns, pouring the blood on the ground."
+    },
+    {
+     "ref": "Deuteronomy 12:20-25",
+     "note": "Ordinary slaughter permitted when the place God chooses is too far away."
+    },
+    {
+     "ref": "Leviticus 22:28",
+     "note": "Do not kill a cow or ewe and her young on the same day."
+    },
+    {
+     "ref": "Deuteronomy 25:4",
+     "note": "Do not muzzle the ox when he treads out the corn (quoted in 1 Corinthians 9:9)."
+    }
+   ],
+   "questions": [
+    "Why might the scroll forbid sacrificing a pregnant animal, which the Torah does not mention?",
+    "What would it mean for daily meals near the sanctuary to be bound up with the altar?"
+   ]
+  },
+  "53": {
+   "title": "Blood, vows and spoken promises",
+   "overview": "Meat may be eaten in towns far from the sanctuary, but the blood must be poured out, for the blood is the life. Holy offerings and vows must be brought to the chosen place, and vows must be kept without delay. The column ends with the vows of a daughter in her father's house, from Numbers 30.",
+   "sections": [
+    {
+     "verses": "1-6",
+     "title": "The blood is the life",
+     "paragraphs": [
+      "When the soul craves meat, it may be slaughtered and eaten in the towns, clean and unclean alike, but the blood is poured on the ground and covered with dust, \"for the blood is the life\" (Deuteronomy 12:20-25; Leviticus 17:13-14). Doing what is right and good brings blessing to one's children forever."
+     ]
+    },
+    {
+     "verses": "7-12",
+     "title": "Keep your vows",
+     "paragraphs": [
+      "Holy things and vows are brought to the place where God makes His name dwell (Deuteronomy 12:26). A vow must not be delayed, for God will require it; not vowing is no sin; what has passed the lips must be kept (Deuteronomy 23:21-23). A man who vows or swears must not break his word (Numbers 30:2)."
+     ]
+    },
+    {
+     "verses": "13-14",
+     "title": "A daughter's vow",
+     "paragraphs": [
+      "If a young woman in her father's house vows and her father says nothing, the vow stands. If he forbids it on the day he hears, it does not stand, and God forgives her (Numbers 30:3-5)."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Vow",
+     "meaning": "A solemn promise to God, often to bring an offering if a prayer is answered."
+    },
+    {
+     "term": "Binding pledge",
+     "meaning": "An oath by which a person binds himself to abstain from something."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Deuteronomy 12:23-27",
+     "note": "The blood is the life; holy things and vows brought to the chosen place."
+    },
+    {
+     "ref": "Deuteronomy 23:21-23",
+     "note": "Do not delay to pay a vow; if you refrain from vowing, it is no sin."
+    },
+    {
+     "ref": "Numbers 30:2-5",
+     "note": "A man must keep his vow; a daughter's vow stands unless her father forbids it."
+    },
+    {
+     "ref": "Ecclesiastes 5:4-5",
+     "note": "Better not to vow than to vow and not pay."
+    }
+   ],
+   "questions": [
+    "What does the reason \"the blood is the life\" teach about respect for life even in ordinary meals?",
+    "Why are spoken promises to God taken so seriously?"
+   ]
+  },
+  "54": {
+   "title": "Vows, false prophets and enticement",
+   "overview": "The vow laws of Numbers 30 conclude with wives, widows and divorced women. Then the scroll moves to Deuteronomy 13: a prophet whose sign comes true but who calls Israel to other gods must not be followed, nor a close relative who entices in secret.",
+   "sections": [
+    {
+     "verses": "1-3",
+     "title": "Wives, widows and the divorced",
+     "paragraphs": [
+      "A husband may confirm or annul his wife's vow on the day he hears it; if he annuls it later, he bears her iniquity. A widow's or divorced woman's vows stand (Numbers 30:9-15)."
+     ]
+    },
+    {
+     "verses": "4-9",
+     "title": "Do not add or take away",
+     "paragraphs": [
+      "\"You shall not add to them and you shall not take away from them\" (Deuteronomy 12:32). The scroll, which itself gathers and expands the laws, places this warning in God's mouth. A prophet or dreamer whose sign comes true but who says \"let us serve other gods\" is a test of whether Israel loves God with all its heart and soul; he must not be heeded (Deuteronomy 13:1-5). In verse 8 the scroll turns Deuteronomy's \"the LORD your God, who brought you out\" into God's own \"I redeemed you\"."
+     ]
+    },
+    {
+     "verses": "10",
+     "title": "Enticement by those closest",
+     "paragraphs": [
+      "Even a brother, child, wife or dearest friend who secretly entices to other gods must not be followed (Deuteronomy 13:6). The column breaks off mid-sentence."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Dreamer of dreams",
+     "meaning": "One who claims revelation through dreams, set alongside the prophet in Deuteronomy 13."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Numbers 30:6-16",
+     "note": "The vows of a married woman, a widow and a divorced woman."
+    },
+    {
+     "ref": "Deuteronomy 12:32",
+     "note": "Do not add to or take away from what God commands."
+    },
+    {
+     "ref": "Deuteronomy 13:1-11",
+     "note": "The prophet with signs who leads to other gods, and the enticing relative or friend."
+    },
+    {
+     "ref": "Matthew 24:24",
+     "note": "Jesus warns of false prophets who show great signs and wonders to deceive."
+    }
+   ],
+   "questions": [
+    "Why would God allow a false prophet's sign to come true, according to this passage?",
+    "What does the warning not to add or take away mean in a book that rearranges the Torah?"
+   ]
+  },
+  "55": {
+   "title": "The town led into idolatry",
+   "overview": "Following Deuteronomy 13 and 17, the scroll treats a town led astray to other gods and an individual who worships the sun, moon or host of heaven. In both cases the matter must first be investigated thoroughly and proven true.",
+   "sections": [
+    {
+     "verses": "1-6",
+     "title": "A whole city led astray",
+     "paragraphs": [
+      "If worthless men lead a city to serve other gods, Israel must inquire, search and investigate thoroughly. If it is certain, the city is devoted to destruction, its spoil burned as a whole offering, and it is never rebuilt. Nothing devoted may cling to anyone's hand, so that God may turn from anger and show mercy (Deuteronomy 13:12-18).",
+      "The Torah's own text states this severe law; the scroll repeats it almost exactly, adding a second \"investigate\" to stress careful proof."
+     ]
+    },
+    {
+     "verses": "7-8",
+     "title": "One who serves other gods",
+     "paragraphs": [
+      "A man or woman who transgresses the covenant by worshipping other gods or the heavenly bodies must be reported, the matter investigated, and if it is certain the person is stoned (Deuteronomy 17:2-5). The scroll moves this law next to the similar one from chapter 13, grouping by subject."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Worthless men",
+     "meaning": "Literally \"sons of Belial\", troublemakers who lead others astray."
+    },
+    {
+     "term": "Host of heaven",
+     "meaning": "The stars and heavenly bodies, worshipped as gods by the surrounding peoples."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Deuteronomy 13:12-18",
+     "note": "The city whose inhabitants are led to serve other gods; investigate, and if true, devote it to destruction."
+    },
+    {
+     "ref": "Deuteronomy 17:2-7",
+     "note": "The man or woman who serves other gods or the sun, moon and stars; thorough inquiry and witnesses."
+    }
+   ],
+   "questions": [
+    "Why does the law insist so firmly on investigation before judgment?",
+    "What does grouping these two laws together show about the scroll's method?"
+   ]
+  },
+  "56": {
+   "title": "The high court and the coming king",
+   "overview": "Hard cases go to the priests and judges at the place God chooses, and their rulings must be followed. Then the scroll begins its law of the king from Deuteronomy 17: a king God chooses, from among their brothers, without many horses, wives, silver or gold, with the law written for him.",
+   "sections": [
+    {
+     "verses": "1-6",
+     "title": "Rulings from the chosen place",
+     "paragraphs": [
+      "Israel must act on the law the priests and judges declare \"from the book of the law\" at the chosen place, turning neither right nor left. Whoever acts presumptuously dies, and all the people hear and fear (Deuteronomy 17:8-13). The phrase \"from the book of the law\" is the scroll's addition, tying the court's rulings to written Torah."
+     ]
+    },
+    {
+     "verses": "7-13",
+     "title": "A king like the nations",
+     "paragraphs": [
+      "When Israel asks for a king, they may set over themselves one whom God chooses, never a foreigner. He must not multiply horses or send the people back to Egypt, nor multiply wives \"so that they do not turn his heart away from following me\", nor gather great silver and gold. When he takes the throne, the priests write this law for him (Deuteronomy 17:14-18).",
+      "Here the scroll follows Deuteronomy closely; in the next columns it adds a long law of its own."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Law of the king",
+     "meaning": "Deuteronomy 17:14-20, the Torah's rules for Israel's king, which the scroll greatly expands."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Deuteronomy 17:8-13",
+     "note": "The hard case brought to the priests and judge at the chosen place."
+    },
+    {
+     "ref": "Deuteronomy 17:14-18",
+     "note": "The king God chooses, his limits on horses, wives and wealth, and his copy of the law."
+    },
+    {
+     "ref": "1 Samuel 8:4-20",
+     "note": "Israel asks for a king to judge them like all the nations."
+    },
+    {
+     "ref": "1 Kings 11:1-4",
+     "note": "Solomon's many wives turned away his heart, the danger this law warns of."
+    }
+   ],
+   "questions": [
+    "Why might the Torah limit a king's horses, wives and wealth?",
+    "What is the purpose of the king having his own written copy of the law?"
+   ]
+  },
+  "57": {
+   "title": "The king's guard, council and wife",
+   "overview": "The scroll's own law of the king. On his accession a census is taken and commanders appointed. He chooses twelve thousand men of war, a thousand from each tribe, to guard him day and night. A council of twelve princes, twelve priests and twelve Levites sits with him, and he is to have one wife from his father's house for her whole life.",
+   "sections": [
+    {
+     "verses": "1-6",
+     "title": "An army and a bodyguard",
+     "paragraphs": [
+      "This is the law written for the king. A census of men twenty to sixty is taken by standards, with commanders of thousands, hundreds, fifties and tens (compare Exodus 18:21 and Numbers 1:3). The twelve thousand chosen men are \"men of truth, who fear God, who hate dishonest gain\", the qualities Jethro sought in Exodus 18:21, and they guard the king from sin and from capture by the nations."
+     ]
+    },
+    {
+     "verses": "7-8",
+     "title": "A council of thirty-six",
+     "paragraphs": [
+      "Twelve princes, twelve priests and twelve Levites sit with the king for judgment and law. His heart must not be lifted above them, echoing Deuteronomy 17:20, and he may do nothing without their counsel. Royal power is placed under the guidance of the priesthood and the tribes."
+     ]
+    },
+    {
+     "verses": "9-13",
+     "title": "One wife and honest rule",
+     "paragraphs": [
+      "He must not marry foreign women but take a wife from his father's family, and no other while she lives; if she dies he may remarry. This sharpens Deuteronomy 17:17's \"neither shall he multiply wives\". The Damascus Document cites the same law of the king against taking more than one wife. He must not pervert justice or seize a field, vineyard or house, a clear echo of Ahab and Naboth (1 Kings 21)."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Princes",
+     "meaning": "Leaders of the tribes of Israel, one for each tribe."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Deuteronomy 17:17-20",
+     "note": "He shall not multiply wives; his heart shall not be lifted up above his brothers."
+    },
+    {
+     "ref": "Exodus 18:21",
+     "note": "Able men who fear God, men of truth, hating covetousness, as rulers of thousands, hundreds, fifties and tens."
+    },
+    {
+     "ref": "1 Kings 21:1-19",
+     "note": "Ahab covets and seizes Naboth's vineyard."
+    },
+    {
+     "ref": "1 Samuel 8:11-17",
+     "note": "Samuel warns that a king will take fields, vineyards and the best of the people."
+    }
+   ],
+   "questions": [
+    "Why might the scroll surround the king with a council of priests, Levites and princes?",
+    "What concerns about kings in Israel's history seem to lie behind these rules?",
+    "What does the scroll's rule of one wife for life add to Deuteronomy's law?"
+   ]
+  },
+  "58": {
+   "title": "The king at war",
+   "overview": "The king calls up a tenth, a fifth, a third or half of the army depending on the threat, always leaving men to guard the cities. Spoil is shared among king, priests, Levites, fighters and those who stayed home. And the king must not go out to war without the high priest inquiring of the Urim and Thummim.",
+   "sections": [
+    {
+     "verses": "1-6",
+     "title": "Defending the land",
+     "paragraphs": [
+      "A small threat brings a tenth of the people, a large army a fifth, a king with chariots a third, and if the battle grows too strong, half. The rest guard their cities and borders. This scaled call-up has no direct parallel in the Torah."
+     ]
+    },
+    {
+     "verses": "7-8",
+     "title": "Sharing the spoil",
+     "paragraphs": [
+      "The king receives a tenth, the priests one in a thousand, the Levites one in a hundred, and the rest is divided between fighters and those who stayed behind. Numbers 31:25-47 splits the Midianite spoil between warriors and people and sets a levy for the priests and Levites, and David's ruling in 1 Samuel 30:24-25 shares spoil with those who stayed with the supplies. For an offensive war a fifth go out, keeping themselves from everything unclean (Deuteronomy 23:9-14)."
+     ]
+    },
+    {
+     "verses": "9-12",
+     "title": "By the word of the high priest",
+     "paragraphs": [
+      "The king must not go out by his own heart's counsel but only after the high priest has inquired by the Urim and Thummim; at his word they go out and come in. This draws on Numbers 27:21, where Joshua is to stand before Eleazar the priest, who will ask counsel by the Urim."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Urim and Thummim",
+     "meaning": "Sacred objects kept in the high priest's breastpiece, used to seek God's decision (Exodus 28:30)."
+    },
+    {
+     "term": "Go out and come in",
+     "meaning": "A biblical phrase for leading in war and in daily affairs."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Numbers 27:21",
+     "note": "Joshua shall stand before Eleazar the priest, who shall ask counsel for him by the judgment of Urim; at his word they go out and come in."
+    },
+    {
+     "ref": "Numbers 31:25-47",
+     "note": "The spoil divided between warriors and the congregation, with portions for the priests and Levites."
+    },
+    {
+     "ref": "1 Samuel 30:24-25",
+     "note": "David's rule that those who stay by the supplies share alike with those who fight."
+    }
+   ],
+   "questions": [
+    "Why might the scroll insist the king seek God through the high priest before war?",
+    "What does sharing the spoil with those who stayed home suggest about the community?"
+   ]
+  },
+  "59": {
+   "title": "Exile, return and the king's line",
+   "overview": "In words drawn from the covenant curses of Leviticus 26 and Deuteronomy 28, God warns that if Israel breaks the covenant they will be scattered, serve gods of wood and stone, and cry out unanswered. Afterward they will return with all their heart and He will redeem them. The king's line will endure if he keeps the commandments and be cut off if he strays.",
+   "sections": [
+    {
+     "verses": "1-6",
+     "title": "Scattered among the nations",
+     "paragraphs": [
+      "Israel will become a horror and a byword, serving gods of wood and stone, their cities a desolation. They will call and not be answered, and God will hide His face, because they broke His covenant and loathed His law. The text itself names their wickedness as the cause (Deuteronomy 28:36-37, 64; 31:17-18; Leviticus 26:15, 31-33)."
+     ]
+    },
+    {
+     "verses": "7-8",
+     "title": "Return and redemption",
+     "paragraphs": [
+      "\"Afterward they will return to me with all their heart and with all their soul.\" God will save them, bring them to the land of their fathers, multiply them and rejoice over them: \"I will be their God, and they shall be my people\" (Deuteronomy 30:1-10; Leviticus 26:40-45)."
+     ]
+    },
+    {
+     "verses": "9-14",
+     "title": "Blessing tied to obedience",
+     "paragraphs": [
+      "A king whose heart strays will have no descendant on the throne. If he walks in God's statutes, a son will never be cut off from the throne of Israel; God will save him and set him as the head and not the tail (Deuteronomy 28:13; compare 1 Kings 9:4-7). Deuteronomy 17:20 promises the obedient king long days for him and his children."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Hide my face",
+     "meaning": "A biblical expression for God withdrawing His presence and help."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Deuteronomy 28:36-37, 64",
+     "note": "Exile among the nations, serving gods of wood and stone, becoming a byword."
+    },
+    {
+     "ref": "Deuteronomy 30:1-5",
+     "note": "When Israel returns with all its heart, God will gather them and bring them back."
+    },
+    {
+     "ref": "Leviticus 26:40-45",
+     "note": "If they confess their iniquity, God will remember His covenant."
+    },
+    {
+     "ref": "1 Kings 9:4-7",
+     "note": "God promises Solomon an enduring throne if he walks uprightly, and warns of loss if he turns away."
+    }
+   ],
+   "questions": [
+    "How does this column hold together warning and hope?",
+    "Why would the king's faithfulness matter so much for the whole people?"
+   ]
+  },
+  "60": {
+   "title": "Dues for priests and Levites",
+   "overview": "The column lists what belongs to the priests and the Levites, including shares of birds, wild animals, fish and honey that the Torah does not mention. A Levite who comes from his town to serve at the sanctuary shares equally with the others. Then the scroll forbids child sacrifice, divination and consulting the dead, following Deuteronomy 18.",
+   "sections": [
+    {
+     "verses": "1-6",
+     "title": "Portions for those who serve",
+     "paragraphs": [
+      "The priests receive the wave offerings, firstborn, holy things, and one in a thousand of the spoil and of birds, animals and fish caught. The Levites receive the tithe of grain, wine and oil, the shoulder, one in a hundred of the spoil and catch, and a tithe of honey, one in fifty. God has chosen the priests \"to stand before me and to minister and to bless in my name\" (Deuteronomy 18:5). A Levite who comes to the chosen place ministers like his brothers and eats equal portions (Deuteronomy 18:6-8).",
+      "Giving the Levites the tithe and the shoulder follows Numbers 18:21 and the scroll's own festival portions; the levies on game, fish and honey are its additions."
+     ]
+    },
+    {
+     "verses": "7-10",
+     "title": "The ways of the nations",
+     "paragraphs": [
+      "Israel must not learn the abominations of the nations: passing children through fire, divination, soothsaying, augury, sorcery, spells, consulting ghosts or spirits, or inquiring of the dead. Because of these practices the nations are being driven out, and Israel is to be blameless with the LORD (Deuteronomy 18:9-13)."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Divination",
+     "meaning": "Seeking hidden knowledge through omens or signs instead of from God."
+    },
+    {
+     "term": "Inquire of the dead",
+     "meaning": "Seeking messages from the spirits of the dead, forbidden in the Torah."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Deuteronomy 18:1-8",
+     "note": "The priests' due, and the Levite who comes from any town to serve at the chosen place."
+    },
+    {
+     "ref": "Numbers 18:21-24",
+     "note": "The tithe given to the Levites for their service."
+    },
+    {
+     "ref": "Deuteronomy 18:9-13",
+     "note": "No child passed through fire, no divination or consulting the dead; you shall be blameless with the LORD."
+    }
+   ],
+   "questions": [
+    "Why might the scroll expand the dues of priests and Levites to include game, fish and honey?",
+    "What does it mean to be \"blameless with the LORD\" in contrast to the practices of the nations?"
+   ]
+  },
+  "61": {
+   "title": "False prophets, witnesses and war",
+   "overview": "A prophet who speaks in God's name what He did not command must die, and a word that does not come true shows he spoke presumptuously. A matter is established by two or three witnesses, and a false witness receives what he planned for another. Then the laws of war begin: do not fear a larger army, for God is with you.",
+   "sections": [
+    {
+     "verses": "1-3",
+     "title": "How to know a false prophet",
+     "paragraphs": [
+      "\"How shall we know the word that the LORD has not spoken?\" If a prophet speaks in God's name and it does not happen, he spoke presumptuously, and Israel need not fear him (Deuteronomy 18:20-22)."
+     ]
+    },
+    {
+     "verses": "4-8",
+     "title": "Two or three witnesses",
+     "paragraphs": [
+      "No one is condemned on a single witness. A malicious witness is examined before God, the priests, the Levites and the judges, and if false he receives what he intended for his brother: life for life, eye for eye, tooth for tooth (Deuteronomy 19:15-21). The scroll adds the Levites to the tribunal."
+     ]
+    },
+    {
+     "verses": "9-10",
+     "title": "Do not be afraid",
+     "paragraphs": [
+      "When Israel sees horses, chariots and a larger army, it must not fear, for God who brought them out of Egypt is with them; the priest addresses the people before battle (Deuteronomy 20:1-3)."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Malicious witness",
+     "meaning": "A witness who testifies falsely to harm someone, literally a \"witness of violence\"."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Deuteronomy 18:20-22",
+     "note": "The prophet who speaks presumptuously; a word that does not come to pass is not from the LORD."
+    },
+    {
+     "ref": "Deuteronomy 19:15-21",
+     "note": "Two or three witnesses; the false witness receives what he planned for his brother."
+    },
+    {
+     "ref": "Deuteronomy 20:1-4",
+     "note": "Do not fear horses and chariots; the priest speaks to the people before battle."
+    },
+    {
+     "ref": "Matthew 18:16",
+     "note": "Jesus cites the rule that every word be established by two or three witnesses."
+    }
+   ],
+   "questions": [
+    "Why is the rule of two or three witnesses such an important protection?",
+    "How does the promise \"I am with you\" shape Israel's approach to war?"
+   ]
+  },
+  "62": {
+   "title": "Exemptions and terms of peace",
+   "overview": "Following Deuteronomy 20, the fearful are sent home before battle and commanders are appointed. A distant city is first offered peace. The cities of the seven nations of Canaan, however, are devoted to destruction so that they may not teach Israel their abominations.",
+   "sections": [
+    {
+     "verses": "1-3",
+     "title": "The fainthearted go home",
+     "paragraphs": [
+      "Those exempt from battle return home, and the fearful leave lest they melt their brothers' hearts (Deuteronomy 20:5-9). Where Deuteronomy has \"the officers\" speak, the scroll has \"the judges\"."
+     ]
+    },
+    {
+     "verses": "4-10",
+     "title": "Peace first",
+     "paragraphs": [
+      "A city far away is offered peace; if it accepts, its people serve Israel; if not, it is besieged (Deuteronomy 20:10-15). The cities of the Hittites, Amorites, Canaanites, Hivites, Jebusites, Girgashites and Perizzites are to be utterly destroyed, \"so that they may not teach you to do according to all the abominations that they have done for their gods\" (Deuteronomy 20:16-18). The reason given in the text is the danger of their worship, which connects back to the warning in column 2."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Terms of peace",
+     "meaning": "An offer to surrender without battle, which the Torah requires before attacking a distant city."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Deuteronomy 20:5-9",
+     "note": "Those who built a house, planted a vineyard or are betrothed, and the fearful, go home."
+    },
+    {
+     "ref": "Deuteronomy 20:10-18",
+     "note": "Offer peace to distant cities; the cities of the nations of the land are devoted, lest they teach Israel their abominations."
+    }
+   ],
+   "questions": [
+    "Why does the law require an offer of peace before a siege?",
+    "How does the scroll's reason for the ban connect to its concern for pure worship?"
+   ]
+  },
+  "63": {
+   "title": "The unsolved murder and the captive woman",
+   "overview": "When a slain man is found and the killer is unknown, the elders of the nearest city break a heifer's neck in a ravine, wash their hands and pray for forgiveness, with the priests present to decide the case. The column then gives the law of the captive woman, adding that she may not touch the pure food for seven years.",
+   "sections": [
+    {
+     "verses": "1-5",
+     "title": "Innocent blood atoned for",
+     "paragraphs": [
+      "A heifer that has never borne a yoke is brought to a ravine with a flowing stream, and its neck is broken. The priests, the sons of Levi, come forward, for God has chosen them to minister and bless in His name, and by their word disputes are decided. The elders wash their hands and say their hands did not shed this blood, and pray, \"Forgive your people Israel, whom you have redeemed\" (Deuteronomy 21:1-9)."
+     ]
+    },
+    {
+     "verses": "6-9",
+     "title": "The captive woman",
+     "paragraphs": [
+      "A soldier who takes a captive woman as wife brings her home; she shaves her head, trims her nails, removes her captive's clothing and mourns her parents a full month before the marriage (Deuteronomy 21:10-13). The scroll adds that she may not touch his pure food or eat peace offerings for seven years, applying its purity laws to a woman joining Israel from outside."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Pure food",
+     "meaning": "Food kept in a state of ritual purity, which only those fully within the community could touch."
+    },
+    {
+     "term": "Innocent blood",
+     "meaning": "Bloodguilt from an unpunished killing, which defiled the land until atoned for."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Deuteronomy 21:1-9",
+     "note": "The heifer in the ravine, the priests, the elders washing their hands, and the prayer for forgiveness."
+    },
+    {
+     "ref": "Deuteronomy 21:10-14",
+     "note": "The captive woman taken as a wife after a month of mourning."
+    },
+    {
+     "ref": "Numbers 35:33-34",
+     "note": "Blood defiles the land, which cannot be cleansed except by the blood of the one who shed it; God dwells in the land."
+    }
+   ],
+   "questions": [
+    "Why does the whole community share responsibility for an unsolved killing?",
+    "What does the seven-year waiting period show about how the scroll thought of purity and belonging?"
+   ]
+  },
+  "64": {
+   "title": "Hanging on the tree",
+   "overview": "The rebellious son is brought to the elders. Then, in a law found only in this scroll, a man who informs against his people to a foreign nation, or flees to the nations and curses Israel, is hanged on the tree and must be buried the same day. The column ends with returning a neighbor's lost animal.",
+   "sections": [
+    {
+     "verses": "1-4",
+     "title": "The rebellious son",
+     "paragraphs": [
+      "After a broken line on the firstborn's rights (Deuteronomy 21:15-17), parents bring a stubborn, rebellious son who is a glutton and a drunkard to the elders at the gate, and he is stoned so that all Israel may hear and fear (Deuteronomy 21:18-21)."
+     ]
+    },
+    {
+     "verses": "5-8",
+     "title": "Cursed by God and by men",
+     "paragraphs": [
+      "Deuteronomy 21:22-23 says a man put to death and hanged on a tree must be buried that day, for he is accursed of God. The scroll names the crimes: informing against one's people and handing them to a foreign nation, or fleeing to the nations and cursing Israel. Such a man is hanged on the tree \"and he shall die\", on the word of two or three witnesses. The body is buried the same day, \"for those hanged on the tree are cursed by God and by men\".",
+      "Whether \"hang ... and he shall die\" means execution by hanging or crucifixion, or hanging after death as in Deuteronomy, is debated. The Nahum Pesher also speaks of men hanged alive on the tree. Paul quotes Deuteronomy 21:23 in Galatians 3:13."
+     ]
+    },
+    {
+     "verses": "9-10",
+     "title": "Your brother's ox",
+     "paragraphs": [
+      "A straying ox, sheep or donkey must be returned, or kept safely until its owner comes for it (Deuteronomy 22:1-2)."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "On the tree",
+     "meaning": "The Torah's phrase for hanging a body on a wooden post or tree."
+    },
+    {
+     "term": "Informer",
+     "meaning": "One who betrays his own people to a foreign power."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Deuteronomy 21:18-21",
+     "note": "The stubborn and rebellious son brought to the elders."
+    },
+    {
+     "ref": "Deuteronomy 21:22-23",
+     "note": "The body of one hanged on a tree must not remain overnight, for he is accursed of God."
+    },
+    {
+     "ref": "Galatians 3:13",
+     "note": "Paul quotes \"Cursed is every one that hangeth on a tree\" of Christ, who redeemed from the curse of the law."
+    },
+    {
+     "ref": "Deuteronomy 22:1-3",
+     "note": "Return your brother's straying ox or sheep."
+    }
+   ],
+   "questions": [
+    "Why might the scroll single out betrayal of the people as deserving this penalty?",
+    "Why must the body not remain on the tree overnight?"
+   ]
+  },
+  "65": {
+   "title": "The nest, the parapet and the bride",
+   "overview": "Following Deuteronomy 22, the column lets the mother bird go from the nest, requires a parapet on a new roof, and treats the case of a husband who falsely accuses his bride, who is defended by her parents before the elders.",
+   "sections": [
+    {
+     "verses": "1-4",
+     "title": "Mercy and care",
+     "paragraphs": [
+      "After a restored line about tassels (Deuteronomy 22:12), a person who finds a nest may take the young but must let the mother go, \"so that it may go well with you and you may prolong your days\" (Deuteronomy 22:6-7). A new house needs a parapet so no one falls and brings bloodguilt (Deuteronomy 22:8)."
+     ]
+    },
+    {
+     "verses": "5-9",
+     "title": "A bride defended",
+     "paragraphs": [
+      "If a husband hates his wife and falsely claims she was not a virgin, her parents bring the evidence to the elders at the gate. The elders discipline the man and fine him a hundred pieces of silver, given to her father, \"because he gave a bad name to a virgin of Israel\" (Deuteronomy 22:13-19). The law protects the young woman's name against false accusation."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Parapet",
+     "meaning": "A low wall around a flat roof, where people often walked and worked."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Deuteronomy 22:6-8",
+     "note": "Let the mother bird go; build a parapet on a new house."
+    },
+    {
+     "ref": "Deuteronomy 22:13-19",
+     "note": "The husband who falsely accuses his bride is fined and disciplined."
+    }
+   ],
+   "questions": [
+    "What do the laws of the nest and the parapet teach about care for life?",
+    "How does the law in verses 5-8 protect a woman's reputation?"
+   ]
+  },
+  "66": {
+   "title": "Marriage laws and the end of the scroll",
+   "overview": "The last surviving column treats the betrothed woman in the city and in the field and the seduced virgin, from Deuteronomy 22, then lists forbidden marriages within the family. It adds marriage to a niece, which the Torah does not forbid, before the scroll breaks off mid-list.",
+   "sections": [
+    {
+     "verses": "1-6",
+     "title": "Betrothed and unbetrothed women",
+     "paragraphs": [
+      "In the city, a betrothed woman who did not cry out and the man are both stoned. In the field, where she cried out and no one could save her, only the man dies; the woman has no sin, \"for this matter is like a man rising against his neighbor and murdering him\" (Deuteronomy 22:23-27). A man who seduces an unbetrothed virgin pays her father fifty pieces of silver, marries her, and may never send her away (Deuteronomy 22:28-29; Exodus 22:16-17)."
+     ]
+    },
+    {
+     "verses": "7-12",
+     "title": "Forbidden unions",
+     "paragraphs": [
+      "No man may marry his father's wife (Deuteronomy 22:30), his brother's wife, his sister, or his aunt (Leviticus 18:8-14, 16; 20:11-21). The scroll then forbids a man to marry his brother's daughter or sister's daughter, which Leviticus 18 does not mention; it extends the rule against marrying an aunt to the matching niece. The Damascus Document argues the same point. The text breaks off at \"A man shall not take\", and the rest of the scroll is lost."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Betrothed",
+     "meaning": "Pledged in marriage; legally bound to a husband before the wedding."
+    },
+    {
+     "term": "Uncover his father's skirt",
+     "meaning": "A biblical expression for violating a father's marriage."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Deuteronomy 22:23-29",
+     "note": "The betrothed woman in the city and in the field, and the seduced virgin."
+    },
+    {
+     "ref": "Leviticus 18:6-18",
+     "note": "The forbidden degrees of family relationship for marriage."
+    },
+    {
+     "ref": "Leviticus 20:19-21",
+     "note": "Penalties for marrying an aunt or a brother's wife."
+    }
+   ],
+   "questions": [
+    "How does the law distinguish the woman in the city from the woman in the field, and why?",
+    "Why might the scroll extend the Torah's marriage laws to nieces?",
+    "What is lost when a long work like this breaks off in the middle of a list?"
+   ]
+  }
+ }
+}

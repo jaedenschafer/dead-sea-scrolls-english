@@ -3,7 +3,278 @@
  "manuscripts": [
   {
    "siglum": "1QM",
-   "images": []
+   "images": [
+    {
+     "id": "imj-war-1",
+     "width": 6154,
+     "height": 4500,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QM"
+     ],
+     "source": "imj",
+     "label": "Column 1",
+     "page": "http://dss.collections.imj.org.il/war"
+    },
+    {
+     "id": "imj-war-2",
+     "width": 4275,
+     "height": 4500,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QM"
+     ],
+     "source": "imj",
+     "label": "Column 2",
+     "page": "http://dss.collections.imj.org.il/war"
+    },
+    {
+     "id": "imj-war-3",
+     "width": 3871,
+     "height": 4500,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QM"
+     ],
+     "source": "imj",
+     "label": "Column 3",
+     "page": "http://dss.collections.imj.org.il/war"
+    },
+    {
+     "id": "imj-war-4",
+     "width": 4095,
+     "height": 4500,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QM"
+     ],
+     "source": "imj",
+     "label": "Column 4",
+     "page": "http://dss.collections.imj.org.il/war"
+    },
+    {
+     "id": "imj-war-5",
+     "width": 3915,
+     "height": 4500,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QM"
+     ],
+     "source": "imj",
+     "label": "Column 5",
+     "page": "http://dss.collections.imj.org.il/war"
+    },
+    {
+     "id": "imj-war-6",
+     "width": 3871,
+     "height": 4500,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QM"
+     ],
+     "source": "imj",
+     "label": "Column 6",
+     "page": "http://dss.collections.imj.org.il/war"
+    },
+    {
+     "id": "imj-war-7",
+     "width": 4185,
+     "height": 4500,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QM"
+     ],
+     "source": "imj",
+     "label": "Column 7",
+     "page": "http://dss.collections.imj.org.il/war"
+    },
+    {
+     "id": "imj-war-8",
+     "width": 2882,
+     "height": 4500,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QM"
+     ],
+     "source": "imj",
+     "label": "Column 8",
+     "page": "http://dss.collections.imj.org.il/war"
+    },
+    {
+     "id": "imj-war-9",
+     "width": 3421,
+     "height": 4500,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QM"
+     ],
+     "source": "imj",
+     "label": "Column 9",
+     "page": "http://dss.collections.imj.org.il/war"
+    },
+    {
+     "id": "imj-war-10",
+     "width": 3691,
+     "height": 4500,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QM"
+     ],
+     "source": "imj",
+     "label": "Column 10",
+     "page": "http://dss.collections.imj.org.il/war"
+    },
+    {
+     "id": "imj-war-11",
+     "width": 3915,
+     "height": 4500,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QM"
+     ],
+     "source": "imj",
+     "label": "Column 11",
+     "page": "http://dss.collections.imj.org.il/war"
+    },
+    {
+     "id": "imj-war-12",
+     "width": 3960,
+     "height": 4500,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QM"
+     ],
+     "source": "imj",
+     "label": "Column 12",
+     "page": "http://dss.collections.imj.org.il/war"
+    },
+    {
+     "id": "imj-war-13",
+     "width": 4005,
+     "height": 4500,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QM"
+     ],
+     "source": "imj",
+     "label": "Column 13",
+     "page": "http://dss.collections.imj.org.il/war"
+    },
+    {
+     "id": "imj-war-14",
+     "width": 4410,
+     "height": 4500,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QM"
+     ],
+     "source": "imj",
+     "label": "Column 14",
+     "page": "http://dss.collections.imj.org.il/war"
+    },
+    {
+     "id": "imj-war-15",
+     "width": 3818,
+     "height": 4500,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Ardon Bar-Hama",
+     "date": "2011",
+     "manuscripts": [
+      "1QM"
+     ],
+     "source": "imj",
+     "label": "Column 15",
+     "page": "http://dss.collections.imj.org.il/war"
+    }
+   ]
   },
   {
    "siglum": "4Q491",

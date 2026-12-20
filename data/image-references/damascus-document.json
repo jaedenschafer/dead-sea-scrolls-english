@@ -2,6 +2,567 @@
  "slug": "damascus-document",
  "manuscripts": [
   {
+   "siglum": "CD-A",
+   "images": [
+    {
+     "id": "cudl-MS-TS-00010-K-00006-1",
+     "width": 5302,
+     "height": 6569,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio 1r",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/1"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-2",
+     "width": 5489,
+     "height": 7099,
+     "plate": null,
+     "fragment": null,
+     "side": "Verso",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio 1v",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/2"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-3",
+     "width": 5047,
+     "height": 6765,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio 2r",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/3"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-4",
+     "width": 5145,
+     "height": 6883,
+     "plate": null,
+     "fragment": null,
+     "side": "Verso",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio 2v",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/4"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-5",
+     "width": 5351,
+     "height": 6824,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio 3r",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/5"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-6",
+     "width": 5066,
+     "height": 6696,
+     "plate": null,
+     "fragment": null,
+     "side": "Verso",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio 3v",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/6"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-7",
+     "width": 5420,
+     "height": 6736,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio 4r",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/7"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-8",
+     "width": 5086,
+     "height": 6608,
+     "plate": null,
+     "fragment": null,
+     "side": "Verso",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio 4v",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/8"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-9",
+     "width": 5096,
+     "height": 6716,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio 5r",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/9"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-10",
+     "width": 5253,
+     "height": 6873,
+     "plate": null,
+     "fragment": null,
+     "side": "Verso",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio 5v",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/10"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-11",
+     "width": 5017,
+     "height": 7069,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio 6r",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/11"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-12",
+     "width": 5007,
+     "height": 6755,
+     "plate": null,
+     "fragment": null,
+     "side": "Verso",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio 6v",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/12"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-13",
+     "width": 5223,
+     "height": 6971,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio 7r",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/13"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-14",
+     "width": 5322,
+     "height": 6834,
+     "plate": null,
+     "fragment": null,
+     "side": "Verso",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio 7v",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/14"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-15",
+     "width": 5047,
+     "height": 6726,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio 8r",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/15"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-16",
+     "width": 5007,
+     "height": 6902,
+     "plate": null,
+     "fragment": null,
+     "side": "Verso",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio 8v",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/16"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-17",
+     "width": 4684,
+     "height": 5924,
+     "plate": null,
+     "fragment": null,
+     "side": null,
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio a1r",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/17"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-18",
+     "width": 6884,
+     "height": 4506,
+     "plate": null,
+     "fragment": null,
+     "side": null,
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio a2r / 1v",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/18"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-19",
+     "width": 6774,
+     "height": 4426,
+     "plate": null,
+     "fragment": null,
+     "side": null,
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio a3r / 2v",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/19"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-20",
+     "width": 6844,
+     "height": 4466,
+     "plate": null,
+     "fragment": null,
+     "side": null,
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio a4r / 3v",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/20"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-21",
+     "width": 4564,
+     "height": 6139,
+     "plate": null,
+     "fragment": null,
+     "side": null,
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio a4v",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/21"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-22",
+     "width": 4676,
+     "height": 5884,
+     "plate": null,
+     "fragment": null,
+     "side": null,
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio a5r",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/22"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-23",
+     "width": 6784,
+     "height": 4426,
+     "plate": null,
+     "fragment": null,
+     "side": null,
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio a6r / 5v",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/23"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-24",
+     "width": 4526,
+     "height": 5904,
+     "plate": null,
+     "fragment": null,
+     "side": null,
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio a6v",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/24"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-25",
+     "width": 4536,
+     "height": 5814,
+     "plate": null,
+     "fragment": null,
+     "side": null,
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio a7r",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/25"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-26",
+     "width": 6672,
+     "height": 4404,
+     "plate": null,
+     "fragment": null,
+     "side": null,
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio a8r / 7v",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/26"
+    },
+    {
+     "id": "cudl-MS-TS-00010-K-00006-27",
+     "width": 4496,
+     "height": 5824,
+     "plate": null,
+     "fragment": null,
+     "side": null,
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-A"
+     ],
+     "source": "cudl",
+     "label": "Folio a8v",
+     "shelfmark": "T-S 10K6",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00006/27"
+    }
+   ]
+  },
+  {
+   "siglum": "CD-B",
+   "images": [
+    {
+     "id": "cudl-MS-TS-00016-00311-1",
+     "width": 6348,
+     "height": 9564,
+     "plate": null,
+     "fragment": null,
+     "side": "Recto",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-B"
+     ],
+     "source": "cudl",
+     "label": "Folio 1r",
+     "shelfmark": "T-S 16.311",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00016-00311/1"
+    },
+    {
+     "id": "cudl-MS-TS-00016-00311-2",
+     "width": 6180,
+     "height": 9564,
+     "plate": null,
+     "fragment": null,
+     "side": "Verso",
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": null,
+     "date": null,
+     "manuscripts": [
+      "CD-B"
+     ],
+     "source": "cudl",
+     "label": "Folio 1v",
+     "shelfmark": "T-S 16.311",
+     "page": "https://cudl.lib.cam.ac.uk/view/MS-TS-00016-00311/2"
+    }
+   ]
+  },
+  {
    "siglum": "4Q266",
    "images": [
     {

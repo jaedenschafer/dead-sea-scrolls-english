@@ -1,0 +1,1559 @@
+{
+ "slug": "thanksgiving-hymns",
+ "chapters": {
+  "1": {
+   "title": "The lost first column",
+   "overview": "Nothing of the scroll's first column survives. Our edition keeps a one-line placeholder so that chapter numbers match the column numbers of the reconstructed scroll, which is how scholars cite the hymns.",
+   "sections": [],
+   "terms": [],
+   "bibleLinks": [],
+   "questions": []
+  },
+  "2": {
+   "title": "Scattered words of praise",
+   "overview": "Only two broken lines remain from this column, and no sentence can be followed from beginning to end. What survives is still recognisably the language of the collection: God's wonders, joyful song, and God's care for the poor and oppressed.",
+   "sections": [
+    {
+     "verses": "1-2",
+     "title": "Wonders, song and the poor",
+     "paragraphs": [
+      "The first line speaks of God's wonders, of something brought forth 'for the ages', and of people who 'shall proclaim with a multitude of joyful song'. The speaker adds his own voice: 'I will sing'. The second line turns to the oppressed and the poor, and to God's compassion on them, then breaks into a string of rhetorical questions: who measures out might, who can reckon, who can do what God does.",
+      "Because so much is missing, it is best to read this column for its vocabulary rather than its argument. The pairing of praise with concern for the lowly, and questions that expect the answer 'no one but God', recur through the whole scroll, and they set the tone for the better preserved hymns that follow."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Hodayot",
+     "meaning": "Hebrew for 'thanksgivings', the usual scholarly name for this collection, taken from the opening words of many hymns, 'I thank you, O Lord'."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Psalm 40:5",
+     "note": "'Many, O LORD my God, are thy wonderful works... they are more than can be numbered.' The fragment's questions about who can reckon God's deeds share this note of praise that runs out of numbers."
+    }
+   ],
+   "questions": [
+    "Even in two broken lines the speaker moves from praising God's wonders to God's compassion on the poor. Why might those two themes belong together?",
+    "How should a reader approach a text when most of it is missing? What can still be learned from single words and phrases?"
+   ]
+  },
+  "3": {
+   "title": "Brought into the congregation of the holy ones",
+   "overview": "Three fragmentary lines of praise survive. God comforts the mourner, sets the life of each person according to his spirit, and brings the speaker, 'a thing formed of clay', into the congregation of the holy ones. Already the collection's central wonder appears: a creature of dust given a place in God's presence.",
+   "sections": [
+    {
+     "verses": "1-3",
+     "title": "Comfort, order and an unexpected welcome",
+     "paragraphs": [
+      "The first line praises God who helps the willing and comforts the mourner. The second speaks of something rising 'from the dust' that stands 'for all the years of eternity', and says that God has set the life of each person 'according to their spirit, and each one according to his understanding'. The idea that every person has an allotted spirit and portion is developed at length later in the scroll (see columns 6 and 7).",
+      "The third line holds the speaker's personal confession and praise. He calls himself 'emptiness, and a thing formed of clay', yet he praises God who is 'honored above all the divine beings' and who brings him 'into the congregation of the holy ones'. The holy ones are most likely the angels: the hymns repeatedly speak of the faithful joining heavenly beings in worship (compare 11:11-12 and 19). The contrast between the speaker's lowliness and the height to which he is raised is the heartbeat of the whole collection."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Thing formed of clay",
+     "meaning": "A recurring self-description of the speaker, drawn from the biblical picture of God as potter. It stresses human frailty and dependence on the Creator."
+    },
+    {
+     "term": "Divine beings",
+     "meaning": "Our rendering of the Hebrew elim, heavenly beings who serve God. The speaker praises God as honored above them all."
+    },
+    {
+     "term": "Congregation of the holy ones",
+     "meaning": "The heavenly assembly of angels, with whom the hymns believe the faithful share in worship."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Isaiah 61:2",
+     "note": "The Lord's servant is sent 'to comfort all that mourn'. The fragment praises God himself as the one who comforts the mourner; the phrase is common biblical language for God's care."
+    },
+    {
+     "ref": "Psalm 89:7",
+     "note": "'God is greatly to be feared in the assembly of the saints.' The Psalms also picture an assembly of holy ones around God, the setting the speaker says he has been brought into."
+    },
+    {
+     "ref": "Isaiah 64:8",
+     "note": "'We are the clay, and thou our potter.' The hymn writer's 'thing formed of clay' draws on this image of human beings shaped by God's hands."
+    }
+   ],
+   "questions": [
+    "The speaker calls himself 'emptiness' and 'clay' in the same breath as saying God brings him among the holy ones. How do humility and honor fit together in this line?",
+    "What does it suggest that worship on earth was imagined as joining worship already going on in heaven?"
+   ]
+  },
+  "4": {
+   "title": "Confession and a plea to be kept from sin",
+   "overview": "A broken column of confession, remembrance and petition. The speaker recalls God's promise through Moses to forgive iniquity and rebellion, speaks of the faithful inheriting 'all the glory of Adam', confesses his own unworthiness, and asks God to strengthen his servant against sin, 'for your servant is a spirit of flesh'.",
+   "sections": [
+    {
+     "verses": "1-4",
+     "title": "Judgment and the word through Moses",
+     "paragraphs": [
+      "The opening lines are badly damaged. They repeat the phrase 'without judgment' and list spirits that act deceitfully and cause others to stumble, along with 'afflictions of the flesh'. The speaker seems to be describing the powers and failings from which he asks to be delivered, and in verse 2 he prays that God will cleanse 'your servant from all his rebellions' in his compassion.",
+      "Verse 3 is the clearest line in the section: God spoke 'through Moses your servant' about bearing 'iniquity and sin' and atoning 'for rebellion and unfaithfulness'. This is the language of God's self-revelation to Moses in Exodus 34 and of the atonement laws of Leviticus. The speaker grounds his hope of forgiveness in what God had already said to Israel. Verse 4, with its mountains, fire and Sheol, points briefly to God's power in judgment."
+     ]
+    },
+    {
+     "verses": "5-7",
+     "title": "The glory of Adam and an honest confession",
+     "paragraphs": [
+      "Verse 5 describes God's gift to those who serve him faithfully: their offspring will stand before him, their iniquities will be cast away, and they will inherit 'all the glory of Adam, with length of days'. The same phrase appears in the Community Rule and the Damascus Document. It suggests that the faithful were expected to receive the glory humanity had at its creation.",
+      "The speaker then turns to himself. Because of 'the spirits you have put in me' he can find words to recount God's righteous acts and to confess the rebellions of former times. His confession is blunt: 'I have wallowed in filth; from the assembly of worms I came forth.' Yet it ends in praise, not despair: 'yours is the righteousness, and to your name belongs the blessing forever.'"
+     ]
+    },
+    {
+     "verses": "8-11",
+     "title": "Keep your servant from stumbling",
+     "paragraphs": [
+      "In the closing lines the speaker reflects that God establishes the way of the one he has chosen, holds him back from sin, and strengthens his heart through discipline and testing. Hardship is read here as God's training, not his abandonment.",
+      "The column ends in petition. The speaker asks God to keep 'your servant from sinning against you', to strengthen his loins to stand against hostile spirits, and to let him love what God loves and reject what God hates. He gives his reason simply: 'your servant is a spirit of flesh.' Verse 11 adds that God has 'spread your holy spirit over your servant' to purify him, a phrase that anticipates the many references to God's holy spirit later in the scroll."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Glory of Adam",
+     "meaning": "The honor and splendor of the first human being. Several Qumran texts promise it to the faithful, suggesting a restoration of humanity's created dignity."
+    },
+    {
+     "term": "Spirit of flesh",
+     "meaning": "A phrase for the human being as weak and mortal, standing in need of God's help. The speaker uses it of himself."
+    },
+    {
+     "term": "Holy spirit",
+     "meaning": "In the hymns, God's spirit given to the speaker to purify him, teach him and keep him faithful (compare Psalm 51:11)."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Exodus 34:6-7",
+     "note": "God proclaims himself to Moses as 'forgiving iniquity and transgression and sin'. Verse 3 explicitly recalls what God spoke 'through Moses your servant'."
+    },
+    {
+     "ref": "Psalm 51:11",
+     "note": "'Take not thy holy spirit from me.' Like the psalmist, the hymn writer links God's holy spirit with being cleansed from sin and kept near to God."
+    },
+    {
+     "ref": "Job 25:6",
+     "note": "'How much less man, that is a worm?' The speaker's 'assembly of worms' draws on the same biblical language of human lowliness."
+    }
+   ],
+   "questions": [
+    "The speaker rests his hope of forgiveness on what God had already said through Moses. Why is it significant to pray on the basis of God's own earlier words?",
+    "Verse 8 says God strengthens his chosen one 'through your testing'. How does the speaker interpret hardship, and how does that compare with your own way of reading difficult times?",
+    "What do you make of the phrase 'all the glory of Adam' as a hope for the faithful?"
+   ]
+  },
+  "5": {
+   "title": "Mysteries for the Instructor and a structure of dust",
+   "overview": "A hymn headed 'for the Instructor' meditates on the mysteries of God's plan, fixed before creation for every spirit, heaven, earth and sea. Against that vastness the speaker asks what a human being can understand, answers with one of the collection's starkest portraits of human frailty, and concludes that only by God's goodness is a person made righteous.",
+   "sections": [
+    {
+     "verses": "1-5",
+     "title": "Teaching the simple about God's mysteries",
+     "paragraphs": [
+      "The column opens with a heading 'for the Instructor', the community's teacher (in Hebrew, maskil). The hymn's stated purpose is to fall down before God, to give understanding to the simple and to teach humankind about 'the flesh and the council of the spirits'. It is praise, but it is also instruction.",
+      "Verses 2-5 speak of God's might, mercy and judgments 'beyond searching out', and of 'the mysteries of the plan and the beginning' set up in holiness from ancient times. The speaker says God has made him know these 'wonderful mysteries': the ways of truth and the works of evil, wisdom and folly, and the destinies that await each, whether 'peace' or 'the pit'."
+     ]
+    },
+    {
+     "verses": "6-7",
+     "title": "A plan fixed before creation",
+     "paragraphs": [
+      "These verses describe God's plan as established 'before you created them', covering the host of spirits, the heavens, the earth, the seas and the deeps, 'for all the ages of eternity and the everlasting visitation'. The visitation is the time when God comes to set things right.",
+      "The purpose of this ordered creation is that it should 'recount your glory in all your dominion'. Verse 7 adds a striking note: God both established things of old and will 'create new things, to break what was established of old and to raise up what shall be forever'. The hymn looks toward a renewal that God himself will bring."
+     ]
+    },
+    {
+     "verses": "8-11",
+     "title": "What is one born of woman?",
+     "paragraphs": [
+      "Verse 8 asks the question that echoes through the scroll: 'What is a spirit of flesh, to understand all these things?... What is one born of woman among all your fearsome works?' Verse 9 answers with a sobering description: 'a structure of dust, kneaded with water', with guilt and sin for a foundation, ruled by a perverse spirit.",
+      "Yet the hymn does not stop there. 'Only by your goodness is a person made righteous', and by God's compassion he is glorified and given 'everlasting peace and length of days'. The speaker closes by saying that he knows these things 'by the spirit that you have put in me'. The movement from God's vast plan, to human weakness, to God's gracious lifting of the weak is the pattern of many hymns in the collection."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Instructor (maskil)",
+     "meaning": "The community's teacher, responsible for instructing members in God's ways. Several hymns are headed 'for the Instructor'."
+    },
+    {
+     "term": "Mysteries",
+     "meaning": "God's hidden purposes in creation and history, which the hymns say God has revealed to the speaker."
+    },
+    {
+     "term": "Visitation",
+     "meaning": "The appointed time when God comes to judge and to reward, a common term in the Qumran texts."
+    },
+    {
+     "term": "Born of woman",
+     "meaning": "A biblical phrase for a mortal human being, used to stress frailty (Job 14:1)."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Job 25:4",
+     "note": "'How then can man be justified with God? or how can he be clean that is born of a woman?' The hymn asks the same question in almost the same words, and answers that righteousness comes only by God's goodness."
+    },
+    {
+     "ref": "Psalm 8:3-4",
+     "note": "'When I consider thy heavens... What is man, that thou art mindful of him?' Like the psalm, the hymn sets the vastness of creation beside the smallness of a human being, and then marvels at God's care."
+    },
+    {
+     "ref": "Genesis 2:7",
+     "note": "God formed the man 'of the dust of the ground'. The 'structure of dust, kneaded with water' builds on this picture of human beings formed from the earth."
+    }
+   ],
+   "questions": [
+    "The hymn describes human beings in very humble terms and then says God glorifies them. How do those two statements belong together in the speaker's mind?",
+    "Why might a teacher begin instruction with praise of God's mysteries rather than with rules?",
+    "Verse 7 speaks of God creating 'new things'. What hope does that line add to a hymn about a plan fixed from the beginning?"
+   ]
+  },
+  "6": {
+   "title": "The poor in spirit and the speaker's vow",
+   "overview": "The column praises 'the poor in spirit, refined by affliction', who wait patiently for God's salvation, reflects on God's casting of human lots between good and evil, and then becomes personal: the speaker tells how he bound himself by oath and entered the Community, and promises to judge others fairly and without bribes.",
+   "sections": [
+    {
+     "verses": "1-2",
+     "title": "Those who wait for salvation",
+     "paragraphs": [
+      "The first lines describe the faithful in a cluster of phrases: men of truth, the chosen of righteousness, seekers of insight, lovers of compassion, 'the poor in spirit, refined by affliction and purified in the crucible', who restrain themselves 'until the time of your judgments and watch for your salvation'. Their poverty is a humility learned through hardship, and their patience is a form of hope.",
+      "God has made his statutes firm in their hands, so that they will one day carry out judgment and inherit his righteous acts as 'a holy council for everlasting generations'. The column thus pictures a lowly people now and an honored people in the time to come."
+     ]
+    },
+    {
+     "verses": "3-5",
+     "title": "Understanding given to the servant",
+     "paragraphs": [
+      "A blessing follows: 'Blessed are you, O Lord, who put understanding in the heart of your servant.' That understanding enables the speaker to resist wickedness and to love what God loves. He has learned that God casts the lots of humankind 'between good and evil' according to their spirits, and that God's good will can enlarge a person's portion in the holy spirit and bring him near.",
+      "Verse 5 draws a conclusion: the nearer someone comes to God, the more zealous he is against deceit, because 'none who know you alter your words'. The section ends with confident hope that God will destroy all injustice and reveal his righteousness before all his works."
+     ]
+    },
+    {
+     "verses": "6-10",
+     "title": "An oath, the Community and fair judgment",
+     "paragraphs": [
+      "Here the speaker describes his own commitment: 'I have bound my soul by an oath not to sin against you... So I was brought into the Community with all the men of my council.' The Community (yahad) is the group whose life is set out in the Community Rule, where new members likewise swear a binding oath to return to the Law of Moses.",
+      "Verse 7 reads like a leader's pledge. He will draw people near according to their insight, show no favor to the wicked, accept no bribe and never 'exchange your truth for wealth'. A second thanksgiving (verses 8-9) praises God, 'abounding in compassion', who forgives those who turn from rebellion, and thanks him for a spirit of knowledge to choose truth. The column breaks off in fragments in verse 10."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Poor in spirit",
+     "meaning": "The humble faithful who depend wholly on God. The same Hebrew expression appears in the War Scroll."
+    },
+    {
+     "term": "Lots",
+     "meaning": "The portions or destinies assigned to people. The hymns speak of God casting human lots between good and evil according to their spirits."
+    },
+    {
+     "term": "Community (yahad)",
+     "meaning": "The name the Qumran group used for itself, meaning 'togetherness' or 'unity'."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Matthew 5:3",
+     "note": "'Blessed are the poor in spirit.' Jesus uses the same phrase. In the hymn it describes humble members refined by affliction who wait for God's salvation; the shared wording shows the phrase was familiar in Jewish piety of the time."
+    },
+    {
+     "ref": "Deuteronomy 16:19",
+     "note": "'Neither take a gift: for a gift doth blind the eyes of the wise.' The speaker's promise to accept no bribe echoes the Law's command to judges."
+    },
+    {
+     "ref": "Malachi 3:3",
+     "note": "God will 'purify the sons of Levi, and purge them as gold and silver'. The hymn likewise pictures the faithful as 'purified in the crucible'."
+    }
+   ],
+   "questions": [
+    "What does it mean to be 'poor in spirit, refined by affliction'? How might hardship produce that kind of humility?",
+    "The speaker links nearness to God with zeal against deceit. Do you see that connection in your own experience?",
+    "Why do you think the speaker's pledge about refusing bribes appears inside a hymn of praise?"
+   ]
+  },
+  "7": {
+   "title": "Bound to every command, held in God's hand",
+   "overview": "A song for the Instructor in which the speaker joins the Community's praise and pledges to keep all God's commands. It then makes the collection's strongest statement that God created the righteous and the wicked for their ends from the womb, while also saying that the wicked 'rejected your covenant'. The hymn holds God's sovereignty and human responsibility side by side without trying to reconcile them.",
+   "sections": [
+    {
+     "verses": "1-3",
+     "title": "The Community at praise",
+     "paragraphs": [
+      "The opening verses use 'we': God has given 'us' insight into his wonders, and 'we are gathered in the Community' to sing for joy and recount God's wonders together with his mighty ones. As elsewhere in the scroll, worship on earth is joined with the praise of heavenly beings.",
+      "Verse 3 begins a new song 'for the Instructor'. The speaker says he loves God willingly, has purified himself from iniquity with all his heart and soul, and has 'bound my soul not to turn from anything you have commanded'. The commitment is wholehearted and freely given."
+     ]
+    },
+    {
+     "verses": "4-8",
+     "title": "The righteous and the wicked",
+     "paragraphs": [
+      "The speaker confesses that 'it is not by the hand of flesh' that a person makes his way straight, and that 'the inclination of every spirit is in your hand'. Verse 5 says God created the righteous and 'from the womb' established him for the time of favor, to keep him in the covenant and show him compassion. Verses 6-7 say God created the wicked for the purpose of his wrath and set them apart for the day of slaughter.",
+      "Yet the same lines give a reason rooted in the wicked's own conduct: 'they walked in a way that is not good and rejected your covenant; their soul loathed your statutes... and chose what you hate.' The speaker also stresses his own free love and his own oath in verse 3. The hymn affirms both God's foreknowledge and the reality of human choice, and does not explain how they fit. Readers should notice both strands rather than flatten the poem into either one. Verse 8 returns to wonder: 'How can a thing formed of dust direct its own step?'"
+     ]
+    },
+    {
+     "verses": "9-10",
+     "title": "No bribe and no ransom",
+     "paragraphs": [
+      "The column closes with confidence in God's truth. No wealth equals it, and God 'accepts no bribe' and takes 'no ransom for wicked deeds'. God is 'a God of truth' who will destroy all injustice. The speaker's earlier pledge to judge without bribes (6:7) is here grounded in God's own character.",
+      "The final fragmentary verse repeats that the way of every living thing belongs to God, bringing the hymn back to its central affirmation."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Inclination",
+     "meaning": "The Hebrew yetser, the bent or disposition of the heart. The hymn says every spirit's inclination is in God's hand."
+    },
+    {
+     "term": "Time of favor",
+     "meaning": "The appointed season of God's goodwill toward the faithful, an echo of Isaiah 49:8 and 61:2."
+    },
+    {
+     "term": "Day of slaughter",
+     "meaning": "A phrase for the day of judgment on the wicked, borrowed from Jeremiah 12:3."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Jeremiah 10:23",
+     "note": "'The way of man is not in himself: it is not in man that walketh to direct his steps.' The hymn's 'a man cannot direct his own step' closely echoes this prayer."
+    },
+    {
+     "ref": "Jeremiah 12:3",
+     "note": "Jeremiah asks God to 'prepare them for the day of slaughter'. The hymn uses the same phrase for the end of the wicked."
+    },
+    {
+     "ref": "Deuteronomy 30:19",
+     "note": "'I have set before you life and death... therefore choose life.' The hymn's statement that the wicked 'chose what you hate' keeps this biblical emphasis on human choice alongside its strong language about God's plan."
+    }
+   ],
+   "questions": [
+    "The hymn says both that God established people from the womb and that the wicked chose to reject the covenant. How do you hold those two statements together?",
+    "Verse 3 stresses loving God 'willingly'. Why might freely given devotion matter so much to the speaker?",
+    "What does it mean to you that 'a man cannot direct his own step'?"
+   ]
+  },
+  "8": {
+   "title": "Purify me by your holy spirit",
+   "overview": "A prayer of thanks and petition. The speaker confesses that God has called him into his counsel, chooses for himself to keep his hands clean, and asks God to purify him by his holy spirit and bring him near. The column quotes God's self-description from Exodus 34:6-7 and ends with a plea in the words of the Psalms not to be turned away.",
+   "sections": [
+    {
+     "verses": "1-4",
+     "title": "A fountain of light and a call to counsel",
+     "paragraphs": [
+      "The opening lines are fragmentary. They speak of God's wonders in heaven and earth, of all judgment being in God's hand, and of one who sanctifies himself so as not to turn aside to guilt. Verse 2 says God has 'opened a fountain of light' and called the speaker into his counsel, to praise him with all his works and to be joined with 'the everlasting mighty ones'.",
+      "The speaker contrasts this with 'a perverse spirit' that rules over 'a thing formed of dust'. What makes the difference is God's 'holy spirit that you have put in me' (verse 3) and God's good will, which has 'multiplied his inheritance' and set a guard over his word (verse 4)."
+     ]
+    },
+    {
+     "verses": "5-7",
+     "title": "Choosing to keep clean hands",
+     "paragraphs": [
+      "Because he knows these things, the speaker resolves to plead for mercy for his rebellions, to seek understanding, to strengthen himself by God's holy spirit, and to hold fast to the covenant with a whole heart. Verse 6 blesses God, 'great in counsel and mighty in deed', who has favored him with a spirit of compassion.",
+      "Verse 7 holds together two things the hymns often join: 'Because I know that you have recorded the spirit of the righteous, I myself have chosen to cleanse my hands according to your will.' God's knowledge and the speaker's own choice stand side by side. He ends by confessing that 'no one is righteous apart from you'."
+     ]
+    },
+    {
+     "verses": "8-11",
+     "title": "Gracious and compassionate",
+     "paragraphs": [
+      "The petition grows fuller. The speaker asks God to complete his mercies, 'to purify me by your holy spirit and to bring me near by your good will', and to keep any affliction from making him stumble from the covenant. The holy spirit here is God's own spirit, cleansing and drawing a person close.",
+      "Verse 10 quotes God's description of himself to Moses: 'gracious and compassionate, slow to anger and abounding in mercy and truth, forgiving rebellion and unfaithfulness'. The hymn adds that this mercy is for 'those who love you and keep your commandments' and who return to God with a whole heart. The closing plea, 'do not reject the son of your handmaid', borrows the humble language of Psalm 86."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Answer of the tongue",
+     "meaning": "A phrase from Proverbs 16:1 for the words God gives a person to speak. The speaker uses it for his prayer of confession."
+    },
+    {
+     "term": "Good will",
+     "meaning": "God's favor or pleasure (Hebrew ratson), by which, the hymns say, God draws a person near."
+    },
+    {
+     "term": "Son of your handmaid",
+     "meaning": "A humble self-description from the Psalms, meaning one born into God's household as a servant."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Exodus 34:6-7",
+     "note": "'The LORD, The LORD God, merciful and gracious, longsuffering, and abundant in goodness and truth... forgiving iniquity and transgression and sin.' Verse 10 quotes this self-revelation almost word for word."
+    },
+    {
+     "ref": "Psalm 51:10-11",
+     "note": "'Create in me a clean heart... take not thy holy spirit from me.' The prayer to be purified by God's holy spirit and kept near closely resembles David's prayer."
+    },
+    {
+     "ref": "Psalm 86:16",
+     "note": "'Save the son of thine handmaid.' The hymn's closing plea uses the same expression."
+    },
+    {
+     "ref": "Psalm 24:3-4",
+     "note": "'Who shall ascend into the hill of the LORD?... He that hath clean hands, and a pure heart.' The speaker's resolve to cleanse his hands draws on this picture of who may come near to God."
+    }
+   ],
+   "questions": [
+    "The speaker says he has chosen to cleanse his hands, and also asks God to purify him by his spirit. How do human effort and God's help work together in this prayer?",
+    "Why do you think the speaker quotes God's own description of himself from Exodus 34?",
+    "What would it look like to pray 'bring me near by your good will' today?"
+   ]
+  },
+  "9": {
+   "title": "The Creator and the clay",
+   "overview": "The first well-preserved column holds a great hymn on creation and God's plan. God formed every spirit, stretched out the heavens, set the stars and winds in their courses, made earth and sea, and fixed every destiny before it existed. Against this the speaker confesses that he is 'a thing formed of clay and kneaded with water', and ends by calling the wise, the hasty and the poor to listen.",
+   "sections": [
+    {
+     "verses": "1-8",
+     "title": "Everything set in order by God's wisdom",
+     "paragraphs": [
+      "After two broken opening lines, the hymn praises God as a source of knowledge and a spring of might, 'slow to anger in your judgments' and righteous in all he does. Before he created anything, God knew all its deeds; 'nothing is known without your will.'",
+      "Verses 4-6 then walk through creation in order. God formed every spirit and stretched out the heavens; he set the mighty spirits in place, the lights according to their mysteries, the stars on their paths, storm winds, shooting stars and lightning to their tasks. He made the earth, the seas and the deeps, and set all that is in them in order for 'the spirit of Adam', humanity, for all generations. Verses 7-8 add that God allotted each generation its service, its times of peace and affliction, and 'established their destiny before they existed'. The picture is of a universe in which nothing is random; everything has its appointed place and purpose."
+     ]
+    },
+    {
+     "verses": "9-14",
+     "title": "Clay that has been given understanding",
+     "paragraphs": [
+      "The speaker says he knows all this only because God has 'opened my ears to wonderful mysteries'. Then comes the famous self-portrait: 'I am a thing formed of clay and kneaded with water, a foundation of shame and a source of impurity, a furnace of iniquity and a structure of sin.' The contrast with the ordered majesty of creation could hardly be sharper.",
+      "Verses 10-12 confess that nothing can be hidden from God; everything is 'engraved before you with the stylus of remembrance'. 'How can a man recount his sin?' To God belong 'all the works of righteousness', to human beings 'the service of iniquity'. Even human speech is God's creation: he made breath on the tongue, set words to a measuring line, and gave the fruit of the lips so that people might praise him. Verse 13 turns to grace: in his compassion God has strengthened the human spirit and purified the poor soul so that it may recount his wonders, which the speaker vows to do in verse 14."
+     ]
+    },
+    {
+     "verses": "15-16",
+     "title": "A call to listen",
+     "paragraphs": [
+      "The hymn ends with an appeal in the style of Proverbs: 'Hear, you wise, and you who meditate on knowledge!' The hasty are to become steadfast, the upright to grow in prudence, the righteous to put an end to injustice, and the crushed and poor to be patient and not reject God's judgments.",
+      "The last line breaks off with the foolish of heart who do not understand and the ruthless who gnash their teeth. The speaker who has just called himself clay now speaks as a teacher to others, sharing what he has been given."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Spirit of Adam",
+     "meaning": "Humanity as a whole. The hymn says God set creation in order for the human race in every generation."
+    },
+    {
+     "term": "Stylus of remembrance",
+     "meaning": "An image of God's record, as if everything were engraved permanently before him."
+    },
+    {
+     "term": "Kneaded with water",
+     "meaning": "Part of the speaker's description of himself as clay, picturing a potter mixing earth and water."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Psalm 104:2-5",
+     "note": "God 'stretchest out the heavens like a curtain' and 'laid the foundations of the earth'. The hymn's survey of creation shares this psalm's language and its sense of wonder."
+    },
+    {
+     "ref": "Psalm 139:16",
+     "note": "'In thy book all my members were written... when as yet there was none of them.' Like the psalm, the hymn says God knew all things before they existed."
+    },
+    {
+     "ref": "Job 10:9",
+     "note": "'Remember, I beseech thee, that thou hast made me as the clay.' Job's appeal and the hymn's 'thing formed of clay' both stress human fragility before the Maker."
+    },
+    {
+     "ref": "Proverbs 16:1",
+     "note": "'The answer of the tongue, is from the LORD.' The hymn's claim that God created breath on the tongue and measured the fruit of the lips develops this idea."
+    }
+   ],
+   "questions": [
+    "The hymn moves from the vastness of creation to the speaker's frailty. What effect does that movement have on you as a reader?",
+    "Verse 12 says even our words of praise are God's gift. How does that change the way you think about prayer?",
+    "Which of the calls in verse 15 (to the wise, the hasty, the righteous, the poor) speaks most to your own situation?"
+   ]
+  },
+  "10": {
+   "title": "A banner for the righteous, a snare for rebels",
+   "overview": "Here begin the hymns in which the speaker presents himself as a leader whom God has made 'a banner for the chosen of righteousness' and 'an interpreter of knowledge', bitterly opposed by 'those who seek smooth things'. Two thanksgivings follow, praising God for placing his soul 'in the bundle of the living' and rescuing him from those who sought his blood. Many scholars think hymns like these were written by, or about, the Teacher of Righteousness.",
+   "sections": [
+    {
+     "verses": "1-8",
+     "title": "A leader who divides his hearers",
+     "paragraphs": [
+      "After damaged opening lines about purification and comforters for 'my melting heart', the speaker says God has given 'an answer of the tongue to my uncircumcised lips' and set his steps 'in the territory of wickedness'. He describes his effect on others in a series of contrasts: a snare for rebels but healing for the repentant, prudence for the simple, a reproach to traitors but 'a counsel of truth' to the upright.",
+      "His enemies rage like the sea, 'they churn up mire and mud'. Yet God has made him 'a banner for the chosen of righteousness, and an interpreter of knowledge in wonderful mysteries'. He is 'a man of dispute to the interpreters of error' and zealous against 'all who seek smooth things'. Verse 8 laments that people cast into the pit the one through whom God opened 'the fountain of knowledge', and turned instead to 'uncircumcised lips and a strange tongue'. The voice is that of a teacher who believes his message comes from God and who has been rejected for it."
+     ]
+    },
+    {
+     "verses": "9-13",
+     "title": "In the bundle of the living",
+     "paragraphs": [
+      "The first thanksgiving begins: 'I thank you, O Lord, for you have placed my soul in the bundle of the living.' The phrase comes from Abigail's blessing on David (1 Samuel 25:29) and pictures life kept safe by God like a treasure bound up in a bag. Ruthless men sought his life 'because I held fast to your covenant', but they do not know that 'my standing comes from you'.",
+      "Verses 11-12 describe the attack in images of war and flood: arrows without healing, a spear like fire, the roar of many waters. Then verse 13 turns: when his heart melted, his soul held fast to the covenant, and the net his enemies spread 'catches their own foot'. 'My foot stands on level ground; in the assemblies I will bless your name.'"
+     ]
+    },
+    {
+     "verses": "14-16",
+     "title": "The poor one redeemed",
+     "paragraphs": [
+      "A second thanksgiving thanks God for rescuing the speaker 'from the zeal of lying interpreters and from the congregation of those who seek smooth things'. He calls himself 'the poor one', whose blood they planned to spill because of his service to God.",
+      "God has helped 'the life of the poor and needy one from the hand of one stronger than he' and has not let taunts make him lose heart or abandon God's service. The column breaks off as he speaks of holding fast to God's statutes and testimonies."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Those who seek smooth things",
+     "meaning": "A Qumran nickname for opponents who taught easier interpretations of the Law. Many scholars identify them with the Pharisees, though this is debated."
+    },
+    {
+     "term": "Bundle of the living",
+     "meaning": "From 1 Samuel 25:29, an image of a life kept safe under God's care."
+    },
+    {
+     "term": "Belial",
+     "meaning": "A Hebrew word meaning 'worthlessness', used in the scrolls as the name of the chief evil power. The speaker's enemies are 'a congregation of Belial'."
+    },
+    {
+     "term": "Teacher of Righteousness",
+     "meaning": "The revered early leader of the community known from other scrolls. Whether he wrote these hymns is a scholarly suggestion, not a certainty."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "1 Samuel 25:29",
+     "note": "'The soul of my lord shall be bound in the bundle of life with the LORD thy God.' The hymn borrows Abigail's phrase to thank God for keeping the speaker alive."
+    },
+    {
+     "ref": "Psalm 57:6",
+     "note": "'They have digged a pit before me, into the midst whereof they are fallen themselves.' Verse 13 uses the same picture of a trap that catches those who set it (compare also Psalm 9:15)."
+    },
+    {
+     "ref": "Isaiah 30:10",
+     "note": "Rebellious people say to the seers, 'speak unto us smooth things'. The hymn's 'those who seek smooth things' draws on this verse."
+    },
+    {
+     "ref": "Isaiah 28:11",
+     "note": "'With stammering lips and another tongue will he speak to this people.' The hymn's 'uncircumcised lips and a strange tongue' echoes this description of a message the people would not hear."
+    }
+   ],
+   "questions": [
+    "The speaker says he is healing to some and a snare to others. Why does the same message divide its hearers?",
+    "In verse 13 his heart melts, yet his soul holds fast. What is the difference between those two, and how can both be true at once?",
+    "What does the image of being bound 'in the bundle of the living' suggest about God's care?"
+   ]
+  },
+  "11": {
+   "title": "The woman in labor and the torrents of Belial",
+   "overview": "One of the most discussed columns in the scrolls. The speaker likens his distress to a woman in labor who, amid the breakers of death, brings forth 'a wonderful counselor with his might', while another woman pregnant with a viper is given over to the pit. He then thanks God for raising him from Sheol to the everlasting council with the holy ones, before a terrifying vision of the torrents of Belial consuming the world and the war of heaven.",
+   "sections": [
+    {
+     "verses": "1-9",
+     "title": "Two pregnancies",
+     "paragraphs": [
+      "The speaker says his enemies have made his soul 'like a ship in the depths of the sea'. Then he says, 'I was in distress like a woman giving birth to her firstborn.' The poem develops the image at length: children come to 'the breakers of death', and from 'the crucible of the pregnant one' bursts forth 'a wonderful counselor with his might', a man child who escapes from the breakers. The phrase 'wonderful counselor' comes from Isaiah 9:6.",
+      "A second figure stands in contrast: 'she who is pregnant with a viper', who is given over to the pit. As the poem continues, the seas roar, the foundations groan like a ship, the wise are swallowed up like sailors, and the gates of Sheol open for the works of the viper and close on 'her who is pregnant with injustice'.",
+      "What the birth means is debated. Some scholars read the woman as the community, giving birth to a messianic figure or to a new people through suffering; others take the passage as a vivid metaphor for the speaker's own anguish and deliverance; some see both. The hymn itself does not explain, and readers should hold the image with some care."
+     ]
+    },
+    {
+     "verses": "10-12",
+     "title": "Raised to the everlasting height",
+     "paragraphs": [
+      "A thanksgiving follows: God has 'redeemed my life from the pit, and from Sheol and Abaddon you have raised me up to an everlasting height'. The speaker now walks 'on a level plain without limit'.",
+      "Verses 11-12 state one of the collection's central hopes. There is hope for one 'whom you formed from dust for the everlasting council'; God has cleansed his perverse spirit 'so that it may take its place with the host of the holy ones and enter into community with the congregation of the sons of heaven', to praise God's name 'in a community of joy'. A creature of dust is given fellowship with the angels."
+     ]
+    },
+    {
+     "verses": "13-19",
+     "title": "The flood of Belial and the war of heaven",
+     "paragraphs": [
+      "The speaker returns to his frailty: 'I, a thing formed of clay, what am I?' He lives 'in the territory of wickedness' while the traps of the pit open and its arrows fly. Verse 15 announces 'the age of wrath for all of Belial'.",
+      "Then comes a vision of cosmic disaster. 'The torrents of Belial overflow all the high banks, like a fire', consuming trees, the foundations of the earth and the roots of the mountains, down to the great deep. The earth cries out, and all on it 'go mad and melt away'. But the climax belongs to God: he 'thunders with the roar of his strength', the host of heaven raise their voice, and 'the war of the mighty ones of heaven' sweeps through the world until the decreed destruction. Evil is pictured as a flood that ends by being swept away. A final thanksgiving (verse 19) praises God as 'a strong wall' who hides the speaker behind bars of iron."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Wonderful counselor",
+     "meaning": "A title from Isaiah 9:6. Here it names the child born from the woman's distress; its meaning in the hymn is debated."
+    },
+    {
+     "term": "Sheol and Abaddon",
+     "meaning": "Hebrew names for the realm of the dead and the place of destruction, used together for the depths from which God rescues."
+    },
+    {
+     "term": "Breakers",
+     "meaning": "The crashing waves of the sea. The Hebrew word can also mean birth pangs, and the poem plays on both senses."
+    },
+    {
+     "term": "Torrents of Belial",
+     "meaning": "From Psalm 18:4, 'the floods of ungodly men'. In the hymn they become a world-consuming flood of evil."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Isaiah 9:6",
+     "note": "'For unto us a child is born... and his name shall be called Wonderful, Counsellor, The mighty God.' The hymn uses 'wonderful counselor with his might' for the child born amid the breakers; how far it intends Isaiah's royal figure is debated."
+    },
+    {
+     "ref": "Isaiah 26:17-18",
+     "note": "Israel is 'like as a woman with child, that... is in pain, and crieth out in her pangs'. The hymn shares this image of God's people in labor pains."
+    },
+    {
+     "ref": "Revelation 12:1-5",
+     "note": "A woman in birth pangs 'brought forth a man child' while a dragon waits to devour him. Both texts set a birth amid cosmic hostility; they are independent works and their meanings differ."
+    },
+    {
+     "ref": "Psalm 18:4-6",
+     "note": "'The sorrows of death compassed me, and the floods of ungodly men made me afraid... In my distress I called upon the LORD.' The Hebrew behind 'floods of ungodly men' is 'torrents of Belial', the phrase the hymn builds its vision on."
+    }
+   ],
+   "questions": [
+    "Why might the image of childbirth, with its pain leading to new life, be fitting for a person or community in deep distress?",
+    "Verse 11 says there is hope for one formed from dust to join the holy ones. What does that hope add to the hymn's dark vision?",
+    "In the final vision, evil seems overwhelming until God thunders. How does the hymn want readers to feel about the power of evil?"
+   ]
+  },
+  "12": {
+   "title": "Like the sure dawn",
+   "overview": "The speaker thanks God for appearing to him 'like the sure dawn' and 'as perfect light', then laments that lying interpreters and deceitful seers have driven him from his land and led the people astray. After declaring that God's counsel alone will stand, he confesses that righteousness belongs to God and not to any human being, describes trembling at his sin, and rises again by remembering God's compassion.",
+   "sections": [
+    {
+     "verses": "1-5",
+     "title": "Light from God, rejection from the people",
+     "paragraphs": [
+      "After a broken line about God setting his feet on rock, the hymn begins: 'I thank you, O Lord, for you have made my face shine for your covenant... Like the sure dawn you have appeared to me as perfect light.' The phrase 'sure dawn' recalls Hosea 6:3.",
+      "The light is followed by rejection. Deceitful interpreters have led God's people astray with smooth words. 'They drive me from my land like a bird from its nest'; friends have turned away and treat him as 'a broken vessel'. His opponents plot 'to exchange your Torah, which you impressed on my heart, for smooth things'. They withhold 'the drink of knowledge from the thirsty' and give them vinegar instead, to catch them at their festivals. Many scholars connect this with the Habakkuk Pesher's account of the Wicked Priest pursuing the Teacher of Righteousness on the Day of Atonement, though the hymn names no one."
+     ]
+    },
+    {
+     "verses": "6-13",
+     "title": "God's counsel will stand",
+     "paragraphs": [
+      "The speaker sets God against the schemers: 'Your counsel is what will stand.' His opponents are hypocrites who 'seek you with a divided heart', who look for God among idols and through lying prophets, and who say of the vision of knowledge, 'It is not sure.' God will answer them, and they will be 'caught in their own plans'.",
+      "Then the speaker speaks of his own role: holding fast to God, he will stand upright; God has appeared to him 'in your strength as perfect light'. Those who walk in God's way have listened to him and stand 'in the council of the holy ones'. 'Through me you have made the faces of many shine,' he says, for God has made known to him 'your wonderful mysteries'. The claim is bold, but it is consistently credited to God's power rather than the speaker's own."
+     ]
+    },
+    {
+     "verses": "14-17",
+     "title": "Righteousness belongs to God",
+     "paragraphs": [
+      "Immediately the speaker turns the spotlight away from himself: 'What flesh is like this? What thing formed of clay can do such great wonders?' A person is 'in iniquity from the womb'. 'I know that righteousness does not belong to a human being... To God Most High belong all the works of righteousness.' A person's way is established only 'by the spirit that God formed for him'.",
+      "Verse 15 describes overwhelming fear: his bones shattered, his heart 'melted like wax before the fire', as he remembered his own guilt and that of his fathers. He thought, 'Because of my rebellion I have been abandoned, outside your covenant.' But remembering 'the strength of your hand and the multitude of your compassion', he rose and stood firm. 'I lean on your mercies,' he says, for God atones for iniquity and purifies a person by his righteousness."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Sure dawn",
+     "meaning": "A dawn that is certain to come, from Hosea 6:3. The speaker uses it of God's appearing to him."
+    },
+    {
+     "term": "Lying interpreters",
+     "meaning": "Teachers whom the speaker accuses of misleading the people with false readings of the Law."
+    },
+    {
+     "term": "Torah",
+     "meaning": "God's Law or teaching. The speaker says God 'impressed' it on his heart."
+    },
+    {
+     "term": "God Most High",
+     "meaning": "A biblical title for God (Hebrew El Elyon), used here in the confession that all righteousness is God's."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Hosea 6:3",
+     "note": "'His going forth is prepared as the morning.' The Hebrew behind 'prepared as the morning' is the same as the hymn's 'like the sure dawn'."
+    },
+    {
+     "ref": "Psalm 69:21",
+     "note": "'In my thirst they gave me vinegar to drink.' The hymn turns the psalmist's complaint into a charge that false teachers give the spiritually thirsty vinegar instead of knowledge."
+    },
+    {
+     "ref": "Jeremiah 31:33",
+     "note": "'I will put my law in their inward parts, and write it in their hearts.' The speaker says God impressed the Torah on his heart."
+    },
+    {
+     "ref": "Psalm 22:14",
+     "note": "'My heart is like wax; it is melted in the midst of my bowels.' Verse 15 describes the speaker's fear in the same image."
+    }
+   ],
+   "questions": [
+    "The speaker makes bold claims about his role, then insists that 'righteousness does not belong to a human being'. How do these two parts of the hymn balance each other?",
+    "In verse 16 the speaker moves from despair to standing upright by remembering God's compassion. What helps you make that move?",
+    "What does the image of giving vinegar to the thirsty suggest about the harm false teaching can do?"
+   ]
+  },
+  "13": {
+   "title": "Rescued among lions, betrayed by friends",
+   "overview": "The speaker thanks God for keeping him safe while he lived among a foreign people, among lions, fishermen and hunters. God shut the lions' mouths and refined him like gold seven times. The second half is a deep lament: those who shared his bread have lifted their heel against him, slander has spread, and he feels imprisoned and in darkness. The column ends without relief.",
+   "sections": [
+    {
+     "verses": "1-8",
+     "title": "Among lions, fishermen and hunters",
+     "paragraphs": [
+      "After a fragmentary opening, the hymn thanks God for not abandoning the speaker 'while I sojourn among a foreign people' and for rescuing him from the pit. God placed him among 'lions destined for the sons of guilt' and among fishermen and hunters who spread their nets, yet 'you shut the mouth of the young lions, whose teeth are like a sword'. The image draws on Daniel in the lions' den and on the Psalms.",
+      "God 'concealed your Torah in me until the time when your salvation is revealed'. He heard the speaker's cry and rescued 'the poor one' from the lions. Verse 7 interprets the suffering: God brought him 'into the crucible, like gold worked by fire and like silver refined... to be purified seven times'. Hardship becomes refining, and God turns 'the storm to stillness'."
+     ]
+    },
+    {
+     "verses": "9",
+     "title": "God does not abandon the orphan",
+     "paragraphs": [
+      "A short blessing begins: 'Blessed are you, O Lord, for you have not abandoned the orphan or despised the needy.' God's might is without end, and his servants include 'a humble people' who 'sweep the dust at your feet'.",
+      "This brief verse sums up a theme of the whole scroll: God's power is shown in his care for the weak, and those who serve him are humble."
+     ]
+    },
+    {
+     "verses": "10-18",
+     "title": "Betrayed by his own",
+     "paragraphs": [
+      "The mood changes sharply. The speaker has become a cause of quarrels to his companions and of anger to 'those who entered my covenant'. 'Even those who eat my bread have lifted their heel against me,' he says, quoting Psalm 41:9. Members of his own council slander him and spread the mystery God concealed in him to 'the sons of destruction'.",
+      "The lament grows heavier: lying tongues like serpents' venom, an 'incurable pain', pangs 'like the pangs of a woman in labor', a darkened face, bread of groaning and drink of tears. In verse 18 he describes himself bound with ropes and chains behind bars of iron, his prison 'counted with the deep', with Belial surrounding his soul. Whether the imprisonment is literal or a picture of his anguish is not clear. The column ends here; the next column continues with hope."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Sojourn",
+     "meaning": "To live as a stranger in a place not one's own. The speaker describes himself as a sojourner among a foreign people."
+    },
+    {
+     "term": "Crucible",
+     "meaning": "A vessel for refining metal in fire, used as an image of purifying suffering."
+    },
+    {
+     "term": "Lifted the heel",
+     "meaning": "From Psalm 41:9, an image of betrayal by a trusted companion, as a horse might kick its master."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Daniel 6:22",
+     "note": "'My God hath sent his angel, and hath shut the lions' mouths.' The hymn uses the same words for God's protection of the speaker."
+    },
+    {
+     "ref": "Psalm 57:4",
+     "note": "'My soul is among lions... whose teeth are spears and arrows, and their tongue a sharp sword.' The hymn's lions with sword-like teeth and sharpened tongues echo this psalm."
+    },
+    {
+     "ref": "Psalm 41:9",
+     "note": "'Mine own familiar friend... which did eat of my bread, hath lifted up his heel against me.' The hymn quotes this verse; in John 13:18 Jesus applies the same verse to his betrayer."
+    },
+    {
+     "ref": "Psalm 12:6",
+     "note": "God's words are 'as silver tried in a furnace of earth, purified seven times'. The hymn applies the image of sevenfold refining to the speaker himself."
+    }
+   ],
+   "questions": [
+    "The speaker interprets his suffering as being refined like gold. When is that a helpful way to understand hardship, and when might it be hard to accept?",
+    "Why might betrayal by friends hurt more than attack by enemies, as this column suggests?",
+    "The column ends in darkness without resolution. What is the value of a prayer that does not end with relief?"
+   ]
+  },
+  "14": {
+   "title": "A remnant, an everlasting planting and a city on rock",
+   "overview": "Out of the darkness of the previous column the speaker finds comfort: God will raise up a remnant, refine it and plant it as an everlasting tree watered by the rivers of Eden. After lamenting those who were led astray, he pictures himself as a sailor in a storm and then as one safe within a fortified city built on rock. The column ends with a vision of God's sword at the time of judgment.",
+   "sections": [
+    {
+     "verses": "1-6",
+     "title": "Hope for a remnant",
+     "paragraphs": [
+      "After a broken line of insults and ruin, the speaker says God has opened his ears to 'the instruction of those who reprove with righteousness' and brought him into 'the holy council'. He takes comfort that 'there is hope for those who turn from rebellion' and that, despite 'the roar of the peoples', God will soon 'raise up survivors among your people and a remnant in your inheritance'.",
+      "God refines this remnant, judges them with compassion and abundant pardon, and teaches them. He acts 'for your own sake', so that the men of his counsel may recount his wonders and 'all nations will know your truth'. Verse 6 says they share 'a common lot with the angels of the presence', the angels who stand nearest to God."
+     ]
+    },
+    {
+     "verses": "7-10",
+     "title": "The everlasting planting",
+     "paragraphs": [
+      "The remnant is pictured as a plant that sprouts like a flower and becomes 'the boughs of an everlasting planting'. It will shade the whole world, reaching to the clouds and down to the deep, and 'all the rivers of Eden will water its branches'. A spring of light becomes an everlasting fountain, and a blazing fire against the men of guilt.",
+      "Verses 9-10 turn to grief: some who had joined themselves to the speaker's testimony were seduced by lying interpreters and 'staggered away from the way of your heart', with Belial 'like a counselor in their heart'. God had commanded them to walk 'in the way of holiness', where the unclean do not travel, a phrase from Isaiah 35:8."
+     ]
+    },
+    {
+     "verses": "11-16",
+     "title": "From the storm to the fortress",
+     "paragraphs": [
+      "The speaker describes himself as 'a sailor on a ship in the raging of the seas', with waves over him and no calm, his soul near 'the gates of death'. Then the image changes: he is 'like one who enters a fortified city and takes refuge behind a high wall'. He leans on God's truth, for God has set 'the foundation on rock', using the line of justice and the plumb line of truth, 'to lay tested stones for a strong building that will not be shaken'. No enemy can enter its gates.",
+      "The column closes with a vision of judgment: 'the sword of God will hasten', the sons of his truth 'will awake', and heaven's gates open for battle until the guilty are no more. In the final verse those who 'lie in the dust' are told to raise a banner, and the overflowing scourge will not enter the stronghold. The language here is close to the War Scroll's picture of the final war."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Remnant",
+     "meaning": "The surviving faithful whom God preserves, a major biblical theme the community applied to itself."
+    },
+    {
+     "term": "Everlasting planting",
+     "meaning": "A picture of God's faithful people as a tree or garden planted by God, found also in the Community Rule and in column 16."
+    },
+    {
+     "term": "Angels of the presence",
+     "meaning": "The angels who stand before God's face, the highest rank of heavenly beings in Jewish texts of the period."
+    },
+    {
+     "term": "Overflowing scourge",
+     "meaning": "From Isaiah 28:15, a flood of disaster that the faithful in the stronghold will escape."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Isaiah 28:15-16",
+     "note": "'When the overflowing scourge shall pass through, it shall not come unto us'; God lays 'in Zion for a foundation a stone, a tried stone'. The hymn draws both the scourge and the tested stones of a building that will not be shaken from this passage."
+    },
+    {
+     "ref": "Isaiah 60:21",
+     "note": "'Thy people also shall be all righteous... the branch of my planting.' The hymn's everlasting planting develops Isaiah's image of God's people as his planting."
+    },
+    {
+     "ref": "Ezekiel 31:3-9",
+     "note": "A great cedar is watered by the deep so that 'all the trees of Eden... envied him'. The hymn's tree, reaching the clouds and watered by the rivers of Eden, uses similar imagery, applied to the faithful rather than to a proud king."
+    },
+    {
+     "ref": "Psalm 107:23-30",
+     "note": "Sailors 'mount up to the heaven, they go down again to the depths', and God 'maketh the storm a calm'. The speaker's picture of himself as a sailor in the raging sea shares this imagery."
+    }
+   ],
+   "questions": [
+    "What comfort does the speaker find in the idea of a remnant? Why might that matter when many have turned away?",
+    "The speaker moves from a ship in a storm to a city on rock. Which image best describes where you find yourself now?",
+    "How does the image of a tree watered by the rivers of Eden express hope for God's people?"
+   ]
+  },
+  "15": {
+   "title": "A Shaken Body Made a Strong Tower",
+   "overview": "The column opens in the middle of a lament: the speaker's body is falling apart under the plotting of the wicked. Then he thanks God for holding him up by His holy spirit and making him 'like a strong tower'. Two further thanksgivings follow, one for insight and pardon and one for not being placed among 'the council of hypocrites'. Together they show the pattern the whole collection loves: collapse, rescue, and praise.",
+   "sections": [
+    {
+     "verses": "1-2",
+     "title": "Breaking under the plot of the wicked",
+     "paragraphs": [
+      "The first lines are a vivid picture of distress. The speaker's arm is 'broken from its socket', his foot sinks 'in the mire', his bones come apart, and his inner parts heave 'like a ship in a raging gale'. He shuts his eyes and ears against the evil around him, and he names the power behind it: 'Belial appears' when the ruinous inclination of his opponents shows itself.",
+      "These are not medical notes but the language of the lament psalms, where bodily collapse expresses the full weight of being opposed and slandered. The speaker does not say who his enemies are, but the hymn treats their 'rebellion' as the cause of his anguish."
+     ]
+    },
+    {
+     "verses": "3-10",
+     "title": "Upheld by God's strength",
+     "paragraphs": [
+      "With 'I thank you, O Lord' the mood turns. God has spread His holy spirit over the speaker so that he does not stagger, set his frame on rock, and made him 'like a strong tower, like a high wall'. The images of foundations and tested walls answer the earlier picture of bones coming apart: what was crumbling is now built up.",
+      "The speaker also describes a teaching role. God has given him 'to the weary for a holy counsel' and made him 'a father to the sons of mercy', like a guardian with a little child in its lap. Many scholars hear in such lines the voice of a community leader, possibly the Teacher of Righteousness, though that cannot be proved. He insists he has 'no refuge in flesh' and no righteous deeds of his own to rescue him; he waits instead on God's mercy. The section closes in triumph: his horn is raised, his opponents are 'like chaff before the wind', and he shines 'in sevenfold light'."
+     ]
+    },
+    {
+     "verses": "11-15",
+     "title": "Pardon for the wayward",
+     "paragraphs": [
+      "A second hymn thanks God for making His 'wonderful mysteries' known to one whose heart was wayward. It asks, 'who is like you among the divine beings, O Lord?' and answers that no one can stand before God's judgment. Yet the sons of His truth are brought near 'with pardon', cleansed by His goodness so that they may stand before Him for ever.",
+      "A third thanksgiving begins at verse 15: God has not cast the speaker's lot with 'the worthless congregation' or 'the council of hypocrites' but called him to His mercies. The column breaks off before this hymn ends."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Belial",
+     "meaning": "A Hebrew word meaning 'worthlessness' that the scrolls use as the name of the chief evil power opposing God and His people."
+    },
+    {
+     "term": "Horn",
+     "meaning": "A biblical image of strength and honor. To have one's horn 'raised' means to be lifted up and vindicated."
+    },
+    {
+     "term": "Sons of truth",
+     "meaning": "A favorite phrase in the hymns for the faithful whom God has drawn into His covenant and to whom He shows pardon."
+    },
+    {
+     "term": "Divine beings",
+     "meaning": "Our rendering of the Hebrew elim, the heavenly beings around God's throne. The hymn asks who among them is like the LORD."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Psalm 40:2",
+     "note": "'He brought me up also out of an horrible pit, out of the miry clay, and set my feet upon a rock.' The hymn moves the same way, from a foot sinking in the mire to a frame set on rock."
+    },
+    {
+     "ref": "Isaiah 50:4",
+     "note": "'The Lord GOD hath given me the tongue of the learned, that I should know how to speak a word in season to him that is weary.' The speaker says God has given him 'to the weary' and made his tongue like that of those God teaches."
+    },
+    {
+     "ref": "Isaiah 30:26",
+     "note": "Isaiah promises that 'the light of the sun shall be sevenfold' in the day of healing. The speaker says he shines 'in sevenfold light' that God established for His glory."
+    },
+    {
+     "ref": "Psalm 26:4-5",
+     "note": "'I have not sat with vain persons, neither will I go in with dissemblers.' The closing thanksgiving praises God for not placing the speaker in 'the council of hypocrites'."
+    }
+   ],
+   "questions": [
+    "The speaker describes total collapse and then total stability. What does he credit for the change, and what does he say he could not rely on?",
+    "How does the picture of a father or guardian nursing a little child shape the way he understands his role toward others?",
+    "Why might the hymn place thanks for pardon right beside praise of God's incomparable judgment?"
+   ]
+  },
+  "16": {
+   "title": "The Hidden Planting by the Spring",
+   "overview": "This column holds one of the best-loved poems in the collection: a hidden planting of 'trees of life' beside a secret spring, guarded so that no stranger can drink its holy water. The speaker sees himself as the gardener whose hand opens its channels; if he withdraws his hand, the garden turns to thorns. The second half falls into a harrowing lament of sickness and weakness.",
+   "sections": [
+    {
+     "verses": "1-5",
+     "title": "Trees of life at a hidden spring",
+     "paragraphs": [
+      "After a scrap of an earlier hymn, the speaker thanks God for setting him 'by a source of streams in dry ground'. Beside it grows a planting of cypress, pine and cedar, and among them 'trees of life at a hidden spring'. These trees send their roots down to the living water and are meant to grow 'a shoot' for 'an everlasting planting'.",
+      "The poem draws a contrast. Other 'trees by the water' look taller and thrive, but they never send a root to the watercourse. The true shoot is 'hidden, not esteemed', and its mystery is sealed. God guards its fruit with 'mighty warriors and holy spirits, and the flame of a whirling fire', so that no stranger reaches the spring of life. Most readers take the planting as a picture of the faithful community, small and unnoticed but rooted in God's living water."
+     ]
+    },
+    {
+     "verses": "6-10",
+     "title": "The gardener's hand",
+     "paragraphs": [
+      "The speaker now speaks of his own part. Though scorned and covered in mire, he has received in his mouth 'something like an early rain' and 'a spring of living water that does not fail'. By his hand God has opened the planting's fountain and its channels, laid out with measuring line and plumb line.",
+      "The image is double-edged. When he digs the channels, the roots strike deep and hold through the heat. If he withdraws his hand, the garden becomes 'like a juniper' in the desert, overgrown with thorn and thistle. The poem gives the speaker a real responsibility while making clear that the water itself is God's gift. The Hebrew at verses 5 and 8 is uncertain, and the translation there is a judgment call."
+     ]
+    },
+    {
+     "verses": "11-15",
+     "title": "A lament of sickness",
+     "paragraphs": [
+      "Without transition the column turns to suffering. The speaker's heart is stricken, his pain 'incurable', his spirit 'searches among the dead'. Pain blazes 'like a burning fire shut up in my bones'; his heart is 'poured out like water' and his flesh 'melts like wax'. His feet are fettered and he cannot lift a hand.",
+      "Most bitter of all, the tongue God strengthened cannot be raised to teach. He cannot 'sustain the weary with a word'. Whether this describes real illness, persecution, or both is not clear. The lament continues into the next column, where it turns at last to trust."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Living water",
+     "meaning": "Running water from a spring, as opposed to standing water in a cistern. In the Bible and the hymns it pictures life given by God."
+    },
+    {
+     "term": "Everlasting planting",
+     "meaning": "An image, drawn from Isaiah, of God's faithful people as a garden or tree He has planted to last for ever."
+    },
+    {
+     "term": "Sheol",
+     "meaning": "The Hebrew name for the realm of the dead. To feel near Sheol is to feel close to death."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Isaiah 41:18-19",
+     "note": "God promises to open 'fountains in the midst of the valleys' and to set in the desert 'the fir tree, and the pine'. The hymn's spring in dry ground with cypress, pine and cedar uses the same picture."
+    },
+    {
+     "ref": "Genesis 3:24",
+     "note": "Cherubim and 'a flaming sword which turned every way' guard the way to the tree of life. In the hymn, holy spirits and 'the flame of a whirling fire' guard the trees of life from strangers."
+    },
+    {
+     "ref": "Jeremiah 20:9",
+     "note": "Jeremiah says God's word was 'as a burning fire shut up in my bones'. The hymn uses the same phrase, but of pain rather than of a word he must speak."
+    },
+    {
+     "ref": "Psalm 22:14",
+     "note": "'I am poured out like water... my heart is like wax; it is melted.' The speaker's heart is 'poured out like water' and his flesh 'melts like wax'."
+    }
+   ],
+   "questions": [
+    "What sets the hidden trees apart from the taller trees by the water, and what might that say about how God's work is seen or overlooked?",
+    "The garden thrives when the speaker's hand digs and withers when he withdraws it. How does the poem hold together God's gift and human responsibility?",
+    "The column ends with the speaker unable to speak to those who need him. Why might that loss weigh more heavily than his physical pain?"
+   ]
+  },
+  "17": {
+   "title": "Reproof Turned to Joy",
+   "overview": "The lament of the previous column reaches its depth here, with breakers of death over the speaker's bed and tears like streams. Then he turns to confident trust: God's reproof has become 'joy and gladness', and his stumbling 'an everlasting strength'. The column closes with one of the tenderest passages in the scrolls, picturing God as father and like a nursing mother to all the sons of His truth.",
+   "sections": [
+    {
+     "verses": "1-8",
+     "title": "Meditating on wonders in the depths",
+     "paragraphs": [
+      "The speaker lies on a bed of lament: his eyes are 'like smoke in a furnace', his strength far from him. Yet 'from ruin to devastation, from pain to affliction' his soul still meditates on God's wonders. He accepts his afflictions, he says, because he waits for God's mercies.",
+      "He admits that no one is righteous in God's court. One person may be wiser or more honored than another, but nothing matches God's might, glory and truth. The surviving lines of verse 8 show that human opponents are still pressing him, but the text is broken."
+     ]
+    },
+    {
+     "verses": "9-12",
+     "title": "A crown of glory from scorn",
+     "paragraphs": [
+      "Here the hymn turns. God will plead the speaker's case at the appointed time; His reproof came 'in the mystery of your wisdom'. And so 'Your reproof has become joy and gladness to me, and my afflictions an everlasting healing.' The scorn of his foes becomes 'a crown of glory'.",
+      "He says God made 'light shine out of darkness' for his wound, and he gathers the psalmists' names for God: refuge, stronghold, strong rock, fortress. Suffering is not denied; it is re-read as the place where God's strength was shown."
+     ]
+    },
+    {
+     "verses": "13-17",
+     "title": "Known from the womb",
+     "paragraphs": [
+      "The speaker looks back over his whole life. God knew him 'from the time of my father', was kind to him from his mother's womb, and has guided him from youth by His holy spirit. He trusts God to sustain him 'until old age'.",
+      "Then comes a striking line: 'my father did not acknowledge me, and my mother left me to you.' God is 'a father to all the sons of your truth' and rejoices over them 'like a mother who has compassion on her nursing child'. The hymn uses both images freely, as the prophets did, to express the closeness of God's care. A broken line of praise ends the column."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Reproof",
+     "meaning": "Correction or rebuke. The hymns treat God's reproof as painful but purposeful, a sign of His care."
+    },
+    {
+     "term": "Appointed time",
+     "meaning": "A phrase common in the scrolls for the moment God has set in advance, here the time when He will vindicate the speaker."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Psalm 27:10",
+     "note": "'When my father and my mother forsake me, then the LORD will take me up.' The hymn says almost the same: his father did not acknowledge him and his mother left him to God."
+    },
+    {
+     "ref": "Psalm 22:9-10",
+     "note": "'Thou art he that took me out of the womb... thou art my God from my mother's belly.' The speaker likewise says God has been kind to him from the womb and from his mother's breasts."
+    },
+    {
+     "ref": "Isaiah 66:13",
+     "note": "'As one whom his mother comforteth, so will I comfort you.' The hymn pictures God rejoicing over His people like a mother over her nursing child."
+    },
+    {
+     "ref": "2 Corinthians 4:6",
+     "note": "Paul writes of God, 'who commanded the light to shine out of darkness'. The hymn says God made light shine out of darkness for the speaker's wound. Both echo the creation account."
+    }
+   ],
+   "questions": [
+    "What allows the speaker to call God's reproof 'joy and gladness'? Is anything in the text more than simple endurance?",
+    "The speaker uses both father and mother imagery for God. What does each add to his picture of God's care?",
+    "How does looking back over a whole life, from the womb to old age, change the way he reads his present suffering?"
+   ]
+  },
+  "18": {
+   "title": "Dust That God Gives Insight",
+   "overview": "This column is a meditation on how small a human being is and how great God is. 'I am dust and ashes,' the speaker says, and yet God gives such dust insight into wonders. He contrasts the wealthy, who trust in grain, wine and livestock, with his own joy in God's covenant, where he blossoms 'like a lily'. The column ends in trembling at God's judgments.",
+   "sections": [
+    {
+     "verses": "1-5",
+     "title": "What then is a human being?",
+     "paragraphs": [
+      "Everything comes to be by God's plan; without His will nothing exists. Against that, a human being is 'earth, pinched-off clay', who returns to dust. The speaker piles up questions: 'What can I plan unless you have willed it? ... What can I say unless you open my mouth?'",
+      "He then praises God as 'the prince of the divine beings and the king of the honored ones, lord of every spirit'. None can compare with God's glory, and no creature can stand before it. The point is not to despise humanity but to marvel that God has chosen to share His counsel with something so frail."
+     ]
+    },
+    {
+     "verses": "6-9",
+     "title": "Blessed be the God of compassion",
+     "paragraphs": [
+      "A short blessing follows: 'Blessed are you, O Lord, God of compassion', who has made these things known so that the speaker may recount God's wonders by day and night. He leans on God's truth and delights in His pardons.",
+      "Verse 9 adds that God formed his spirit and did not make his support rest on wealth or on 'a creature of flesh'. This prepares the contrast that follows."
+     ]
+    },
+    {
+     "verses": "10-13",
+     "title": "The lily and the rich tree",
+     "paragraphs": [
+      "The mighty rest on 'abundance of grain, wine, and oil' and pride themselves on livestock, flourishing like a leafy tree by streams. The speaker's soul 'abhors wealth and unjust gain'. His heart rejoices in God's covenant instead, and he blossoms 'like a lily', opened to 'the everlasting fountain'.",
+      "The image of a tree by streams is turned around here: in Psalm 1 it is the righteous who flourish so, but in this hymn the lush tree belongs to the wealthy, and the faithful one is a simple flower. The last lines return to fear and trembling as the speaker hears of God's judgment on 'the mighty warriors' and even on 'the host of your holy ones in heaven'."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Pinched-off clay",
+     "meaning": "A potter's image: a lump pinched from the clay to be shaped. The hymns use it often for a human being as God's frail creature."
+    },
+    {
+     "term": "Prince of the divine beings",
+     "meaning": "A title for God as ruler over all the heavenly beings."
+    },
+    {
+     "term": "Unjust gain",
+     "meaning": "Wealth gained wrongly. The Qumran texts often warn against it and link it with the wicked."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Genesis 18:27",
+     "note": "Abraham says, 'I... which am but dust and ashes.' The speaker uses the same words of himself."
+    },
+    {
+     "ref": "Genesis 3:19",
+     "note": "'For dust thou art, and unto dust shalt thou return.' The hymn calls a human being earth that 'to dust he returns'."
+    },
+    {
+     "ref": "Psalm 4:7",
+     "note": "'Thou hast put gladness in my heart, more than in the time that their corn and their wine increased.' The hymn sets the joy of God's covenant against trust in grain, wine and oil."
+    },
+    {
+     "ref": "Hosea 14:5",
+     "note": "God promises that Israel 'shall grow as the lily'. The speaker says he blossoms 'like a lily' in God's covenant."
+    }
+   ],
+   "questions": [
+    "The speaker asks a string of 'How can I...' questions. What do they reveal about how he sees his own abilities?",
+    "Why might the hymn give the image of the flourishing tree to the wealthy and keep only a lily for the faithful?",
+    "How does the speaker hold together a deep sense of being dust with joy at being given insight?"
+   ]
+  },
+  "19": {
+   "title": "Raised from Dust to Joyful Song",
+   "overview": "The speaker thanks God for doing 'wonders with dust': purifying a person from rebellion and raising him to join the holy ones and the everlasting host in a community of joyful song. Between two thanksgivings he mourns on 'the lyre of lament' over human sin, but he looks ahead to a time when he will play 'the lyre of salvation' and sorrow will be no more. The column ends with blessings and a prayer to be purified.",
+   "sections": [
+    {
+     "verses": "1-6",
+     "title": "Joined with the holy ones",
+     "paragraphs": [
+      "After a broken line of sorrow, the speaker marvels: 'I thank you, my God, for you have done wonders with dust.' God has put thanksgiving in his mouth and made him understand the counsel of His truth.",
+      "Verses 5-6 describe the purpose of God's work. He purifies a person from rebellion so that he may be 'joined with the sons of your truth and share the lot of your holy ones', raising 'the worms of the dead from the dust' to stand with 'the everlasting host'. The hymns often speak of the community on earth praising together with the angels. Whether 'raise... from the dust' here means resurrection or a present lifting up into God's community is discussed by scholars."
+     ]
+    },
+    {
+     "verses": "7-12",
+     "title": "From the lyre of lament to the lyre of salvation",
+     "paragraphs": [
+      "A second thanksgiving praises God for revealing hidden things. Then the speaker admits that 'a fountain of bitter mourning' has opened in him as he considers human sin and the return of humankind to dust. He groans 'on the lyre of lament'.",
+      "But the grief has an end in view. He will play 'the lyre of salvation and the harp of joy' when injustice is destroyed. All creatures will bless God together, and 'there will be no sorrow or groaning'. The hope is not escape from the world but a world set right."
+     ]
+    },
+    {
+     "verses": "13-15",
+     "title": "Blessings and a prayer to be purified",
+     "paragraphs": [
+      "Two blessings close the column: 'Blessed are you, O Lord' for giving insight, and 'Blessed are you, O God of compassion and grace' for His strength and truth. Between them comes a short prayer: 'Gladden the soul of your servant with your truth, and purify me by your righteousness.'",
+      "The speaker ends where he began, thanking God for putting praise and 'a plea for mercy' in his mouth. Prayer itself is treated as God's gift."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Lot",
+     "meaning": "A share or portion, as in casting lots. To 'share the lot of your holy ones' is to belong with the angels."
+    },
+    {
+     "term": "Everlasting host",
+     "meaning": "The angelic army of heaven. The hymns picture the faithful worshiping alongside it."
+    },
+    {
+     "term": "Community of joyful song",
+     "meaning": "Literally a 'yahad' of joyful song, using the same word the scrolls use for the Qumran community."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Psalm 113:7",
+     "note": "God 'raiseth up the poor out of the dust'. The hymn praises God for raising 'the worms of the dead from the dust' to His council."
+    },
+    {
+     "ref": "Isaiah 26:19",
+     "note": "'Awake and sing, ye that dwell in dust.' The hymn also joins rising from the dust with joyful song."
+    },
+    {
+     "ref": "Psalm 51:2",
+     "note": "'Wash me throughly from mine iniquity, and cleanse me from my sin.' The speaker prays, 'purify me by your righteousness.'"
+    },
+    {
+     "ref": "Revelation 21:4",
+     "note": "God will wipe away all tears, 'neither sorrow, nor crying'. The hymn looks to a time with 'no sorrow or groaning'. Revelation speaks of a new heaven and earth; the hymn speaks of injustice being destroyed."
+    }
+   ],
+   "questions": [
+    "What does God purify a person for, according to verses 5-6? Why does the speaker stress joining others rather than being saved alone?",
+    "How do the two lyres, one of lament and one of salvation, describe the speaker's present and future?",
+    "Why might a hymn of praise contain such deep mourning over human sin?"
+   ]
+  },
+  "20": {
+   "title": "Prayers at the Turning of Light",
+   "overview": "After a few closing lines of an earlier hymn, a new section begins 'For the Instructor'. It lists the set times of prayer through the day, the night and the seasons, all governed by an order God has fixed. The Instructor says he knows God 'by the spirit that you have put in me', then falls silent before God's greatness: 'What can I say unless you open my mouth?'",
+   "sections": [
+    {
+     "verses": "1",
+     "title": "Dwelling in peace",
+     "paragraphs": [
+      "The column opens with the end of a hymn of security. The speaker will dwell 'in peace, quiet, and ease' in 'the tents of glory and salvation' and praise God's name among those who fear Him."
+     ]
+    },
+    {
+     "verses": "2-4",
+     "title": "The times of prayer",
+     "paragraphs": [
+      "The heading introduces 'thanksgiving and prayer' for the Instructor. Prayer is to rise 'continually' at the coming of light, at the turning points of the day, at evening when darkness begins its rule, at night, and at its turn toward morning, and also through the cycle of seasons.",
+      "The passage reflects the scrolls' concern with God's fixed order of time, set 'by the mouth of God'. The heavenly lights keep that order, and the faithful keep it by praying in step with it. A similar list of prayer times appears near the end of the Community Rule."
+     ]
+    },
+    {
+     "verses": "5-7",
+     "title": "Knowledge by the spirit",
+     "paragraphs": [
+      "Here the Instructor speaks in his own voice: 'I, the Instructor, know you, my God, by the spirit that you have put in me.' By God's holy spirit knowledge has been opened in him. This line is often cited as a clear statement in the scrolls that true knowledge of God is His gift through His spirit.",
+      "Broken lines then look ahead to the end of oppression and to those who know God rejoicing 'at the time of your glory', serving Him in their divisions without turning from His word."
+     ]
+    },
+    {
+     "verses": "8-11",
+     "title": "Silence before the Creator",
+     "paragraphs": [
+      "The column closes in deep humility. The speaker was taken from dust and pinched off from clay, 'a heap of dust kneaded with water'. What can dust and ashes answer? Even the heavenly beings cannot recount all God's glory.",
+      "'I have fallen silent,' he says. A final series of questions repeats the theme of column 18: 'What can I say unless you open my mouth? How can I understand unless you give me insight?' Speech, understanding and steady steps all depend on God."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Instructor",
+     "meaning": "Our rendering of maskil, a teacher and leader in the Qumran community. Several hymns and rules are addressed to him."
+    },
+    {
+     "term": "Dominion",
+     "meaning": "Rule or reign. The scrolls speak of the light and the darkness each having its dominion at its set time."
+    },
+    {
+     "term": "Divisions",
+     "meaning": "Ordered groups or ranks, here of those who serve God, echoing the priestly divisions of the temple."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Psalm 55:17",
+     "note": "'Evening, and morning, and at noon, will I pray.' The hymn sets prayer at fixed points of the day and night."
+    },
+    {
+     "ref": "Daniel 6:10",
+     "note": "Daniel prayed 'three times a day'. Like the hymn, he keeps set times of prayer, though the hymn ties them closely to the movements of light and darkness."
+    },
+    {
+     "ref": "Psalm 51:15",
+     "note": "'O Lord, open thou my lips; and my mouth shall shew forth thy praise.' The Instructor asks, 'What can I say unless you open my mouth?'"
+    },
+    {
+     "ref": "Job 40:4",
+     "note": "Job says, 'I will lay mine hand upon my mouth.' The speaker likewise falls silent before God's greatness."
+    }
+   ],
+   "questions": [
+    "Why might the hymn tie prayer so closely to sunrise, sunset and the seasons? What does that say about prayer and God's order in creation?",
+    "The Instructor says he knows God 'by the spirit that you have put in me'. How does that fit with the questions about dust at the end of the column?",
+    "When is silence the right response to God, according to this hymn?"
+   ]
+  },
+  "21": {
+   "title": "A Word Opened to an Ear of Dust",
+   "overview": "The last part of the scroll survives only in fragments, but this column keeps a clear thread. The speaker is amazed that a word was opened 'to an uncircumcised ear' and that 'a heart of stone' understood wonders. Calling himself again and again 'a thing formed of dust', he asks how he can stand before a storm wind, and trusts that God will drive out all injustice and deceit.",
+   "sections": [
+    {
+     "verses": "1-4",
+     "title": "Eyes uncovered and ears opened",
+     "paragraphs": [
+      "The speaker asks how he could recognize God's righteousness unless God had uncovered his eyes and opened his ears. He is 'appalled', in the sense of overwhelmed with awe, that a word reached 'an uncircumcised ear' and 'a heart of stone'. These biblical phrases describe people who cannot or will not hear; here they describe the speaker himself before God acted.",
+      "God has done this 'for yourself', to show His power and glory. He has brought dust into covenant with Him and engraved 'what shall be forever' on a heart of stone, so that it may stand before Him 'in the everlasting dwelling, in perfect light forever, where darkness flees'. Many words are lost, but the outline of thanksgiving is clear."
+     ]
+    },
+    {
+     "verses": "5-8",
+     "title": "Kept from the net of the pit",
+     "paragraphs": [
+      "After a line promising to bless God's name, the speaker describes walking over hidden traps and nets spread by enemies. He fears crumbling and 'melting like wax'. 'How shall I stand before a storm wind?' he asks.",
+      "His confidence rests on God, 'the God of knowledge', apart from whom nothing exists. As in column 20, he knows 'by the spirit that you have put in me' that injustice, deceit and arrogance will be driven out together. The column ends in broken words about God's avenging zeal."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Uncircumcised ear",
+     "meaning": "A biblical phrase for an ear closed to God's word. The speaker applies it to himself to stress that hearing was God's gift."
+    },
+    {
+     "term": "Heart of stone",
+     "meaning": "A hard, unresponsive heart, from the language of Ezekiel."
+    },
+    {
+     "term": "Thing formed of dust",
+     "meaning": "A recurring self-description in the hymns, from the creation of the first man out of the dust of the ground."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Jeremiah 6:10",
+     "note": "'Behold, their ear is uncircumcised, and they cannot hearken.' The hymn uses the same image, but marvels that God's word was opened to such an ear."
+    },
+    {
+     "ref": "Ezekiel 36:26",
+     "note": "God promises to 'take away the stony heart out of your flesh'. The hymn speaks of a heart of stone that God has made to understand wonders."
+    },
+    {
+     "ref": "Isaiah 50:5",
+     "note": "'The Lord GOD hath opened mine ear.' The speaker likewise credits God with opening his ears and uncovering his eyes."
+    }
+   ],
+   "questions": [
+    "Why does the speaker describe himself with images of deafness and hardness before praising what God has done?",
+    "What does it mean that God did these things 'for yourself', for His own glory, and how does the speaker find comfort in that?",
+    "How does the fear of the storm wind sit beside his confidence that injustice will be driven out?"
+   ]
+  },
+  "22": {
+   "title": "A Man of Rebellion Who Has Hope",
+   "overview": "Broken lines of confession and trust. The speaker calls himself 'a man of rebellion' living in 'the ages of wrath', yet God has made known to him 'that there is hope for a person'. He leans on God's arm, trembles at God's judgment, and ends with a blessing of 'the God of knowledge' and a plea not to be abandoned.",
+   "sections": [
+    {
+     "verses": "1-7",
+     "title": "Confession, trust and blessing",
+     "paragraphs": [
+      "The column opens with the familiar contrast between the wonders of heaven and a human being who 'returns to his dust'. The speaker confesses plainly, 'I am a man of rebellion', and yet he has been told that there is hope. He leans on God's arm and resolves to hold fast to God's covenant 'in the place where you have set me'.",
+      "Scattered lines mention prayer 'evening and morning', people who 'watch for pardon' at their posts, and men of the covenant who were led astray. The speaker fears God's judgment, asking 'Who can be innocent in your judgment?', and says his heart 'melts like wax because of rebellion and sin'. He closes with 'Blessed are you, God of knowledge' and asks God not to abandon His servant. Much is lost, but the movement from honest confession to hope is the same one found throughout the collection."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Ages of wrath",
+     "meaning": "A phrase for the present period of history, seen in the scrolls as a time when wickedness holds sway before God's final judgment."
+    },
+    {
+     "term": "God of knowledge",
+     "meaning": "A favorite title for God in the scrolls, drawn from Hannah's song (1 Samuel 2:3)."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Psalm 143:2",
+     "note": "'Enter not into judgment with thy servant: for in thy sight shall no man living be justified.' The hymn asks, 'Who can be innocent in your judgment?'"
+    },
+    {
+     "ref": "1 Samuel 2:3",
+     "note": "Hannah sings that 'the LORD is a God of knowledge'. The hymn's closing blessing uses the same title."
+    },
+    {
+     "ref": "Lamentations 3:21-22",
+     "note": "'Therefore have I hope. It is of the LORD's mercies that we are not consumed.' Like the speaker, the poet finds hope only in God's mercy."
+    }
+   ],
+   "questions": [
+    "How does the speaker's honest confession, 'I am a man of rebellion', prepare for his hope?",
+    "What might it mean to hold fast to the covenant 'in the place where you have set me'?"
+   ]
+  },
+  "23": {
+   "title": "Good News to the Poor",
+   "overview": "Though fragmentary, this column contains one of the collection's most striking passages. The speaker thanks God for opening 'a fountain' in his mouth, so that he may reprove the clay creature and 'bring good news to the poor' and satisfy 'the broken in spirit and those who mourn'. The words closely echo Isaiah 61, and the column also speaks of God's holy spirit spread over dust to join it with the sons of heaven.",
+   "sections": [
+    {
+     "verses": "1-5",
+     "title": "A fountain in the mouth of the servant",
+     "paragraphs": [
+      "The opening lines speak of God's light and of an 'ear of dust' that God has uncovered. The speaker prays, 'Do not withdraw your hand', and then thanks God for opening 'a fountain in the mouth of your servant' and engraving words on his tongue, so that he may be 'an interpreter of these things to dust like me'.",
+      "The purpose of this gift is spelled out in verses 4-5: to reprove the clay creature for its way, to open 'the fountain of your truth', and 'to bring good news to the poor according to your abundant compassion' and satisfy 'the broken in spirit and those who mourn, for everlasting joy'. This is the language of Isaiah 61, applied to the speaker's calling as a teacher. The Hebrew in parts of these lines is uncertain."
+     ]
+    },
+    {
+     "verses": "6-9",
+     "title": "Dust joined with the sons of heaven",
+     "paragraphs": [
+      "The speaker returns to his frailty: 'what am I? For I was taken from dust.' He asks God to set 'the guard of your righteousness' before him and to place 'interpreters of knowledge' and those who reprove with truth at every step. Verse 7 is one of the places the translator marks as uncertain.",
+      "Verse 8 describes God spreading His holy spirit over dust, so that it may be 'joined with the sons of heaven' with 'no return of darkness', and speaks of His spirit spread 'to atone for guilt'. The column breaks off with a reference to 'the lot of injustice'."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Interpreter of knowledge",
+     "meaning": "A title the hymns give to the speaker as one appointed to explain God's mysteries to others."
+    },
+    {
+     "term": "Sons of heaven",
+     "meaning": "The angels. The hymns often describe the faithful as joined to them in worship."
+    },
+    {
+     "term": "Good news",
+     "meaning": "Hebrew basar, to announce glad tidings, the same word used in Isaiah 40, 52 and 61."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Isaiah 61:1-3",
+     "note": "'The LORD hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted... to comfort all that mourn.' The hymn uses the same sequence: good news to the poor, the broken in spirit, those who mourn."
+    },
+    {
+     "ref": "Luke 4:18",
+     "note": "In the synagogue at Nazareth Jesus reads Isaiah 61 and says, 'This day is this scripture fulfilled in your ears.' The hymn shows that the same passage was cherished by others in the period, applied to their own teacher's calling."
+    },
+    {
+     "ref": "Matthew 5:3-4",
+     "note": "Jesus blesses 'the poor in spirit' and 'they that mourn'. Both the Beatitudes and the hymn draw on Isaiah 61."
+    }
+   ],
+   "questions": [
+    "What does the speaker believe the 'fountain' in his mouth is for? Why does he call those he serves 'dust like me'?",
+    "Isaiah 61 is used both in this hymn and by Jesus in Luke 4. What is similar in how each uses it, and what is different?",
+    "How does the hope of being joined with the sons of heaven connect with the speaker's sense of being taken from dust?"
+   ]
+  },
+  "24": {
+   "title": "Angels, Bastard Spirits and Bound Rebels",
+   "overview": "These very fragmentary lines speak of angels, divine beings brought down from their place, rebels 'bound until the time of your good will', and 'the spirits of the bastards' who do wickedly in flesh. The column seems to draw on the tradition of the fallen Watchers and their giant offspring known from 1 Enoch. In the middle of it the speaker says simply, 'I am flesh', and thanks God for uncovering mysteries to his heart.",
+   "sections": [
+    {
+     "verses": "1-4",
+     "title": "The mysteries of rebellion",
+     "paragraphs": [
+      "Verse 1 speaks of angels, 'the mysteries of rebellion' and the changing of flesh through guilt, and of divine beings brought down from their place. Verse 2 mentions some who are 'bound until the time of your good will' and who were 'lofty in strength and abundant in flesh'. Verse 3 says that 'all the spirits of the bastards do wickedly in flesh'.",
+      "In 1 Enoch the 'bastards' are the giants born to the fallen Watchers and human women (Genesis 6:1-4), whose spirits live on as evil spirits after their death, while the Watchers themselves are bound until judgment. Many scholars think this column alludes to that story, though too little survives to be sure how it was told. In verse 4 the speaker turns to himself: God has uncovered His mysteries to his heart, even though 'I am flesh'. He speaks of God as honored above 'the sons of God' and of 'the boundaries of the peoples'."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Bastards",
+     "meaning": "Hebrew mamzerim. In Enochic tradition, the giants born of fallen angels and women, whose spirits became evil spirits."
+    },
+    {
+     "term": "Sons of God",
+     "meaning": "Here heavenly beings, as in Genesis 6:2 and Job 1:6."
+    },
+    {
+     "term": "Watchers",
+     "meaning": "In 1 Enoch, the angels who came down and sinned with human women. The word does not survive here, but the story seems to lie behind the column."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Genesis 6:1-4",
+     "note": "'The sons of God came in unto the daughters of men' and there were 'giants in the earth'. The column seems to draw on later retellings of this brief passage."
+    },
+    {
+     "ref": "Jude 6",
+     "note": "Jude speaks of 'the angels which kept not their first estate' held 'in everlasting chains... unto the judgment'. The hymn mentions beings 'bound until the time of your good will'."
+    },
+    {
+     "ref": "Deuteronomy 32:8",
+     "note": "The KJV says God 'set the bounds of the people according to the number of the children of Israel'. A copy of Deuteronomy from Qumran reads 'sons of God' here, and the hymn likewise links 'the boundaries of the peoples' with 'the sons of God'."
+    }
+   ],
+   "questions": [
+    "Why might a hymn of thanksgiving include reflection on rebellious spirits and their judgment?",
+    "What does the speaker's short confession, 'I am flesh', add to this column about powerful beings?"
+   ]
+  },
+  "25": {
+   "title": "Judgment in Heaven, Earth and Sheol",
+   "overview": "A fragmentary column about God's coming judgment on all the spirits of wickedness. God will judge 'the host on high' on high, those on earth on earth, and those in Sheol below, declaring 'the righteous righteous and the wicked wicked'. After a line about telling this in the congregation, a new psalm begins 'For the Instructor'.",
+   "sections": [
+    {
+     "verses": "1-4",
+     "title": "The end of the spirits of wickedness",
+     "paragraphs": [
+      "The opening verses picture the faithful set with 'the congregation of your holy ones' while the spirits of wickedness are removed and their place laid waste, so that 'evil will be no more'. God has made His true judgment known at the appointed time and given flesh insight into 'the time of the testimony'.",
+      "Verse 3 gives the scope of judgment: the host on high, those who live on earth, and those in Sheol below. No realm lies outside God's reach, 'for there is none apart from you'. Verse 4 mentions singing and praise in the council of the holy and the speaker telling what he knows 'in the congregation'."
+     ]
+    },
+    {
+     "verses": "5",
+     "title": "A new psalm for the Instructor",
+     "paragraphs": [
+      "Only a few words of the new heading survive: 'For the Instructor, a psalm', with mention of 'the kings of old', groaning, and the words 'I will be exalted'. Parts of the hymn that follows into the next column are also known from copies found in Cave 4."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Spirits of wickedness",
+     "meaning": "Evil spiritual powers that the scrolls expect God to destroy at the end of the present age."
+    },
+    {
+     "term": "Congregation of your holy ones",
+     "meaning": "The assembly of angels, with whom the hymns hope the faithful will stand."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Deuteronomy 25:1",
+     "note": "Judges 'shall justify the righteous, and condemn the wicked'. The hymn describes God's judgment with the same pairing."
+    },
+    {
+     "ref": "Philippians 2:10",
+     "note": "Paul speaks of every knee bowing, 'of things in heaven, and things in earth, and things under the earth'. The hymn names the same three realms, though as the scope of God's judgment rather than of homage to Jesus."
+    },
+    {
+     "ref": "Isaiah 24:21",
+     "note": "'The LORD shall punish the host of the high ones that are on high, and the kings of the earth upon the earth.' The hymn's judgment of the host on high and those on earth closely echoes this verse."
+    }
+   ],
+   "questions": [
+    "Why do you think the hymn stresses that God's judgment reaches heaven, earth and Sheol alike?",
+    "How might the hope that 'evil will be no more' have sustained a community that felt surrounded by wickedness?"
+   ]
+  },
+  "26": {
+   "title": "A Call to Rejoice",
+   "overview": "Scattered phrases of a hymn that calls on others to rejoice, exalt God's name and proclaim together. It praises God who lifts up 'those on earth who stumble' and gives everlasting joy in their dwellings. Parts of this hymn also survive in copies from Cave 4, which are not used in our edition.",
+   "sections": [
+    {
+     "verses": "1-4",
+     "title": "Rejoice and exalt His name",
+     "paragraphs": [
+      "Unlike most of the collection, these lines are addressed to a group: 'Rejoice... Exalt... his name... Proclaim... together.' God reveals hidden things and lifts up the lowly; 'those on earth who stumble he lifts up', and 'everlasting joy is in their dwellings'. The speakers then say 'we have insight into your truth', praising the 'God of righteousness'.",
+      "The column ends with the familiar question, 'What is flesh compared with these things?' Scholars connect this column with Cave 4 copies of the Hymns and with a related hymn found in another Cave 4 manuscript, in which a speaker claims an exalted place among the divine beings. Who that speaker is, and how the versions relate, is debated. Our edition follows only the main scroll, so the column remains a set of fragments here."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Station",
+     "meaning": "An assigned place or post, used in the scrolls for one's standing in the community or among the angels."
+    }
+   ],
+   "bibleLinks": [
+    {
+     "ref": "Psalm 145:14",
+     "note": "'The LORD upholdeth all that fall, and raiseth up all those that be bowed down.' The hymn praises God who lifts up those who stumble."
+    },
+    {
+     "ref": "Isaiah 35:10",
+     "note": "The ransomed come to Zion 'with songs and everlasting joy upon their heads'. The hymn speaks of 'everlasting joy' in the dwellings of those God lifts up."
+    }
+   ],
+   "questions": [
+    "How does this hymn's call to a group to rejoice differ from the personal 'I thank you' hymns elsewhere in the scroll?",
+    "What does it mean that God lifts up those who stumble, and why would that be cause for shared joy?"
+   ]
+  },
+  "27": {
+   "title": "A Few Surviving Words",
+   "overview": "Only a handful of words survive from this column. They are too few to follow a thought, but they remind the reader how much of the scroll's end has been lost.",
+   "sections": [
+    {
+     "verses": "1",
+     "title": "Scattered words",
+     "paragraphs": [
+      "The surviving words, 'you delighted in' and 'without', fit the language of God's good pleasure that runs through the hymns, but nothing more can be said about the hymn they belonged to. Other copies of the collection from Cave 4 may once have overlapped with lost parts of these final columns."
+     ]
+    }
+   ],
+   "terms": [],
+   "bibleLinks": [],
+   "questions": [
+    "What does it mean for our reading of the Thanksgiving Hymns that their beginning and end survive only in scraps?",
+    "Which themes from the better-preserved columns would you expect the lost hymns here to have carried?"
+   ]
+  },
+  "28": {
+   "title": "The Last Surviving Line",
+   "overview": "A single line of scattered words is all that remains of this column, the last surviving column of the scroll. Even so, the familiar themes of the collection appear: 'dust like me', God's glory, and the hands of His might.",
+   "sections": [
+    {
+     "verses": "1",
+     "title": "Dust and glory",
+     "paragraphs": [
+      "The words 'dust like me', 'your glory', 'wonderfully', 'holy' and 'by the hands of your might' gather in one broken line the two poles of the whole collection: human frailty and God's glory and power. How the scroll ended is not known."
+     ]
+    }
+   ],
+   "terms": [],
+   "bibleLinks": [],
+   "questions": [
+    "The last words of the scroll pair 'dust like me' with 'your glory'. Why might that pairing sum up the Thanksgiving Hymns so well?",
+    "How has reading these hymns shaped your own sense of human frailty and of God's mercy?"
+   ]
+  }
+ }
+}
