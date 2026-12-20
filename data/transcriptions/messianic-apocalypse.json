@@ -1,0 +1,288 @@
+{
+ "slug": "messianic-apocalypse",
+ "manuscript": "4Q521",
+ "license": "CC BY 4.0",
+ "status": "AI reading from photographs, checked against the published transcription for disagreements; not yet reviewed by a specialist",
+ "notation": {
+  "°": "damaged but probable letter",
+  "?": "illegible letter",
+  "…": "lost text",
+  "(^ ^)": "written above the line",
+  "{ }": "letters erased by the scribe",
+  "••••": "the divine name written as four dots",
+  "׃": "scribe's space / break"
+ },
+ "images": [
+  {
+   "id": "B-513137",
+   "role": "primary"
+  },
+  {
+   "id": "B-513138",
+   "role": "secondary"
+  }
+ ],
+ "columns": [
+  {
+   "label": "Fragment 2, column 2",
+   "image": "B-513137",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…ים והארץ ישמעו למשיחו",
+     "en": "[…] the heavens and the earth will listen to his anointed one,",
+     "box": [
+      0.44,
+      0.234,
+      0.67,
+      0.27
+     ]
+    },
+    {
+     "n": 2,
+     "he": "…ש°ר° ב°ם° לוא יסוג ממצות קדושים",
+     "en": "[… th]at is in them will not turn away from the commandments of the holy ones.",
+     "box": [
+      0.4,
+      0.272,
+      0.7,
+      0.308
+     ],
+     "uncertain": "the first two words are on a damaged edge; the third letter of יסוג was first taken for ש and corrected to ס after comparison; there may be a trace after ג"
+    },
+    {
+     "n": 3,
+     "he": "התאמצו מבקשי אדני בעבדתו",
+     "en": "Take courage, you who seek the Lord, in his service!",
+     "box": [
+      0.47,
+      0.312,
+      0.73,
+      0.348
+     ]
+    },
+    {
+     "n": 4,
+     "he": "הלוא בזאת תמצאו את אדני כל המיחלים בלבם",
+     "en": "Is it not in this that you will find the Lord, all you who hope in your hearts?",
+     "box": [
+      0.36,
+      0.352,
+      0.74,
+      0.388
+     ],
+     "uncertain": "a small trace stands above the start of this line at the right edge; it was not identified"
+    },
+    {
+     "n": 5,
+     "he": "כ°י אדני חסידים יבקר וצדיקים בשם יקרא",
+     "en": "For the Lord will look after the devout and call the righteous by name.",
+     "box": [
+      0.36,
+      0.401,
+      0.74,
+      0.437
+     ]
+    },
+    {
+     "n": 6,
+     "he": "ועל ענוים רוחו תרחף ואמונים יחליף בכחו",
+     "en": "Over the humble his spirit will hover, and the faithful he will renew by his power.",
+     "box": [
+      0.38,
+      0.445,
+      0.74,
+      0.481
+     ]
+    },
+    {
+     "n": 7,
+     "he": "…?ב°ד את חסידים על כסא מלכות עד",
+     "en": "[…] he will honor the devout on the throne of an eternal kingdom,",
+     "box": [
+      0.4,
+      0.492,
+      0.74,
+      0.528
+     ],
+     "uncertain": "the opening of the line is broken; we see only the end of the first verb. The dataset reads כי יכבד with damaged letters"
+    },
+    {
+     "n": 8,
+     "he": "מתיר אסורים פוקח עורים זוקף כ°…",
+     "en": "setting prisoners free, giving sight to the blind, raising up those who are b[owed down …]",
+     "box": [
+      0.43,
+      0.53,
+      0.73,
+      0.566
+     ]
+    },
+    {
+     "n": 9,
+     "he": "…ל°ם° א°ד°ב°ק° …ם ובחסד°ו° …",
+     "en": "[…] I will cling […] and in his steadfast love […]",
+     "box": [
+      0.43,
+      0.582,
+      0.73,
+      0.618
+     ],
+     "uncertain": "two separate pieces; the letters of אדבק are faint and were confirmed only after comparison"
+    },
+    {
+     "n": 10,
+     "he": "…ר° … ש לוא יתאחר",
+     "en": "[…] will not be delayed […]",
+     "box": [
+      0.43,
+      0.632,
+      0.73,
+      0.668
+     ],
+     "uncertain": "the middle of the line is lost or rubbed; we see only scattered traces before ש. The dataset reads ופר[י מעש]ה טוב לאיש"
+    },
+    {
+     "n": 11,
+     "he": "ונכ(^ב^)דות שלוא היו יעשה אדני כאשר ד°…",
+     "en": "And glorious things such as have never been, the Lord will do, as he s[aid],",
+     "box": [
+      0.38,
+      0.672,
+      0.74,
+      0.708
+     ],
+     "uncertain": "we first read this word as ונפלאות (wonders), taking the letter written above the line for the top of a ל; on comparison the traces fit ונכדות with ב added above the line"
+    },
+    {
+     "n": 12,
+     "he": "…א° חללים ומתים יחיה ענוים יבשר",
+     "en": "[… he will] heal the wounded, give life to the dead, and bring good news to the humble;",
+     "box": [
+      0.36,
+      0.718,
+      0.73,
+      0.754
+     ],
+     "uncertain": "the first word is broken; only its last letter is visible (the dataset reads כי ירפא)"
+    },
+    {
+     "n": 13,
+     "he": "… נ°ת°ו°ש°י°ם° י°נ°ה°ל° ו°ר°ע°ב°י°ם° י°ע°ש°ר°",
+     "en": "[…] the uprooted he will guide, and the hungry he will make rich;",
+     "box": [
+      0.36,
+      0.757,
+      0.62,
+      0.793
+     ],
+     "uncertain": "badly rubbed; we could not read these words on our own and adopted the dataset's reading where the traces fit, marking every letter as damaged"
+    },
+    {
+     "n": 14,
+     "he": "… ו°כ°…",
+     "en": "[…] and all […]",
+     "box": [
+      0.45,
+      0.797,
+      0.58,
+      0.833
+     ],
+     "uncertain": "only a few letters survive; the dataset reads ונב[ונים …] וכלם כקד[ושים"
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "line": "2:ii:1",
+   "ours": "…ים",
+   "dataset": "[כי השמ]ים",
+   "decision": "Agree on the visible letters; the restored words are not copied."
+  },
+  {
+   "line": "2:ii:2",
+   "ours": "…ור° בם° / ישוג",
+   "dataset": "[וכל א]שר בם / יסוג",
+   "decision": "Dataset adopted for ש in אשר (traces fit) and for ס in יסוג: the letter is closed, unlike the scribe's ש in ישמעו. Restored words not copied."
+  },
+  {
+   "line": "2:ii:2",
+   "ours": "קדושים",
+   "dataset": "קדושים",
+   "decision": "Agree."
+  },
+  {
+   "line": "2:ii:5",
+   "ours": "כי (first letter unclear)",
+   "dataset": "כי",
+   "decision": "Agree; כ marked damaged."
+  },
+  {
+   "line": "2:ii:7",
+   "ours": "…?בד",
+   "dataset": "כ##י#? יכבד",
+   "decision": "Ours kept: we can see only the end of the verb; the dataset's damaged letters are not copied."
+  },
+  {
+   "line": "2:ii:7",
+   "ours": "ואת חסידים (first pass)",
+   "dataset": "את חסידים",
+   "decision": "Dataset adopted: on re-look there is no ו before את."
+  },
+  {
+   "line": "2:ii:8",
+   "ours": "זוקף כ…",
+   "dataset": "זוקף כפ##[ופים]",
+   "decision": "Agree on כ; the damaged פ was not seen; restoration not copied."
+  },
+  {
+   "line": "2:ii:9",
+   "ours": "…ם ובחסד°ו° (left piece); right piece unread",
+   "dataset": "ול[ע]לם אדבק# [במ]יחלים ובחסדו י?[",
+   "decision": "After comparison we accept that the right piece holds the end of לם and אדבק (all marked damaged) and that the large final mem ends מיחלים; we did not see the ו? ל of the line opening or the trailing י."
+  },
+  {
+   "line": "2:ii:10",
+   "ours": "…ר° … ש לוא יתאחר",
+   "dataset": "ופר#[י מעש]ה## ט##ו(#ב#) לאיש לוא יתאחר",
+   "decision": "Ours kept: beyond a trace of ר at the start and the end of the line we cannot read the damaged letters; the dataset's damaged ה, ט, ו, ב are not copied."
+  },
+  {
+   "line": "2:ii:11",
+   "ours": "ונפלאות",
+   "dataset": "ונכ(^ב^)דות",
+   "decision": "Dataset adopted: what we took for the head of a ל is a ב written above the line, and the letters we read as פ and א fit כ and ד."
+  },
+  {
+   "line": "2:ii:11",
+   "ours": "כאשר ד…",
+   "dataset": "כאשר ד#[בר]",
+   "decision": "Agree; restoration not copied."
+  },
+  {
+   "line": "2:ii:12",
+   "ours": "…א° חללים",
+   "dataset": "כ##י? ירפא חללים",
+   "decision": "Ours kept: only the last letter of ירפא is visible to us."
+  },
+  {
+   "line": "2:ii:13",
+   "ours": "traces only",
+   "dataset": "ו#?[דלי]ם# י?שב#[יע] נ(#ת#)ושים ינהל ורעבי#?ם יעשר#",
+   "decision": "Dataset adopted for נתושים ינהל ורעבים יעשר with every letter marked damaged; the start of the line (ודלים ישביע) is not represented because we cannot see it."
+  },
+  {
+   "line": "2:ii:14",
+   "ours": "… וכ…",
+   "dataset": "ונב#[ונים] ... וכלם כ##קד##[ושים",
+   "decision": "Ours kept: we see only ו and כ; the rest is not copied."
+  },
+  {
+   "line": "2:ii:15",
+   "ours": "not read",
+   "dataset": "וא[",
+   "decision": "Not represented: we could not locate this line on the photograph."
+  }
+ ]
+}

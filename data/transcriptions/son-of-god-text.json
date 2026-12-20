@@ -1,0 +1,322 @@
+{
+ "slug": "son-of-god-text",
+ "manuscript": "4Q246",
+ "license": "CC BY 4.0",
+ "status": "AI reading from photographs, checked against the published transcription for disagreements; not yet reviewed by a specialist",
+ "notation": {
+  "°": "damaged but probable letter",
+  "?": "illegible letter",
+  "…": "lost text",
+  "(^ ^)": "written above the line",
+  "{ }": "letters erased by the scribe",
+  "••••": "the divine name written as four dots",
+  "׃": "scribe's space / break"
+ },
+ "images": [
+  {
+   "id": "B-314651",
+   "role": "primary"
+  },
+  {
+   "id": "B-314650",
+   "role": "secondary"
+  }
+ ],
+ "columns": [
+  {
+   "label": "Column 1",
+   "image": "B-314651",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…לוה°י° שרת נפל קדם כרסיא ׃",
+     "en": "[…] rested upon him; he fell down before the throne.",
+     "box": [
+      0.62,
+      0.107,
+      0.99,
+      0.162
+     ]
+    },
+    {
+     "n": 2,
+     "he": "…כ°א° ?° עלמא אתה רגז ושניך",
+     "en": "[…] for ever. You are troubled, and your years",
+     "box": [
+      0.62,
+      0.181,
+      0.99,
+      0.236
+     ],
+     "uncertain": "a letter was corrected here (the dataset reads ל erased and ב written over it); we see a correction but cannot name the letters"
+    },
+    {
+     "n": 3,
+     "he": "…?א חזוך וכלא אתה עד עלמא ׃",
+     "en": "[…] your vision, and all of it is coming, for ever.",
+     "box": [
+      0.62,
+      0.255,
+      0.99,
+      0.31
+     ]
+    },
+    {
+     "n": 4,
+     "he": "…?ב°ין עקה ת°ת°א על ארעא ׃",
+     "en": "[…] great ones; distress will come upon the earth",
+     "box": [
+      0.62,
+      0.326,
+      0.99,
+      0.381
+     ]
+    },
+    {
+     "n": 5,
+     "he": "…ש°י°רין רב ? מ°ד°י°נתא",
+     "en": "[…] and great slaughter in the provinces",
+     "box": [
+      0.62,
+      0.407,
+      0.99,
+      0.462
+     ],
+     "uncertain": "first visible letters were misread on our first pass (ש before ח); dataset adopted with damage marks"
+    },
+    {
+     "n": 6,
+     "he": "…ל°ך אתור …צרין",
+     "en": "[…] king of Assyria […] Egypt",
+     "box": [
+      0.62,
+      0.485,
+      0.99,
+      0.54
+     ]
+    },
+    {
+     "n": 7,
+     "he": "…ר°ב° להוה ע°ל° …רעא",
+     "en": "[…] he will be great upon the earth.",
+     "box": [
+      0.62,
+      0.563,
+      0.99,
+      0.618
+     ]
+    },
+    {
+     "n": 8,
+     "he": "…ע°ב°ד°ון וכלא י°ש°מ°?ש°ו°ן",
+     "en": "[…] they will make, and all will serve",
+     "box": [
+      0.62,
+      0.644,
+      0.99,
+      0.699
+     ],
+     "uncertain": "most letters of both words damaged; readings adopted after comparison"
+    },
+    {
+     "n": 9,
+     "he": "…?א יתקרא ובשמה יתכנה ׃",
+     "en": "[…] he will be called, and by his name he will be named.",
+     "box": [
+      0.62,
+      0.734,
+      0.99,
+      0.789
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Column 2",
+   "image": "B-314651",
+   "lines": [
+    {
+     "n": 1,
+     "he": "ברה די אל יתאמר ובר עליון יקרונה ׃ כזיקיא",
+     "en": "He will be called the son of God, and they will call him son of the Most High. Like the sparks",
+     "box": [
+      0.05,
+      0.107,
+      0.59,
+      0.162
+     ]
+    },
+    {
+     "n": 2,
+     "he": "די חזותא כן מלכותהן תהוה ׃ שני… ימלכון על",
+     "en": "that you saw, so will their kingdom be. For years they will rule over",
+     "box": [
+      0.05,
+      0.181,
+      0.59,
+      0.236
+     ]
+    },
+    {
+     "n": 3,
+     "he": "ארעא וכלא ידשון עם לעם ידוש ומדינה למד°??ה° ׃",
+     "en": "the earth and trample everything: people will trample people, and province province,",
+     "box": [
+      0.05,
+      0.255,
+      0.59,
+      0.31
+     ]
+    },
+    {
+     "n": 4,
+     "he": "עד יקום עם אל וכלא ינוח מן חרב ׃",
+     "en": "until the people of God arises and all rest from the sword.",
+     "box": [
+      0.05,
+      0.326,
+      0.59,
+      0.381
+     ]
+    },
+    {
+     "n": 5,
+     "he": "מלכותה מלכות עלם וכל ארחתה בקשוט ׃ ידי°?",
+     "en": "His kingdom will be an everlasting kingdom, and all his ways will be in truth. He will judge",
+     "box": [
+      0.05,
+      0.407,
+      0.59,
+      0.462
+     ]
+    },
+    {
+     "n": 6,
+     "he": "ארעא בקש°ט וכלא יעבד שלם ׃ חרב מן ארעא יסף",
+     "en": "the earth in truth, and all will make peace. The sword will cease from the earth,",
+     "box": [
+      0.05,
+      0.485,
+      0.59,
+      0.54
+     ]
+    },
+    {
+     "n": 7,
+     "he": "וכל מדינתא לה יסגדון ׃ אל רבא באילה",
+     "en": "and all the provinces will bow down to him. The great God is his strength;",
+     "box": [
+      0.05,
+      0.563,
+      0.59,
+      0.618
+     ]
+    },
+    {
+     "n": 8,
+     "he": "הוא י°עבד לה קרב עממין ינתן בידה וכלהו°ן",
+     "en": "he will wage war for him. He will give peoples into his hand, and all of them",
+     "box": [
+      0.05,
+      0.644,
+      0.59,
+      0.699
+     ],
+     "uncertain": "first letter of יעבד could be ו (dataset ו?); וכלהון vs dataset וכלהן unresolved"
+    },
+    {
+     "n": 9,
+     "he": "ירמה קדמוהי ׃ שלטנה שלטן עלם וכל תהומ°י°",
+     "en": "he will cast down before him. His rule will be an everlasting rule, and all the depths",
+     "box": [
+      0.05,
+      0.734,
+      0.59,
+      0.789
+     ],
+     "uncertain": "a further letter-like trace after י, possibly א; not resolved"
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "line": "i:1",
+   "ours": "…לוה° / קד°ם",
+   "dataset": "ע]לוהי / קדם",
+   "decision": "Dataset adopted for the final י (traces fit); restored ע not copied."
+  },
+  {
+   "line": "i:2",
+   "ours": "…י°ט° ?לכא",
+   "dataset": "מ]לכא {{ל}}(<<ב>>) עלמא",
+   "decision": "Re-segmented after comparison: עלמא clearly visible; corrected letter left unnamed; first word end read כ°א°."
+  },
+  {
+   "line": "i:4",
+   "ours": "תהוא",
+   "dataset": "תתא",
+   "decision": "Dataset adopted: on a closer crop the second letter is ת, not ה+ו."
+  },
+  {
+   "line": "i:5",
+   "ours": "…?שח°רין / ו° ??נ°תא",
+   "dataset": "ונחשירי?ן / ב##מ##דינתא",
+   "decision": "Dataset adopted with damage marks for שירין and מדינתא; the letter before מדינתא is left illegible."
+  },
+  {
+   "line": "i:7",
+   "ours": "לחוה",
+   "dataset": "להוה",
+   "decision": "Dataset adopted: both letters are ה on a closer crop."
+  },
+  {
+   "line": "i:7",
+   "ours": "ע? ?רעא",
+   "dataset": "על# א##רעא",
+   "decision": "Dataset adopted for ל (only its ascender survives)."
+  },
+  {
+   "line": "i:8",
+   "ours": "…ב°מ°ר°ן / ושי° ?ין",
+   "dataset": "י]ע##בדון / ישמ##שון",
+   "decision": "Dataset adopted with every letter marked damaged; our letter identifications were wrong."
+  },
+  {
+   "line": "ii:2",
+   "ours": "שנין",
+   "dataset": "שני[ן]",
+   "decision": "Dataset adopted: the nun falls in a hole; not restored."
+  },
+  {
+   "line": "ii:3",
+   "ours": "למד°?…",
+   "dataset": "למדי#?[נ]ה",
+   "decision": "Agree; not restored."
+  },
+  {
+   "line": "ii:6",
+   "ours": "בקשו°ט",
+   "dataset": "בקש#ט",
+   "decision": "Dataset adopted: the stroke is part of a damaged ש."
+  },
+  {
+   "line": "ii:8",
+   "ours": "יעבד",
+   "dataset": "ו?עבד",
+   "decision": "Unresolved (י or ו); ours kept with damage mark."
+  },
+  {
+   "line": "ii:8",
+   "ours": "וכלהון",
+   "dataset": "וכלהן",
+   "decision": "Unresolved; ours kept with ו marked uncertain."
+  },
+  {
+   "line": "ii:9",
+   "ours": "תהומי°א°",
+   "dataset": "תהומי",
+   "decision": "Unresolved: an extra trace after י; ours written תהומ°י°."
+  }
+ ]
+}

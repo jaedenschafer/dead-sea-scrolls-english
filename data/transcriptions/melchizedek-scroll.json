@@ -1,0 +1,501 @@
+{
+ "slug": "melchizedek-scroll",
+ "manuscript": "11Q13",
+ "license": "CC BY 4.0",
+ "status": "AI reading from photographs, checked against the published transcription for disagreements; not yet reviewed by a specialist",
+ "notation": {
+  "°": "damaged but probable letter",
+  "?": "illegible letter",
+  "…": "lost text",
+  "(^ ^)": "written above the line",
+  "{ }": "letters erased by the scribe",
+  "••••": "the divine name written as four dots",
+  "׃": "scribe's space / break"
+ },
+ "images": [
+  {
+   "id": "B-483340",
+   "role": "primary"
+  },
+  {
+   "id": "B-483339",
+   "role": "secondary"
+  }
+ ],
+ "columns": [
+  {
+   "label": "Column 2 (fragment 2)",
+   "image": "B-483340",
+   "lines": [
+    {
+     "n": 1,
+     "he": "… ?° ?° … ?° ?° …",
+     "en": "[…]",
+     "box": [
+      0.25,
+      0.144,
+      0.6,
+      0.18
+     ],
+     "uncertain": "only scattered traces on darkened leather; the published transcription reads מ and על among them, which we cannot confirm"
+    },
+    {
+     "n": 2,
+     "he": "… ואשר אמר בשנת היובל° …",
+     "en": "[…] And as for what he said, “In the year of jubilee […]",
+     "box": [
+      0.14,
+      0.179,
+      0.88,
+      0.215
+     ],
+     "uncertain": "the ascender of the final ל of היובל is lost in a darkened band; the start of the line is on blackened leather we cannot read"
+    },
+    {
+     "n": 3,
+     "he": "… ש°מוט כול בעל משה יד אשר יש° …",
+     "en": "[…] every creditor shall release what he has lent […]",
+     "box": [
+      0.1,
+      0.215,
+      0.9,
+      0.251
+     ],
+     "uncertain": "the scroll writes יד where the Bible has ידו; the end of ישה was not visible to us"
+    },
+    {
+     "n": 4,
+     "he": "… ?° ?° … א°ח°רית הימים על השבויים אשר …",
+     "en": "[…] the last days, concerning the captives who […]",
+     "box": [
+      0.1,
+      0.25,
+      0.9,
+      0.286
+     ],
+     "uncertain": "the first two letters (dataset ל, א) are on blackened leather and we cannot identify them"
+    },
+    {
+     "n": 5,
+     "he": "… ?° ?° … ?°ר° ומנח°ל°ת מלכי צדק כי° …",
+     "en": "[…] and from the inheritance of Melchizedek, for […]",
+     "box": [
+      0.1,
+      0.288,
+      0.9,
+      0.324
+     ],
+     "uncertain": "the first half of the line (dataset מוריהמה החבאו וסתרו) is on blackened leather; we see only faint traces and do not copy it. A hole cuts through ומנחלת"
+    },
+    {
+     "n": 6,
+     "he": "ישיבמה א°ליהמה ׃ וקרא להמה דרור לעזוב …",
+     "en": "he will bring them back to them. And he will proclaim liberty to them, to set them free […]",
+     "box": [
+      0.25,
+      0.326,
+      0.92,
+      0.362
+     ]
+    },
+    {
+     "n": 7,
+     "he": "… ?° ש°ב°ו°ע° היובל° ה°ראיש°ון אח°ר° ת°ש° …",
+     "en": "[…] in the first week of the jubilee after nine […]",
+     "box": [
+      0.3,
+      0.364,
+      0.9,
+      0.4
+     ],
+     "uncertain": "faint ink, partly on darkened leather; most letters were identified only after comparison with the published transcription"
+    },
+    {
+     "n": 8,
+     "he": "לכפר בו על כול בני … א° … ?ו°ר°ל° …",
+     "en": "to make atonement on it for all the sons of […] lot […]",
+     "box": [
+      0.27,
+      0.398,
+      0.92,
+      0.434
+     ],
+     "uncertain": "after the hole only a few damaged letters survive; the dataset reads אנש[י] גורל, which the traces fit but we could not read on our own"
+    },
+    {
+     "n": 9,
+     "he": "הואה הקץ ל°ש°נ°ת° ה°רצון למלכי צד°ק° ו° …",
+     "en": "That is the time of the year of favor for Melchizedek and […]",
+     "box": [
+      0.24,
+      0.435,
+      0.92,
+      0.471
+     ],
+     "uncertain": "the words between הקץ and רצון are faint; read after comparison"
+    },
+    {
+     "n": 10,
+     "he": "עליו בשירי דויד אשר אמר אלוהים …",
+     "en": "about him in the songs of David, who said, “God […]",
+     "box": [
+      0.25,
+      0.471,
+      0.92,
+      0.507
+     ]
+    },
+    {
+     "n": 11,
+     "he": "למרום שובה אל ידין עמים ׃ ואשר א° …",
+     "en": "on high return; God will judge the peoples.” And as for what he […]",
+     "box": [
+      0.25,
+      0.51,
+      0.92,
+      0.546
+     ]
+    },
+    {
+     "n": 12,
+     "he": "(^????^) פשרו על בליעל ועל ר°ו°ח°י° גורלו אש° …",
+     "en": "Its interpretation concerns Belial and the spirits of his lot, who […]",
+     "box": [
+      0.26,
+      0.547,
+      0.93,
+      0.583
+     ],
+     "uncertain": "small letters are written above the start of the line; we cannot read them and the published transcription does not record them. A hole damages רוחי"
+    },
+    {
+     "n": 13,
+     "he": "ומלכי צדק יקום נק°ם° משפ°ט°י א° …",
+     "en": "And Melchizedek will carry out the vengeance of the judgments of […]",
+     "box": [
+      0.3,
+      0.588,
+      0.92,
+      0.624
+     ]
+    },
+    {
+     "n": 14,
+     "he": "ובעזרו כו°ל אלי … ו°אה א° …",
+     "en": "And all the godlike beings […] are his help, and he […]",
+     "box": [
+      0.3,
+      0.627,
+      0.92,
+      0.663
+     ],
+     "uncertain": "in כול the ו is crowded and uncertain"
+    },
+    {
+     "n": 15,
+     "he": "הזואת הואה יום ה… … ?°ר אמ° …",
+     "en": "This is the day of […] […] said […]",
+     "box": [
+      0.33,
+      0.666,
+      0.92,
+      0.702
+     ]
+    },
+    {
+     "n": 16,
+     "he": "על הרים רגל… מבש… …שמיע שלום מב…",
+     "en": "upon the mountains the feet of […] her[ald …] proclaims peace, her[ald …]",
+     "box": [
+      0.28,
+      0.708,
+      0.92,
+      0.744
+     ]
+    },
+    {
+     "n": 17,
+     "he": "פ°שרו ההר°י°ם° … ה°נ°ביאי° המה א° …",
+     "en": "Its interpretation: the mountains […] the prophets; they […]",
+     "box": [
+      0.2,
+      0.75,
+      0.85,
+      0.786
+     ],
+     "uncertain": "on the lower right piece we first read the letters as חודו; on comparison they fit ההרים, but the line is badly damaged and the arrangement of the small pieces is the editors'"
+    },
+    {
+     "n": 18,
+     "he": "והמבשר ה° … מ°שיח הרו° … כאשר אמר ד° …",
+     "en": "And the herald is […] the anointed one of the spi[rit …] as D[…] said […]",
+     "box": [
+      0.15,
+      0.79,
+      0.85,
+      0.826
+     ],
+     "uncertain": "this line runs across three separate pieces; their placement follows the mounted plate"
+    },
+    {
+     "n": 19,
+     "he": "טו°ב° מ° … הואה הכ°תוב עליו אשר …",
+     "en": "good […] he is the one about whom it is written that […]",
+     "box": [
+      0.12,
+      0.827,
+      0.85,
+      0.863
+     ]
+    },
+    {
+     "n": 20,
+     "he": "לנ°ח° … ש°כילמה בכול קצי ה° …",
+     "en": "to com[fort …] […] instruct them in all the ages of […]",
+     "box": [
+      0.12,
+      0.866,
+      0.85,
+      0.902
+     ]
+    },
+    {
+     "n": 21,
+     "he": "ב°אמת ל° … מ°ה° א° …",
+     "en": "in truth […] […]",
+     "box": [
+      0.15,
+      0.904,
+      0.85,
+      0.94
+     ],
+     "uncertain": "only a few letters on small pieces"
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "line": "ii:1",
+   "ours": "traces only",
+   "dataset": "…מ## … ע##ל##[",
+   "decision": "Not adopted: we cannot identify the letters; left as illegible."
+  },
+  {
+   "line": "ii:2",
+   "ours": "בשנת הזואת",
+   "dataset": "בשנת היובל [הזואת",
+   "decision": "Dataset adopted: on a closer crop the word is היובל (five letters, a ל base whose ascender is lost); our first pass had read the next, restored word."
+  },
+  {
+   "line": "ii:2",
+   "ours": "ואשר (clear)",
+   "dataset": "ו#? א##ש##ר, preceded by ]ל##",
+   "decision": "Ours kept: the letters are clear on the infrared image; the ל before it is on blackened leather we cannot read."
+  },
+  {
+   "line": "ii:3",
+   "ours": "…מוט",
+   "dataset": "שמוט",
+   "decision": "Dataset adopted for ש with a damage mark: only part of it is on the light leather."
+  },
+  {
+   "line": "ii:3",
+   "ours": "יש° …",
+   "dataset": "יש#ה",
+   "decision": "Not adopted: the ה was not visible to us; line end left as lost."
+  },
+  {
+   "line": "ii:3",
+   "ours": "יד",
+   "dataset": "יד",
+   "decision": "Agree. The scroll writes יד, not the biblical ידו; kept as written."
+  },
+  {
+   "line": "ii:4",
+   "ours": "…רית",
+   "dataset": "ל## א##ח##רית",
+   "decision": "Dataset adopted for א and ח with damage marks; ל and א at the start of the line are on blackened leather and are left illegible."
+  },
+  {
+   "line": "ii:4",
+   "ours": "line ends at אשר",
+   "dataset": "…אשר[ ]ו אש##ר",
+   "decision": "The final ואשר is not on this photograph; not copied."
+  },
+  {
+   "line": "ii:5",
+   "ours": "first half unread",
+   "dataset": "מ#ו(#ר#)י(#ה#)מה הח#בא#ו? ו? ס#ת#ר#[ו]",
+   "decision": "Not adopted: on blackened leather; we see traces only and keep them illegible except a probable ר before the hole."
+  },
+  {
+   "line": "ii:5",
+   "ours": "ומנחלת uncertain",
+   "dataset": "ומנחלת",
+   "decision": "Dataset adopted with damage marks on ח and ל: a hole runs through the word."
+  },
+  {
+   "line": "ii:5",
+   "ours": "line ends at כי",
+   "dataset": "כי#?[א …] והמה נח##ל##[ת מלכי צ]דק אשר",
+   "decision": "The words after כי are not on this photograph; not copied."
+  },
+  {
+   "line": "ii:6",
+   "ours": "…ישיבמה",
+   "dataset": "ישיבמה",
+   "decision": "Dataset adopted: the leather to the right is blank, so this is the start of the line, not a break."
+  },
+  {
+   "line": "ii:6",
+   "ours": "no space marked",
+   "dataset": "אליהמה ׃ וקרא",
+   "decision": "Dataset adopted: there appears to be a wider space here (not certain)."
+  },
+  {
+   "line": "ii:6",
+   "ours": "line ends at לעזוב",
+   "dataset": "לעזוב לה#מה#[ משא ]כ#ו?ל עוונותיהמה ׃ ו[כן יהי]ה## ה# דבר הזה",
+   "decision": "The rest of the line is not on this photograph; not copied."
+  },
+  {
+   "line": "ii:7",
+   "ours": "not read",
+   "dataset": "ב## ש##ב##ו#?ע## היובל ה## ראיש##ון אח#ר## ת##ש##[",
+   "decision": "Dataset adopted with damage marks throughout; we saw only that the traces fit. The first letter is left illegible."
+  },
+  {
+   "line": "ii:7",
+   "ours": "—",
+   "dataset": "…יובלים ׃ וי?[ום הכפ]ו#?רים ה[וא]ה ס##[וף] ה##[יו]בל העשירי",
+   "decision": "Not on this photograph; not copied."
+  },
+  {
+   "line": "ii:8",
+   "ours": "…ורל (first pass)",
+   "dataset": "[אור ו]א#נש[י] ג?ורל מל[כי]צדק …",
+   "decision": "Partly adopted: we mark a damaged א and ?ורל; the rest of the line is not on this photograph."
+  },
+  {
+   "line": "ii:9",
+   "ours": "והואה",
+   "dataset": "הואה",
+   "decision": "Dataset adopted: there is no ו before the first word; our first pass added it."
+  },
+  {
+   "line": "ii:9",
+   "ours": "faint",
+   "dataset": "ל##שנת הרצון",
+   "decision": "Dataset adopted with damage marks: the words are faint and were read after comparison."
+  },
+  {
+   "line": "ii:10",
+   "ours": "line ends at אלוהים",
+   "dataset": "אלוהים [נ]צ#ב בע#[דת אל] בקורב אלוהים ישפוט ׃ ועליו א#מ#[ר ו]ע#לי[ה]",
+   "decision": "The rest of the line is not on this photograph; not copied."
+  },
+  {
+   "line": "ii:11",
+   "ours": "למרומה שובה",
+   "dataset": "למרום שובה",
+   "decision": "Dataset adopted: our first pass split the letters wrongly; the shape we took for ה belongs to שובה."
+  },
+  {
+   "line": "ii:11",
+   "ours": "line ends at ואשר א",
+   "dataset": "…ואשר א[מר עד מתי ת]שפוטו עוול ופני רשע[י]ם תש[או ס]לה",
+   "decision": "The rest of the line is not on this photograph; not copied."
+  },
+  {
+   "line": "ii:12",
+   "ours": "small letters above the line",
+   "dataset": "not recorded",
+   "decision": "Ours kept as (^????^): there is ink above the start of the line; we cannot read it."
+  },
+  {
+   "line": "ii:12",
+   "ours": "ר… (hole)",
+   "dataset": "ר#וח##י",
+   "decision": "Dataset adopted with damage marks."
+  },
+  {
+   "line": "ii:13",
+   "ours": "נקם משפטי",
+   "dataset": "נק##ם## משפ##ט##י",
+   "decision": "Agree; damage marks kept."
+  },
+  {
+   "line": "ii:14",
+   "ours": "…ואה א",
+   "dataset": "[ה צדק ו ה]ו#?אה א[שר] כ#ו?ל בני אל ׃ והפ[",
+   "decision": "Agree on ואה א; the rest is not on this photograph."
+  },
+  {
+   "line": "ii:14",
+   "ours": "כ?ל",
+   "dataset": "כול",
+   "decision": "Dataset adopted with the ו marked uncertain: there is little room for it."
+  },
+  {
+   "line": "ii:15",
+   "ours": "והואה",
+   "dataset": "הואה",
+   "decision": "Dataset adopted: what we took for ו is the right leg of ה; our first pass added a ו."
+  },
+  {
+   "line": "ii:15",
+   "ours": "…יר אנ°",
+   "dataset": "[א]שר אמ#ר#",
+   "decision": "Dataset adopted for מ; we keep the letter before ר illegible."
+  },
+  {
+   "line": "ii:15",
+   "ours": "—",
+   "dataset": "[ביד ישע]יה הנביא אשר אמר [מה] נ?אוו",
+   "decision": "Not on this photograph; not copied."
+  },
+  {
+   "line": "ii:16",
+   "ours": "רגל…",
+   "dataset": "רגל[י]",
+   "decision": "Agree that the י is not preserved."
+  },
+  {
+   "line": "ii:17",
+   "ours": "…ה חודו (lower right piece)",
+   "dataset": "פ#שרו ההר#י#?ם",
+   "decision": "Dataset adopted with damage marks: our first reading of these letters was wrong; ה in this hand looks like ח."
+  },
+  {
+   "line": "ii:17",
+   "ours": "…?נביאו",
+   "dataset": "ה# נ?ביאי?[ם]",
+   "decision": "Dataset adopted with damage marks; the last letter could be ו or י."
+  },
+  {
+   "line": "ii:18",
+   "ours": "ומבשר",
+   "dataset": "והמבשר",
+   "decision": "Dataset adopted: a small ה is visible after the ו."
+  },
+  {
+   "line": "ii:19",
+   "ours": "הואה ה? … עליו אשר",
+   "dataset": "הואה הכ##תוב עליו אשר",
+   "decision": "Dataset adopted for כ and the word הכתוב, partly in a hole; damage marked."
+  },
+  {
+   "line": "ii:20",
+   "ours": "not read",
+   "dataset": "ל[ה]שכילמה",
+   "decision": "Dataset adopted for ש°כילמה with damage mark; we do not restore ל[ה]."
+  },
+  {
+   "line": "ii:22-25",
+   "ours": "—",
+   "dataset": "lines 22–25",
+   "decision": "Not on this photograph (fragment 2); not transcribed here."
+  }
+ ]
+}

@@ -1,0 +1,567 @@
+{
+ "slug": "testimonia",
+ "manuscript": "4Q175",
+ "license": "CC BY 4.0",
+ "status": "AI reading from photographs, checked against the published transcription for disagreements; not yet reviewed by a specialist",
+ "notation": {
+  "°": "damaged but probable letter",
+  "?": "illegible letter",
+  "…": "lost text",
+  "(^ ^)": "written above the line",
+  "{ }": "letters erased by the scribe",
+  "••••": "the divine name written as four dots",
+  "׃": "scribe's space / break"
+ },
+ "images": [
+  {
+   "id": "B-280215",
+   "role": "primary"
+  },
+  {
+   "id": "B-278407",
+   "role": "secondary"
+  }
+ ],
+ "columns": [
+  {
+   "label": "Column 1",
+   "image": "B-280215",
+   "lines": [
+    {
+     "n": 1,
+     "he": "וידבר •••• אל מושה לאמור שמעת את קול דברי",
+     "en": "The LORD spoke to Moses, saying: “I have heard the sound of the words of",
+     "box": [
+      0.21,
+      0.185,
+      0.745,
+      0.203
+     ]
+    },
+    {
+     "n": 2,
+     "he": "העם הזה אשר דברו אליכה היטיבו כול אשר דברו",
+     "en": "this people, which they spoke to you. Everything they have said is good.",
+     "box": [
+      0.21,
+      0.203,
+      0.745,
+      0.221
+     ]
+    },
+    {
+     "n": 3,
+     "he": "מי ינתן ויהיה לבבם (^זה^) להם לירא אותי ולשמור את כול",
+     "en": "If only they had such a heart, to fear me and to keep all",
+     "box": [
+      0.21,
+      0.222,
+      0.745,
+      0.24
+     ]
+    },
+    {
+     "n": 4,
+     "he": "מצותי כול היומים למעאן יטב להמ ולבניהם לעולם",
+     "en": "my commandments every day, so that it may go well with them and with their children for ever.",
+     "box": [
+      0.21,
+      0.24,
+      0.745,
+      0.258
+     ]
+    },
+    {
+     "n": 5,
+     "he": "נבי אקים לאהםה מקרב אחיהםה כמוכה ונתתי דברי",
+     "en": "I will raise up for them a prophet like you from among their brothers, and I will put my words",
+     "box": [
+      0.21,
+      0.258,
+      0.745,
+      0.276
+     ]
+    },
+    {
+     "n": 6,
+     "he": "בפיהו וידבר אליהםה את כול אשר אצונו ׃ והיה (^ה^)איש",
+     "en": "in his mouth, and he will speak to them all that I command him. And the man",
+     "box": [
+      0.21,
+      0.277,
+      0.745,
+      0.295
+     ]
+    },
+    {
+     "n": 7,
+     "he": "אשר לוא ישמע אל דברי אשר ידבר הנבי° בשמי אנוכי",
+     "en": "who will not listen to my words which the prophet speaks in my name, I myself",
+     "box": [
+      0.21,
+      0.295,
+      0.745,
+      0.313
+     ],
+     "uncertain": "last letter of הנבי uncertain; the word may be הנביא"
+    },
+    {
+     "n": 8,
+     "he": "אדרוש מעמו ׃",
+     "en": "will call him to account.”",
+     "box": [
+      0.57,
+      0.313,
+      0.745,
+      0.331
+     ]
+    },
+    {
+     "n": 9,
+     "he": "וישא משלו ויאמר נאם בלעם בנ בעור ונאם הגבר",
+     "en": "Then he took up his oracle and said: “The oracle of Balaam son of Beor, the oracle of the man",
+     "box": [
+      0.21,
+      0.332,
+      0.745,
+      0.35
+     ],
+     "uncertain": "נאם vs. dataset נאום: a ו could stand in a narrow space; not resolved"
+    },
+    {
+     "n": 10,
+     "he": "שהתם העין ׃ נואם שומע אמרי אל וידע דעת עליון אשר",
+     "en": "whose eye is opened; the oracle of one who hears the words of God and knows the knowledge of the Most High, who",
+     "box": [
+      0.21,
+      0.35,
+      0.745,
+      0.368
+     ]
+    },
+    {
+     "n": 11,
+     "he": "מחזה שדי יחזה נופל וגלו עין ׃ אראנו ולוא עתהא",
+     "en": "sees the vision of the Almighty, falling down, with his eyes uncovered. I see him, but not now;",
+     "box": [
+      0.21,
+      0.369,
+      0.745,
+      0.387
+     ]
+    },
+    {
+     "n": 12,
+     "he": "אשורנו ולוא קרוב ׃ דרך כוכב מיעקוב (^ויקום^) שבט מישראל ומחץ",
+     "en": "I behold him, but not near. A star has marched out of Jacob, and a scepter will rise out of Israel; it will crush",
+     "box": [
+      0.21,
+      0.387,
+      0.745,
+      0.405
+     ]
+    },
+    {
+     "n": 13,
+     "he": "פאתי מואב וקרקר א°ת° כול בני שית ׃",
+     "en": "the borders of Moab and tear down all the sons of Sheth.”",
+     "box": [
+      0.21,
+      0.405,
+      0.745,
+      0.423
+     ],
+     "uncertain": "את read only after comparison; traces fit"
+    },
+    {
+     "n": 14,
+     "he": "וללוי אמר הבו ללוי תמיך ואורך לאיש חסידך אשר",
+     "en": "And of Levi he said: “Give to Levi your Thummim and your Urim, to your faithful man, whom",
+     "box": [
+      0.21,
+      0.424,
+      0.745,
+      0.442
+     ]
+    },
+    {
+     "n": 15,
+     "he": "נסיתו במסה ותרבהו על מי מריבה ׃ (^ה^)אמר לאביו {לוא}",
+     "en": "you tested at Massah and with whom you strove at the waters of Meribah; who said to his father",
+     "box": [
+      0.21,
+      0.442,
+      0.745,
+      0.46
+     ]
+    },
+    {
+     "n": 16,
+     "he": "{???} ולאמו ל{א}ידעתיכהו ואת אחיו לוא הכיר ואת בנו לוא",
+     "en": "and to his mother, ‘I have not known you,’ and did not acknowledge his brothers, and did not",
+     "box": [
+      0.21,
+      0.46,
+      0.745,
+      0.478
+     ],
+     "uncertain": "faint erased letters at the start of the line"
+    },
+    {
+     "n": 17,
+     "he": "ידע ׃ כי שמר אמרתכה ובריתך ינצר ׃ (^ויאירו^) משפטיך ליעקוב",
+     "en": "know his son. For he kept your word and guarded your covenant. They will make your judgments shine for Jacob,",
+     "box": [
+      0.21,
+      0.479,
+      0.745,
+      0.497
+     ],
+     "uncertain": "a blotted/erased word stands under the supralinear ויאירו"
+    },
+    {
+     "n": 18,
+     "he": "תורתכה לישראל יש(^י^)מו קטורה באפך וכל(^י^)ל על מזבחך ׃",
+     "en": "your law for Israel. They will set incense before you and whole offerings on your altar.",
+     "box": [
+      0.21,
+      0.497,
+      0.745,
+      0.515
+     ],
+     "uncertain": "the two supralinear yods were not independently verified at this resolution"
+    },
+    {
+     "n": 19,
+     "he": "ברך •••• חילו ופעל ידו תרצה מחץ (^מתנים^) קמו ומשנאו",
+     "en": "Bless his strength, LORD, and be pleased with the work of his hands. Strike the loins of those who rise against him, and of those who hate him,",
+     "box": [
+      0.21,
+      0.515,
+      0.745,
+      0.533
+     ]
+    },
+    {
+     "n": 20,
+     "he": "בל יקומו ׃",
+     "en": "so that they do not rise again.”",
+     "box": [
+      0.58,
+      0.534,
+      0.7,
+      0.552
+     ]
+    },
+    {
+     "n": 21,
+     "he": "בעת אשר כלה ישוע להלל ולהודות בתהלותי°ה°ו",
+     "en": "At the time when Joshua finished praising and giving thanks with his songs of praise,",
+     "box": [
+      0.21,
+      0.552,
+      0.745,
+      0.57
+     ],
+     "uncertain": "ה in בתהלותיהו accepted after re-look; letters are cramped"
+    },
+    {
+     "n": 22,
+     "he": "ויאמר ארור היש אשר יבנה את העיר הזות ׃ בבכורו",
+     "en": "he said: “Cursed is the man who builds this city! At the cost of his firstborn",
+     "box": [
+      0.21,
+      0.57,
+      0.745,
+      0.588
+     ]
+    },
+    {
+     "n": 23,
+     "he": "ייסדנה ובצעירו יציב דלתיה ׃ ואנה (^א°י°ש°^) ארור אחד בליעל",
+     "en": "he will lay its foundation, and at the cost of his youngest he will set up its gates.” And see, an accursed man, a man of Belial,",
+     "box": [
+      0.21,
+      0.589,
+      0.745,
+      0.607
+     ]
+    },
+    {
+     "n": 24,
+     "he": "עומד להיות פ°… קוש לעמו ומחתה לכול שכניו ׃ ועמד",
+     "en": "rises to be a fowler’s snare to his people and a terror to all his neighbors. And there will arise",
+     "box": [
+      0.21,
+      0.607,
+      0.745,
+      0.625
+     ],
+     "uncertain": "the letters between פ and קוש are lost in a damaged patch"
+    },
+    {
+     "n": 25,
+     "he": "…?מ°?… ?יות שניהמה כלי חמס ושבו ובנו את",
+     "en": "[…] the two of them, instruments of violence. And they will build again the",
+     "box": [
+      0.21,
+      0.625,
+      0.67,
+      0.643
+     ],
+     "uncertain": "only an isolated piece at the right with three letters survives before a gap"
+    },
+    {
+     "n": 26,
+     "he": "…?בו לה חומה ומגדלים לעשות לעוז רשע",
+     "en": "[…] and set up for it a wall and towers, to make it a stronghold of wickedness",
+     "box": [
+      0.21,
+      0.644,
+      0.555,
+      0.662
+     ]
+    },
+    {
+     "n": 27,
+     "he": "…בישראל ושערוריה באפרים וביהודה ׃",
+     "en": "[…] in Israel, and a horrible thing in Ephraim and in Judah.",
+     "box": [
+      0.21,
+      0.662,
+      0.555,
+      0.68
+     ]
+    },
+    {
+     "n": 28,
+     "he": "…ש°ו חנופה בארץ ונצה גדולה בבני",
+     "en": "[…] they will commit godlessness in the land, and great contempt among the sons of",
+     "box": [
+      0.21,
+      0.68,
+      0.555,
+      0.698
+     ]
+    },
+    {
+     "n": 29,
+     "he": "…ם° כמים על חל בת ציון ובחוק",
+     "en": "[…] like water on the rampart of the daughter of Zion and within the bounds of",
+     "box": [
+      0.21,
+      0.699,
+      0.555,
+      0.717
+     ]
+    },
+    {
+     "n": 30,
+     "he": "…??ו°שלמ° ׃",
+     "en": "[…] Jerusalem.",
+     "box": [
+      0.21,
+      0.717,
+      0.39,
+      0.735
+     ],
+     "uncertain": "only the end of the word survives; traces fit ירושלם"
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "line": "1:1",
+   "ours": "••••",
+   "dataset": "יייי",
+   "decision": "Notation only: the scroll writes the divine name as four dots; kept as dots."
+  },
+  {
+   "line": "1:2",
+   "ours": "אליך / הטיבו",
+   "dataset": "אליכה / היטיבו",
+   "decision": "Dataset adopted: on re-look ה after כ and י after ה are visible. Our first pass normalized toward the Bible text."
+  },
+  {
+   "line": "1:3",
+   "ours": "מי יתן",
+   "dataset": "מי ינתן",
+   "decision": "Dataset adopted: four letters with final nun visible."
+  },
+  {
+   "line": "1:4",
+   "ours": "הימים / למען / להם",
+   "dataset": "היומים / למעאן / להמ",
+   "decision": "Dataset adopted for all three: extra ו and א visible, open (non-final) mem in להמ."
+  },
+  {
+   "line": "1:5",
+   "ours": "נביא / לאהם / אחיהם",
+   "dataset": "נבי / לאהםה / אחיהםה",
+   "decision": "Dataset adopted: no א after נבי (the next א begins אקים); a ה follows final mem in both words."
+  },
+  {
+   "line": "1:5-6",
+   "ours": "line 5 ended בפיהו",
+   "dataset": "בפיהו begins line 6",
+   "decision": "Dataset adopted: re-crop showed line 5 ends ונתתי דברי and line 6 begins בפיהו; our first pass misplaced the word."
+  },
+  {
+   "line": "1:6",
+   "ours": "והיה (^ה^) האיש",
+   "dataset": "והיה (^ה^) איש",
+   "decision": "Dataset adopted: the supralinear ה is the article; we had counted it twice."
+  },
+  {
+   "line": "1:7",
+   "ours": "הנביא",
+   "dataset": "הנבי",
+   "decision": "Dataset adopted with the last letter marked uncertain (four or five letter-shapes; cramped)."
+  },
+  {
+   "line": "1:9",
+   "ours": "בנו",
+   "dataset": "בנ",
+   "decision": "Dataset adopted: non-final nun, no ו."
+  },
+  {
+   "line": "1:9",
+   "ours": "נאם",
+   "dataset": "נאום",
+   "decision": "Unresolved; ours kept (three clear letters, a ו could be squeezed in)."
+  },
+  {
+   "line": "1:10",
+   "ours": "שתום",
+   "dataset": "שהתם",
+   "decision": "Dataset adopted: ש, ה, ת, final mem visible."
+  },
+  {
+   "line": "1:11",
+   "ours": "וגלוי / עתה",
+   "dataset": "וגלו / עתהא",
+   "decision": "Dataset adopted: no final י in וגלו; a fourth letter (א) visible in עתהא."
+  },
+  {
+   "line": "1:13",
+   "ours": "כול",
+   "dataset": "את כול",
+   "decision": "Dataset adopted with both letters of את marked damaged; the traces fit but were not read independently."
+  },
+  {
+   "line": "1:14",
+   "ours": "תומיך / ואוריך / חסידכה",
+   "dataset": "תמיך / ואורך / חסידך",
+   "decision": "Dataset adopted: ואורך and חסידך clearly lack the extra letters on re-look; תמיך accepted with them."
+  },
+  {
+   "line": "1:15",
+   "ours": "נסיתה / ותריבהו",
+   "dataset": "נסיתו / ותרבהו",
+   "decision": "Dataset adopted: last letter of נסיתו is ו; ותרבהו has six letters."
+  },
+  {
+   "line": "1:15",
+   "ours": "faint letters at line end, unread",
+   "dataset": "{{לוא}} (erased)",
+   "decision": "Dataset adopted as an erasure: the ghostly letters are consistent with an erased לוא; marked {לוא}."
+  },
+  {
+   "line": "1:16",
+   "ours": "…? לוא ידעתיכה",
+   "dataset": "{{###}} ולאמו ל{{א}}(<<י>>)ד(^ע^)תיכהו",
+   "decision": "Dataset structure adopted: the supralinear ע was seen independently; the erasure and overwritten letter are consistent with the traces; final ו accepted."
+  },
+  {
+   "line": "1:16-17",
+   "ours": "line 16 ended לוא ידע; line 17 began כיא",
+   "dataset": "line 16 ends לוא; line 17 begins ידע כי",
+   "decision": "Dataset adopted: word-spacing on re-look supports it; spelling כי (no א)."
+  },
+  {
+   "line": "1:17",
+   "ours": "ינצרו",
+   "dataset": "ינצר",
+   "decision": "Dataset adopted: four letters."
+  },
+  {
+   "line": "1:17",
+   "ours": "blotted word under ויאירו",
+   "dataset": "not marked",
+   "decision": "Ours kept as a note only: a blotted word is visible under the supralinear correction."
+  },
+  {
+   "line": "1:18",
+   "ours": "ישימו / וכליל",
+   "dataset": "יש(^י^)מו / וכל(^י^)ל",
+   "decision": "Dataset adopted; the supralinear yods were not independently checked."
+  },
+  {
+   "line": "1:19",
+   "ours": "ידיו",
+   "dataset": "ידו",
+   "decision": "Dataset adopted."
+  },
+  {
+   "line": "1:20",
+   "ours": "יקומון°",
+   "dataset": "יקומו",
+   "decision": "Dataset adopted: the long stroke is not a final nun."
+  },
+  {
+   "line": "1:21",
+   "ours": "יהושע",
+   "dataset": "ישוע",
+   "decision": "Dataset adopted: four letters clearly visible."
+  },
+  {
+   "line": "1:21",
+   "ours": "בתהלותיו",
+   "dataset": "בתהלותיהו",
+   "decision": "Dataset adopted with ה marked damaged."
+  },
+  {
+   "line": "1:22",
+   "ours": "האיש",
+   "dataset": "היש",
+   "decision": "Dataset adopted: three letters, no א."
+  },
+  {
+   "line": "1:23",
+   "ours": "והנה",
+   "dataset": "ואנה",
+   "decision": "Dataset adopted: second letter is א."
+  },
+  {
+   "line": "1:24",
+   "ours": "פח יקוש",
+   "dataset": "פ[ח י]קוש",
+   "decision": "Agree the letters are lost; we do not restore them (written פ°… קוש)."
+  },
+  {
+   "line": "1:25",
+   "ours": "right portion unread",
+   "dataset": "ε ]#מ#[ ל ה]יות",
+   "decision": "Agree on the isolated piece (?מ?); we do not restore להיות."
+  },
+  {
+   "line": "1:25-29",
+   "ours": "many letters unread on first pass",
+   "dataset": "dataset readings",
+   "decision": "Lines 25-29 were read word by word against the dataset after our first pass failed; every word adopted fits the visible traces. Restorations in brackets not copied."
+  },
+  {
+   "line": "1:26",
+   "ours": "…ב°ו",
+   "dataset": "[ויצ]י?בו",
+   "decision": "We keep only the letters visible (…?בו)."
+  },
+  {
+   "line": "1:30",
+   "ours": "…שלמ",
+   "dataset": "י#?ר##ושלמ",
+   "decision": "Ours kept: only ושלמ is legible to us; traces before it fit ירושלם but are not read."
+  }
+ ]
+}

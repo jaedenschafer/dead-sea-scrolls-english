@@ -1,0 +1,470 @@
+{
+ "slug": "nahum-pesher",
+ "manuscript": "4Q169",
+ "license": "CC BY 4.0",
+ "status": "AI reading from photographs, checked against the published transcription for disagreements; not yet reviewed by a specialist",
+ "notation": {
+  "°": "damaged but probable letter",
+  "?": "illegible letter",
+  "…": "lost text",
+  "(^ ^)": "written above the line",
+  "{ }": "letters erased by the scribe",
+  "••••": "the divine name written as four dots",
+  "׃": "scribe's space / break"
+ },
+ "images": [
+  {
+   "id": "B-499044",
+   "role": "primary"
+  },
+  {
+   "id": "B-499045",
+   "role": "secondary"
+  }
+ ],
+ "columns": [
+  {
+   "label": "Fragments 3–4, column 1",
+   "image": "B-499044",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…?דור לרשעי גוים ׃ אשר הלך ארי לביא שם גור ארי",
+     "en": "[…] a dwelling for the wicked of the nations. “Where the lion went, the lioness, there the lion’s cub”",
+     "box": [
+      0.818,
+      0.117,
+      0.98,
+      0.169
+     ],
+     "uncertain": "the first letter of מדור is only a trace; the dataset reads מ"
+    },
+    {
+     "n": 2,
+     "he": "…ס מלך יון אשר בקש לבו°א ירושלים בעצת דורשי החלקות",
+     "en": "[…]s, king of Greece, who sought to enter Jerusalem on the advice of the Seekers of Smooth Things",
+     "box": [
+      0.818,
+      0.178,
+      0.975,
+      0.23
+     ],
+     "uncertain": "only the final ס of the king’s name is on this photograph (the dataset reads טרוס, i.e. Demetrius); the third letter of לבוא is short and could be read י"
+    },
+    {
+     "n": 3,
+     "he": "…י°ון מאנתיכוס עד עמ°ו°ד° מושלי כתיים ואחר ת°ר°מ°ס°",
+     "en": "[…] Greece, from Antiochus until the rise of the rulers of the Kittim; and afterward she will be trampled",
+     "box": [
+      0.818,
+      0.239,
+      0.96,
+      0.291
+     ],
+     "uncertain": "the dataset reads traces of יד מלכי before יון, which we cannot see in the stained area; עמוד and תרמס are faded"
+    },
+    {
+     "n": 4,
+     "he": "…ארי טורף בדי גוריו ומחנק ללבי°ותיו טרף ׃",
+     "en": "[…] “The lion tears enough for his cubs and strangles prey for his lionesses.”",
+     "box": [
+      0.818,
+      0.297,
+      0.955,
+      0.349
+     ],
+     "uncertain": "the yod of ללביותיו is crowded between ב and ו; adopted after comparison"
+    },
+    {
+     "n": 5,
+     "he": "…על כפיר החרון אשר יכה בגדוליו ואנשי עצתו",
+     "en": "[…] concerns the Lion of Wrath, who strikes with his great ones and the men of his counsel",
+     "box": [
+      0.818,
+      0.365,
+      0.955,
+      0.417
+     ]
+    },
+    {
+     "n": 6,
+     "he": "…ח°?רה ומעונתו טרפה ׃ פ°ש°רו על כפיר החרון",
+     "en": "[…] cave, and his den with torn flesh.” Its interpretation concerns the Lion of Wrath",
+     "box": [
+      0.818,
+      0.424,
+      0.96,
+      0.476
+     ],
+     "uncertain": "second letter of the first word: we see a stroke that could be ו; the dataset reads י (חירה)"
+    },
+    {
+     "n": 7,
+     "he": "…מ°ות בדורשי החלקות אשר יתלה אנשים חיים …",
+     "en": "[…] on the Seekers of Smooth Things, who hangs men alive […]",
+     "box": [
+      0.83,
+      0.487,
+      0.96,
+      0.539
+     ]
+    },
+    {
+     "n": 8,
+     "he": "…?ש°ראל מלפנים כי לתלוי חי … ר°א הנני אל…",
+     "en": "[…] Israel formerly, for of one hanged alive […] it is read: “Behold, I am against […]",
+     "box": [
+      0.845,
+      0.547,
+      0.975,
+      0.599
+     ],
+     "uncertain": "the dataset reads על העץ (“on the tree”), damaged, in the gap after חי; on this colour photograph we see no ink there (check the infrared image B-499045)"
+    },
+    {
+     "n": 9,
+     "he": "…?° וכפיריכה תאכל חרב והכ… ט°ר°פ°ה°",
+     "en": "[…] and the sword will devour your young lions, and I will cu[t off …] prey",
+     "box": [
+      0.845,
+      0.607,
+      0.98,
+      0.659
+     ],
+     "uncertain": "the last word is faded; read with the dataset’s help"
+    },
+    {
+     "n": 10,
+     "he": "…ו° רובכה הם גדודי חילו … ו°כ°פיריו הם",
+     "en": "[…] “your multitude” is the bands of his army […] and “his young lions” are",
+     "box": [
+      0.845,
+      0.664,
+      0.98,
+      0.716
+     ],
+     "uncertain": "the first letters of וכפיריו are at the edge of a hole"
+    },
+    {
+     "n": 11,
+     "he": "…?° הוא ה°ה°ו°ן° אשר ק°ב°… ירו°ש°לים אשר",
+     "en": "[…] is the wealth that […] amas[sed …] Jerusalem, which",
+     "box": [
+      0.83,
+      0.723,
+      0.96,
+      0.775
+     ],
+     "uncertain": "badly faded and split by a repaired tear; every letter of ההון and קב is a trace, and our letter identifications here follow the dataset"
+    },
+    {
+     "n": 12,
+     "he": "…ים י°נ°ת°ן ישרא…",
+     "en": "[…] Israel will be given […]",
+     "box": [
+      0.9,
+      0.785,
+      0.955,
+      0.837
+     ],
+     "uncertain": "faded; on our first pass we could not identify ינתן ישראל, and adopted it after comparison when the traces (final nun, shin, aleph) were seen to fit"
+    }
+   ]
+  },
+  {
+   "label": "Fragments 3–4, column 2 (lines 1–6)",
+   "image": "B-499044",
+   "lines": [
+    {
+     "n": 1,
+     "he": "ומלאכיו הם צירו אשר לא ישמע קולם עוד בגוים ׃ הוי עיר הדמים כלה … ק° מ°ל°א°ה",
+     "en": "And “his messengers” are his envoys, whose voice will no longer be heard among the nations. “Woe to the city of bloodshed! All of it is full of […]",
+     "box": [
+      0.505,
+      0.139,
+      0.787,
+      0.191
+     ],
+     "uncertain": "we see כלה without a vav (the dataset reads כולה); the end of the line, after a hole, is traces only"
+    },
+    {
+     "n": 2,
+     "he": "פשרו הי°א עיר אפרים דורשי החלקות לאחרית הימים אשר בכחש ושקר°… ת°ה°ל°כ°ו°",
+     "en": "Its interpretation: it is the city of Ephraim, the Seekers of Smooth Things at the end of days, who walk in deceit and lie[s]",
+     "box": [
+      0.505,
+      0.196,
+      0.787,
+      0.248
+     ],
+     "uncertain": "the letter after ה in היא is a long stroke (י or ו); the last word, after a hole, was read only with the dataset’s help"
+    },
+    {
+     "n": 3,
+     "he": "לא ימ°ו°ש טרף וקול שוט וקול רעש אופן וסוס דהר ומרכבה מרקדה פ°ר°ש° מ°עלה להוב",
+     "en": "“Prey never departs; the sound of the whip and the sound of the rattling wheel, galloping horse and bounding chariot, charging horseman, flame",
+     "box": [
+      0.505,
+      0.261,
+      0.787,
+      0.313
+     ],
+     "uncertain": "a short stroke before להוב could be a vav (ולהוב) or belong to the ה of מעלה; dataset להוב adopted"
+    },
+    {
+     "n": 4,
+     "he": "וב°רק חנית ורוב חלל וכבוד פגר ואין קץ לגויה וכשלו וגויתם ׃ פשרו על ממשלת דורשי החלקות",
+     "en": "and flashing spear, a multitude of slain and a heap of corpses; there is no end to the bodies, and they stumble, and their bodies.” Its interpretation concerns the dominion of the Seekers of Smooth Things,",
+     "box": [
+      0.505,
+      0.316,
+      0.787,
+      0.368
+     ],
+     "uncertain": "the scroll writes וגויתם (“and their bodies”) where Nahum 3:3 has בגויתם (“over their bodies”)"
+    },
+    {
+     "n": 5,
+     "he": "אשר לא ימוש מקרב עדתם חרב גוים שבי ובז וחרחור בינותם וגלות מפחד אויב ׃ ורוב",
+     "en": "from the midst of whose congregation the sword of the nations will not depart, nor captivity and plunder and strife among them, and exile for fear of the enemy. And a multitude",
+     "box": [
+      0.505,
+      0.383,
+      0.787,
+      0.435
+     ]
+    },
+    {
+     "n": 6,
+     "he": "פגרי אשמה יפולו בימיהם ו°אין קץ לכלל חלליהם ואף בגוית בשרם יכשולו בעצת אשמתם ׃",
+     "en": "of guilty corpses will fall in their days, and there will be no end to the total of their slain; and they will even stumble over the bodies of their flesh because of their guilty counsel.",
+     "box": [
+      0.505,
+      0.44,
+      0.787,
+      0.492
+     ],
+     "uncertain": "the vav of ואין is at the edge of a hole; the vav of יכשולו was not independently confirmed"
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "line": "i:1",
+   "ours": "…?°ד°ור / (no break)",
+   "dataset": "]מדור / גוים ׃",
+   "decision": "Break after גוים adopted (a wide space is visible). First letter left illegible; ד confirmed on re-look."
+  },
+  {
+   "line": "i:2",
+   "ours": "…ס",
+   "dataset": "]טרוס",
+   "decision": "Only ס is on this photograph at the fragment edge; the dataset’s טרו not copied."
+  },
+  {
+   "line": "i:2",
+   "ours": "לבו°א",
+   "dataset": "לבוא",
+   "decision": "Agree; third letter kept with damage mark (short stroke, ו or י)."
+  },
+  {
+   "line": "i:3",
+   "ours": "…ון",
+   "dataset": "] # יד מלכי יון",
+   "decision": "We see only ון with a damaged letter before it; the dataset’s יד מלכי not copied."
+  },
+  {
+   "line": "i:3",
+   "ours": "עמ°ו°ד° / ת°ר°מ°ס°",
+   "dataset": "עמוד / תרמס",
+   "decision": "Agree on the words; our damage marks kept because the ink is faded."
+  },
+  {
+   "line": "i:4",
+   "ours": "…א°רי?",
+   "dataset": "ε ׃ ארי",
+   "decision": "Dataset adopted: three letters ארי, no final ה."
+  },
+  {
+   "line": "i:4",
+   "ours": "ללב?ותיו",
+   "dataset": "ללביותיו",
+   "decision": "Dataset adopted; the yod is cramped and marked damaged."
+  },
+  {
+   "line": "i:6",
+   "ours": "…?ורה",
+   "dataset": "]ח##יר׳ה",
+   "decision": "Unresolved: we see ח-like trace and a stroke we took for ו; written ח°?רה."
+  },
+  {
+   "line": "i:6",
+   "ours": "ט°רפה / פ°ש°ר°ו",
+   "dataset": "טרפה / פשרו",
+   "decision": "Agree; damage marks kept on פשר only."
+  },
+  {
+   "line": "i:7",
+   "ours": "…?°ות",
+   "dataset": "נק]מות",
+   "decision": "Dataset adopted for the damaged מ; נק not copied."
+  },
+  {
+   "line": "i:8",
+   "ours": "…?ש°ראל",
+   "dataset": "]בישראל",
+   "decision": "ב not visible to us; left illegible."
+  },
+  {
+   "line": "i:8",
+   "ours": "(gap)",
+   "dataset": "ע#ל ה## ע##ץ##",
+   "decision": "Not copied: no ink visible to us in the gap after חי on the colour image. A specialist should check the infrared image."
+  },
+  {
+   "line": "i:8",
+   "ours": "…?א",
+   "dataset": "[יק]רא",
+   "decision": "Agree on רא; written ר°א."
+  },
+  {
+   "line": "i:9",
+   "ours": "תואכל",
+   "dataset": "תאכל",
+   "decision": "Dataset adopted: on a closer crop there is no separate vav between ת and א. Our first pass had added one."
+  },
+  {
+   "line": "i:9",
+   "ours": "ו°כפיריכה",
+   "dataset": "ה# ו כפירי׳כה",
+   "decision": "Agree; the trace before ו left illegible."
+  },
+  {
+   "line": "i:9",
+   "ours": "ט°ר°?°",
+   "dataset": "ט]רפה",
+   "decision": "Agree on ר and ה after comparison; our ט kept as damaged (the dataset restores it)."
+  },
+  {
+   "line": "i:10",
+   "ours": "…?רובכה",
+   "dataset": "פש]ר##׳ו רוב׳כה",
+   "decision": "Re-segmented: our first letter is the ו of פשרו; רובכה agrees."
+  },
+  {
+   "line": "i:10",
+   "ours": "(not seen)",
+   "dataset": "א##[ … ]ם##",
+   "decision": "Not copied: we see no א after חילו or ם before וכפיריו."
+  },
+  {
+   "line": "i:11",
+   "ours": "…ה°ו°א ה°?°?°ן° א°ש°ר° ק°ב°…",
+   "dataset": "]ו? ט#ר#פ׳ו הוא ה# ה##ו#?ן אשר קב##[",
+   "decision": "Agree on הוא ההון אשר קב with all letters damaged; טרפו not seen by us."
+  },
+  {
+   "line": "i:11",
+   "ours": "ירושלים",
+   "dataset": "נ#?י ירושלים",
+   "decision": "Agree; letters before ירושלים not seen."
+  },
+  {
+   "line": "i:12",
+   "ours": "…?ים ר°?°ע°?° ש°ו°א°…",
+   "dataset": "]פרים ינתן ישראל ל##[",
+   "decision": "Dataset adopted with damage marks: our letter identifications were wrong (we read ר and ע for נ and ן); אפרים’s start and the final ל not seen."
+  },
+  {
+   "line": "ii:1",
+   "ours": "ה?ם (ם or ן)",
+   "dataset": "הם",
+   "decision": "Dataset adopted: the last letter is a final mem."
+  },
+  {
+   "line": "ii:1",
+   "ours": "לוא",
+   "dataset": "לא",
+   "decision": "Dataset adopted: no vav between ל and א."
+  },
+  {
+   "line": "ii:1",
+   "ours": "כלה",
+   "dataset": "כולה",
+   "decision": "Ours kept: we see כ, then ל directly, then ה; no vav."
+  },
+  {
+   "line": "ii:1",
+   "ours": "ו?ל?ח",
+   "dataset": "ק## מל##אה",
+   "decision": "Dataset adopted as traces: ק° מ°ל°א°ה."
+  },
+  {
+   "line": "ii:2",
+   "ours": "ה(ו/י)א",
+   "dataset": "היא",
+   "decision": "Dataset adopted; the letter is marked damaged."
+  },
+  {
+   "line": "ii:2",
+   "ours": "…ל°ש°",
+   "dataset": "ושקר#[ים י]תהלכו",
+   "decision": "Read with the dataset’s help as ת°ה°ל°כ°ו°; ים י not copied."
+  },
+  {
+   "line": "ii:3",
+   "ours": "י??ש",
+   "dataset": "ימוש",
+   "decision": "Dataset adopted with damage marks on מ and ו."
+  },
+  {
+   "line": "ii:3",
+   "ours": "פ°…",
+   "dataset": "פר#ש##",
+   "decision": "Dataset adopted with damage marks."
+  },
+  {
+   "line": "ii:3",
+   "ours": "ולהוב",
+   "dataset": "להוב",
+   "decision": "Dataset adopted; a short stroke before ל is unexplained (see note on the line)."
+  },
+  {
+   "line": "ii:4",
+   "ours": "בגויתם",
+   "dataset": "ו גוית׳ם",
+   "decision": "Dataset adopted: the first letter is vav, not bet. Our first pass normalised toward the Bible text."
+  },
+  {
+   "line": "ii:6",
+   "ours": "בגויתם",
+   "dataset": "ב ימי׳הם##",
+   "decision": "Dataset adopted: on re-look the word is בימיהם. Our first pass had repeated the word from line 4."
+  },
+  {
+   "line": "ii:6",
+   "ours": "גויתם",
+   "dataset": "חללי׳הם",
+   "decision": "Dataset adopted: on re-look the word is חלליהם."
+  },
+  {
+   "line": "ii:6",
+   "ours": "וגם?",
+   "dataset": "ואף",
+   "decision": "Dataset adopted: aleph and final pe are visible."
+  },
+  {
+   "line": "ii:6",
+   "ours": "יכשלו",
+   "dataset": "יכשולו",
+   "decision": "Dataset adopted; the extra vav was not independently confirmed."
+  },
+  {
+   "line": "all",
+   "ours": "(breaks)",
+   "dataset": "׃",
+   "decision": "Scribe’s spaces marked ׃ where the dataset has them and a space is visible on the photograph."
+  }
+ ]
+}

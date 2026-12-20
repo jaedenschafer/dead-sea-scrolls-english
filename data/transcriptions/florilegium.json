@@ -1,0 +1,504 @@
+{
+ "slug": "florilegium",
+ "manuscript": "4Q174",
+ "license": "CC BY 4.0",
+ "status": "AI reading from photographs, checked against the published transcription for disagreements; not yet reviewed by a specialist",
+ "notation": {
+  "°": "damaged but probable letter",
+  "?": "illegible letter",
+  "…": "lost text",
+  "(^ ^)": "written above the line",
+  "{ }": "letters erased by the scribe",
+  "••••": "the divine name written as four dots",
+  "׃": "scribe's space / break"
+ },
+ "images": [
+  {
+   "id": "B-499656",
+   "role": "primary"
+  },
+  {
+   "id": "B-499655",
+   "role": "secondary"
+  }
+ ],
+ "columns": [
+  {
+   "label": "Fragments 1–2, column 1",
+   "image": "B-499656",
+   "lines": [
+    {
+     "n": 1,
+     "he": "…?ד אוי°…ף° בן עול°…ו° כאשר בראישונה ולמן היום אשר",
+     "en": "[…] enemy […] a son of wicked[ness …] as at the first, and from the day that",
+     "box": [
+      0.29,
+      0.113,
+      0.84,
+      0.153
+     ]
+    },
+    {
+     "n": 2,
+     "he": "…על עמ°? ישראל הואה הבית אשר …א°חרית הימים כאשר כתוב בספר",
+     "en": "[…] over [my] people Israel. That is the house which […] the last days, as it is written in the book of",
+     "box": [
+      0.26,
+      0.157,
+      0.84,
+      0.197
+     ],
+     "uncertain": "the letter after עמ (י, 'my', in the dataset) sits on a join and is not legible to us"
+    },
+    {
+     "n": 3,
+     "he": "…??נו ידיכה יהוה ימלוך עו°לם ועד הואה הבית אשר ל?א יבוא שמה",
+     "en": "[…] your hands. The LORD will reign for ever and ever. That is the house into which there shall not come",
+     "box": [
+      0.26,
+      0.196,
+      0.84,
+      0.236
+     ],
+     "uncertain": "first word: only its last letters (נו) are legible"
+    },
+    {
+     "n": 4,
+     "he": "…?לם ו???ני° ומואבי וממ°זר ובן נכר וגר עד עולם כיא קדושי ש°ם",
+     "en": "[…] for ever, and an […]ite, or a Moabite, or a person of illegitimate birth, or a foreigner, or a sojourner, for ever; for my holy ones are there.",
+     "box": [
+      0.26,
+      0.238,
+      0.8,
+      0.278
+     ],
+     "uncertain": "the word before ומואבי is on a displaced flake; the dataset reads ועמוני ('Ammonite'), we can see only ו and the ending ני"
+    },
+    {
+     "n": 5,
+     "he": "י°?…ה°…ע°ו°ל°ם° ת°מ°יד עליו יראה ולוא י°…עוד זרים כאשר השמו בראישונה",
+     "en": "[…] for ever; continually he will appear over it. And strangers will not […] again, as they laid it waste at the first:",
+     "box": [
+      0.26,
+      0.277,
+      0.89,
+      0.317
+     ],
+     "uncertain": "עולם תמיד was read only after comparison; the ink is faint and abraded. The verb after ולוא falls in a hole on this photograph"
+    },
+    {
+     "n": 6,
+     "he": "את מקד°…ישראל בחטאתמה ויואמר לבנות לוא מקדש אדם להיות מקטירים בוא לוא",
+     "en": "the sanctu[ary of …]Israel, because of their sin. And he said to build for himself a sanctuary of men, in which they would offer up to him",
+     "box": [
+      0.26,
+      0.318,
+      0.89,
+      0.358
+     ]
+    },
+    {
+     "n": 7,
+     "he": "לפניו מ°ע°ש°י° ת°ורה ואשר אמר לדויד ו…?° לכה מכול אויביכה אשר יניח להמה מכ°…",
+     "en": "before him works of the law. And as for what he said to David, “And I will […] you from all your enemies”: that he will give them rest from […]",
+     "box": [
+      0.26,
+      0.355,
+      0.89,
+      0.395
+     ],
+     "uncertain": "the letter before לכה is damaged; the dataset reads it as the end of a restored והניחותי"
+    },
+    {
+     "n": 8,
+     "he": "בני בליע°ל° ה°מכשילים אותמה לכלותמ°…מה כאשר באו במחשבת …ל°…על להכשיל ב°…",
+     "en": "the sons of Belial who make them stumble, to destroy them […], as they came with the plan of [Be]l[i]al to make […] stumble",
+     "box": [
+      0.26,
+      0.395,
+      0.89,
+      0.435
+     ]
+    },
+    {
+     "n": 9,
+     "he": "או°?…ו°? ל°חשוב עליהמה מחשבות און …פ°שו לבליעל במשגת א°…?מה",
+     "en": "[…] to devise wicked plans against them […] his soul to Belial in the error of […]",
+     "box": [
+      0.27,
+      0.435,
+      0.89,
+      0.475
+     ],
+     "uncertain": "the opening words are worn at the right edge; ל of לחשוב and פ of פשו adopted after comparison"
+    },
+    {
+     "n": 10,
+     "he": "…ג° ל°כ°ה יהוה כיא בית יבנה לכה והקימותי את זרעכה אחריכה והכינותי את כסא ממלכתו",
+     "en": "[…] to you the LORD, that he will build you a house. And I will raise up your offspring after you, and I will establish the throne of his kingdom",
+     "box": [
+      0.27,
+      0.485,
+      0.89,
+      0.525
+     ],
+     "uncertain": "the dataset reads הגיד with יד written above the line at the start; we see only traces there"
+    },
+    {
+     "n": 11,
+     "he": "…ל°ם° אנ°י° …?א לאב והוא יהיה לי לבן הואה צמח דויד העומד עם דורש התורה אשר",
+     "en": "[…] for ever. I […] to him a father, and he will be to me a son. He is the Branch of David who will arise with the Interpreter of the Law, who",
+     "box": [
+      0.26,
+      0.523,
+      0.89,
+      0.563
+     ],
+     "uncertain": "אהיה falls in a hole for us; the dataset reads it with damaged letters"
+    },
+    {
+     "n": 12,
+     "he": "ב°צ°?…א°חרית הימים כאשר כתוב והקימותי את סוכת דויד הנופלת היאה סוכת",
+     "en": "in Z[…] the last days, as it is written: “And I will raise up the booth of David that is fallen.” That is the booth of",
+     "box": [
+      0.26,
+      0.56,
+      0.89,
+      0.6
+     ],
+     "uncertain": "in הנופלת the נ and ו are joined and look like a single ט; second letter of היאה could be ו"
+    },
+    {
+     "n": 13,
+     "he": "דויד הנופ°…ר יעמוד להושיע את ישראל ׃",
+     "en": "David that is fall[…] will arise to save Israel.",
+     "box": [
+      0.54,
+      0.6,
+      0.89,
+      0.64
+     ]
+    },
+    {
+     "n": 14,
+     "he": "מ°דרש מאשרי …איש אשר לוא ה°לך בעצת רשעים פשר הדב°ר …?רי מדר°…",
+     "en": "An exposition of “Blessed is […] man who does not walk in the counsel of the wicked.” The interpretation of the matter: […] who turn aside from the way […]",
+     "box": [
+      0.33,
+      0.644,
+      0.89,
+      0.684
+     ],
+     "uncertain": "the last words (…רי מדר…) are on a small separate flake whose placement on this line follows the plate"
+    },
+    {
+     "n": 15,
+     "he": "אשר כתוב בספר י°שעיה הנביא לאחרית …י°מ°ים ויהי כחז°קת…",
+     "en": "as it is written in the book of Isaiah the prophet for the last […]days: “And it was, as with the strength of […]",
+     "box": [
+      0.44,
+      0.683,
+      0.89,
+      0.723
+     ],
+     "uncertain": "third letter of כחזקת is a short stroke: ז or ו"
+    },
+    {
+     "n": 16,
+     "he": "הע°ם° הזה והמה אשר כתוב עליהמ°ה בספר י°ח°ז°קאל הנביא אשר לו°…",
+     "en": "this people.” And these are the ones about whom it is written in the book of Ezekiel the prophet, that they shall n[ot …]",
+     "box": [
+      0.27,
+      0.722,
+      0.89,
+      0.762
+     ],
+     "uncertain": "העם: ע and ם damaged by a small hole"
+    },
+    {
+     "n": 17,
+     "he": "…ל°י°המה המה בני צדוק ו°…ש°י° ע°צ°…ה° רו°…?ר?ה° …ל° …ה°יחד",
+     "en": "[…] their […]. They are the sons of Zadok and […] of coun[sel …] […] the community.",
+     "box": [
+      0.26,
+      0.755,
+      0.89,
+      0.795
+     ],
+     "uncertain": "the left part (…היחד) is on the lower-left piece, which sits about one line too high on the plate; most of its letters are abraded and we could not read them independently"
+    },
+    {
+     "n": 18,
+     "he": "…ו גויים ולאומים יה°…?צבו …ו°ז°נים ?°סדו יחד על יהוה ועל",
+     "en": "[…] the nations and the peoples […] set themselves […] rulers take counsel together against the LORD and against",
+     "box": [
+      0.25,
+      0.795,
+      0.84,
+      0.835
+     ],
+     "uncertain": "…צבו is on a small separate flake"
+    },
+    {
+     "n": 19,
+     "he": "…ש°ר הדבר …?ים וה°…בחירי ישראל באחרית הימים",
+     "en": "[…] interpretation of the matter: […] and […] the chosen ones of Israel in the last days.",
+     "box": [
+      0.25,
+      0.835,
+      0.84,
+      0.875
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "line": "1:1",
+   "ours": "…? בן עול°…ו°",
+   "dataset": "]ף בן עול#ה#[ ]ו#?",
+   "decision": "Final letter before בן adopted as ף (a descending final letter is visible). The ה after עול is not visible to us; not adopted."
+  },
+  {
+   "line": "1:1",
+   "ours": "ולמ°ן ה°יום",
+   "dataset": "ולמן היום",
+   "decision": "Agree; letters at the hole edge marked damaged."
+  },
+  {
+   "line": "1:2",
+   "ours": "עמ°?",
+   "dataset": "עמ׳י",
+   "decision": "Unresolved: a letter-trace at the join; left illegible."
+  },
+  {
+   "line": "1:2",
+   "ours": "…א°חרית",
+   "dataset": "אשר[ ]ל[ ב]א##חרית",
+   "decision": "The ל the dataset sees inside the hole was not seen by us; not adopted."
+  },
+  {
+   "line": "1:3",
+   "ours": "…?? ידיכה (first reading of the word before it: ?ער)",
+   "dataset": "כ]ו#?נ?נו ידי׳כה",
+   "decision": "Re-segmented after comparison: the end of the word is נו; the other letters left illegible."
+  },
+  {
+   "line": "1:3",
+   "ours": "ע?לם",
+   "dataset": "עול#ם",
+   "decision": "Dataset adopted with ו marked damaged (at the edge of a hole)."
+  },
+  {
+   "line": "1:3",
+   "ours": "ל?א",
+   "dataset": "לוא#",
+   "decision": "ו falls in a hole for us; left illegible."
+  },
+  {
+   "line": "1:4",
+   "ours": "?לם ו?…?ני",
+   "dataset": "ע##ולם ו ע#מ##וני",
+   "decision": "Ours kept: the letters of ועמוני (except ו…ני) are on a displaced, abraded flake we cannot read; the dataset's reading is not adopted."
+  },
+  {
+   "line": "1:4",
+   "ours": "ומ?זר",
+   "dataset": "וממזר",
+   "decision": "Dataset adopted with the second מ marked damaged."
+  },
+  {
+   "line": "1:4",
+   "ours": "קדושי ש°ם",
+   "dataset": "קדוש׳י שם",
+   "decision": "Agree."
+  },
+  {
+   "line": "1:5",
+   "ours": "?ת?ד ו?ב?? (two words before עליו)",
+   "dataset": "עולם תמיד",
+   "decision": "Our letter identifications were wrong. Dataset adopted after re-examining the traces, every letter marked damaged."
+  },
+  {
+   "line": "1:5",
+   "ours": "ולוא? …עוד",
+   "dataset": "ו לוא ישמו׳הו עוד",
+   "decision": "On this photograph ישמוהו (after its י) falls in a hole; not copied."
+  },
+  {
+   "line": "1:5",
+   "ours": "no break marked",
+   "dataset": "יראה ׃ ולוא",
+   "decision": "Scribal spaces (׃) the dataset marks in lines 2, 3, 5, 6, 7, 11, 14, 16, 17 were not checked one by one and are not reproduced, except the clear space at the end of line 13."
+  },
+  {
+   "line": "1:7",
+   "ours": "מ°ע°ש° … ת°ורה",
+   "dataset": "מעשי תור#ה",
+   "decision": "Our gap was an overlap between two crops; no text is lost. Dataset adopted with damage marks."
+  },
+  {
+   "line": "1:7",
+   "ours": "?ר לכה",
+   "dataset": "ו[ הניחו ]תי ל׳כה",
+   "decision": "The letter before לכה is damaged; we cannot name it. Not restored."
+  },
+  {
+   "line": "1:7",
+   "ours": "מ°…",
+   "dataset": "מ כ[ ול ]",
+   "decision": "Dataset adopted for כ (traces fit)."
+  },
+  {
+   "line": "1:8",
+   "ours": "בני בליע°…ה° המכשילים",
+   "dataset": "בני בליעל ה# מכשילים",
+   "decision": "Our gap was wrong: one continuous phrase. Dataset adopted."
+  },
+  {
+   "line": "1:8",
+   "ours": "…י°על",
+   "dataset": "[ ב ]ל[ י ]על",
+   "decision": "We took the visible stroke for י; it is the ל. Dataset adopted for ל; not restored."
+  },
+  {
+   "line": "1:9",
+   "ours": "ו°???…?יחשוב",
+   "dataset": "או#?[ ר ] ו#? ל חשוב",
+   "decision": "Dataset adopted for ל of לחשוב (its lower part fits); the opening words left as traces."
+  },
+  {
+   "line": "1:9",
+   "ours": "…?כ°ש°ו°",
+   "dataset": "למ##[ נ ]פש׳ו",
+   "decision": "Dataset adopted for פ (we read כ); the damaged למ before the hole not seen by us."
+  },
+  {
+   "line": "1:9",
+   "ours": "באשמ°ה°",
+   "dataset": "ב משגת",
+   "decision": "Our first reading was wrong; on a closer crop the letters are במשגת. Dataset adopted."
+  },
+  {
+   "line": "1:9",
+   "ours": "?מה at the end of the line",
+   "dataset": "א#[ ] #מה",
+   "decision": "Agree; the final word is on the lower piece and is placed on this line following the plate."
+  },
+  {
+   "line": "1:10",
+   "ours": "…?ר ?ה יהוה",
+   "dataset": "[ ו ה ]ג(# יד #) ל׳כ##ה יהוה",
+   "decision": "Dataset adopted for ג and לכה with damage marks; we did not see the supralinear יד and do not reproduce it."
+  },
+  {
+   "line": "1:11",
+   "ours": "…?ד אט (line start) / ?לם",
+   "dataset": "[ ל עו ]ל##ם## ׃ אני",
+   "decision": "Our first reading was wrong. Dataset adopted with damage marks."
+  },
+  {
+   "line": "1:11",
+   "ours": "…?א לאב",
+   "dataset": "א##ה##י#?ה## ל׳וא ל אב",
+   "decision": "אהיה falls in a hole for us; not copied."
+  },
+  {
+   "line": "1:11",
+   "ours": "והואה",
+   "dataset": "ו הוא",
+   "decision": "Dataset adopted: on a closer crop there is no ה after א (the letter is the י of יהיה)."
+  },
+  {
+   "line": "1:12",
+   "ours": "ב°כל",
+   "dataset": "ב צי#?[ ון",
+   "decision": "Dataset adopted for צ (we read כל); the third letter left illegible."
+  },
+  {
+   "line": "1:12",
+   "ours": "הנופלת / היאה",
+   "dataset": "ה נופלת / היאה",
+   "decision": "Agree, though נו looks like a single ט and the second letter of היאה could be ו."
+  },
+  {
+   "line": "1:13",
+   "ours": "…??פ°…?ר",
+   "dataset": "דויד ה נופל##[ ת א ]שר",
+   "decision": "Our first crop missed the line start: דויד הנופ is clear on a crop of the right edge. The ל the dataset sees is not visible to us."
+  },
+  {
+   "line": "1:14",
+   "ours": "…?ך (gap after לוא ה)",
+   "dataset": "הלך",
+   "decision": "Our gap was an overlap between crops. Dataset adopted."
+  },
+  {
+   "line": "1:15",
+   "ours": "בספר …?שעיה",
+   "dataset": "ב ספר# ישעיה",
+   "decision": "The dark line is a crack, not a hole: no text lost. Dataset adopted with י marked damaged."
+  },
+  {
+   "line": "1:15",
+   "ours": "ה°…?ים",
+   "dataset": "[ ה ]ימים",
+   "decision": "Dataset adopted: the ה is lost, not damaged; ימים damaged."
+  },
+  {
+   "line": "1:15",
+   "ours": "כחו°קת",
+   "dataset": "כ חזקת#",
+   "decision": "Unresolved: the third letter is a short stroke; ז adopted with damage mark, ו possible."
+  },
+  {
+   "line": "1:16",
+   "ours": "ה??ה הזה",
+   "dataset": "ה ע#ם ה זה",
+   "decision": "Dataset adopted with damage marks: the traces fit ע and ם around a small hole."
+  },
+  {
+   "line": "1:16",
+   "ours": "עליהם",
+   "dataset": "עלי׳המ#ה",
+   "decision": "Our first reading normalised; on re-look the ending is המה. Dataset adopted."
+  },
+  {
+   "line": "1:16",
+   "ours": "יח?קאל",
+   "dataset": "יחזקאל",
+   "decision": "ז partly in a crack; dataset adopted with damage marks."
+  },
+  {
+   "line": "1:17",
+   "ours": "…ליהמה המה בני צדוק ו…",
+   "dataset": "[ ב ג ]ל[ ו ]לי׳המה ׃ המה בני צדוק ו#? א##[ נ ]שי עצ#ת##",
+   "decision": "Agree on the main fragment; the small flakes ש°י° ע°צ° and רו° placed here following the dataset's arrangement."
+  },
+  {
+   "line": "1:17",
+   "ours": "…?ר?ה …ל° …ה°יחד (lower-left piece, first read as belonging to line 16)",
+   "dataset": "א##ח##רי׳המ##ה## ל## ע##צ##ת## ה## יחד",
+   "decision": "Line assignment adopted from the dataset (the piece sits one line high on the plate); we could read only scattered letters and היחד."
+  },
+  {
+   "line": "1:18",
+   "ours": "גוים",
+   "dataset": "גויים",
+   "decision": "Dataset adopted: on a closer crop there are two yods. Our first pass normalised to the Bible spelling."
+  },
+  {
+   "line": "1:18",
+   "ours": "?סדו",
+   "dataset": "נוסדו",
+   "decision": "Only ס, ד, ו visible to us; left with an illegible first letter."
+  },
+  {
+   "line": "1:19",
+   "ours": "…?שר הדבר …?ים וה°",
+   "dataset": "[ משיח׳ו ׃ פ ]שר ה דבר[ ε גו ]יים ו ה##",
+   "decision": "Agree; not restored."
+  }
+ ]
+}
