@@ -3,7 +3,250 @@
  "manuscripts": [
   {
    "siglum": "3Q15",
-   "images": []
+   "images": [
+    {
+     "id": "commons-3Q15-1",
+     "width": 3840,
+     "height": 2698,
+     "plate": null,
+     "fragment": null,
+     "side": null,
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+     "date": "2020-01-20",
+     "manuscripts": [
+      "3Q15"
+     ],
+     "source": "commons",
+     "label": "The 23 strips on display",
+     "page": "https://commons.wikimedia.org/wiki/File:The_so-called_Copper_Dead_Sea_Scrolls_at_the_Jordan_Museum,_from_Qumran_Cave_3,_1st_century_CE.jpg",
+     "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "commons-3Q15-2",
+     "width": 1920,
+     "height": 3289,
+     "plate": null,
+     "fragment": null,
+     "side": null,
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+     "date": "2020-01-20",
+     "manuscripts": [
+      "3Q15"
+     ],
+     "source": "commons",
+     "label": "Strips 1–2",
+     "page": "https://commons.wikimedia.org/wiki/File:Strips_1_and_2,_parts_of_the_Copper_Dear_Sea_Scrolls,_from_Qumran_Cave_3,_Jordan_Museum.jpg",
+     "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "commons-3Q15-3",
+     "width": 3840,
+     "height": 5124,
+     "plate": null,
+     "fragment": null,
+     "side": null,
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Mohammad hajeer",
+     "date": "2026-07-12",
+     "manuscripts": [
+      "3Q15"
+     ],
+     "source": "commons",
+     "label": "Strips 1–3",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Copper_Scroll_03.jpg",
+     "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "commons-3Q15-4",
+     "width": 3840,
+     "height": 5124,
+     "plate": null,
+     "fragment": null,
+     "side": null,
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Mohammad hajeer",
+     "date": "2026-07-12",
+     "manuscripts": [
+      "3Q15"
+     ],
+     "source": "commons",
+     "label": "Strips 7–9",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Copper_Scroll_04.jpg",
+     "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "commons-3Q15-5",
+     "width": 3840,
+     "height": 5117,
+     "plate": null,
+     "fragment": null,
+     "side": null,
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Mohammad hajeer",
+     "date": "2026-07-12",
+     "manuscripts": [
+      "3Q15"
+     ],
+     "source": "commons",
+     "label": "Strips 10–11",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Copper_Scroll_05.jpg",
+     "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "commons-3Q15-6",
+     "width": 1920,
+     "height": 3295,
+     "plate": null,
+     "fragment": null,
+     "side": null,
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+     "date": "2019-01-13",
+     "manuscripts": [
+      "3Q15"
+     ],
+     "source": "commons",
+     "label": "Strip 11",
+     "page": "https://commons.wikimedia.org/wiki/File:Strip_11,_part_of_the_Copper_Dear_Sea_Scrolls,_from_Qumran_Cave_3,_Jordan_Museum.jpg",
+     "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "commons-3Q15-7",
+     "width": 1920,
+     "height": 3126,
+     "plate": null,
+     "fragment": null,
+     "side": null,
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+     "date": "2020-01-20",
+     "manuscripts": [
+      "3Q15"
+     ],
+     "source": "commons",
+     "label": "Strip 13",
+     "page": "https://commons.wikimedia.org/wiki/File:Strip_13,_part_of_the_Copper_Dear_Sea_Scrolls,_from_Qumran_Cave_3,_Jordan_Museum.jpg",
+     "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "commons-3Q15-8",
+     "width": 1920,
+     "height": 3252,
+     "plate": null,
+     "fragment": null,
+     "side": null,
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+     "date": "2020-01-20",
+     "manuscripts": [
+      "3Q15"
+     ],
+     "source": "commons",
+     "label": "Strip 15",
+     "page": "https://commons.wikimedia.org/wiki/File:Strip_15,_part_of_the_Copper_Dear_Sea_Scrolls,_from_Qumran_Cave_3,_Jordan_Museum.jpg",
+     "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "commons-3Q15-9",
+     "width": 1920,
+     "height": 3569,
+     "plate": null,
+     "fragment": null,
+     "side": null,
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+     "date": "2018-01-28",
+     "manuscripts": [
+      "3Q15"
+     ],
+     "source": "commons",
+     "label": "One strip, close up",
+     "page": "https://commons.wikimedia.org/wiki/File:Strip_of_the_Copper_Scroll_from_Qumran_Cave_3_written_in_the_Hebrew_Mishnaic_dialect,_on_display_at_the_Jordan_Museum,_Amman.jpg",
+     "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "commons-3Q15-10",
+     "width": 3840,
+     "height": 2882,
+     "plate": null,
+     "fragment": null,
+     "side": null,
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Mohammad hajeer",
+     "date": "2026-07-12",
+     "manuscripts": [
+      "3Q15"
+     ],
+     "source": "commons",
+     "label": "Strips 20–23",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Copper_Scroll_06.jpg",
+     "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "commons-3Q15-11",
+     "width": 1920,
+     "height": 2560,
+     "plate": null,
+     "fragment": null,
+     "side": null,
+     "type": "Color Photograph",
+     "pam": null,
+     "photographer": "Tangopaso",
+     "date": "2023-03-02",
+     "manuscripts": [
+      "3Q15"
+     ],
+     "source": "commons",
+     "label": "Facsimile (Louvre)",
+     "note": "A facsimile in copper made in 1997 (Louvre, AO 31164), not the original scroll.",
+     "page": "https://commons.wikimedia.org/wiki/File:Fac-simil%C3%A9_du_rouleau_de_cuivre_de_Qumran_(Louvre,_AO_31164).jpg",
+     "license": {
+      "name": "Public domain"
+     }
+    }
+   ]
   }
  ]
 }
